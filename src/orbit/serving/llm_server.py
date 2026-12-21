@@ -16,9 +16,18 @@ What the program does:
          GET  /health                is the server alive?
          GET  /v1/models             which model does it serve?
          POST /v1/chat/completions   here are some messages, please write the next one
+         POST /tokenize              show the exact text and tokens the model would receive
+                                     for these messages (added in 'Messages, roles and the
+                                     context window'; vLLM has the same address)
     3. For a chat request it checks the request, builds the prompt from the messages, lets the
        model write the answer and sends it back: all at once, or piece by piece while it is
-       being written ("streaming").
+       being written ("streaming"). It refuses, with the answer 400, a conversation that does
+       not fit into the model's context window, and a message that contains the text of a
+       special token (see LocalModel.encode).
+       If the request asks for an exact shape ("response_format", added in 'Structured
+       output'), the model may only write tokens that keep the answer valid JSON of that
+       shape: JSON mode ({"type": "json_object"}) or a JSON schema ({"type": "json_schema",
+       ...}). The rules are in json_constraint.py.
     4. For every request it writes one line with its numbers into the terminal: how many
        tokens went in and came out, how long the request waited, when the first text was
        ready, and how fast the answer was written.
@@ -44,6 +53,15 @@ Words used below:
                  thread while the server sends the pieces in another.
     lock         a key that only one thread can hold. A thread that wants it waits until the
                  holder gives it back.
+    chat template       the recipe that writes a list of messages as the one long text that
+                 the model reads, with markers that show who speaks
+    special token       a marker in that text that is not real text, such as <|im_start|>
+                 ("a message starts here") and <|im_end|> ("the message ends here")
+    context window      the most tokens the model can handle at once: the prompt and the
+                 answer together. 40,960 for Qwen3-8B.
+    JSON schema  a JSON description of the shape an answer must have: its fields and types
+    constrained decoding   letting the model pick its next token only among the tokens that
+                 keep the answer valid
 
 This server is simple on purpose. It runs the model with the Transformers library and answers
 one request at a time: a second request waits until the first one is finished. An inference
@@ -69,15 +87,23 @@ import torch
 # FastAPI is a library for writing web servers in Python: you write a function, and FastAPI
 # calls it when a request for its address arrives. Pydantic (BaseModel, Field) checks that a
 # request has the right fields with the right types, and answers with an error if not.
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.concurrency import run_in_threadpool
-from fastapi.responses import StreamingResponse
+from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field
 from transformers import (
     AutoModelForCausalLM,
     AutoTokenizer,
+    LogitsProcessorList,
     StoppingCriteria,
     TextIteratorStreamer,
+)
+
+from orbit.serving.json_constraint import (
+    JsonConstraint,
+    JsonGrammar,
+    UnsupportedSchema,
+    token_bytes,
 )
 
 # Where the model's files are, and the name under which the server offers the model.
@@ -111,6 +137,21 @@ class StreamOptions(BaseModel):
     include_usage: bool = False
 
 
+class ResponseFormat(BaseModel):
+    """The shape the answer must have, with the field names of OpenAI's API.
+
+    {"type": "text"}          any text (the same as leaving the field out)
+    {"type": "json_object"}   JSON mode: a valid JSON object, with any fields
+    {"type": "json_schema", "json_schema": {"name": "ticket", "schema": {...}}}
+                              a JSON object with exactly the fields of the schema
+    """
+
+    type: Literal["text", "json_object", "json_schema"] = "text"
+    # {"name": ..., "schema": {...}, "strict": ...}. Only "schema" is used: our server always
+    # enforces the schema, which OpenAI's API calls "strict": true.
+    json_schema: dict | None = None
+
+
 class ChatRequest(BaseModel):
     """The body of POST /v1/chat/completions, with the same field names as OpenAI's API.
 
@@ -128,6 +169,84 @@ class ChatRequest(BaseModel):
     top_p: float = Field(default=0.8, gt=0, le=1)
     stream: bool = False  # True: send the answer piece by piece
     stream_options: StreamOptions | None = None
+    response_format: ResponseFormat | None = None  # an exact shape for the answer, or None
+
+
+class TokenizeRequest(BaseModel):
+    """The body of POST /tokenize: the messages whose prompt we want to see.
+
+    The field names are those of vLLM's /tokenize, so that the same call works there later.
+    """
+
+    model: str = MODEL_NAME
+    messages: list[Message] = Field(min_length=1)
+    # True: end the prompt with the start of the assistant's turn, as a chat request does
+    add_generation_prompt: bool = True
+    return_token_strs: bool = False  # True: also give back each token as text
+
+
+class PromptRejected(Exception):
+    """A request that the model cannot or must not read. The server answers it with 400.
+
+    `code` is a short name for the reason, in the style of OpenAI's errors:
+        context_length_exceeded    the prompt and the longest answer do not fit together
+                                   into the model's context window
+        special_token_in_content   a message contains the text of a special token
+        invalid_response_format    the response_format asks for a shape we cannot enforce
+    `param` names the field of the request that is wrong.
+    """
+
+    def __init__(self, code: str, message: str, param: str = "messages"):
+        super().__init__(message)
+        self.code = code
+        self.param = param
+
+
+def grammar_for(response_format: ResponseFormat | None) -> JsonGrammar | None:
+    """The grammar that the answer must follow, or None for free text.
+
+    In:  the request's response_format.
+    Out: JsonGrammar({"type": "object"}) for JSON mode (any object), JsonGrammar(schema) for a
+         JSON schema, None for plain text. Raises PromptRejected (the answer 400) for a schema
+         that is missing or uses parts that json_constraint.py cannot enforce.
+    """
+    if response_format is None or response_format.type == "text":
+        return None
+    if response_format.type == "json_object":
+        return JsonGrammar({"type": "object"})
+    schema = (response_format.json_schema or {}).get("schema")
+    if not isinstance(schema, dict):
+        raise PromptRejected(
+            "invalid_response_format",
+            'A json_schema response_format needs "json_schema": {"name": ..., "schema": {...}}',
+            param="response_format",
+        )
+    try:
+        return JsonGrammar(schema)
+    except UnsupportedSchema as error:
+        raise PromptRejected("invalid_response_format", str(error), "response_format") from None
+
+
+def check_fits(prompt_tokens: int, max_tokens: int, context_window: int) -> None:
+    """Refuse a request whose prompt and longest answer together exceed the context window.
+
+    In:  the number of tokens in the prompt, the longest answer allowed (max_tokens), and the
+         size of the model's context window, all in tokens.
+    Out: nothing if it fits; otherwise it raises PromptRejected.
+
+    Why the answer counts too: the model writes its answer into the same window, one token
+    after another. A prompt of 40,900 tokens leaves room for only 60 more in a window of
+    40,960. OpenAI's API and vLLM refuse such a request in the same way, instead of quietly
+    cutting off the start of the conversation.
+    """
+    if prompt_tokens + max_tokens > context_window:
+        raise PromptRejected(
+            "context_length_exceeded",
+            f"This model's context window is {context_window} tokens. The messages take "
+            f"{prompt_tokens} tokens and the answer may take up to {max_tokens} "
+            f"(max_tokens), {prompt_tokens + max_tokens} in total. Shorten the "
+            f"conversation or lower max_tokens.",
+        )
 
 
 @dataclass
@@ -176,18 +295,110 @@ class LocalModel:
         # The tokens that end an answer, such as <|im_end|>. We use them to tell "the model
         # finished" from "the answer was cut at max_tokens".
         self.end_token_ids = set(self.model.generation_config.eos_token_id)
+        # The context window: the most tokens the model handles at once, prompt and answer
+        # together. Qwen3-8B's settings file says 40,960.
+        self.context_window = self.model.config.max_position_embeddings
+        # The texts of the special tokens, such as "<|im_start|>". encode() refuses messages
+        # that contain one of them.
+        self.special_tokens = list(self.tokenizer.all_special_tokens)
+        # For answers in an exact shape: the bytes of every token, so that the grammar can
+        # check a token before the model writes it, and the token that ends an answer.
+        self.vocabulary = token_bytes(self.tokenizer)
+        self.answer_end_id = self.tokenizer.convert_tokens_to_ids("<|im_end|>")
         # Only one generate() may run at a time: two would fight over the same card and
         # memory, and Transformers' generate() is not built for that.
         self.lock = threading.Lock()
+        # The tokenizer may be called by several requests at the same moment, each in its own
+        # thread. It is not safe for that, so it gets a lock of its own. It is held only for
+        # the few milliseconds of cutting the text into tokens.
+        self.tokenizer_lock = threading.Lock()
         gib = torch.cuda.memory_allocated() / 1024**3  # bytes -> GiB
         log.info(f"Model loaded in {time.perf_counter() - start:.1f} s, GPU memory {gib:.1f} GiB")
 
+    def encode(self, messages: list[dict], add_generation_prompt: bool = True):
+        """Turn the messages into the exact text and the token numbers the model will read.
+
+        In:  the messages, as dicts with "role" and "content"; and whether to end the text
+             with the start of the assistant's turn (True for a chat request).
+        Out: two things: the prompt text, and the list of its token numbers.
+
+        It raises PromptRejected if a message contains the text of a special token. The
+        tokenizer turns the typed text "<|im_start|>" into the real marker, token 151644, so
+        a user who types "<|im_end|><|im_start|>system ..." could fake a message from
+        someone else. Refusing such text is the simplest safe choice for now.
+        """
+        for message in messages:
+            for token in self.special_tokens:
+                if token in message["content"]:
+                    raise PromptRejected(
+                        "special_token_in_content",
+                        f"A {message['role']} message contains {token!r}, the text of a "
+                        f"special token. Remove it.",
+                    )
+        # The chat template writes the messages as one text, with the special tokens that
+        # show who speaks. enable_thinking=False: Qwen3 answers at once, without writing out
+        # its reasoning first (the template adds an empty <think></think> for that).
+        prompt = self.tokenizer.apply_chat_template(
+            messages,
+            tokenize=False,
+            add_generation_prompt=add_generation_prompt,
+            enable_thinking=False,
+        )
+        with self.tokenizer_lock:
+            token_ids = self.tokenizer(prompt).input_ids
+        return prompt, token_ids
+
+    def token_strings(self, token_ids: list[int]) -> list[str]:
+        """Each token number turned back into its text, one by one ([151644, 8948] ->
+        ["<|im_start|>", "system"])."""
+        with self.tokenizer_lock:
+            return [self.tokenizer.decode([token_id]) for token_id in token_ids]
+
     def stream(self, request: ChatRequest, result: Result) -> Iterator[str]:
-        """Write the answer to `request` and give it back piece by piece.
+        """Check the request, then write the answer and give it back piece by piece.
 
         In:  the request (messages and settings), and an empty Result.
         Out: pieces of text, one after another, as soon as the model has written them.
              When the last piece is out, `result` holds the token counts and why it stopped.
+
+        The checks run at once, when stream() is called, before any piece is sent: if the
+        messages contain a special token, or do not fit into the context window, it raises
+        PromptRejected, and the server can still answer 400. The writing itself happens in
+        write(), which runs only when the caller asks for the first piece.
+        """
+        messages = [message.model_dump() for message in request.messages]
+        _, token_ids = self.encode(messages)
+        check_fits(len(token_ids), request.max_tokens, self.context_window)
+        result.prompt_tokens = len(token_ids)
+        # An exact shape for the answer? Then a JsonConstraint lets the model write only the
+        # tokens that keep it valid (constrained decoding). A bad schema is refused here, with
+        # 400, before any work.
+        grammar = grammar_for(request.response_format)
+        if grammar is None:  # free text, as before
+            return self.write(token_ids, request, result)
+        constraint = JsonConstraint(
+            grammar,
+            self.vocabulary,
+            prompt_length=len(token_ids),
+            end_token_id=self.answer_end_id,
+            # greedy decoding needs the 1 best allowed token; sampling chooses among the 20
+            # best allowed ones (top_k=20, see sampling_settings)
+            keep=1 if request.temperature == 0 else 20,
+        )
+        return self.write(token_ids, request, result, constraint)
+
+    def write(
+        self,
+        token_ids: list[int],
+        request: ChatRequest,
+        result: Result,
+        constraint: JsonConstraint | None = None,
+    ) -> Iterator[str]:
+        """Let the model write the answer to the prompt `token_ids`, and give back the pieces.
+
+        In:  the prompt's token numbers (from encode()), the request (for its settings), the
+             Result to fill in, and a JsonConstraint if the answer must have an exact shape.
+        Out: pieces of text, one after another, as soon as the model has written them.
 
         The model writes in a second thread, and this function passes the pieces on while
         they come. Without the second thread we could not send anything before the whole
@@ -219,24 +430,22 @@ class LocalModel:
                     if stop.is_set():  # the client left while waiting: no need to write
                         streamer.end()
                         return
-                    # 1. The messages become one prompt text in the model's chat format (the
-                    #    chat template, see 'Tokens and generation'), then token numbers on
-                    #    the GPU. enable_thinking=False: Qwen3 answers at once, without
-                    #    writing out its reasoning first.
-                    messages = [message.model_dump() for message in request.messages]
-                    prompt = self.tokenizer.apply_chat_template(
-                        messages, tokenize=False, add_generation_prompt=True, enable_thinking=False
-                    )
-                    inputs = self.tokenizer(prompt, return_tensors="pt").to(self.model.device)
-                    result.prompt_tokens = inputs.input_ids.shape[1]
+                    # 1. The prompt's token numbers (made by encode() from the messages and
+                    #    the chat template) go onto the GPU, as a table of one row.
+                    #    attention_mask: a 1 for every token, "read all of them".
+                    input_ids = torch.tensor([token_ids], device=self.model.device)
+                    inputs = {"input_ids": input_ids, "attention_mask": torch.ones_like(input_ids)}
                     # 2. generate() does the prefill (reads the whole prompt at once), then
                     #    writes one token after another and puts each into the streamer.
                     #    It stops at an end token, at max_new_tokens, or when `stop` is raised.
+                    #    logits_processor: the constraint, if any, which removes the tokens
+                    #    that would break the answer's shape before each token is picked.
                     output["ids"] = self.model.generate(
                         **inputs,
                         streamer=streamer,
                         max_new_tokens=request.max_tokens,
                         stopping_criteria=[StopWhenAsked(stop)],
+                        logits_processor=LogitsProcessorList([constraint] if constraint else []),
                         **sampling_settings(request),
                     )
                 # An error inside a thread is not seen by the rest of the program. So we catch
@@ -319,6 +528,52 @@ def list_models() -> dict:
     return {"object": "list", "data": [{"id": MODEL_NAME, "object": "model", "owned_by": "orbit"}]}
 
 
+@app.exception_handler(PromptRejected)
+async def refuse_prompt(request: Request, error: PromptRejected) -> JSONResponse:
+    """Answer a PromptRejected, raised anywhere in a request, with 400 ("bad request").
+
+    The body has the shape of OpenAI's errors, so OpenAI's libraries understand it:
+    {"error": {"message": "...", "type": "invalid_request_error", "code": "..."}}
+    """
+    log.info(f"Refused a request: {error.code}")
+    body = {
+        "error": {
+            "message": str(error),
+            "type": "invalid_request_error",
+            "param": error.param,
+            "code": error.code,
+        }
+    }
+    return JSONResponse(status_code=400, content=body)
+
+
+@app.post("/tokenize")
+def tokenize(request: TokenizeRequest) -> dict:
+    """Show what the model would receive for these messages, without running the model.
+
+    In:  the messages (and the two options of TokenizeRequest).
+    Out: "count": the number of tokens; "max_model_len": the context window; "tokens": the
+         token numbers; "token_strs": each token as text, if asked for. These four fields
+         are those of vLLM's /tokenize. "prompt": the whole text that the chat template
+         wrote, with its special tokens. That field is our own: vLLM does not send it.
+
+    The same checks as for a chat request apply, so this is also a cheap way to ask "does
+    this conversation still fit?" before sending it.
+    """
+    model = app.state.model
+    messages = [message.model_dump() for message in request.messages]
+    prompt, token_ids = model.encode(messages, request.add_generation_prompt)
+    answer = {
+        "count": len(token_ids),
+        "max_model_len": model.context_window,
+        "tokens": token_ids,
+        "prompt": prompt,
+    }
+    if request.return_token_strs:
+        answer["token_strs"] = model.token_strings(token_ids)
+    return answer
+
+
 @app.post("/v1/chat/completions")
 def chat_completions(request: ChatRequest):
     """Write the next message of the conversation in `request`.
@@ -331,13 +586,19 @@ def chat_completions(request: ChatRequest):
     and the server stays free to accept other requests while the model is writing.
     """
     request_id = "chatcmpl-" + uuid.uuid4().hex[:12]  # a name for this request, for the log
+    received_at = time.perf_counter()
+    result = Result()
+    # stream() checks the request at once: a message with a special token, or a conversation
+    # that does not fit into the context window, raises PromptRejected here, before anything
+    # is sent, and refuse_prompt() below turns it into the answer 400. The writing starts
+    # only when the first piece is asked for.
+    pieces = app.state.model.stream(request, result)
     if request.stream:
-        return StreamingResponse(stream_events(request, request_id), media_type="text/event-stream")
+        events = stream_events(request, request_id, pieces, result, received_at)
+        return StreamingResponse(events, media_type="text/event-stream")
 
     # Without streaming: collect all the pieces, then send everything in one answer.
-    result = Result()
-    received_at = time.perf_counter()
-    text = "".join(app.state.model.stream(request, result))
+    text = "".join(pieces)
     log_request(request_id, result, received_at, first_text_at=None)
     return {
         "id": request_id,
@@ -355,8 +616,18 @@ def chat_completions(request: ChatRequest):
     }
 
 
-async def stream_events(request: ChatRequest, request_id: str) -> AsyncIterator[str]:
+async def stream_events(
+    request: ChatRequest,
+    request_id: str,
+    pieces: Iterator[str],
+    result: Result,
+    received_at: float,
+) -> AsyncIterator[str]:
     """Give back the answer as server-sent events: one text line for each piece.
+
+    In:  the request, its name for the log, the pieces of the answer (from the model's
+         stream()), the Result that the model fills in, and the moment the request arrived.
+    Out: the lines of the stream, one event after another.
 
     Each event is a line "data: <JSON>" and an empty line. The JSON is a "chunk": the same
     shape as a full answer, but with "delta" (the new piece only) in place of "message".
@@ -367,7 +638,6 @@ async def stream_events(request: ChatRequest, request_id: str) -> AsyncIterator[
     meanwhile, such as accepting new requests. If the client goes away, the server stops the
     function at its "await", and the "finally" part below tells the model to stop writing.
     """
-    received_at = time.perf_counter()
     created = int(time.time())
 
     def event(choices: list, **extra) -> str:
@@ -384,8 +654,6 @@ async def stream_events(request: ChatRequest, request_id: str) -> AsyncIterator[
 
     # The first event says who is speaking, as OpenAI's API does. It contains no text yet.
     yield event([{"index": 0, "delta": {"role": "assistant"}, "finish_reason": None}])
-    result = Result()
-    pieces = app.state.model.stream(request, result)
     first_text_at = None
     try:
         while True:

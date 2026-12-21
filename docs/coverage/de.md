@@ -104,7 +104,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 160 | Big-O; сложность dict/list | 15% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
 | 161 | Decorators, context managers | 10% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 162 | Mutable defaults; deep copy | 5% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
-| 163 | GIL: threads vs processes vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
+| 163 | GIL: threads vs processes vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 164 | pytest для трансформации | 10% | [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) |
 | 165 | Исключения и логирование | 10% | [081](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) |
 | 166 | Sessionize на Python | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
@@ -118,7 +118,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 174 | Hash join списков dict | 10% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb), [525](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) |
 | 175 | GROUP BY без pandas | 5% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
 | 176 | pyarrow/Parquet, dtypes | 5% | [087](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) |
-| 177 | pydantic/dataclasses для схем | 5% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
+| 177 | pydantic/dataclasses для схем | 5% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 178 | Память pandas; polars | <5% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
 | 179 | Простой DAG executor | 5% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
 | 180 | Обход дерева (наследование) | <5% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |

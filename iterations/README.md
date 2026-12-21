@@ -11,7 +11,7 @@ Open the page and go from top to bottom. Do not scroll to the end early: that is
 | Minutes | Part of the page | What you do |
 |---|---|---|
 | | **The ticket** | At the top of the page a colleague at Orbit asks for something. It tells you why the work of this iteration matters to the company. |
-| 0–5 | **Quiz before** | Answer 10 questions from what you already know. Two of them, marked *review*, bring back an earlier iteration, so that you do not forget it. Type your answer on the **Your answer** line under each question, or answer by clicking: `uv run python scripts/quiz.py NNN` opens the quiz as a web page and writes your answers into the page for you. Guessing is fine. Then check yourself in the answers at the end of the page. |
+| 0–5 | **Quiz before** | Answer 10 questions about what earlier iterations taught: the ideas this iteration builds on, and a few older ones, so that you do not forget them. Each question names the iteration it comes from. Nothing in it is new. Type your answer on the **Your answer** line under each question, or answer by clicking: `uv run python scripts/quiz.py NNN` opens the quiz as a web page and writes your answers into the page for you. Guessing is fine. Then check yourself in the answers at the end of the page. |
 | 5–10 | **Theory** | Read the ideas and the key terms. Look hardest at what you got wrong in the quiz. |
 | 10–20 | **Practice** | Follow the steps: write the key lines, run the code, read it line by line, look at the results. |
 | 20–25 | **Quiz after** | Answer 10 questions about what you just did and saw, then check them. |
@@ -85,7 +85,7 @@ Open a phase to see each of its iterations in detail. An iteration whose title i
 <!-- phases:start (written by scripts/build_roadmap.py, do not edit by hand) -->
 | Stage | Phase | Track | Iterations | Written |
 |---|---|---|---|---|
-| 1 · First steps | [00 · Talk to a model](phase-00-llm-basics/README.md) | AI | 000–009 | 3 of 10 |
+| 1 · First steps | [00 · Talk to a model](phase-00-llm-basics/README.md) | AI | 000–009 | 9 of 10 |
 | 1 · First steps | [01 · The shop's database](phase-01-sql-basics/README.md) | DE | 010–019 | 0 of 10 |
 | 1 · First steps | [02 · One model, end to end](phase-02-first-model/README.md) | ML | 020–027 | 0 of 8 |
 | 1 · First steps | [03 · Ask the documents](phase-03-rag-basics/README.md) | AI | 028–037 | 0 of 10 |

@@ -77,48 +77,48 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 61 | How do LLMs work at a high level? | 55% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 62 | Explain the transformer architecture | 50% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 63 | Self-attention: Q, K, V; why scale by √d | 45% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
+| 61 | How do LLMs work at a high level? | 55% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
+| 62 | Explain the transformer architecture | 50% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
+| 63 | Self-attention: Q, K, V; why scale by √d | 45% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
 | 64 | Why multiple attention heads | 30% | [386](../../iterations/phase-32-tokens-and-attention/README.md#386--many-heads-) |
 | 65 | Causal masking; decoder-only vs encoder-decoder | 30% | [385](../../iterations/phase-32-tokens-and-attention/README.md#385--masks-no-looking-ahead), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
 | 66 | Tokenization, BPE, why subwords | 40% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
-| 67 | What does the model actually receive from a prompt? | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
+| 67 | What does the model actually receive from a prompt? | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
 | 68 | Tokenizer quirks: letter counting, math, multilingual cost | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 69 | What embeddings are and how they're learned | 35% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
 | 70 | Positional encodings: sinusoidal, learned, RoPE | 25% | [387](../../iterations/phase-32-tokens-and-attention/README.md#387--where-am-i-position-), [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
 | 71 | Temperature, top-k, top-p | 50% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 72 | Greedy vs beam search vs sampling | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 73 | Why outputs vary even at temperature 0 | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
-| 74 | Context window: exceeding it, long documents | 45% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
+| 74 | Context window: exceeding it, long documents | 45% | [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
 | 75 | KV cache: what it is, why it speeds decoding | 40% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
 | 76 | Prefill vs decode; why the first token is slow | 30% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 77 | Attention cost vs sequence length; long-context tricks | 25% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
 | 78 | What FlashAttention optimizes | 20% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
 | 79 | MQA / GQA / MLA trade-offs | 15% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) |
 | 80 | MoE: routing, active vs total params | 25% | [434](../../iterations/phase-36-inside-modern-llms/README.md#434--mixture-of-experts) |
-| 81 | Reasoning models and test-time compute; when to use | 35% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
-| 82 | Pretraining → SFT → RLHF pipeline | 35% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 83 | Why LLMs hallucinate | 45% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
+| 81 | Reasoning models and test-time compute; when to use | 35% | [008](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) |
+| 82 | Pretraining → SFT → RLHF pipeline | 35% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
+| 83 | Why LLMs hallucinate | 45% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
 | 84 | Scaling laws, Chinchilla | 15% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--how-big-should-the-model-be) |
 | 85 | Logprobs and their production uses | 20% | [425](../../iterations/phase-35-online-evals/README.md#425--how-sure-is-the-model) |
 | 86 | LayerNorm vs RMSNorm, pre-norm | 10% | [428](../../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) |
 | 87 | SwiGLU / gated FFN activations | 8% | [428](../../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) |
 | 88 | Why residual connections | 15% | [388](../../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) |
 | 89 | Cross-entropy loss and perplexity | 20% | [406](../../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) |
-| 90 | Open vs closed weights as an engineer | 30% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
+| 90 | Open vs closed weights as an engineer | 30% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
 | 91 | Distillation in the LLM ecosystem | 20% | [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
 | 92 | Context rot / long-context degradation | 20% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
-| 93 | Structured outputs: JSON mode vs constrained decoding | 40% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
-| 94 | How grammar-constrained decoding works | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
-| 95 | Prompting techniques: few-shot, CoT, roles | 45% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
+| 93 | Structured outputs: JSON mode vs constrained decoding | 40% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
+| 94 | How grammar-constrained decoding works | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
+| 95 | Prompting techniques: few-shot, CoT, roles | 45% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
 | 96 | Context engineering: what goes into context and why | 35% | [110](../../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) |
-| 97 | Model ignores instructions: how to debug | 35% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
+| 97 | Model ignores instructions: how to debug | 35% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
 | 98 | Prompt caching; structuring prompts for hits | 30% | [249](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) |
-| 99 | System prompt design and versioning | 25% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
+| 99 | System prompt design and versioning | 25% | [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
 | 100 | Dynamic few-shot example selection | 15% | [111](../../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) |
 | 101 | Prompt compression / context compaction | 15% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
-| 102 | Prompt brittleness across model versions | 25% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
+| 102 | Prompt brittleness across model versions | 25% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
 | 103 | Implement scaled dot-product attention (NumPy) | 25% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
 | 104 | Implement batched causal multi-head attention | 20% | [390](../../iterations/phase-32-tokens-and-attention/README.md#390--drill-attention-from-a-blank-file) |
 | 105 | Implement BPE tokenizer training | 12% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) |
@@ -299,8 +299,8 @@ Questions 216–265. In one interview loop you can expect about 8.4 of them.
 | 259 | Toy continuous-batching scheduler | 5% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
 | 260 | Batch embedding requests in code | 5% | [495](../../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service) |
 | 261 | Inference unit economics dashboard | 15% | [372](../../iterations/phase-31-llmops/README.md#372--budgets-and-who-spent-what) |
-| 262 | Latency/cost impact of reasoning models | 15% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
-| 263 | Latency overhead of structured outputs | 5% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
+| 262 | Latency/cost impact of reasoning models | 15% | [008](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) |
+| 263 | Latency overhead of structured outputs | 5% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 264 | Choosing GPU types for a workload | 10% | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
 | 265 | Fast LLM-powered autocomplete | 10% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
 
@@ -312,7 +312,7 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 |---|---|---|---|
 | 266 | When to fine-tune vs prompt vs RAG | 55% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
 | 267 | A case where you would NOT fine-tune | 25% | [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
-| 268 | Pretraining vs fine-tuning | 30% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
+| 268 | Pretraining vs fine-tuning | 30% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
 | 269 | SFT data: format, size, quality | 25% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
 | 270 | How LoRA works (math) | 30% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
 | 271 | QLoRA: why 4-bit, NF4 | 20% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
@@ -370,7 +370,7 @@ Questions 316–365. In one interview loop you can expect about 9.5 of them.
 | 316 | What is an LLM gateway and why | 25% | [367](../../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) |
 | 317 | Rate limiting/throttling for LLM APIs | 25% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
 | 318 | Fallbacks and graceful degradation on outages | 30% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) |
-| 319 | Retries, backoff, idempotency for LLM calls | 25% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
+| 319 | Retries, backoff, idempotency for LLM calls | 25% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 320 | Semantic cache: design, invalidation, risks | 30% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
 | 321 | Exact vs semantic caching | 15% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
 | 322 | Logging and tracing LLM apps (OpenTelemetry) | 30% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
@@ -411,12 +411,12 @@ Questions 316–365. In one interview loop you can expect about 9.5 of them.
 | 357 | What to log for RAG observability | 20% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
 | 358 | Input distribution drift in LLM apps | 15% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
 | 359 | Handling 429s and quotas at scale | 15% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
-| 360 | Criteria for choosing a model | 35% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
+| 360 | Criteria for choosing a model | 35% | [008](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) |
 | 361 | Kill-switch and rollback for LLM features | 8% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) |
 | 362 | Docker/K8s for AI services | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
 | 363 | AI platform roadmap for an org | 10% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
 | 364 | Retention/deletion of chat logs (GDPR) | 12% | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
-| 365 | Code an LLM client with retries, timeouts, fallback | 20% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
+| 365 | Code an LLM client with retries, timeouts, fallback | 20% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 
 ## AI P8: AI system design and backend
 
@@ -489,11 +489,11 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 421 | Multi-level bank system | 10% | [653](../../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) |
 | 422 | Implement a rate limiter | 15% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
 | 423 | Concurrent web crawler | 10% | [577](../../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler) |
-| 424 | Python asyncio and the event loop | 25% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
-| 425 | Threads vs processes vs asyncio; GIL | 20% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
-| 426 | Concurrent LLM calls with semaphore/backoff | 15% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
+| 424 | Python asyncio and the event loop | 25% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
+| 425 | Threads vs processes vs asyncio; GIL | 20% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
+| 426 | Concurrent LLM calls with semaphore/backoff | 15% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 427 | Generators, decorators, context managers | 15% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
-| 428 | Type hints and pydantic validation | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
+| 428 | Type hints and pydantic validation | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 429 | Data manipulation (pandas group-by) | 20% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
 | 430 | Writing SQL queries | 20% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
 | 431 | AI-assisted round: direct, verify, explain | 35% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
@@ -503,7 +503,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 435 | Matrix prefix products / parallel scan | 5% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
 | 436 | Vectorized 1-NN rewritten as a linear layer | 5% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) |
 | 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
-| 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
+| 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
 | 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
 | 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |

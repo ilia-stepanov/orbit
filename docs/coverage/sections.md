@@ -59,8 +59,8 @@ Questions 146–185. 23 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 1 |
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 1 |
-| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) ★ | Build | 00 · Talk to a model | 1 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 1 |
+| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 1 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) ★ | Drill | 01 · The shop's database | 4 |
 | 081 | [A small pipeline: read, check, write](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) | Build | 08 · The first pipeline | 2 |
 | 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) ★ | Build | 08 · The first pipeline | 2 |
@@ -410,11 +410,11 @@ Questions 61–115. 34 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 9 |
-| 003 | [Messages, roles and the context window](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) ★ | Build | 00 · Talk to a model | 2 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) ★ | Lab | 00 · Talk to a model | 4 |
-| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) ★ | Lab | 00 · Talk to a model | 3 |
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 2 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) ★ | Lab | 00 · Talk to a model | 1 |
+| 003 | [Messages, roles and the context window](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) ★ | Build | 00 · Talk to a model | 2 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) ★ | Lab | 00 · Talk to a model | 4 |
+| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) ★ | Lab | 00 · Talk to a model | 3 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 2 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 026 | [How to read a paper](../../iterations/phase-02-first-model/README.md#026--how-to-read-a-paper) | Review | 02 · One model, end to end | 1 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) ★ | Scratch | 03 · Ask the documents | 1 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
@@ -517,8 +517,8 @@ Questions 216–265. 32 iterations.
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 3 |
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 002 | [Serve the model as an API](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md) ★ | Build | 00 · Talk to a model | 2 |
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 1 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) ★ | Lab | 00 · Talk to a model | 1 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 1 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 249 | [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) | Lab | 21 · The agent platform | 1 |
 | 302 | [What a GPU is good at](../../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) | Lab | 26 · GPUs and training runs | 1 |
 | 352 | [Small enough for production](../../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production) | Lab | 29 · Generative models, transfer and smaller models | 1 |
@@ -554,7 +554,7 @@ Questions 266–315. 41 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 1 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) ★ | Lab | 00 · Talk to a model | 1 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) ★ | Build | 03 · Ask the documents | 1 |
 | 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
@@ -601,8 +601,8 @@ Questions 316–365. 25 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) ★ | Build | 00 · Talk to a model | 2 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) ★ | Lab | 00 · Talk to a model | 1 |
+| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 2 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | 10 · Ask the data | 1 |
 | 291 | [Prompt injection](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) ★ | Lab | 25 · Safety and security | 2 |
 | 292 | [Defending against injection](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) ★ | Build | 25 · Safety and security | 2 |
@@ -670,8 +670,8 @@ Questions 411–450. 31 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 2 |
-| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) ★ | Build | 00 · Talk to a model | 3 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 2 |
+| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 3 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) ★ | Drill | 01 · The shop's database | 3 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) ★ | Scratch | 03 · Ask the documents | 1 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) ★ | Build | 03 · Ask the documents | 1 |
@@ -955,11 +955,11 @@ Questions 201–245. 34 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 5 |
-| 003 | [Messages, roles and the context window](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) ★ | Build | 00 · Talk to a model | 1 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) ★ | Lab | 00 · Talk to a model | 2 |
-| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) ★ | Lab | 00 · Talk to a model | 1 |
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 1 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) ★ | Lab | 00 · Talk to a model | 2 |
+| 003 | [Messages, roles and the context window](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) ★ | Build | 00 · Talk to a model | 1 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) ★ | Lab | 00 · Talk to a model | 2 |
+| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) ★ | Lab | 00 · Talk to a model | 1 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 1 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 2 |
 | 189 | [Reranking](../../iterations/phase-17-retrieval/README.md#189--reranking-) ★ | Build | 17 · Better search | 1 |
 | 339 | [Fine-tune the search model](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) | Build | 28 · Pictures, sequences and embeddings | 1 |
 | 384 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) ★ | Scratch | 32 · Tokens and attention | 2 |
@@ -1231,7 +1231,7 @@ Questions 456–470. 12 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) ★ | Build | 00 · Talk to a model | 1 |
+| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 1 |
 | 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) ★ | Build | 01 · The shop's database | 1 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) ★ | Build | 03 · Ask the documents | 1 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) ★ | Build | 04 · Questions in SQL | 2 |

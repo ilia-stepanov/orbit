@@ -59,8 +59,8 @@ These 40 iterations carry 35% of the questions you can expect there.
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) | Build | 00 · Talk to a model | 0.46 |
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 1.34 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | 00 · Talk to a model | 0.54 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) | Lab | 00 · Talk to a model | 0.49 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.54 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.49 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.58 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.80 |
 | 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.57 |
@@ -105,7 +105,7 @@ These 40 iterations carry 31% of the questions you can expect there.
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.87 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | 00 · Talk to a model | 0.33 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.33 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.78 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.41 |
 | 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.67 |
@@ -152,8 +152,8 @@ These 40 iterations carry 30% of the questions you can expect there.
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.92 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | 00 · Talk to a model | 0.36 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) | Lab | 00 · Talk to a model | 0.32 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.36 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.32 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.07 |
 | 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 1.04 |
 | 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | 02 · One model, end to end | 0.50 |

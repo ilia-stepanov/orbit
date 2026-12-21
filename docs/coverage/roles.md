@@ -166,11 +166,11 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 3.45 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | 00 · Talk to a model | 1.90 |
-| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) | Lab | 00 · Talk to a model | 1.05 |
-| 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) | Build | 00 · Talk to a model | 0.90 |
-| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) | Build | 00 · Talk to a model | 1.05 |
-| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) | Lab | 00 · Talk to a model | 0.85 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 1.90 |
+| 005 | [Prompting techniques](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) | Lab | 00 · Talk to a model | 1.05 |
+| 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) | Build | 00 · Talk to a model | 0.90 |
+| 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) | Build | 00 · Talk to a model | 1.05 |
+| 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.85 |
 | 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) | Review | 00 · Talk to a model | 1.15 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.25 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.90 |
@@ -275,7 +275,7 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.73 |
-| 004 | [How a language model works](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | 00 · Talk to a model | 0.30 |
+| 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.30 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.97 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.45 |
 | 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.95 |

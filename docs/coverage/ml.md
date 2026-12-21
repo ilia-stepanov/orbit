@@ -247,7 +247,7 @@ Questions 201–245. In one interview loop you can expect about 5.0 of them.
 | 207 | O(n²) attention и методы для длинного контекста | 18% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
 | 208 | Идея FlashAttention | 15% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
 | 209 | BPE/WordPiece/SentencePiece, размер словаря | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
-| 210 | Next-token vs MLM | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
+| 210 | Next-token vs MLM | 15% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
 | 211 | Scaling laws (Kaplan, Chinchilla) | 12% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--how-big-should-the-model-be) |
 | 212 | Оценка compute ≈ 6ND | 10% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--count-the-work-flops-and-the-6nd-rule) |
 | 213 | Число параметров по конфигу | 10% | [403](../../iterations/phase-34-our-own-gpt/README.md#403--count-the-parameters) |
@@ -261,9 +261,9 @@ Questions 201–245. In one interview loop you can expect about 5.0 of them.
 | 221 | Расширение контекста (RoPE scaling, YaRN) | 6% | [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
 | 222 | Sliding-window/sparse attention | 6% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
 | 223 | SSM (Mamba) vs трансформеры | 5% | [435](../../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) |
-| 224 | Галлюцинации: причины и меры | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [437](../../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up) |
-| 225 | In-context learning, few-shot, CoT | 12% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-), [439](../../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) |
-| 226 | Reasoning-модели и test-time compute | 12% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
+| 224 | Галлюцинации: причины и меры | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md), [437](../../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up) |
+| 225 | In-context learning, few-shot, CoT | 12% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md), [439](../../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) |
+| 226 | Reasoning-модели и test-time compute | 12% | [008](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) |
 | 227 | Обучение embedding-моделей, Matryoshka | 10% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
 | 228 | Мультимодальная LLM: энкодер + проектор | 8% | [436](../../iterations/phase-36-inside-modern-llms/README.md#436--pictures-for-a-language-model-), [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 229 | Как декодинг влияет на качество | 12% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [412](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) |
@@ -272,17 +272,17 @@ Questions 201–245. In one interview loop you can expect about 5.0 of them.
 | 232 | Data mixing/curriculum | 5% | [409](../../iterations/phase-34-our-own-gpt/README.md#409--mixing-data) |
 | 233 | Токенизация для арабского/русского | 6% (UAE/RU 15%) | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
 | 234 | Арабские LLM (Jais/Falcon): диалекты | 3% (UAE 20%) | [440](../../iterations/phase-36-inside-modern-llms/README.md#440--languages-beyond-english) |
-| 235 | Маленькая vs большая модель: цена/латентность | 15% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-), [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost) |
+| 235 | Маленькая vs большая модель: цена/латентность | 15% | [008](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md), [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost) |
 | 236 | Дистилляция LLM | 10% | [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
 | 237 | Catastrophic forgetting | 8% | [464](../../iterations/phase-38-post-training/README.md#464--forgetting-) |
 | 238 | Почему LLM плохо считают (токенизация) | 5% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
 | 239 | Lost in the middle | 8% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-), [439](../../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) |
-| 240 | Пайплайн обучения GPT end-to-end | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [407](../../iterations/phase-34-our-own-gpt/README.md#407--the-training-pipeline-end-to-end) |
+| 240 | Пайплайн обучения GPT end-to-end | 15% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md), [407](../../iterations/phase-34-our-own-gpt/README.md#407--the-training-pipeline-end-to-end) |
 | 241 | Память при обучении LLM, checkpointing | 8% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--start-the-big-run) |
 | 242 | FP8-обучение | 5% | [435](../../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) |
 | 243 | Оценка качества base-модели | 8% | [411](../../iterations/phase-34-our-own-gpt/README.md#411--reading-the-loss-curve) |
-| 244 | Prompt engineering, system prompts | 12% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
-| 245 | Structured output / function calling (constrained decoding) | 10% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
+| 244 | Prompt engineering, system prompts | 12% | [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
+| 245 | Structured output / function calling (constrained decoding) | 10% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
 
 ## ML P6: Language models: post-training and fine-tuning
 
@@ -553,7 +553,7 @@ Questions 456–470. In one interview loop you can expect about 1.1 of them.
 | 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-), [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
 | 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
-| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |
+| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |
 | 461 | Мутабельные дефолты, ссылки, copy | 8% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
 | 462 | Декораторы, контекст-менеджеры | 6% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 463 | Производительность pandas groupby/merge | 6% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |

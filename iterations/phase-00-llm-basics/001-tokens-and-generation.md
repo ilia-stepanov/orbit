@@ -20,7 +20,7 @@ Everything for this iteration is on this one page. Work from top to bottom, and 
 
 | Step | What you do | Time |
 |---|---|---|
-| [Quiz before](#quiz-before) | Answer 10 questions from what you know now, then check them | 5 min |
+| [Quiz before](#quiz-before) | Answer 10 review questions about Iteration 000, then check them | 5 min |
 | [Theory](#theory) | Read the ideas behind this iteration | 5 min |
 | [Practice](#practice) | Run the code and look at the results | 10 min |
 | [Quiz after](#quiz-after) | Answer 10 questions about what you just did, then check them | 5 min |
@@ -30,97 +30,97 @@ Everything for this iteration is on this one page. Work from top to bottom, and 
 
 ## Quiz before
 
-Answer from what you know now. Write your answer on the **Your answer** line under each question. Answer all 10 first, and only then check them in [Answers: quiz before](#answers-quiz-before) at the end of this page. Guessing is fine.
+These 10 review questions come back to what Iteration 000, *Setup and first LLM call*, taught: the ideas this page builds on. Write your answer on the **Your answer** line under each question. Answer all 10 first, and only then check them in [Answers: quiz before](#answers-quiz-before) at the end of this page. Guessing is fine.
 
-A few words used below: an **LLM** (large language model) is a program that learned from lots of text to guess what comes next, like ChatGPT. A **token** is a small piece of text (a word, part of a word, a digit) that the model reads and writes as one unit. A **tokenizer** is the program that cuts text into tokens and turns them into numbers.
+A few words used below: an **LLM** (large language model) is a program that learned from lots of text to guess what comes next, like ChatGPT. A **GPU** (graphics card) is the chip that runs the model; our server has 8 of them, called V100. A **token** is a small piece of text (a word, part of a word, a digit) that the model reads and writes as one unit. A **tokenizer** is the program that cuts text into tokens and turns them into numbers.
 
-**1.** What does BPE (byte-pair encoding) do when building a tokenizer's dictionary of tokens?
+**1.** *(review: 'Setup and first LLM call')* Qwen3-8B, the model we run, has 8.2 billion **parameters** (the numbers it learned in training). We load them in **fp16** (a 16-bit format for decimal numbers). Roughly how much GPU memory do the weights (all the parameters together) take?
 
-- A. Starts from single characters or bytes and repeatedly merges the most frequent pair into a new token
-- B. Splits text on spaces only
-- C. Compresses the model's weights (the numbers it learned in training)
-- D. Translates all text into English first
-
-**Your answer:**
-
-**2.** What are logits?
-
-- A. The log files the model writes
-- B. The input token IDs
-- C. The model's raw scores for each possible next token, before they become probabilities
-- D. The model's weights in log scale
+- A. About 8.2 GB
+- B. About 16.4 GB
+- C. About 32.8 GB
+- D. About 65.6 GB
 
 **Your answer:**
 
-**3.** What does softmax do?
+**2.** *(review: 'Setup and first LLM call')* Qwen3's files store the weights in **bf16** (a 2-byte number format invented at Google Brain), but `hello_llm.py` (our first script that asks the model a question) loads them with `dtype=torch.float16`, which converts them to fp16 (another 2-byte format). Why?
 
-- A. Turns any list of scores into probabilities that are positive and add up to 1
-- B. Sorts the tokens alphabetically
-- C. Removes negative scores
-- D. Picks the token with the highest score
-
-**Your answer:**
-
-**4.** Temperature is a setting used when the model picks its next token. Lowering it (e.g. from 1.0 to 0.2) makes the output:
-
-- A. Longer
-- B. Faster to generate
-- C. More random
-- D. More predictable: the most likely tokens become even more likely
+- A. fp16 takes half as much memory as bf16
+- B. `transformers` (the Python package that loads models) cannot read bf16 files
+- C. fp16 keeps every number exactly, bf16 does not
+- D. Our V100 GPUs have no circuits for calculating in bf16
 
 **Your answer:**
 
-**5.** What does top-p = 0.9 mean?
+**3.** *(review: 'Setup and first LLM call')* The V100 can read about 900 GB per second from its own memory (its **memory bandwidth**). To write each new token, the GPU must read all the model's weights once. If we shrink the weights to 4 GB with **int4** (a format that stores each number in half a byte), what is the best possible speed for one request?
 
-- A. Pick from the smallest set of most likely tokens whose probabilities add up to 90%
-- B. Pick only tokens with a probability above 90%
-- C. Generate 90% of the requested tokens
-- D. Pick from the 90 most likely tokens
-
-**Your answer:**
-
-**6.** "Autoregressive" generation means:
-
-- A. The model generates all tokens at the same time
-- B. The model repeats the prompt back
-- C. Each new token is predicted from the prompt plus all tokens generated so far, one at a time
-- D. The model trains itself while it generates
+- A. About 56 tokens per second
+- B. About 225 tokens per second
+- C. About 900 tokens per second
+- D. About 3,600 tokens per second
 
 **Your answer:**
 
-**7.** Why do LLMs often fail to count the letters in a word like "strawberry"?
+**4.** *(review: 'Setup and first LLM call')* You send a question to a chat model as plain text, without using its **chat template** (the recipe that writes a list of messages in the exact format the model was trained on). What is most likely to happen?
 
-- A. They cannot count at all
-- B. They see tokens (pieces like "str", "aw", "berry"), not individual letters
-- C. The word is not in their training data
-- D. Temperature is too high
-
-**Your answer:**
-
-**8.** The same sentence in English and in Arabic is usually:
-
-- A. More tokens in English, because English words are longer
-- B. More tokens in Arabic, because most tokenizers learned mainly from English text
-- C. Impossible to compare
-- D. The same number of tokens
+- A. The model probably continues your text instead of answering it
+- B. The program stops with an error before the model runs
+- C. The model answers, but in a random language
+- D. The model runs on the CPU (the computer's main processor) instead of the GPU
 
 **Your answer:**
 
-**9.** What is the main job of special tokens like `<|im_end|>`?
+**5.** *(review: 'Setup and first LLM call')* `tokenizer.apply_chat_template()` (the function that builds the chat format from a list of messages) has the setting `add_generation_prompt=True`. What does it do?
 
-- A. Count the tokens used
-- B. Encrypt the conversation
-- C. Make the text look nicer
-- D. Mark structure, such as where a message ends, so the model knows when to stop
+- A. Adds a system message with instructions from the developer
+- B. Asks the model to write a new question for the user
+- C. Ends the prompt with the marker that starts the assistant's turn, so the model writes an answer
+- D. Doubles the number of tokens the model may write
 
 **Your answer:**
 
-**10.** A model has a context window of 32k (32,000). This means:
+**6.** *(review: 'Setup and first LLM call')* In `hello_llm.py`, the model runs on the GPU, but the tokenizer runs on the CPU (the computer's main processor). Why is that fine?
 
-- A. The model can answer 32,000 questions
-- B. The prompt plus the generated answer can be at most about 32,000 tokens
-- C. The model can read 32,000 words
-- D. The model can handle 32,000 characters
+- A. The CPU is faster than the GPU at every kind of work
+- B. The GPU cannot hold text in its memory
+- C. Turning text into token numbers is simple lookup work, with no huge multiplications
+- D. The tokenizer is too big to fit in GPU memory
+
+**Your answer:**
+
+**7.** *(review: 'Setup and first LLM call')* Someone offers you a GPU that calculates twice as fast (twice the **TFLOPS**, trillions of calculations per second) but reads its memory at the same speed as our V100. For one user, how fast does it write tokens compared with the V100?
+
+- A. About the same speed
+- B. About twice as fast
+- C. About half as fast
+- D. About four times as fast
+
+**Your answer:**
+
+**8.** *(review: 'Setup and first LLM call')* You run `generate(..., do_sample=False)` (the `transformers` function that writes the answer, with the setting that decides how each next token is picked) twice with the same prompt. What do you get?
+
+- A. A different answer each time
+- B. A shorter answer the second time
+- C. An error, because a setting is missing
+- D. Exactly the same answer both times
+
+**Your answer:**
+
+**9.** *(review: 'Setup and first LLM call')* What does `enable_thinking=False` change for Qwen3?
+
+- A. It turns off the reasoning the model would otherwise write before its answer, which saves many tokens and time
+- B. It makes the weights take less GPU memory
+- C. It makes the model pick each token at random
+- D. It makes the model refuse hard questions
+
+**Your answer:**
+
+**10.** *(review: 'Setup and first LLM call')* You start a script with `CUDA_VISIBLE_DEVICES=1` in front of the command. (`CUDA_VISIBLE_DEVICES` is a setting given to a program when it starts; our 8 GPUs are numbered 0 to 7.) What does the script see?
+
+- A. All 8 GPUs, and it uses GPU 1 first
+- B. Only GPU 1, which the script calls GPU 0
+- C. 7 GPUs, because GPU 1 is switched off
+- D. All 8 GPUs, each limited to 1 GB of memory
 
 **Your answer:**
 
@@ -645,35 +645,35 @@ Open each part only after you have answered its questions.
 
 ### Answers: quiz before
 
-**1. A.** BPE builds the token dictionary from real text. It starts with the smallest pieces (single bytes, roughly single letters) and looks for the two pieces that most often stand side by side, for example `t` and `h`. It glues them into a new piece, `th`, adds it to the dictionary, and repeats thousands of times: `th` + `e` → `the`, ` ` + `the` → ` the`, and so on. In the end, common words like " the" or endings like "ing" are one token, and rare words stay split into several pieces.
-*Why not the others:* B: splitting on spaces would make every word its own entry, and a new word would be "unknown"; BPE avoids that. C: BPE is about text, not the model's weights. D: no translation happens, every language is handled the same way.
+**1. B.** Taught in 'Setup and first LLM call': memory for the weights = number of parameters × bytes per parameter. fp16 uses 16 bits, and 8 bits make a byte, so each number takes 2 bytes. 8.2 billion × 2 bytes = 16.4 billion bytes = 16.4 GB. PyTorch showed it as 15.3 GiB, the same amount in a slightly bigger unit (1 GiB = 1,073,741,824 bytes), like miles and kilometers.
+*Why not the others:* A: 8.2 GB would be 1 byte per number (int8). C: 32.8 GB would be 4 bytes per number (fp32). D: 65.6 GB would be 8 bytes per number, a format we never use for models.
 
-**2. C.** Each time the model runs, it gives a score to every token in its dictionary (about 152,000 scores). That score is the logit. A higher logit means "I think this token is more likely to come next". Logits are not percentages yet: they can be negative, like -3.2, and they do not add up to 100. Softmax (question 3) turns them into percentages.
-*Why not the others:* A: the name sounds like "log", but it has nothing to do with log files. B: token IDs are what goes *into* the model; logits come *out*. D: weights are what the model learned in training; logits are what it outputs for one specific text.
+**2. D.** Taught in 'Setup and first LLM call': the V100 belongs to the Volta generation (2017). bf16 circuits arrived later, with the Ampere generation (A100). So the V100 cannot calculate in bf16, and we convert the weights to fp16 while loading. Both formats use 2 bytes per number, so the memory stays the same: 16.4 GB either way.
+*Why not the others:* A: both use 2 bytes per number. B: `transformers` reads bf16 files fine; the problem is the GPU, not the file. C: neither format keeps every number exactly; fp16 keeps about 3 digits and bf16 about 2, and that is not why we switch.
 
-**3. A.** Softmax takes any list of scores and turns them into chances. Every chance becomes positive, they all add up to 1 (100%), and higher scores get much bigger chances. Example: scores 3, 2 and 1 become about 67%, 24% and 9%. The formula is P(i) = e^(score i) / (sum of e^(score) for all tokens): raise the special number e (about 2.718) to the power of each score, then divide by the total.
-*Why not the others:* B: order does not matter to softmax, and nothing is sorted alphabetically. C: negative scores are not removed, they just become small chances. D: picking the top token is greedy decoding, a separate step that may come after softmax.
+**3. B.** Taught in 'Setup and first LLM call': best tokens per second ≈ memory bandwidth ÷ model size in bytes. With int4 weights: 900 GB/s ÷ 4 GB ≈ 225 tokens per second. Like a librarian who walks through the whole library for every word: a smaller library means more words per hour. This is why **quantization** (storing weights in fewer bits) makes writing faster.
+*Why not the others:* A: 56 is the limit for the 16 GB fp16 weights (900 ÷ 16). C: 900 is the bandwidth in GB per second, not tokens. D: 3,600 would need weights of only 0.25 GB.
 
-**4. D.** Before softmax, every score is divided by the temperature. Dividing by a small number like 0.2 is the same as multiplying by 5, so the gaps between scores get 5 times bigger, and the favorite token wins by a lot more. The output becomes more predictable. At a temperature close to 0, the favorite gets almost 100%, which is the same as always picking the top token (greedy).
-*Why not the others:* A: temperature does not set the length; `max_new_tokens` does. B: the math takes the same time at any temperature. C: that is what *raising* the temperature does.
+**4. A.** Taught in 'Setup and first LLM call': a chat model was trained on conversations written in one exact format, with **special tokens** (markers that are not real text) showing who speaks: `<|im_start|>user ... <|im_end|>`. Without that format, the model does not see a question to answer. It sees some text and does what it learned first: guesses what comes next. Ask "What is a data lake?" and it may write more questions instead of an answer.
+*Why not the others:* B: plain text is a valid input; nothing checks the format, so there is no error. C: the template says who is speaking, not which language to use. D: where the model runs is set when you load it, not by the template.
 
-**5. A.** Top-p (also called nucleus sampling) sorts the tokens from most to least likely and keeps adding them until their chances add up to p, here 90%. Only those tokens can be picked. Example: ` SQL` 50%, ` Postgres` 30%, ` Excel` 15%: after three tokens the total is 95%, so only these three stay in. The nice thing is that it adapts: when the model is very sure, maybe one token is kept; when it is unsure, maybe hundreds.
-*Why not the others:* B: almost no token ever has more than 90%, so usually nothing would be left. C: the answer length is set by `max_new_tokens`. D: "keep the 90 most likely" would be top-k with k = 90, a different setting.
+**5. C.** Taught in 'Setup and first LLM call': `add_generation_prompt=True` adds `<|im_start|>assistant` at the end of the prompt. That is like writing "Assistant:" and leaving the rest blank, so the obvious next thing is the assistant's answer. Without it, the model may keep writing as if it were still the user.
+*Why not the others:* A: a system message (background instructions) is one you add yourself to the list of messages. B: the model answers our question; it does not invent a new one. D: how many tokens it may write is set by `max_new_tokens` in `generate()`.
 
-**6. C.** The model writes one token, adds it to the text, then reads everything again to guess the next token, and so on. "Auto" means self, and "regressive" here means it feeds its own output back in as input. This is why a 500-token answer takes about 10 times longer than a 50-token one: each token is a separate trip through the model.
-*Why not the others:* A: that is the opposite; each token needs the one before it, so they cannot all be made at once. B: it continues after the prompt, it does not repeat it. D: the model does not learn anything while it answers; its weights stay fixed.
+**6. C.** Taught in 'Setup and first LLM call': the tokenizer looks each piece of text up in its dictionary and writes down its number, and does the same in reverse at the end. That is a few quick lookups, not billions of multiplications, so the CPU does it easily. The GPU is needed for the model itself, which is mostly huge matrix multiplications (multiplying big tables of numbers).
+*Why not the others:* A: the GPU is much faster at matrix multiplication (93 TFLOPS in fp16 in our test); the CPU is good at a few things one after another. B: the GPU can store any numbers, and text becomes numbers anyway. D: the tokenizer is a small dictionary; the model weights are the big part (16 GB).
 
-**7. B.** The model never sees the letters s-t-r-a-w-b-e-r-r-y. It sees three numbers, like 495, 672 and 15357, for the pieces `str`, `aw` and `berry`. To count the r's, it would need to remember how each piece is spelled, like remembering that "7" is spelled s-e-v-e-n. It often has not learned that well, so it guesses.
-*Why not the others:* A: models can count things they can actually see, like words in a list. C: "strawberry" is a very common word. D: even with temperature 0 the model fails, because the problem is how it sees the word, not randomness.
+**7. A.** Taught in 'Setup and first LLM call': writing tokens one at a time is **memory-bound** (slowed down by reading memory, not by calculating). For each token the GPU reads all 16 GB of weights but does only a little math with each number. Faster calculating does not help if reading stays the same, so the limit stays at about 900 ÷ 16 ≈ 56 tokens per second. Like the cook with a faster knife whose ingredients are still in the basement: the stairs are the limit.
+*Why not the others:* B: that would be true only if calculating were the slow part (**compute-bound**). C: it is not slower; nothing about reading changed. D: neither speed went up four times, so nothing could make it four times faster.
 
-**8. B.** The tokenizer's dictionary was built mostly from English text, so it has many long English pieces: a whole English word is often one token. It has fewer Arabic pieces, so an Arabic word is cut into several smaller ones. The same meaning costs more tokens: you pay more, wait longer, and fit less text into the model.
-*Why not the others:* A: it is the other way round; English is the language the dictionary knows best. C: you can simply run both through the tokenizer and count. D: the counts are different, and we measured it (6 vs 8).
+**8. D.** Taught in 'Setup and first LLM call': `do_sample=False` means **greedy decoding**: no dice roll, always take the most likely next token. With no randomness, the same prompt always gives the same answer. With **sampling** (`do_sample=True`), the next token is picked at random, weighted by how likely each one is, and the answers vary.
+*Why not the others:* A: that is what sampling does, which this setting turns off. B: the length is set by `max_new_tokens`, the same both times. C: `do_sample=False` is a complete, valid setting.
 
-**9. D.** Special tokens are like punctuation for a conversation. `<|im_start|>` says "a message starts here", `<|im_end|>` says "this message is finished". The model learned to write `<|im_end|>` when its answer is done, and the program stops generating when it sees it. Without these markers, the model would not know where your question ends and its answer begins.
-*Why not the others:* A: counting tokens is done by the program, not by special tokens. B: they are ordinary dictionary entries, nothing is hidden. C: you never see them in the final answer; they are removed before display.
+**9. A.** Taught in 'Setup and first LLM call': Qwen3 is a **thinking model**: it can first write its reasoning between `<think>` and `</think>`, then the answer. That helps with hard problems but costs many extra tokens, and every token takes time (about 9 tokens per second in our run). `enable_thinking=False` turns it off, for short, fast answers.
+*Why not the others:* B: the weights are the same 16.4 GB whatever the setting. C: randomness is controlled by `do_sample`, not by this. D: the model still answers every question, only without written reasoning first.
 
-**10. B.** The context window is the largest amount of text the model can handle at once, measured in tokens, and it counts *both* your prompt *and* the answer. If your prompt is 30,000 tokens, only about 2,000 are left for the answer. 32,000 tokens is about 24,000 English words, and fewer in languages that need more tokens per word.
-*Why not the others:* A: it has nothing to do with the number of questions; it is about how much text fits in one go. C and D: the limit is in tokens, not words or characters.
+**10. B.** Taught in 'Setup and first LLM call': `CUDA_VISIBLE_DEVICES` decides which GPUs a program can see. With `=1`, the script sees only GPU 1, and because it sees one GPU, it calls it GPU 0. The other seven keep running and stay free for other jobs. In the same way, `CUDA_VISIBLE_DEVICES=4,5` shows GPUs 4 and 5, which the program calls 0 and 1. That is how each job gets its own GPUs on a shared server.
+*Why not the others:* A: the other GPUs are hidden from the script, not only moved down the list. C: nothing is switched off, and GPU 1 is the one being used. D: the number names a GPU, not an amount of memory.
 
 **Score: ___ / 10.** Write it in the [progress table](../README.md#progress).
 

@@ -4,7 +4,7 @@ An iteration is one Markdown file: iterations/phase-NN-name/NNN-name.md. Its par
 order, each under a heading that starts with "## ":
 
     How to use this page
-    Quiz before            10 questions with options A to D and a "Your answer" line
+    Quiz before            10 questions about earlier iterations (options A to D, a "Your answer" line)
     Theory                 ends with a "Key terms" table
     Practice
     Quiz after             10 questions again
@@ -61,10 +61,11 @@ MIN_EXPLANATION = 80  # an explanation shorter than this many characters explain
 MIN_KEY_TERMS = 5  # rows in the "Key terms" table
 # The "### " heading of the table that lists the bank questions an iteration answers.
 BANK_TABLE = "From the question banks"
-# Pages 000 and 001 were written before two rules of the format existed: the ticket at the top
-# and the review questions in the first quiz. Every later page must follow them.
-OLD_FORMAT = {"000", "001"}
-REVIEW_QUESTIONS = 2  # questions in "Quiz before" that bring back an earlier iteration
+# Pages 000 and 001 were written before the ticket at the top of the page existed. Page 000 has
+# no earlier iteration, so its first quiz cannot ask about earlier iterations.
+NO_TICKET = {"000", "001"}
+NO_REVIEW = {"000"}
+REVIEW_QUESTIONS = 10  # "Quiz before" only asks about earlier iterations: every question
 # A review question says where it comes from: **3.** *(review: 'Joins and their traps')* ...
 REVIEW_MARK = re.compile(r"\*\(review: '([^']+)'\)\*")
 
@@ -303,18 +304,20 @@ def check_interview(section: str, model_answers: str, it: build_roadmap.Iteratio
 
 
 def check_new_rules(top: str, quiz: str, it: build_roadmap.Iteration, earlier: set) -> list:
-    """Check the two rules that pages after 001 follow: the ticket and the review questions.
+    """Check the two newer rules of a page: the ticket, and a first quiz about earlier iterations.
 
     The ticket is a short message from a colleague at Orbit, at the top of the page, as a quote
     that starts with "> **From ", for example "> **From Maya, head of data:** ...".
-    The review questions are two questions in "Quiz before" about earlier iterations. Each one
-    names its iteration, for example "*(review: 'Joins and their traps')*". `earlier` holds the
-    titles of all the iterations that come before this one.
+    "Quiz before" asks only about what earlier iterations taught, never about this one. Each of
+    its questions names the iteration it comes from, for example "*(review: 'Joins and their
+    traps')*". `earlier` holds the titles of all the iterations that come before this one.
     """
-    if it.id in OLD_FORMAT:
-        return []
     problems = []
-    if not any(line.startswith("> **From ") for line in top.splitlines()):
+    if it.id in NO_REVIEW:
+        return problems
+    if it.id not in NO_TICKET and not any(
+        line.startswith("> **From ") for line in top.splitlines()
+    ):
         problems.append("the top of the page needs the ticket: a quote that starts '> **From '")
     titles = REVIEW_MARK.findall(quiz)
     if len(titles) != REVIEW_QUESTIONS:

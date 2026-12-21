@@ -42,7 +42,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt), [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 217 (30%), 218 (30%) · [ML](../../docs/coverage/ml.md) 305 (12%), 313 (5%)
 
-### 003 · Messages, roles and the context window ★
+### 003 · [Messages, roles and the context window](003-messages-roles-and-the-context-window.md) ★
 
 `Build` · A model has no memory: every request must carry the whole conversation. Build a chat that remembers, look at the exact text the model receives, and see what happens when the conversation gets too long.
 
@@ -51,7 +51,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 67 (25%), 74 (45%), 99 (25%) · [ML](../../docs/coverage/ml.md) 244 (12%)
 
-### 004 · How a language model works ★
+### 004 · [How a language model works](004-how-a-language-model-works.md) ★
 
 `Lab` · Build the big picture with small experiments: the model guesses the next token again and again, it learned to do that from a huge amount of text, and it can state false things with full confidence. See why.
 
@@ -60,7 +60,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 62 (50%), AI 63 (45%), AI 82 (35%) and 2 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 61 (55%), 62 (50%), 63 (45%), 82 (35%), 83 (45%), 90 (30%), 268 (30%) · [ML](../../docs/coverage/ml.md) 210 (15%), 224 (20%), 240 (15%)
 
-### 005 · Prompting techniques ★
+### 005 · [Prompting techniques](005-prompting-techniques.md) ★
 
 `Lab` · Try the standard ways to steer a model: clear instructions, a few solved examples, asking it to reason step by step. Score each one on the same 20 questions, so the winner is chosen by numbers and not by feeling.
 
@@ -69,7 +69,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 95 (45%), AI 97 (35%), AI 102 (25%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 95 (45%), 97 (35%), 102 (25%) · [ML](../../docs/coverage/ml.md) 225 (12%)
 
-### 006 · Structured output ★
+### 006 · [Structured output](006-structured-output.md) ★
 
 `Build` · Programs need answers in an exact shape, for example a form with fixed fields. Make the model fill in such a form every time, check the result with code, and repair it when it is wrong.
 
@@ -78,7 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats).
 - **Question bank:** [DE](../../docs/coverage/de.md) 177 (5%) · [AI](../../docs/coverage/ai.md) 93 (40%), 94 (15%), 263 (5%), 428 (15%), 438 (15%) · [ML](../../docs/coverage/ml.md) 245 (10%)
 
-### 007 · A client that survives errors ★
+### 007 · [A client that survives errors](007-a-client-that-survives-errors.md) ★
 
 `Build` · Networks fail and servers get busy. Write the small piece of Python that calls the model for the rest of the project: it waits a limited time, tries again politely, and can send many requests at once.
 
@@ -87,7 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async).
 - **Question bank:** [DE](../../docs/coverage/de.md) 163 (10%) · [AI](../../docs/coverage/ai.md) 319 (25%), 365 (20%), 424 (25%), 425 (20%), 426 (15%) · [ML](../../docs/coverage/ml.md) 460 (10%)
 
-### 008 · Thinking models and choosing a model ★
+### 008 · [Thinking models and choosing a model](008-thinking-models-and-choosing-a-model.md) ★
 
 `Lab` · Some models can reason step by step before answering. Switch that on and off, measure what it costs in time and what it buys in quality, and write down how to choose a model for a task.
 

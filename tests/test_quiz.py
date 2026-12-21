@@ -54,10 +54,11 @@ def test_reads_both_quizzes_of_page_001(page: Path):
             assert q.answer_line is not None and q.typed == ""
             assert q.right in "ABCD" and q.right
             assert len(q.explanation) > 80 and q.why_not
+    # The first quiz of 001 asks only about iteration 000, so every question carries its note.
     first = quizzes["before"][0]
-    assert first.text.startswith("What does BPE (byte-pair encoding) do")
-    assert first.right == "A"
-    assert first.why_not.startswith("B: splitting on spaces")
+    assert all(q.note == "from 'Setup and first LLM call'" for q in quizzes["before"])
+    assert first.text.startswith("Qwen3-8B, the model we run, has 8.2 billion")
+    assert first.right == "B"
     assert quizzes["after"][0].right == "B"
 
 
@@ -142,7 +143,7 @@ def test_first_open_quiz(page: Path):
 
 def test_page_html_holds_the_quiz_as_safe_json(page: Path):
     html = quiz.build_page(page, "before")
-    assert "What does BPE" in html
+    assert "Qwen3-8B, the model we run" in html
     # Every "<" in the JSON is escaped, so the data cannot close the <script> element.
     data = html.split('<script id="data" type="application/json">')[1].split("</script>")[0]
     assert "<" not in data

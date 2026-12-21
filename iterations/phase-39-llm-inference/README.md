@@ -54,7 +54,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 481 · Streaming and exact formats
 
-`Build` · You built streaming into the simple server in 'Serve the model as an API', and asked for exact formats as a caller in 'Structured output'. Now build both inside our own generator, before a ready-made engine takes this work over. Send the answer piece by piece while it is being written, so that the user sees the first words at once. Then force the model to answer in an exact shape, such as a form with fixed fields, by allowing at each step only the tokens that keep the form valid.
+`Build` · You built streaming into the simple server in 'Serve the model as an API', and forced exact formats in 'Structured output' by allowing at each step only the tokens that keep the form valid. Now build both inside our own generator, before a ready-made engine takes this work over. Send the answer piece by piece while it is being written, so that the user sees the first words at once. Then move the token mask of 'Structured output' into the generator, and measure what it costs per token when many answers are written at once.
 
 - **New words:** streaming, server-sent events, structured output, JSON schema, constrained decoding, function calling
 - **Interview question:** How do you get reliable structured output from a language model?

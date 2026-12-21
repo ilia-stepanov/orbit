@@ -22,7 +22,7 @@ Everything for this iteration is on this one page. Work from top to bottom, and 
 
 | Step | What you do | Time |
 |---|---|---|
-| [Quiz before](#quiz-before) | Answer 10 questions from what you know now, then check them | 5 min |
+| [Quiz before](#quiz-before) | Answer 10 review questions about earlier iterations, then check them | 5 min |
 | [Theory](#theory) | Read the ideas behind this iteration | 5 min |
 | [Practice](#practice) | Start the server, call it, measure it | 10 min |
 | [Quiz after](#quiz-after) | Answer 10 questions about what you did, then check them | 5 min |
@@ -32,65 +32,56 @@ Everything for this iteration is on this one page. Work from top to bottom, and 
 
 ## Quiz before
 
-Answer from what you know now. Write your answer on the **Your answer** line under each question, or run `uv run python scripts/quiz.py 002` to answer by clicking. Answer all 10 first, and only then check them in [Answers: quiz before](#answers-quiz-before) at the end of this page. Guessing is fine. Two questions, marked *review*, come back to earlier iterations.
+These 10 questions review what 'Setup and first LLM call' and 'Tokens and generation' taught: the ideas that this iteration builds on. Each question names the iteration it comes from, and nothing in it is new. Write your answer on the **Your answer** line under each question, or run `uv run python scripts/quiz.py 002` to answer by clicking. Answer all 10 first, and only then check them in [Answers: quiz before](#answers-quiz-before) at the end of this page. If you are not sure, guess: the answers say where each idea was taught, so you can read it again.
 
-A few words used below: an **LLM** (large language model) is a program that learned from lots of text to guess what comes next. A **token** is a small piece of text that the model reads and writes as one unit. A **server** is a program that runs all the time and answers requests from other programs.
+A few words used below: an **LLM** (large language model) is a program that learned from lots of text to guess what comes next. A **token** is a small piece of text that the model reads and writes as one unit. The **weights** (also called **parameters**) are the numbers the model learned in training; Qwen3-8B, the model we run, has about 8 billion of them. A **GPU** (graphics card) is the chip that runs the model.
 
-**1.** What is an API (application programming interface)?
+**1.** *(review: 'Setup and first LLM call')* After loading Qwen3-8B, `hello_llm.py` (the script that asked the model its first question) reported 15.3 GiB of GPU memory in use. (A GiB is a unit of memory, 1,073,741,824 bytes, a little more than a GB, which is 1,000,000,000 bytes.) Where does that number come from?
 
-- A. A program that draws windows and buttons for people to click
-- B. A kind of database
-- C. A file format for storing a model's weights
-- D. An agreed way for one program to ask another program for something: which address to call, what to send and what comes back
+- A. Half of the card's 32 GB, which PyTorch (the library that runs the model) always reserves
+- B. The weights: 8.2 billion parameters × 4 bytes (fp32), counted in GiB
+- C. The KV cache (the model's notes about the tokens it has read) for the 29-token prompt
+- D. The weights: 8.2 billion parameters × 2 bytes (fp16), counted in GiB
 
 **Your answer:**
 
 **2.** *(review: 'Setup and first LLM call')* The V100 graphics card reads about 900 GB per second from its memory (its memory bandwidth). Qwen3-8B's weights take 16 GB in fp16 (2 bytes per number), and the card must read all of them once for every token it writes. At best, about how many tokens per second can it write for one request?
 
-- A. About 56
-- B. About 112
+- A. About 9
+- B. About 56
 - C. About 900
 - D. About 14,400
 
 **Your answer:**
 
-**3.** HTTP is the language that programs use to talk to each other over the web. What does an HTTP request with the method POST mean?
+**3.** *(review: 'Setup and first LLM call')* `check_gpu.py` (the script that measures the speed of the graphics cards) runs one matrix multiplication (multiplying two big tables of numbers) before it starts the timer. Why?
 
-- A. "Delete this from the server"
-- B. "Here is some data, work on it": the request carries a body, for example the messages for the model
-- C. "Give me this page", with nothing sent along
-- D. "Close the connection"
-
-**Your answer:**
-
-**4.** Our server will have an "OpenAI-compatible" API. What does that mean?
-
-- A. It runs OpenAI's models
-- B. It only works with an OpenAI account and a paid key
-- C. Its requests and answers have the same shape as those of OpenAI's API, so a program written for OpenAI can use it by changing only the address
-- D. OpenAI checked and approved it
+- A. The first run pays one-time costs, such as loading the small GPU programs (kernels) and reserving memory, so it is slower than the runs after it
+- B. The card must get warm, like a car engine, before it reaches full speed
+- C. To check that the multiplication gives the right result before timing it
+- D. To copy the model's weights onto the card before the timer starts
 
 **Your answer:**
 
-**5.** What does streaming mean for the answer of an LLM?
+**4.** *(review: 'Setup and first LLM call')* 'Setup and first LLM call' named batching as one way to make a model server faster. What is batching, and what does it improve?
 
-- A. The server sends the answer in pieces while the model is still writing it
-- B. The model writes several answers at the same time
-- C. The answer is saved into a file first and sent later
-- D. The answer is compressed so that it travels faster
-
-**Your answer:**
-
-**6.** What does TTFT (time to first token) measure?
-
-- A. How long the model takes to load when the server starts
-- B. How long the whole answer takes
-- C. The time from sending a request until the first piece of the answer arrives
-- D. The time between two tokens in the middle of an answer
+- A. Storing the weights in fewer bits (int8, int4), so the model gets smaller and each answer gets faster
+- B. Splitting the model over several graphics cards, so each card does a part of every layer
+- C. Keeping the answers to questions asked before, so a repeated question is answered at once
+- D. Answering many requests with each read of the weights, so the total tokens per second goes up, while a single answer is not faster
 
 **Your answer:**
 
-**7.** *(review: 'Tokens and generation')* Writing an answer has two phases, called prefill and decode. Which sentence is right?
+**5.** *(review: 'Setup and first LLM call')* You add a package (ready-made code written by others) to the project, and then run `uv sync`. (uv is the tool that installs Python and the packages a project needs.) What does `uv sync` do?
+
+- A. Saves the project in git (the project's history) and uploads it
+- B. Installs the newest version of every package, whatever was written down before
+- C. Checks that the graphics cards work and measures their speed
+- D. Makes `.venv` (the project's private folder of packages) match the exact versions written in the lock file, `uv.lock`
+
+**Your answer:**
+
+**6.** *(review: 'Tokens and generation')* Writing an answer has two phases, called prefill and decode. Which sentence is right?
 
 - A. Decode reads the whole prompt at once; prefill writes the answer
 - B. Prefill reads the whole prompt at once, in parallel; decode writes the answer one token after another
@@ -99,30 +90,39 @@ A few words used below: an **LLM** (large language model) is a program that lear
 
 **Your answer:**
 
-**8.** Server-sent events (SSE) are a common format for a stream from a server. What does such a stream look like?
+**7.** *(review: 'Tokens and generation')* Two numbers describe how fast a model answers: TTFT (time to first token: how long until the first word appears) and tokens per second. Which part of the work mostly decides the TTFT?
 
-- A. A binary file that arrives when the answer is complete
-- B. One big piece of JSON (a text format for data) at the end
-- C. Lines of text: each piece is a line that starts with `data: `, followed by an empty line
-- D. One email for each piece
-
-**Your answer:**
-
-**9.** The latency (the waiting time) of a server's requests has a p95 of 2 seconds. What does that mean?
-
-- A. The average request takes 2 seconds
-- B. 95 requests took 2 seconds each
-- C. The fastest request took 2 seconds
-- D. 95 out of 100 requests took 2 seconds or less; the slowest 5 took longer
+- A. The decode, because every token of the answer is a separate trip through the model
+- B. Loading the model from the disk, which happens before every answer
+- C. The prefill: the model must read the whole prompt before the first token can come out
+- D. The tokenizer, which turns the finished answer back into text
 
 **Your answer:**
 
-**10.** Why does a model server load the model once, when it starts, and not again for every request?
+**8.** *(review: 'Tokens and generation')* For SQL (the language for asking databases questions) and other tasks with one right answer, we use greedy decoding (`do_sample=False`, which is what temperature 0 does). What does it do?
 
-- A. Loading takes much longer than answering, and the weights can stay in the graphics card's memory between requests
-- B. A model can only be loaded once in its life
-- C. Loading it for every request would make the answers worse
-- D. Loading uses the main processor, which the server needs for other work
+- A. It picks a token at random, weighted by the chances, so every answer is different
+- B. It always takes the most likely next token, so the same prompt always gives the same answer
+- C. It keeps only the most likely tokens whose chances add up to 90%, and picks among them
+- D. It writes the whole answer at once instead of one token at a time
+
+**Your answer:**
+
+**9.** *(review: 'Tokens and generation')* The model writes its answer one token at a time. When does it stop?
+
+- A. When it writes the end-of-turn token (`<|im_end|>` for Qwen), or when it reaches the limit `max_new_tokens`
+- B. After a fixed time, about 10 seconds
+- C. When the answer has as many tokens as the prompt
+- D. When it writes a full stop, the token `.`
+
+**Your answer:**
+
+**10.** *(review: 'Tokens and generation')* In a chat, every message has a role: who is speaking. What is the message with the role `system`?
+
+- A. One of the model's own earlier answers
+- B. The question that the person typed
+- C. Background instructions from the people who build the app, such as "You are a SQL expert", sent as the first message
+- D. A note from the operating system (Linux or Windows) about an error
 
 **Your answer:**
 
@@ -473,7 +473,7 @@ For the ten users, the `waited` column grows: 0.00, 1.68, 3.43 seconds and so on
 
 In `llm_server.py`, read two functions:
 
-- `LocalModel.stream()`: the **lock** (only one answer at a time), the **thread** in which `generate()` writes, and the **streamer** through which the pieces come out.
+- `LocalModel.write()` (called by `LocalModel.stream()`): the **lock** (only one answer at a time), the **thread** in which `generate()` writes, and the **streamer** through which the pieces come out.
 - `stream_events()`: how each piece becomes a `data:` line, and the `finally` part that stops the model when the client goes away.
 
 Then go to the server's terminal and press **Ctrl+C**. The server stops and gives the card's memory back. A server that you forget keeps 15 GiB of GPU 0 busy.
@@ -537,7 +537,7 @@ Reminder: the **server** is the program that keeps the model loaded and answers 
 
 **Your answer:**
 
-**6.** In `LocalModel.stream()`, `generate()` (the function that writes the answer) runs in a second thread (a second line of work inside the same program). Why?
+**6.** In `LocalModel.write()`, `generate()` (the function that writes the answer) runs in a second thread (a second line of work inside the same program). Why?
 
 - A. To use two graphics cards
 - B. `generate()` only returns when the whole answer is finished; in its own thread it can keep writing while the first thread passes on each piece that comes out of the streamer
@@ -661,35 +661,35 @@ Open each part only after you have answered its questions.
 
 ### Answers: quiz before
 
-**1. D.** An API (application programming interface) is a contract between two programs: call this address, send this data, and you get this back. A waiter's order pad is a good picture: the guest does not walk into the kitchen; there is an agreed way to ask, and an agreed way the food comes back. Our server's API says: send a POST to `/v1/chat/completions` with a list of messages, and you get the next message back as JSON.
-*Why not the others:* A: windows and buttons are a user interface, made for people; an API is made for programs. B: a database stores data; it can have an API, but it is not one. C: weights are stored in files such as safetensors; that is a file format, not a way for programs to talk.
+**1. D.** Taught in 'Setup and first LLM call': memory for the weights = number of parameters × bytes per parameter. Qwen3-8B has 8.2 billion parameters, and fp16 stores each in 2 bytes: 8.2 billion × 2 = 16.4 billion bytes = 16.4 GB. PyTorch counts in GiB, which are a little bigger: 16.4 ÷ 1.074 = 15.3 GiB. Same amount, different unit, like miles and kilometers. Our model server keeps exactly these 15.3 GiB on the card the whole time it runs.
+*Why not the others:* A: PyTorch takes what the model needs, not half of the card; the 32 GB is the card's size. B: 4 bytes per parameter would be about 33 GB (30.5 GiB), twice what we saw. C: the KV cache of 29 tokens is tiny next to the weights; it only becomes big with long conversations and many users.
 
-**2. A.** For every token, the card reads all the weights once. It reads 900 GB per second and the weights are 16 GB, so it can do that 900 ÷ 16 ≈ 56 times per second: at best about 56 tokens per second for one request, however fast it calculates. Our server reached about 18, because Transformers' `generate()` adds work around each token.
-*Why not the others:* B: 112 would mean only 8 GB per token, which is the size in int8 (1 byte per number), not fp16. C: 900 is the bandwidth in GB per second, not tokens. D: 14,400 is 900 × 16; the weights must be divided into the bandwidth, not multiplied by it.
+**2. B.** Taught in 'Setup and first LLM call': for every token, the card reads all the weights once. It reads 900 GB per second and the weights are 16 GB, so it can do that 900 ÷ 16 ≈ 56 times per second: at best about 56 tokens per second for one request, however fast it calculates. Like a librarian who walks through the whole library for every word they write: walking speed decides writing speed.
+*Why not the others:* A: about 9 is what `hello_llm.py` measured with the simple `generate()` function, not the best possible. C: 900 is the bandwidth in GB per second, not tokens. D: 14,400 is 900 × 16; the bandwidth must be divided by the size of the weights, not multiplied by it.
 
-**3. B.** POST means "here is some data, work on it". The data travels in the body of the request: for our server, the messages, `max_tokens`, `temperature` and so on, as JSON. It is like handing a form over a counter: the form is the body, and the counter is the address.
-*Why not the others:* A: deleting is the method DELETE. C: that is GET, which asks for something and usually carries no body. D: no method closes a connection; that happens on its own when the conversation is over.
+**3. A.** Taught in 'Setup and first LLM call': the very first run is slow for reasons that have nothing to do with normal speed. The small GPU programs (kernels) are loaded, memory is reserved, and the best method for this size is chosen. So the script runs once without timing (the warm-up), then measures. Like the first time you open an app on your phone. A model server has the same first-time cost on its first request.
+*Why not the others:* B: a graphics card does not need to warm up physically. C: the script never checks the result. D: `check_gpu.py` loads no model at all; it only multiplies random tables of numbers.
 
-**4. C.** OpenAI's chat API became the shape that most model servers copy: the same address, the same fields in the request, the same fields in the answer. A program, library or tool written for OpenAI then works with our server by changing only the address. We checked it with OpenAI's own Python library, pointed at `http://127.0.0.1:8000/v1`: it worked without any other change. It also means that when vLLM or a gateway takes over later, the callers do not change.
-*Why not the others:* A: our server runs Qwen3-8B, an open model from Alibaba; "compatible" is about the shape of the messages, not the model. B: our server needs no account and no key. D: nobody approves it; anyone can copy a published API shape.
+**4. D.** Taught in 'Setup and first LLM call': for every token, the card reads all 16 GB of weights. Batching uses that one read for many requests at once: like a bus instead of a car, the trip takes as long, but many people travel. The total tokens per second for everyone goes up a lot, but each single answer is not faster. Inference engines (programs built only to run models fast, such as vLLM) do this.
+*Why not the others:* A: that is quantization, a different way to go faster. B: that is tensor parallelism, used when a model does not fit on one card. C: keeping old answers is a cache of answers, not batching; 'Setup and first LLM call' did not use it.
 
-**5. A.** With streaming, the server sends each piece of text as soon as the model has written it, and the client shows it right away. Like a subtitle that appears word by word, instead of a whole letter that arrives when it is finished. The model writes at the same speed either way; the person only starts reading much earlier.
-*Why not the others:* B: writing several answers at the same time is batching, a different idea. C: nothing is saved first; the opposite is true, the pieces go out at once. D: the pieces are ordinary text, not compressed.
+**5. D.** Taught in 'Setup and first LLM call': `pyproject.toml` (the project's settings file) lists the packages with allowed ranges, such as `torch>=2.6`. The lock file `uv.lock` records the exact version chosen for each one, and `uv sync` installs exactly those versions into `.venv`. So everyone who runs it gets the same setup, like a recipe that says "Brand X flour, 500 g" instead of "some flour". `uv add` writes a new package into both files first.
+*Why not the others:* A: saving and uploading is `git commit` and `git push`. B: the point of the lock file is the opposite: the same versions every time, not the newest ones. C: that is what `scripts/check_gpu.py` does.
 
-**6. C.** TTFT is the time from the moment the request is sent until the first piece of the answer arrives. It is what a person feels as "the app is responding". On our server, with an empty queue and a short question, it was 0.08 s. It includes the network, any waiting in the queue, and the prefill (the model reading the whole prompt).
-*Why not the others:* A: loading happens once, when the server starts (16 s for us), not for each request. B: that is the total latency of the request. D: that is TPOT, time per output token, the speed of the rest of the answer.
-
-**7. B.** Prefill reads all the prompt tokens in one go, in parallel, so it is fast, and keeps notes about them (the KV cache). Decode then writes the answer one token after another, because every new token depends on the ones before it. TTFT is mostly the prefill; the speed of the rest is the decode.
+**6. B.** Taught in 'Tokens and generation': prefill reads all the prompt tokens in one go, in parallel, so it is fast, and keeps notes about them (the KV cache). Decode then writes the answer one token after another, because every new token depends on the ones before it. This is why a long answer takes longer than a short one: each token is one more trip through the model.
 *Why not the others:* A: it is the other way round. C: prefill handles the whole prompt at once; only decode goes one token at a time. D: prefill happens every time the model answers, not only in training.
 
-**8. C.** Server-sent events are plain text on an ordinary HTTP response that stays open. Each piece is a line `data: ` followed by the content (for us, a JSON chunk), then an empty line. OpenAI's API ends the stream with `data: [DONE]`. It is simple enough to read with your own eyes, as you did with curl.
-*Why not the others:* A: SSE is text, and it arrives piece by piece, not at the end. B: one JSON at the end is the answer without streaming. D: email has nothing to do with it; everything travels over one HTTP connection.
+**7. C.** Taught in 'Tokens and generation': TTFT is how long until the first word appears, and it is mostly the prefill. The model cannot write its first token before it has read the whole prompt. After that, the speed of the rest of the answer is the decode, measured in tokens per second. So a person waits through the prefill, then watches the decode.
+*Why not the others:* A: the decode decides the tokens per second, the speed after the first token. B: the model is loaded once, before the first question, not again for each answer. D: turning tokens back into text is a quick lookup on the CPU (the computer's main processor).
 
-**9. D.** A percentile is a value that a share of the requests stay under. p95 = 2 s means: sort all the waiting times, and 95 out of 100 are 2 seconds or less; the slowest 5 out of 100 are longer. It tells you about the users who wait longest, which the average hides.
-*Why not the others:* A: the average adds all times and divides by their number; it can be far below the p95. B: "95" is a share (95 out of 100), not a count of requests. C: the fastest request would be the minimum, close to p0.
+**8. B.** Taught in 'Tokens and generation': greedy decoding has no dice roll. At every step it takes the token with the highest score. The same text always gives the same scores, so the same token wins every time, and the whole answer comes out the same. In our run, greedy gave the same text all three times. (A small caveat from the same page: on a busy server, tiny rounding differences can very rarely flip the top token.)
+*Why not the others:* A: that is sampling, which greedy turns off. C: that is top-p, a filter used with sampling. D: every way of picking writes one token at a time; that is how generation works (autoregressive).
 
-**10. A.** Loading Qwen3-8B takes about 16 seconds (reading 16 GB from the disk and copying it into the card), and a short answer takes about 3 seconds. Loading once and keeping the weights in the card's memory means each request only pays for the answer. Like keeping the oven hot in a restaurant kitchen instead of building a new one for each order.
-*Why not the others:* B: a model can be loaded as often as you like; it is only slow. C: the answers are the same whether the model was loaded a second or an hour ago. D: the loading is a one-time cost of time, and it is not about the processor being needed elsewhere.
+**9. A.** Taught in 'Tokens and generation': the model learned to write `<|im_end|>` when its answer is finished, the way you stop talking at the end of your sentence, and the program stops when it sees it. If the answer gets too long first, the limit `max_new_tokens` (the longest answer allowed) stops it, and the answer is cut off.
+*Why not the others:* B: there is no time limit in `generate()`; a slow card only takes longer. C: the length of the prompt does not set the length of the answer. D: a full stop is an ordinary token; an answer can have many sentences.
+
+**10. C.** Taught in 'Tokens and generation': there are three roles. `system` holds the background instructions from the app's developer ("You are a SQL expert"), sent first; `user` is the person; `assistant` is the model. The chat template writes all of them into one text with special tokens, and the model learned to follow the system message.
+*Why not the others:* A: the model's answers have the role `assistant`. B: the person's messages have the role `user`. D: "system" here means the app's instructions to the model, nothing from Linux or Windows.
 
 **Score: ___ / 10.** Write it in the [progress table](../README.md#progress).
 
@@ -799,7 +799,7 @@ SSE is one-way (server to client) over plain HTTP, which fits chat. **WebSockets
 ---
 
 <!-- nav:start (written by scripts/build_roadmap.py, do not edit by hand) -->
-**Previous:** [001 · Tokens and generation](001-tokens-and-generation.md) · **Next:** *Messages, roles and the context window* (planned) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [001 · Tokens and generation](001-tokens-and-generation.md) · **Next:** [003 · Messages, roles and the context window](003-messages-roles-and-the-context-window.md) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 20 iterations)
 <!-- nav:end -->
