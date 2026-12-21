@@ -1,0 +1,123 @@
+[phase]
+id = "34"
+slug = "our-own-gpt"
+title = "Our own GPT"
+track = "LLM"
+stage = 5
+story = """
+A toy that imitates Shakespeare is not yet a language model. In this phase you train a real one from nothing, on billions of words of web text, on all eight graphics cards, overnight. Before the run you do what engineers at model companies do: count the parameters, estimate the work, and choose the size that the budget allows. After it you make the model talk, and make it fast.
+"""
+outcome = "A GPT of about a hundred million parameters, trained from scratch on our own server, with its loss curve, its samples, and a generator that keeps its earlier work (a KV cache) and is many times faster than the naive one."
+needs = ["tokens-and-attention"]
+paper = "Jordan Hoffmann and others, *Training Compute-Optimal Large Language Models* (2022). How big a model to train for a given budget."
+
+[[iteration]]
+title = "Count the parameters"
+type = "Scratch"
+do = "Given only the settings of a model (layers, width, heads, dictionary size), work out by hand how many numbers it has and where they sit. Check against the real model. Then save a large share by letting the first and the last layer use the same table."
+terms = "model config, parameter count, embedding matrix, attention and feed-forward parameters, weight tying"
+ask = "Estimate the number of parameters of a transformer from its config."
+bank = "ML 213 219"
+
+[[iteration]]
+title = "Count the work: FLOPs and the 6ND rule"
+type = "Scratch"
+do = "How many calculations does one token cost, and how long will the whole training take? Count them for our model, then use the rule of thumb that the work is about six times the parameters times the tokens, and predict the length of our run in hours."
+terms = "FLOP, forward and backward cost, compute budget, the 6ND rule, GPU-hours, utilisation"
+ask = "Estimate the compute needed to train a model with N parameters on D tokens."
+bank = "ML 115 212"
+
+[[iteration]]
+title = "Data for pretraining"
+type = "Build"
+do = "A model is what it reads. Prepare web text as model builders do: remove repeats, filter out junk, and write the tokens into files that the training can read at full speed. Write and test these steps on a small sample. Then start the same job on a few billion words and let it run in the background."
+terms = "pretraining corpus, deduplication, quality filter, quality classifier, shard, tokenised dataset"
+ask = "How would you prepare data for pretraining a language model?"
+bank = "ML 215"
+
+[[iteration]]
+title = "The loss of a language model"
+type = "Scratch"
+do = "Write the loss exactly as a training script needs it: over every position at once, skipping the filler, with an option for softer targets. Then turn the loss into the number people quote, and learn what that number does not tell you."
+terms = "cross-entropy over a sequence, ignore index, label smoothing, perplexity, bits per token"
+ask = "Implement cross-entropy with a mask. What is perplexity, and what are its limits?"
+bank = "AI 89; ML 80 220"
+
+[[iteration]]
+title = "The training pipeline, end to end"
+type = "Build"
+do = "Assemble everything into one script: the files of tokens, the model, the optimiser with its schedule, half precision, logging and regular checks on held-out text. Prove it on a small model that learns to write children's stories on one card."
+terms = "training pipeline, held-out loss, evaluation interval, throughput in tokens per second, run config"
+ask = "Describe the full pipeline for training a GPT from scratch."
+bank = "ML 240"
+
+[[iteration]]
+title = "How big should the model be?"
+type = "Lab"
+do = "With a fixed budget you can train a large model for a short time or a small one for a long time. Train four sizes on the same small budget, draw the curve, and compare it with the two famous rules for the best ratio of parameters to data."
+terms = "scaling law, power law, compute-optimal model, tokens per parameter, Chinchilla"
+ask = "What do the scaling laws for language models say?"
+bank = "AI 84; ML 211"
+
+[[iteration]]
+title = "Mixing data"
+type = "Lab"
+do = "Simple stories and web pages: what share of each, and in what order? Train small models on different mixtures and orders and test each one on both kinds of text. The mixture is a setting like any other."
+terms = "data mixture, sampling weight, curriculum, domain balance, held-out set per domain"
+ask = "How do you decide the mixture of data sources for pretraining?"
+bank = "ML 232"
+
+[[iteration]]
+title = "Start the big run"
+type = "Build"
+do = "Plan the memory of each card, spread the training over all eight, and start the run that takes the night. Make sure it saves its state on the way and can continue after a failure, then leave it alone."
+terms = "memory budget, per-GPU batch, checkpoint interval, run log, overnight run"
+ask = "How do you budget memory for training a language model, and how do you protect a long run?"
+bank = "ML 241"
+
+[[iteration]]
+title = "Reading the loss curve"
+type = "Lab"
+do = "The run is done. Read its curves as a doctor reads a chart: was the learning rate right, did the model see enough data, is it memorising? Judge a model that cannot chat yet by its predictions on text it has never seen, and by what it writes."
+terms = "training and validation curve, plateau, base model, held-out perplexity, sample inspection, probe task"
+ask = "How do you evaluate a base model before any fine-tuning?"
+bank = "ML 243"
+
+[[iteration]]
+title = "Sampling: temperature, top-k and top-p"
+type = "Scratch"
+do = "The model gives a probability for every possible next token, and you decide how to pick. You may have turned the three standard controls on a ready-made model, in 'Tokens and generation'. Now write them yourself, and read what each does to the text, from dull and repetitive to wild."
+terms = "greedy decoding, temperature, top-k, top-p (nucleus sampling), repetition, diversity"
+ask = "Implement temperature, top-k and top-p sampling. How does decoding affect quality?"
+bank = "AI 106; ML 77 229"
+
+[[iteration]]
+title = "Beam search"
+type = "Scratch"
+do = "Instead of one text, keep the few best unfinished ones at every step and return the most likely whole. Write it, compare it with sampling, and learn why chat models rarely use it while translators do."
+terms = "beam search, beam width, sequence score, length penalty, search and sampling"
+ask = "Implement beam search. When is it a bad choice?"
+bank = "AI 110; ML 78"
+
+[[iteration]]
+title = "The KV cache"
+type = "Scratch"
+do = "For every new token the naive generator computes the whole text again. Keep the attention keys and values of earlier tokens and compute only the new one. Measure the gain in speed, then work out how much memory the cache needs."
+terms = "KV cache, incremental decoding, cache memory formula, layers times heads times length, decode step"
+ask = "What is the KV cache, and how much memory does it need?"
+bank = "AI 75 107; ML 75 205"
+
+[[iteration]]
+title = "Drill: a transformer with four bugs"
+type = "Drill"
+do = "A small GPT trains, and its loss is too high, or far too low. Four bugs are hidden in it: in the mask, in the positions, in the loss and in the generator. This is a real interview format: find them with experiments and not by staring."
+terms = "debugging by experiment, expected loss at start, overfit a small batch, attention map check"
+ask = "This transformer trains but performs badly. How do you find the bugs?"
+bank = "AI 109; ML 100"
+
+[[iteration]]
+title = "Review: our own GPT"
+type = "Review"
+do = "A quiz on the whole phase. Then answer deep-dive questions about your own run as an interviewer would ask them: why this size, why this data, what the curve showed, and what you would change with ten times the compute."
+terms = "deep dive, run report, what I would do differently"
+ask = "You trained a language model from scratch. What would you change with ten times the compute?"

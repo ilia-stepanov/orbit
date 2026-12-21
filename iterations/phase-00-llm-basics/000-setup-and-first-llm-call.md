@@ -321,9 +321,9 @@ A project is **reproducible** if anyone can rebuild exactly the same setup on an
 
 ### Read more
 
-- NVIDIA, *Tesla V100 GPU Architecture* whitepaper: what Tensor Cores are and how they work.
-- Hugging Face, *LLM inference optimization* guide in the Transformers documentation.
-- Horace He, *Making Deep Learning Go Brrrr From First Principles*: compute-bound vs memory-bound, clearly explained.
+- NVIDIA, [*Tesla V100 GPU Architecture*](https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf) whitepaper (PDF): what Tensor Cores are and how they work.
+- Hugging Face, [*LLM inference optimization*](https://huggingface.co/docs/transformers/llm_optims) guide in the Transformers documentation.
+- Horace He, [*Making Deep Learning Go Brrrr From First Principles*](https://horace.io/brrr_intro.html): compute-bound vs memory-bound, clearly explained.
 - [uv documentation](https://docs.astral.sh/uv/)
 
 ## Practice
@@ -339,11 +339,11 @@ You need the Qwen3-8B model files in the folder `~/models/Qwen3-8B` (`~` means y
 A Python project needs Python itself plus many **packages** (also called libraries: ready-made code written by other people, such as PyTorch for GPU maths). The set of exactly these things, installed for this project only, is called the **environment**.
 
 ```bash
-cd ~/ai-data-agent
+cd ~/orbit
 uv sync
 ```
 
-- `cd ~/ai-data-agent` moves you into the project folder.
+- `cd ~/orbit` moves you into the project folder.
 - **`uv`** is a tool that installs Python and packages. Think of it as an app store for Python code that also remembers exactly what it installed.
 - `uv sync` makes the environment match the project's list of packages.
 
@@ -438,7 +438,7 @@ To write **each** new token, the GPU has to read **all** 16 GB of weights from i
 
 Think of a librarian who must walk through the whole library for every single word they write. Their writing speed depends on how fast they walk, not how fast they think.
 
-We got about 9 tokens/s. The `generate()` function from the **`transformers`** package (the standard Python package for loading and running models) is simple, not fast. Later, in the iteration *Inference engines*, we run the model with a real **inference engine** (a program built only for running models fast) and get much closer to 56.
+We got about 9 tokens/s. The `generate()` function from the **`transformers`** package (the standard Python package for loading and running models) is simple, not fast. Later, in the iteration *From our loop to an inference engine*, we run the model with a real **inference engine** (a program built only for running models fast) and get much closer to 56.
 
 The key idea of this iteration: **writing tokens is limited by how fast the GPU reads memory (memory bandwidth), not by how fast it calculates (compute).**
 

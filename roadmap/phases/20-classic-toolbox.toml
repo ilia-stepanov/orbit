@@ -1,0 +1,130 @@
+[phase]
+id = "20"
+slug = "classic-toolbox"
+title = "The rest of the classic toolbox"
+track = "ML"
+stage = 3
+story = """
+Linear models and trees do most of the work, and the rest of the classic methods are what interviewers use to test breadth: neighbours, Bayes, margins, clusters, fewer dimensions, forecasts, unusual events. You build each one small, by hand, and see the one situation where it shines and the one where it breaks.
+"""
+outcome = "The `scratch` library holds every classic model an interviewer can name, each tested against scikit-learn (the standard Python library of classic models), and Orbit has a forecast of next week's rides."
+needs = ["features-and-data", "statistics"]
+paper = "Leo Breiman, *Statistical Modeling: The Two Cultures* (2001). An argument about what a model is for, still quoted today."
+
+[[iteration]]
+title = "Nearest neighbours"
+type = "Scratch"
+do = "Predict from the most similar past cases: no training at all. The search for the closest cases is the one you may have written in 'Search by meaning in NumPy'. Here it becomes a model. Write it without loops, then add more and more columns and watch 'nearest' lose its meaning."
+terms = "k-nearest neighbours (KNN), distance metric, lazy learning, curse of dimensionality, feature scaling"
+ask = "Implement KNN with vectorised distances. Why does it work badly in many dimensions?"
+bank = "AI 304; ML 84 131"
+
+[[iteration]]
+title = "Naive Bayes"
+type = "Scratch"
+do = "Sort customer reviews into happy and unhappy with Bayes' rule, which you met as a medical test, by multiplying simple word probabilities. The model assumes something that is plainly false and often works anyway: see why, and what kind of model this makes it."
+terms = "bag of words, naive Bayes, conditional independence, Laplace smoothing, generative and discriminative model"
+ask = "What does naive Bayes assume, and what is the difference between a generative and a discriminative model?"
+bank = "ML 86 132 142"
+
+[[iteration]]
+title = "Margins: the support vector machine"
+type = "Scratch"
+do = "Separate two groups with the widest possible gap between them. Train it with your own gradient descent, then bend the boundary without ever computing the bent features: the trick that made this method famous."
+terms = "support vector machine (SVM), margin, support vector, hinge loss, kernel, kernel trick, RBF kernel"
+ask = "What is the margin of an SVM, and what is the kernel trick?"
+bank = "ML 130"
+
+[[iteration]]
+title = "Drill: the best k with a heap"
+type = "Drill"
+do = "'The k nearest', 'the k most frequent', 'the k-th largest': one small data structure, the heap that you met in 'Drill: count things with Python', answers all three without sorting everything. Solve the three classics and say when a different method is faster."
+terms = "priority queue, quickselect, bucket counting"
+ask = "Find the k most frequent elements of a list."
+bank = "DE 172; ML 5 6 7"
+
+[[iteration]]
+title = "K-means"
+type = "Scratch"
+do = "Group customers that behave alike without being told the groups. You may have used this method ready-made, to sort vectors into groups in 'How vector indexes work'. Now write it yourself. Write the loop of two steps, deal with a group that ends up empty, start from better points than random ones, and choose the number of groups."
+terms = "clustering, k-means, centroid, k-means++, inertia, elbow method, silhouette score"
+ask = "Implement k-means. How do you choose k, and what can go wrong?"
+bank = "ML 83"
+
+[[iteration]]
+title = "Clusters of other shapes"
+type = "Lab"
+do = "K-means expects round groups of equal size. Give it rings, stretched blobs and noise, watch it fail, and try two methods built for exactly those cases."
+terms = "Gaussian mixture model, expectation-maximisation, soft assignment, DBSCAN, density, noise point"
+ask = "What are the limits of k-means, and what would you use instead?"
+bank = "ML 133"
+
+[[iteration]]
+title = "PCA by hand"
+type = "Scratch"
+do = "Squeeze fifty columns into two while losing as little as possible. Find the directions in which the data varies most, with a standard tool from linear algebra, and measure how much each direction explains."
+terms = "dimensionality reduction, principal component analysis (PCA), singular value decomposition (SVD), explained variance, projection"
+ask = "Implement PCA with SVD. What do the principal components mean?"
+bank = "ML 111"
+
+[[iteration]]
+title = "Maps of data: t-SNE and UMAP"
+type = "Lab"
+do = "Draw thousands of products as dots on a screen so that similar ones lie close together. The pictures are beautiful and easy to misread: change one setting and the story changes. Learn what you may and may not conclude."
+terms = "t-SNE, UMAP, perplexity, local and global structure, visualisation, embedding plot"
+ask = "When would you use PCA, and when t-SNE or UMAP?"
+bank = "ML 134"
+
+[[iteration]]
+title = "Unusual things: anomaly detection"
+type = "Lab"
+do = "Find strange rides and strange payments when nobody has labelled anything. Compare a simple rule on averages with a forest that isolates odd points, and decide how many alarms a person can check in a day."
+terms = "anomaly detection, z-score, isolation forest, contamination, alert budget, unsupervised learning"
+ask = "How do you detect anomalies when you have no labels?"
+bank = "ML 157"
+
+[[iteration]]
+title = "Forecasting: next week's rides"
+type = "Build"
+do = "Predict how many rides each part of the city will need in each hour of next week. Respect weekdays and holidays, test the model the way time demands, and beat the simple rule 'the same as last week', which is harder than it sounds."
+terms = "time series, seasonality, trend, lag feature, forecast horizon, backtesting, seasonal naive baseline"
+ask = "How do you forecast demand, and how do you keep the future from leaking into the past?"
+bank = "ML 158 383"
+
+[[iteration]]
+title = "A range, not one number"
+type = "Scratch"
+do = "'Your ride will take 20 minutes' is a promise that is often broken, and 'between 16 and 26 minutes' can be kept. Train one model for the low end of the range and one for the high end, with the loss that is tilted to one side, which you met in 'Losses: how a model is punished'. Count how often the truth falls inside, and repair the range with data set aside, so that it holds as often as it claims."
+terms = "prediction interval, quantile, pinball loss (another name for the quantile loss), coverage, conformal prediction, calibration set"
+ask = "How do you give a prediction together with a range that can be trusted?"
+
+[[iteration]]
+title = "Few labels: let the model ask"
+type = "Lab"
+do = "Labels cost money. Start with a hundred labelled reviews and thousands without labels. Let the model label what it is sure about, and let it choose which examples a person should label next. Compare both with labelling at random."
+terms = "semi-supervised learning, pseudo-label, active learning, uncertainty sampling, human in the loop, labelling budget"
+ask = "You have a small labelling budget. How do you spend it?"
+bank = "ML 159 391"
+
+[[iteration]]
+title = "Who leaves, and when"
+type = "Lab"
+do = "Which sellers are about to leave the marketplace? Defining 'left' is half of the problem. Predict it, then ask the better question, how long until they leave, with data in which most sellers have not left yet."
+terms = "churn, label definition, observation window, survival analysis, censoring, Kaplan-Meier curve, hazard"
+ask = "Design a system that predicts which customers are about to leave."
+bank = "ML 163 381"
+
+[[iteration]]
+title = "Drill: k-means from a blank file"
+type = "Drill"
+do = "One of the most common ML coding tasks. Empty file, fifteen minutes: write k-means with a good start and with care for empty groups, then answer the follow-ups about speed and about when to stop."
+terms = "blank-file exercise, vectorised assignment, convergence test, random restart"
+ask = "Write k-means from scratch."
+bank = "AI 304"
+
+[[iteration]]
+title = "Review: the classic toolbox"
+type = "Review"
+do = "A quiz on the whole phase and a round of rapid questions across all classic models. Then draw your own one-page map: for each kind of problem, the model you would try first and the reason."
+terms = "model map, rule of thumb, breadth round"
+ask = "You get a new prediction problem. Which model do you try first, and why?"

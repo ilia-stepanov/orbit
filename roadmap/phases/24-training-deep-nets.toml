@@ -1,0 +1,123 @@
+[phase]
+id = "24"
+slug = "training-deep-nets"
+title = "Making deep networks train"
+track = "DL"
+stage = 4
+story = """
+Backpropagation gives the direction. It does not promise that a deep network actually learns. For years deep networks did not, until a handful of tricks arrived: better starting values, better ways to step, layers that keep numbers in range, shortcuts around layers. You write each trick by hand, switch it off to see what breaks, and learn the fixed order of checks for a network that refuses to learn.
+"""
+outcome = "A training loop you trust, your own optimisers and normalisation layers in `scratch`, and a debugging checklist that finds a planted bug in minutes."
+needs = ["backprop-and-autograd", "measuring-models"]
+paper = "Diederik Kingma and Jimmy Ba, *Adam: A Method for Stochastic Optimization* (2014)."
+
+[[iteration]]
+title = "From our engine to PyTorch"
+type = "Evolve"
+do = "Our engine taught us how gradients work, and from here on we use the real tool. Rewrite the digit network in PyTorch piece by piece, and find for each piece the part of your own engine that it replaces."
+terms = "nn.Module, Parameter, optimiser, device, state dict, moving to the GPU"
+ask = "What are the main building blocks of a PyTorch training script?"
+change = "The neural network library: our own autograd engine is replaced by PyTorch. Our engine stays in `scratch` as the reference we understand."
+
+[[iteration]]
+title = "The training loop, properly"
+type = "Build"
+do = "Write the loop that the rest of the course reuses: feed batches, switch between training and evaluation, measure on validation data, save the weights to a file (a checkpoint) and load them again."
+terms = "DataLoader, training and evaluation mode, validation loop, checkpoint, logging"
+ask = "Write a training loop from scratch, with evaluation and checkpoints."
+bank = "AI 303; ML 98"
+
+[[iteration]]
+title = "Optimisers by hand: momentum and Adam"
+type = "Scratch"
+do = "Plain downhill steps are slow in narrow valleys. Write the improvements one by one: a memory of the last steps, a step size for each weight, the small correction at the start, and the right way to add weight decay. Race them on one problem."
+terms = "momentum, RMSProp, Adam, bias correction, AdamW, weight decay, adaptive learning rate"
+ask = "How does Adam work, and how is AdamW different?"
+bank = "AI 298; ML 89 172"
+
+[[iteration]]
+title = "Learning-rate schedules"
+type = "Lab"
+do = "The best step size changes during training: small at the very start, large in the middle, small at the end. Add a warm-up and a smooth decay, compare with a constant rate, and find a good peak value with a quick sweep."
+terms = "learning-rate schedule, warm-up, cosine decay, learning-rate range test, peak learning rate"
+ask = "Why do we use learning-rate warm-up, and what is a cosine schedule?"
+bank = "ML 173"
+
+[[iteration]]
+title = "Where to start: initialisation"
+type = "Lab"
+do = "Start all weights at zero and nothing learns. Start them too large and the numbers blow up. Measure the size of the signal layer by layer for four ways of starting, and see why the right scale depends on the width of the layer."
+terms = "weight initialisation, symmetry breaking, Xavier (Glorot) initialisation, He initialisation, activation statistics"
+ask = "Why does weight initialisation matter? Explain Xavier and He initialisation."
+bank = "ML 169"
+
+[[iteration]]
+title = "Activations"
+type = "Lab"
+do = "The bend between layers has changed over the years. Compare the old and the new ones in the same network: which let the gradient through, which leave neurons that never fire again, and which one modern language models use."
+terms = "sigmoid, tanh, ReLU, dead neuron, GELU, SiLU, SwiGLU, saturation"
+ask = "Compare ReLU and GELU. What is a dead ReLU?"
+bank = "AI 307; ML 168"
+
+[[iteration]]
+title = "Gradients that vanish or explode"
+type = "Lab"
+do = "In a network of fifty layers the learning signal can shrink to nothing or grow without limit on its way back. Produce both, measure the gradient at every layer, and repair them with better starting values and with shortcuts that skip layers."
+terms = "vanishing gradient, exploding gradient, gradient norm, residual connection, skip connection, depth"
+ask = "What causes vanishing and exploding gradients? Why do residual connections help?"
+bank = "AI 299; ML 167 174"
+
+[[iteration]]
+title = "Normalisation by hand"
+type = "Scratch"
+do = "Keep the numbers inside a network in a steady range. Write the three layers that do it, with their backward passes, and see how each behaves with a tiny batch and at prediction time, which is where the bugs hide."
+terms = "batch normalisation, layer normalisation, RMSNorm, running statistics, training and inference behaviour"
+ask = "Compare batch norm, layer norm and RMSNorm. Why do transformers not use batch norm?"
+bank = "AI 108 308; ML 90 170"
+
+[[iteration]]
+title = "Dropout and other brakes"
+type = "Scratch"
+do = "Switch off random parts of a network during training so that it cannot lean on any one of them. Write it the standard way, then compare it with the other brakes on overfitting: weight decay, stopping early, changed copies of the data, and softer labels."
+terms = "dropout, inverted dropout, weight decay, early stopping, data augmentation, label smoothing"
+ask = "How does dropout behave differently in training and at inference?"
+bank = "AI 296 308; ML 91 171 182 198"
+
+[[iteration]]
+title = "Drill: a network that does not learn"
+type = "Drill"
+do = "Six training scripts run without an error, and none of them learns. Each hides one classic bug. Find all six with a fixed order of checks, starting with the most useful one: can the network memorise a single batch?"
+terms = "sanity check, overfit one batch, silent bug, loss at initialisation, frozen parameter, shuffled labels"
+ask = "Your model trains without errors, but the loss does not go down. What do you check, and in what order?"
+bank = "ML 99"
+
+[[iteration]]
+title = "The loss is NaN"
+type = "Drill"
+do = "'Not a number' appears in the loss and never leaves. Produce it in four different ways, then practise the order of the search: the data, the learning rate, the loss function, the number format."
+terms = "NaN, infinity, exploding loss, log of zero, division by zero, anomaly detection, gradient clipping"
+ask = "The loss is NaN. In what order do you look for the cause?"
+bank = "ML 183"
+
+[[iteration]]
+title = "Strange curves: double descent and grokking"
+type = "Lab"
+do = "Two results that break the textbook picture. A model that gets worse and then better again as it grows, and a network that memorises for a long time and then, much later, suddenly understands. Reproduce a small case of each."
+terms = "double descent, interpolation threshold, over-parameterised model, grokking, delayed generalisation"
+ask = "What is double descent?"
+bank = "ML 195"
+
+[[iteration]]
+title = "Drill: brackets and stacks"
+type = "Drill"
+do = "A break from networks: three tasks solved with a stack, the structure in which the last thing in is the first thing out. You may have checked brackets with one in 'Drill: intervals and stacks in Python', and these three go further. Repair a text of brackets, unfold a text such as '3[ab]', and simplify a file path."
+terms = "stack, matching brackets, nested structure, last in first out"
+ask = "Remove the smallest number of brackets to make a string of brackets valid."
+bank = "ML 2 28 44"
+
+[[iteration]]
+title = "Review: making networks train"
+type = "Review"
+do = "A quiz on the whole phase and rapid questions on training tricks. Then a timed challenge: from an empty file, train a network in PyTorch to read handwritten digits with 97% correct."
+terms = "timed challenge, training recipe"
+ask = "You must train a new network on a new dataset. What is your recipe?"

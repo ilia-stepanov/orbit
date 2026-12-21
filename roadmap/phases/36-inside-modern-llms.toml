@@ -1,0 +1,140 @@
+[phase]
+id = "36"
+slug = "inside-modern-llms"
+title = "Inside modern language models"
+track = "LLM"
+stage = 6
+story = """
+The transformer of 2017 and the models of today differ in a dozen details, and interviewers at model companies ask about each one. In the first half of this phase you upgrade your own GPT with the modern parts and measure what each one gives. In the second half you study how large models behave: why they invent facts, how they learn from examples in the prompt, and what the popular benchmarks do not show.
+"""
+outcome = "Your GPT has the parts that current models use (positions by rotation, a simpler normalisation, a gated layer, and attention heads that share their memory), and you can explain each architectural choice of a current language model and each of its typical failures."
+needs = ["our-own-gpt"]
+needs_note = "The second half looks back at the assistant: 'Why models make things up' continues 'Hallucinations: measure and reduce', and 'Learning inside the prompt' continues 'Prompting techniques'."
+paper = "Jianlin Su and others, *RoFormer: Enhanced Transformer with Rotary Position Embedding* (2021)."
+
+[[iteration]]
+title = "Rotating positions: RoPE"
+type = "Scratch"
+do = "Modern models do not add a position to each token. They rotate the vectors by an angle that depends on the position, so that attention sees how far apart two tokens are. Write it, test it on texts longer than any seen in training, and learn how the context of a model is stretched afterwards."
+terms = "rotary position embedding (RoPE), relative position, rotation of vector pairs, ALiBi, context extension, RoPE scaling"
+ask = "Implement RoPE. Why is it preferred over learned absolute positions?"
+bank = "AI 70; ML 101 221"
+
+[[iteration]]
+title = "A modern block"
+type = "Evolve"
+do = "Replace the parts of our GPT block with the ones current models use: a simpler normalisation, a gated feed-forward layer, rotary positions. Change one part at a time and keep a table of what each did to the loss."
+terms = "RMSNorm, SwiGLU, gated feed-forward layer, role of the feed-forward network, ablation"
+ask = "What is the role of the feed-forward layer in a transformer block?"
+bank = "AI 86 87; ML 218"
+change = "Our GPT block: learned positions, LayerNorm and a GELU feed-forward layer are replaced by RoPE, RMSNorm and SwiGLU."
+
+[[iteration]]
+title = "Fewer heads to remember: grouped attention"
+type = "Scratch"
+do = "The KV cache (the keys and values of earlier tokens, kept so that they need not be computed again) takes much of the memory of a card that serves many users. Let several heads share their keys and values, and the cache shrinks by the same factor. Write the grouped version and measure the memory and the quality against the ordinary one."
+terms = "multi-head attention (MHA), multi-query attention (MQA), grouped-query attention (GQA), latent attention (MLA), KV cache size"
+ask = "Compare multi-head, multi-query and grouped-query attention."
+bank = "AI 79 111; ML 206"
+
+[[iteration]]
+title = "Attention is quadratic"
+type = "Lab"
+do = "Double the length of the text and attention costs four times as much. Measure time and memory as the text grows, then try the ways out: look only at a window, look at fewer places, or compute the same result with far less memory traffic."
+terms = "quadratic cost, sliding-window attention, sparse attention, FlashAttention, memory traffic, long context"
+ask = "Attention costs O(n²). What are the ways to handle long contexts?"
+bank = "AI 77 78; ML 207 208 222"
+
+[[iteration]]
+title = "Keeping a big run stable"
+type = "Lab"
+do = "In long training runs the loss sometimes jumps up without warning. Produce such a spike on a small model, look at which numbers grew, and add the small changes that large runs use to prevent it."
+terms = "loss spike, logit growth, QK-norm, z-loss, training stability, update size"
+ask = "The loss of a large run suddenly spikes. What could cause it, and how do you make training more stable?"
+bank = "ML 216"
+
+[[iteration]]
+title = "The second big run"
+type = "Build"
+do = "This iteration has two sittings. In the first, start the modern version of our GPT, with the new block and the grouped attention, on all eight cards for the night, with the same data and the same budget as the first run. In the second, when the run is done, compare the two loss curves and the two sets of samples: the fair test of everything this phase changed. The better model becomes the base for the phases that follow."
+terms = "like-for-like comparison, training budget, ablation at full scale, model version"
+ask = "How do you prove that a change to the architecture really helped?"
+
+[[iteration]]
+title = "Three shapes of transformer"
+type = "Lab"
+do = "A model that reads in both directions and fills in blanks, a model that writes from left to right, and a model with a reader and a writer. Train a tiny blank-filler next to our GPT and decide which shape fits which task."
+terms = "encoder-only model, decoder-only model, encoder-decoder model, masked language modelling (MLM), BERT, bidirectional attention"
+ask = "Compare encoder-only, decoder-only and encoder-decoder models. When would you use each?"
+bank = "AI 65; ML 203 210"
+
+[[iteration]]
+title = "Mixture of experts"
+type = "Scratch"
+do = "Give a layer eight small networks in place of one large one, and a switch that sends each token to only two of them. The model has more parameters and does no more work per token. Write the switch, and stop it from sending everything to its favourite."
+terms = "mixture of experts (MoE), router, top-k routing, load balancing loss, sparse activation"
+ask = "How does a mixture-of-experts layer work, and why does routing need balancing?"
+bank = "AI 80; ML 214"
+
+[[iteration]]
+title = "Beyond attention, and below sixteen bits"
+type = "Lab"
+do = "Two frontiers in one sitting. Models that read a text in one pass with a fixed-size memory, with cost that grows in a straight line: train a tiny one next to our GPT and compare. And training with numbers of only eight bits, which needs cards newer than ours: read what the published results say it wins, and what it gives up."
+terms = "state-space model, Mamba, linear-time sequence model, selective state, FP8 training, number format support"
+ask = "How do state-space models such as Mamba compare with transformers?"
+bank = "ML 223 242"
+
+[[iteration]]
+title = "Pictures for a language model"
+type = "Lab"
+do = "Cut a picture into small squares and treat each square as a token: that is a vision transformer. Then open a small ready-made model that is built this way (a picture reader, a small adapter and a language model), ask it questions about a product photo, and count how many tokens one picture costs."
+terms = "vision transformer (ViT), patch, inductive bias, vision encoder, projector, multimodal model"
+ask = "How does a vision transformer work, and how is an image fed into a language model?"
+bank = "ML 189 190 228"
+
+[[iteration]]
+title = "Why models make things up"
+type = "Lab"
+do = "You have counted the assistant's made-up answers and reduced them from the outside. Now look for the cause inside the model. Ask our own GPT and a large model about things that do not exist, look at the probabilities behind the confident nonsense (the ones you may have read in 'How sure is the model?'), and sort the causes: a fact missing from the training data, a continuation that only sounds likely, a model that was never taught to say 'I do not know'."
+terms = "calibration of a language model, abstention, grounding, training data gap"
+ask = "Why do language models hallucinate, and how do you reduce it?"
+bank = "ML 224"
+
+[[iteration]]
+title = "Looking inside: what the layers know"
+type = "Lab"
+do = "Open our GPT while it runs. Draw what each attention head looks at, read the model's best guess after every layer, and switch single heads off to see which behaviour breaks. A first taste of interpretability: the study of what happens inside a model."
+terms = "interpretability, attention pattern, logit lens, probe, ablation, induction head"
+ask = "How would you find out which part of a model is responsible for a behaviour?"
+bank = "AI 112"
+
+[[iteration]]
+title = "Learning inside the prompt"
+type = "Lab"
+do = "You have steered models with examples since the first phase. Now measure the effect itself: a model picks up a new task from three examples in the prompt, without any training. Measure how many examples help, what asking for step-by-step reasoning adds, and how a fact placed in the middle of a long prompt gets lost (you may have seen that happen to a page, in 'Reranking')."
+terms = "in-context learning, chain of thought, prompt position"
+ask = "What is in-context learning? What is the 'lost in the middle' effect?"
+bank = "ML 225 239"
+
+[[iteration]]
+title = "Languages beyond English"
+type = "Lab"
+do = "Test a model on Russian and on Arabic, a language with many dialects and a script written from right to left. You counted what these languages cost in tokens in 'Tokenizers in the wild'. Now measure the quality, dialect by dialect, and look at how models built for Arabic approach the problem."
+terms = "multilingual model, dialect, low-resource language, script, Arabic language models (Jais, Falcon), evaluation by language"
+ask = "What is hard about building a language model for Arabic?"
+bank = "ML 234"
+
+[[iteration]]
+title = "Benchmarks and their traps"
+type = "Lab"
+do = "Run our models on a small set of standard tests of knowledge and of code. Then look at how such scores mislead, in the ways your own exam may have misled you in 'When the scores lie': the test questions leak into training data, and a multiple-choice score says little about a real product."
+terms = "benchmark, MMLU, HumanEval, benchmark contamination, saturation, held-out test"
+ask = "What are the limits of benchmarks such as MMLU and HumanEval?"
+bank = "ML 230 294"
+
+[[iteration]]
+title = "Review: inside modern language models"
+type = "Review"
+do = "A quiz on the whole phase and rapid questions on architecture. Then take the settings file of a current open model and explain every line of it: what the choice is, what the alternative was, and why."
+terms = "config reading, architecture review, design choice and alternative"
+ask = "Here is the config of a modern language model. Explain the choices in it."

@@ -8,6 +8,9 @@ story = """
 Orbit, our made-up company, runs an online shop. Every order, customer and payment is stored in a database. In this phase you start that database, load real shop data into it, and learn to ask it questions in SQL, the language that almost every data interview begins with. You also learn the rules that keep a database correct when many people use it at once.
 """
 outcome = "The shop's data in PostgreSQL on your server, and you can answer everyday business questions with SQL without falling into the classic traps."
+needs = ["llm-basics"]
+needs_note = "Only its first iteration is needed: it sets up the project."
+paper = "Edgar Codd, *A Relational Model of Data for Large Shared Data Banks* (1970). The paper that invented tables with keys. The first few pages are enough."
 
 [[iteration]]
 title = "Meet the data: load the shop into Postgres"
@@ -43,9 +46,9 @@ bank = "DE 10 18"
 
 [[iteration]]
 title = "Keys and normal forms"
-type = "Foundations"
+type = "Scratch"
 do = "Why is the shop's data split into many tables instead of one big sheet? Take a messy sheet, find where it repeats itself, and split it step by step until each fact is stored once."
-terms = "primary key, foreign key, normalization, first, second and third normal form, redundancy, update anomaly, denormalization, entity-relationship diagram"
+terms = "primary key, foreign key, normalization of tables, first, second and third normal form, redundancy, update anomaly, denormalization, entity-relationship diagram"
 ask = "Explain the first three normal forms. When would you break them on purpose?"
 bank = "DE 50"
 
@@ -68,7 +71,7 @@ bank = "DE 16 36"
 [[iteration]]
 title = "CTEs, subqueries and views"
 type = "Build"
-do = "Break one long query into named steps that read from top to bottom. Use a step that calls itself to walk a tree of product categories. Save a query as a view so others can reuse it."
+do = "Break one long query into named steps that read from top to bottom. Use a step that calls itself to walk a tree of product categories (you first add a small made-up table that says which category sits inside which, because the shop's categories are flat). Save a query as a view so others can reuse it."
 terms = "subquery, correlated subquery, CTE, recursive CTE, temporary table, view, materialized view, stored procedure, user-defined function"
 ask = "When do you use a CTE, a subquery, a temporary table or a view?"
 bank = "DE 19 42 60 65"
@@ -77,7 +80,7 @@ bank = "DE 19 42 60 65"
 title = "Drill: count things with Python"
 type = "Drill"
 do = "The most common Python interview task for data engineers: read a log file, count things with a dictionary, and find the top ten. Solve it against the clock and say how the running time grows with the input."
-terms = "dictionary, hash map, Counter, heap, top-K, Big-O notation, time and space complexity"
+terms = "dictionary, hash map, Counter, heap, top-K, big O notation, time and space complexity"
 ask = "Parse this log file and return the ten most frequent IP addresses. What is the complexity?"
 bank = "DE 146 147 150 160; AI 411 414 444; ML 6 9 65"
 

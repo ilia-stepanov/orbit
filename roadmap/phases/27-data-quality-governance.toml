@@ -1,0 +1,116 @@
+[phase]
+id = "27"
+slug = "data-quality-governance"
+title = "Trusted data"
+track = "DE"
+stage = 4
+story = """
+People now make decisions based on Orbit's data, and the assistant answers from it. Wrong data therefore means wrong decisions. In this phase you make the data trustworthy: automatic checks, agreements with the teams that produce data, a map of where every table comes from, protection for personal information, and control over what everything costs.
+"""
+outcome = "Every table has checks, a known owner, a known origin and a freshness promise. Personal data is protected and can be deleted on request. You can explain what a query costs and why."
+needs = ["orchestration-dbt", "lakehouse"]
+paper = "Sebastian Schelter and others, *Automating Large-Scale Data Quality Verification* (2018). Checks on data written like unit tests on code."
+
+[[iteration]]
+title = "A data quality framework"
+type = "Build"
+do = "So far each pipeline has had a few checks of its own, such as the tests in dbt (the tool that builds tables from SQL files). Now give every table the same treatment: decide what 'good data' means for each table and check it automatically after every load: did the data arrive on time, is the number of rows normal, did the shape change, are there empty or impossible values? Stop the pipeline when a check fails badly."
+terms = "data quality, freshness, volume, schema check, validity, completeness, expectation, circuit breaker, quality score"
+ask = "How would you build a data quality framework?"
+bank = "DE 381 387 407 408 409 423; ML 416"
+
+[[iteration]]
+title = "Data contracts"
+type = "Build"
+do = "The team that owns the shop's database renamed a column without telling anyone, and your pipeline broke. In dbt you fixed the shape of your own tables with a contract. Now make such an agreement with another team: write down the shape and meaning of the data, and check it automatically on their side before a change is released."
+terms = "data contract, producer and consumer, schema compatibility, breaking change, versioning, service-level agreement"
+ask = "An upstream team changed a schema without warning. What do you do now, and how do you prevent it next time?"
+bank = "DE 264 383 416"
+
+[[iteration]]
+title = "Quarantine: set bad rows aside"
+type = "Build"
+do = "A hundred bad rows should not block a million good ones, and they should not be thrown away either. Send them to a separate table with the reason, load the rest, and make it possible to repair and reload them later."
+terms = "quarantine table, dead-letter table, rejection reason, partial load, reprocessing"
+ask = "What do you do with rows that fail validation?"
+bank = "DE 397"
+
+[[iteration]]
+title = "Duplicates and reconciliation"
+type = "Lab"
+do = "The orders table has more rows than the shop's database. Find where the extra rows come from. Then build a nightly comparison between source and destination that would have caught the problem on the first day."
+terms = "root cause, reconciliation, row count, checksum, control total, source of truth"
+ask = "You found duplicates in a table. How do you find the cause?"
+bank = "DE 284 382 394; ML 466"
+
+[[iteration]]
+title = "Freshness promises and unusual numbers"
+type = "Build"
+do = "Promise in writing how fresh each table is, and measure whether the promise is kept. Add a check that notices a number behaving strangely, such as revenue that is half of a normal Tuesday."
+terms = "service-level objective (SLO), freshness, anomaly detection, seasonality, threshold, alert fatigue, service-level indicator (SLI)"
+ask = "How do you define and monitor freshness for a data product?"
+bank = "DE 134 388 395"
+
+[[iteration]]
+title = "Lineage and the catalog"
+type = "Build"
+do = "Draw the map automatically: which tables feed which other tables and which reports. Use it to answer 'if I change this column, what breaks?'. Add a searchable list of all tables with owners and descriptions."
+terms = "data lineage, column-level lineage, OpenLineage, data catalog, metadata, owner, steward, certified dataset"
+ask = "What is data lineage, and what do you use it for?"
+bank = "DE 294 386 392 393 411 418; ML 415"
+
+[[iteration]]
+title = "Personal data: find it and hide it"
+type = "Build"
+do = "In 'Personal data in prompts and logs' you hid names and numbers in the assistant's prompts. Now find the columns that hold personal information across the whole platform, automatically. Then protect them in three ways and learn when each is right: hide part of the value, replace it with a meaningless token, or encrypt it."
+terms = "classification, masking, tokenization, hashing, encryption, key management, anonymisation, k-anonymity"
+ask = "How do you protect personal data in a data platform?"
+bank = "DE 384 399 415 424 425"
+
+[[iteration]]
+title = "Who may see what"
+type = "Build"
+do = "A regional manager should see only their region's orders, and nobody outside finance should see payment details. Enforce this inside the database, where it cannot be bypassed, and record who looked at what."
+terms = "role-based access control (RBAC), attribute-based access control (ABAC), row-level security, column-level security, access audit, credential"
+ask = "Explain row-level and column-level security."
+bank = "DE 391 398 400 412 413"
+
+[[iteration]]
+title = "The right to be forgotten"
+type = "Build"
+do = "A customer asks for their data to be deleted, and the law gives you thirty days. Their data sits in raw files, clean tables, old versions and backups. Remove it from all of them and prove that you did."
+terms = "right to erasure, GDPR, retention policy, hard delete and soft delete, crypto-shredding, snapshot expiry"
+ask = "How do you delete one person's data from a lakehouse that keeps old versions?"
+bank = "DE 110 276 385 414"
+
+[[iteration]]
+title = "Why is this query so expensive?"
+type = "Lab"
+do = "Take a query that reads a hundred times more data than it needs to. Find out why using the query plan, and repair it. Learn how the large cloud warehouses charge, so that you can estimate a query's price before running it."
+terms = "bytes scanned, query cost, dry run, quota, pricing model, on-demand and reserved capacity"
+ask = "Why is this query expensive, and how would you make it cheaper?"
+bank = "DE 401 405 421"
+
+[[iteration]]
+title = "The bill went up by 60 percent"
+type = "Lab"
+do = "An investigation exercise: this month's bill is far higher than last month's. Find which team, which pipeline and which change caused it, then write a plan that cuts the cost by a third."
+terms = "cost attribution, showback, chargeback, cost per query, unit economics, budget alert"
+ask = "The warehouse bill went up by 60% in a month. How do you investigate?"
+bank = "DE 389 390 404 420"
+
+[[iteration]]
+title = "Two dashboards disagree"
+type = "Lab"
+do = "Finance says revenue was 4.1 million and marketing says 4.4 million. Both teams are sure. Trace each number back to its source, find the three places where the definitions differ, and decide which one is right."
+terms = "metric definition, discrepancy, single source of truth, filter mismatch, time-zone mismatch"
+ask = "Two dashboards show different numbers for the same metric. How do you debug it?"
+bank = "DE 417"
+
+[[iteration]]
+title = "Review: governance"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: data rules for a company in which every team owns its own data. Then a story about helping someone else grow."
+terms = "data governance, federated governance, data ownership, mentoring"
+ask = "Tell me about a time you mentored someone."
+bank = "DE 136 410; AI 465; ML 478"

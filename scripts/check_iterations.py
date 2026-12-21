@@ -11,6 +11,7 @@ order, each under a heading that starts with "## ":
     Interview questions    ends with the table "From the question banks"
     Finish
     Answers                all the answers, at the very end, so nobody sees them too early
+                           (and the solution of the task, if the iteration has one)
 
 This script reads every iteration page and lists what does not fit. Examples: a quiz with nine
 questions, an answer without an explanation, a question from the question banks that the plan
@@ -50,12 +51,16 @@ SECTIONS = [
 ]
 # The "### " headings inside the Answers section, in order.
 ANSWER_PARTS = ["Answers: quiz before", "Answers: quiz after", "Answers: interview questions"]
+# A Scratch or Drill iteration may add one more part at the end: the solution of its task.
+PRACTICE_ANSWERS = "Answers: practice"
 
 LETTERS = "ABCD"  # the options of every quiz question
 QUIZ_SIZE = 10  # questions in one quiz
 MIN_INTERVIEW_QUESTIONS = 4  # a page needs at least this many, each with a model answer
 MIN_EXPLANATION = 80  # an explanation shorter than this many characters explains nothing
 MIN_KEY_TERMS = 5  # rows in the "Key terms" table
+# The "### " heading of the table that lists the bank questions an iteration answers.
+BANK_TABLE = "From the question banks"
 
 
 # ------------------------------------------------------------------------------ small helpers
@@ -253,7 +258,11 @@ def check_theory(theory: str) -> list:
 
 
 def check_interview(section: str, model_answers: str, it: build_roadmap.Iteration) -> list:
-    """Check the interview questions, their model answers and the question-bank table."""
+    """Check the interview questions, their model answers and the question-bank table.
+
+    `it.bank` holds the bank questions that the plan gives to the iteration, for example
+    {"AI": [223, 224], "ML": [301]}.
+    """
     problems = []
     # Questions are bold lines, "**1. How do you ...?**". Model answers are headings,
     # "#### 1. How do you ...?". The two lists must be the same.
@@ -273,15 +282,17 @@ def check_interview(section: str, model_answers: str, it: build_roadmap.Iteratio
     # to this iteration. A question is named by its bank and number, for example "AI 223".
     planned = {f"{code} {num}" for code, nums in it.bank.items() for num in nums}
     parts = dict(split_by_heading(section, 3))
-    table = parts.get("From the question banks", "")
+    table = parts.get(BANK_TABLE, "")
     rows = [line for line in table.splitlines() if line.startswith("|")]
-    listed = set(re.findall(r"\b((?:DE|AI|ML) \d+)\b", "\n".join(rows)))
-    if planned and "From the question banks" not in parts:
-        problems.append("Interview questions: the part '### From the question banks' is missing")
+    # The pattern reads: the code of a bank (DE, AI or ML), a space, a number.
+    codes = "|".join(build_roadmap.BANKS)
+    listed = set(re.findall(rf"\b((?:{codes}) \d+)\b", "\n".join(rows)))
+    if planned and BANK_TABLE not in parts:
+        problems.append(f"Interview questions: the part '### {BANK_TABLE}' is missing")
     elif missing := sorted(planned - listed):
-        problems.append(f"From the question banks: the plan also gives {', '.join(missing)}")
+        problems.append(f"{BANK_TABLE}: the plan also gives {', '.join(missing)}")
     if extra := sorted(listed - planned):
-        problems.append(f"From the question banks: not in the plan: {', '.join(extra)}")
+        problems.append(f"{BANK_TABLE}: not in the plan: {', '.join(extra)}")
     return problems
 
 
@@ -296,8 +307,12 @@ def check_page(path: Path, it: build_roadmap.Iteration) -> list:
     section = dict(parts)
 
     answer_parts = split_by_heading(section["Answers"], 3)
-    if [heading for heading, _ in answer_parts[1:]] != ANSWER_PARTS:
-        problems.append(f"the '### ' headings inside Answers must be {ANSWER_PARTS}")
+    found = [heading for heading, _ in answer_parts[1:]]
+    if found not in (ANSWER_PARTS, [*ANSWER_PARTS, PRACTICE_ANSWERS]):
+        problems.append(
+            f"the '### ' headings inside Answers must be {ANSWER_PARTS}, "
+            f"and after them '{PRACTICE_ANSWERS}' if the page has a task to solve"
+        )
         return problems
     answers = dict(answer_parts)
 

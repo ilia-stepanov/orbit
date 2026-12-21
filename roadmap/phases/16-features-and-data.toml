@@ -1,0 +1,75 @@
+[phase]
+id = "16"
+slug = "features-and-data"
+title = "Features and data"
+track = "ML"
+stage = 3
+story = """
+In real projects the model is rarely what holds you back: the data is. Raw tables hold categories, gaps, wild values, duplicates and wrong labels. In this phase you turn raw data into features a model can use. The SQL and the pipeline habits come from the data phases. Here you use them for a model, and add what only machine learning needs: encodings that do not leak the answer, features that look only at the past, and checks that stop bad data before a model sees it.
+"""
+outcome = "A tested feature pipeline for orders and rides that can run again and again without damage, a model that predicts how long a ride takes, and checks that stop bad data at the door."
+needs = ["ship-the-first-model", "trees-and-boosting", "analytics-sql", "python-pipelines"]
+paper = "Liudmila Prokhorenkova and others, *CatBoost: unbiased boosting with categorical features* (2018). Read it for the leak hidden inside target encoding."
+
+[[iteration]]
+title = "Categories into numbers"
+type = "Scratch"
+do = "A model needs numbers, and 'city' has four thousand values. Try the standard ways to encode it. One of them, replacing a city by its average rate of late orders, quietly leaks the answer: see the leak, then close it."
+terms = "categorical feature, one-hot encoding, cardinality, hashing trick, target encoding, out-of-fold encoding, smoothing"
+ask = "How do you encode a categorical feature with thousands of values, and where is the leakage risk?"
+bank = "ML 135"
+
+[[iteration]]
+title = "Gaps and wild values"
+type = "Lab"
+do = "Some orders have no weight, and a few have a weight that cannot be true. Compare the ways to fill gaps and to tame extreme values, find out which models do not care, and learn when the gap itself is the signal."
+terms = "missing value, imputation, missing indicator, outlier, clipping, robust scaling, log transform"
+ask = "How do you handle missing values and outliers?"
+bank = "ML 136 137"
+
+[[iteration]]
+title = "Features from time and place"
+type = "Build"
+do = "Predict how long a ride takes in Orbit's taxi service. The raw data has a start time and two zones of the city: the one where the ride began and the one where it ended. Turn them into what matters: hour, weekday, holiday, the pair of zones, and the distance over the globe between the centres of the two zones."
+terms = "feature engineering, cyclical feature, haversine distance, taxi zone, estimated time of arrival (ETA)"
+ask = "Which features would you build to predict the duration of a ride?"
+
+[[iteration]]
+title = "SQL for features"
+type = "Build"
+do = "Most features are born in SQL, and you know the SQL already: joins, groups and window functions from the SQL phases. Now use them for a model. Write 'the customer's previous order', 'orders in the last seven days' and 'the seller's share of late orders so far' as features that look only at the past, and put the queries into a feature pipeline that is safe to run twice, like the pipelines of the data phases."
+terms = "feature query, join, group by, window function, lag and lead, rolling window, top N per group, leakage from the future"
+ask = "Write a query that gives, for every order, the number of orders the same customer placed in the seven days before it."
+bank = "ML 456 458"
+
+[[iteration]]
+title = "Duplicates at scale"
+type = "Scratch"
+do = "A script plants copies in the shop's data: the same customer under three spellings, and the same review a hundred times. Find exact copies with hashes and near copies with a trick that avoids comparing everything with everything. Then merge the groups with a small, classic data structure."
+terms = "deduplication, hash, near-duplicate, MinHash, locality-sensitive hashing, union-find, connected components"
+ask = "How do you remove duplicates from a dataset of a billion rows?"
+bank = "ML 61 466"
+
+[[iteration]]
+title = "Check the data before the model sees it"
+type = "Build"
+do = "The tests from 'Test the pipeline' guard the pipeline's own code. A model also needs a guard against its sources: one of them renames a column, or starts sending kilometres instead of metres. Write the checks that stop bad data at the door: the expected columns and types, allowed ranges, the share of gaps, and a comparison with last week."
+terms = "data validation, schema, range check, null rate, distribution check, fail fast"
+ask = "How do you validate data quality in a training pipeline?"
+bank = "ML 416"
+
+[[iteration]]
+title = "Wrong labels"
+type = "Lab"
+do = "Flip one label in ten on purpose and measure what it costs. Then go the other way: use the model itself to point at the examples whose labels are most likely wrong, and look at what it finds in the real data."
+terms = "label noise, annotation error, confident learning, loss-based filtering, label audit"
+ask = "How do you train a model when some of the labels are wrong?"
+bank = "AI 315; ML 160"
+
+[[iteration]]
+title = "Review: design the arrival-time service"
+type = "Review"
+do = "A quiz on the whole phase, then a full design round on a system you now know from the inside: predict the arrival time of every ride, from the first requirement to monitoring. Walk the seven steps out loud."
+terms = "design round, latency requirement, feature freshness, fallback prediction"
+ask = "Design a system that predicts the arrival time of a ride or a delivery."
+bank = "ML 373"

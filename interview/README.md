@@ -1,0 +1,10 @@
+# Interview
+
+What you write for the interview itself, in the Review iterations:
+
+- `designs/`: one page for each system design, all in the same steps. There are designs for all three jobs: a data platform, an AI system and a machine learning system.
+- `stories/`: your stories, each in four parts: the situation, your task, what you did, the result as a number.
+- `patterns.md`: one line for each family of coding task: how to recognise it, the idea, the cost, and the mistake you made.
+- `mocks/`: your notes after each mock round: what went well, and the three weakest moments.
+
+These files are yours. The iterations say when to add to them and what a good one looks like.

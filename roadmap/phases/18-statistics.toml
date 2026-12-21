@@ -1,0 +1,115 @@
+[phase]
+id = "18"
+slug = "statistics"
+title = "Chance, statistics and the first experiment"
+track = "ML"
+stage = 3
+story = """
+Is the new model really better, or was it luck? Statistics is the part of the job that answers this, and probability puzzles are how interviewers check that you think clearly. You do not prove theorems here. You simulate: throw the dice a million times, run a thousand fake experiments, and see every rule appear in the numbers. The phase ends with the first real comparison of two models on simulated users.
+"""
+outcome = "A small statistics module in `scratch`, written and checked by simulation, and the first A/B test of the project with a correct sample size and a correct reading of the result."
+needs = ["numbers-and-gradients", "measuring-models", "trees-and-boosting"]
+paper = "Ron Kohavi and others, *Controlled experiments on the web: survey and practical guide* (2009)."
+
+[[iteration]]
+title = "Drill: dice, coins and expected values"
+type = "Drill"
+do = "Short puzzles that open many interviews: how many throws until a six, the chance of two heads given at least one, the fair price of a game. Solve each on paper, then check yourself with a million simulated tries."
+terms = "probability, conditional probability, independence, expected value, linearity of expectation, simulation"
+ask = "How many times do you expect to throw a die until you see a six?"
+bank = "ML 147"
+
+[[iteration]]
+title = "Bayes' rule: the medical test"
+type = "Scratch"
+do = "A test for a rare disease is 99% accurate and your result is positive. The chance that you are ill is much lower than it feels. Count it with a table of ten thousand people, then write the rule that the table hides."
+terms = "Bayes' rule, prior, base rate, sensitivity, specificity, posterior, false positive"
+ask = "A test for a rare disease is 99% accurate and you test positive. How likely is it that you have the disease?"
+bank = "AI 314; ML 146"
+
+[[iteration]]
+title = "The distributions you meet at work"
+type = "Lab"
+do = "Clicks, rides per minute, the wait until the next order: each has a typical shape. Simulate four of them, match each to the Orbit data it describes, and learn which questions each one answers."
+terms = "probability distribution, binomial, Poisson, exponential, normal, mean and variance of a distribution"
+ask = "Where would you use the binomial, the Poisson and the exponential distribution?"
+bank = "ML 148"
+
+[[iteration]]
+title = "Averages become bell-shaped"
+type = "Lab"
+do = "Take almost any strange distribution, average a hundred draws, repeat, and a bell curve appears. This one fact is why we can put a 'plus or minus' on almost any measured number. You may have built such a range by drawing the data again and again, in 'Is the difference real?'. Build it from a formula this time, and check how often it holds the truth."
+terms = "central limit theorem, sampling distribution, standard error, confidence interval, sample size"
+ask = "What does the central limit theorem say, and why does it matter in practice?"
+bank = "ML 145"
+
+[[iteration]]
+title = "p-values and two kinds of error"
+type = "Scratch"
+do = "Run a thousand experiments in which nothing was changed, and count how many 'find' an effect. Then a thousand with a real effect, and count how many miss it. The definitions that people mix up become things you can see."
+terms = "null hypothesis, p-value, significance level, type I error, type II error, power, t-test"
+ask = "What is a p-value? What are type I and type II errors?"
+bank = "AI 305; ML 144"
+
+[[iteration]]
+title = "How many users do we need?"
+type = "Scratch"
+do = "Before a test starts you must know how long it will run. Work out the number of users from the smallest effect worth finding, then confirm it by simulation: with fewer users the test misses real effects most of the time."
+terms = "sample size, statistical power, minimum detectable effect, baseline rate, variance, test duration"
+ask = "How do you calculate the sample size of an A/B test?"
+bank = "ML 433"
+
+[[iteration]]
+title = "Twenty metrics, one lucky winner"
+type = "Lab"
+do = "Look at twenty numbers in an experiment in which nothing changed, and one of them will look significant. Count how often, then apply the two standard corrections and see what each one costs."
+terms = "multiple testing, family-wise error, Bonferroni correction, false discovery rate, Benjamini-Hochberg"
+ask = "You test twenty metrics at once. What is the problem, and how do you correct for it?"
+bank = "ML 150"
+
+[[iteration]]
+title = "Moving together is not causing"
+type = "Lab"
+do = "Customers who use the app more buy more. Does the app cause the buying? Build data in which a hidden third thing drives both, and data in which a trend flips direction when you split it into groups."
+terms = "correlation, causation, confounder, Simpson's paradox, randomised experiment, selection bias"
+ask = "What is the difference between correlation and causation? Explain Simpson's paradox."
+bank = "ML 149 449"
+
+[[iteration]]
+title = "Statistics on a stream"
+type = "Scratch"
+do = "Events arrive one by one and you cannot keep them all. Keep the mean, the spread and a measure of surprise up to date as each event arrives: since the start, where the mean and the spread need only a few numbers and the surprise needs one counter for each kind of event, and over the last thousand events, which takes a queue of a thousand."
+terms = "online algorithm, running mean and variance, Welford's method, entropy, rolling window, constant memory"
+ask = "Compute the mean and variance of a stream without storing it."
+bank = "ML 58 108"
+
+[[iteration]]
+title = "Drill: fair random picks"
+type = "Drill"
+do = "Pick a random item when items have different weights, when the list has no known end, and when it must take constant time. Three classics that come back when you sample training examples and when a language model picks its next word."
+terms = "weighted random choice, cumulative sum, reservoir sampling, alias method, uniform random number"
+ask = "Pick a random item from a stream of unknown length, each with equal probability."
+bank = "ML 26 55 103"
+
+[[iteration]]
+title = "When the bell curve does not fit"
+type = "Lab"
+do = "Money spent per user is wildly lopsided: most spend nothing, a few spend a lot. Compare the standard test with one that only looks at order, on data like that, and learn which question each of them really answers."
+terms = "skewed distribution, heavy tail, Mann-Whitney U test, rank, non-parametric test, median"
+ask = "When would you use a Mann-Whitney test instead of a t-test?"
+bank = "ML 451"
+
+[[iteration]]
+title = "The first A/B test"
+type = "Build"
+do = "Compare the two late-delivery models (the logistic regression and the boosted trees) on made-up shoppers: a script plays them, and those warned about a late parcel complain less, by an amount that the script knows and you do not. Split the users at random, pick one number that decides and two that must not get worse, work out how many users the test needs, run it, and read the result with the tools of this phase."
+terms = "A/B test, control and treatment, randomisation, primary metric, guardrail metric, user simulator"
+ask = "How do you choose the primary metric and the guardrail metrics of an experiment?"
+bank = "ML 432"
+
+[[iteration]]
+title = "Review: the statistics round"
+type = "Review"
+do = "A quiz on the whole phase and a mock round of probability and statistics questions against the clock. Then the plain-words exercise: explain a p-value and a confidence interval to a product manager without saying anything false."
+terms = "statistics round, plain-language explanation, common misreadings"
+ask = "Explain a confidence interval to someone who is not technical."

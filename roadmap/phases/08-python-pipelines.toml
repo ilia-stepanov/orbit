@@ -1,0 +1,117 @@
+[phase]
+id = "08"
+slug = "python-pipelines"
+title = "The first pipeline"
+track = "DE"
+stage = 2
+story = """
+Data does not arrive in the database by itself. Somebody writes a program that fetches it, checks it and stores it, and that program has to run every night without anyone watching. Such a program is called a pipeline. In this phase you write Orbit's first pipelines in plain Python and learn the habits that make them trustworthy: tests, safe re-runs, and files in a format built for analysis.
+"""
+outcome = "A nightly job that fetches new orders and ride records, checks them, and stores them in Parquet, a file format built for analysis, which the small database DuckDB can query in seconds. Running it twice gives the same result as running it once."
+needs = ["sql-basics"]
+paper = "Sergey Melnik and others, *Dremel: Interactive Analysis of Web-Scale Datasets* (2010). The ideas behind the Parquet file format."
+
+[[iteration]]
+title = "A small pipeline: read, check, write"
+type = "Build"
+do = "Write the smallest useful pipeline: read a file of orders, reject the rows that break the rules (a negative price, a missing date), write the good rows, and keep a log of what happened."
+terms = "data pipeline, ETL and ELT, extract, transform, load, validation, logging, exception"
+ask = "Write a small ETL in Python: read a CSV, validate it, write the result."
+bank = "DE 153 165"
+
+[[iteration]]
+title = "Get data from an API"
+type = "Build"
+do = "Much data comes from other companies' services, page by page. A small service on your own server plays that part and hands out the newest orders. Fetch all the pages, slow down when the service says 'too many requests', keep the password out of the code, and flatten the nested answer into a table."
+terms = "API, endpoint, pagination, rate limit, retry, backoff, secret, environment variable, nested JSON, flatten"
+ask = "How do you pull data from a paginated API that sometimes fails?"
+bank = "DE 148 156 314"
+
+[[iteration]]
+title = "Files bigger than memory"
+type = "Build"
+do = "Orbit starts a taxi service, and its first month of rides arrives as one file (real taxi trips from New York stand in for Orbit's rides). The file is larger than the memory you allow yourself. Read it piece by piece instead of all at once, and still compute a total, a moving average and a top ten."
+terms = "Python generator, iterator, lazy evaluation, streaming, chunk, memory footprint, external sort, merge of sorted streams"
+ask = "How do you process a file that does not fit in memory?"
+bank = "DE 151 152 155 157; ML 57 459 464 465"
+
+[[iteration]]
+title = "Test the pipeline"
+type = "Build"
+do = "A test is a small program that checks another program. Write tests for the pipeline's rules, including the strange inputs: an empty file, a repeated row, a date in the wrong format."
+terms = "unit test, pytest, fixture, edge case, integration test, data test, type hint"
+ask = "How do you test a data pipeline?"
+bank = "DE 164 312; ML 66 467"
+
+[[iteration]]
+title = "Idempotency: safe to run twice"
+type = "Build"
+do = "The job crashed halfway and somebody ran it again. Now some orders are in the table twice. Rebuild the job so that running it two, three or ten times leaves exactly the same result as running it once."
+terms = "idempotent, re-run, overwrite a partition, upsert, atomic write, temporary file and rename"
+ask = "What makes a pipeline idempotent, and why does it matter?"
+bank = "DE 253; ML 470"
+
+[[iteration]]
+title = "File formats"
+type = "Lab"
+do = "Save the same table as CSV, JSON, Avro and Parquet. Compare the size of each file and the time it takes to read one column. Find out which formats can be cut into pieces and read in parallel."
+terms = "CSV, JSON, Avro, Parquet, ORC, row-based and columnar format, compression codec, splittable file, schema"
+ask = "Compare Parquet, Avro, ORC, JSON and CSV. When would you choose each?"
+bank = "DE 232 233"
+
+[[iteration]]
+title = "Inside a Parquet file"
+type = "Scratch"
+do = "Open a Parquet file and look at its parts. It stores a small summary next to every block of data, and that is how a query can skip most of the file without reading it."
+terms = "row group, column chunk, page, footer, dictionary encoding, run-length encoding, min and max statistics, predicate pushdown, projection, data type"
+ask = "What is inside a Parquet file, and why is reading it fast?"
+bank = "DE 176 202 436"
+
+[[iteration]]
+title = "Row store or column store?"
+type = "Evolve"
+do = "Ask PostgreSQL to add up a year of orders: it reads every whole row. Ask DuckDB to do the same on a Parquet file: it reads one column. Measure both, then let the nightly pipeline answer its heavy reporting questions in the faster place, and leave the shop's live data where it is."
+terms = "OLTP, OLAP, row store, column store, analytical query, DuckDB, key-value store"
+ask = "What is the difference between OLTP and OLAP, and between row and column storage?"
+bank = "DE 48 288"
+change = "The heavy reporting queries of the pipeline move from PostgreSQL to DuckDB on Parquet files. PostgreSQL keeps serving the shop itself."
+
+[[iteration]]
+title = "pandas, Polars and DuckDB"
+type = "Lab"
+do = "Solve the same task with three popular tools for tables in Python, and compare the time and the memory each one needs. Make a slow pandas version fast: drop the loop over rows and choose better column types. Then write a join of two small tables by hand, to see what the tools do for you."
+terms = "DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorised operation, column type (dtype)"
+ask = "Join two lists of dictionaries without pandas. What is the complexity?"
+bank = "DE 154 174 175 178; AI 429; ML 463"
+
+[[iteration]]
+title = "Python traps that interviewers love"
+type = "Scratch"
+do = "Four short programs that print something surprising: a list used as a default value, two names for one object, a copy that is not a copy, and a sort by two fields at once that comes out in the wrong order. Predict each result before you run it, then explain it."
+terms = "mutable and immutable object, reference, default argument, shallow copy, deep copy, identity and equality, sort key, stable sort"
+ask = "What is wrong with using a list as a default argument?"
+bank = "DE 159 162; ML 461"
+
+[[iteration]]
+title = "Generators, decorators and context managers"
+type = "Scratch"
+do = "Three Python tools that data and machine learning code use all the time. You used the first one, a generator, in 'Files bigger than memory': now look at how it works inside, and write one that feeds data in batches. Then write a decorator that times any function, and a context manager that always cleans up after itself."
+terms = "yield, decorator, context manager, with statement"
+ask = "What is a generator, and when would you use one?"
+bank = "DE 161; AI 427; ML 459 462"
+
+[[iteration]]
+title = "Run it every night: cron"
+type = "Build"
+do = "Tell the server to run the pipeline at two o'clock every night using cron, the oldest scheduler there is. Then write down everything that goes wrong: nobody is told about a failure, a late file is missed, and two runs can overlap."
+terms = "cron, schedule, shell script, exit code, log file, run lock (a file that stops two runs at once), SFTP"
+ask = "Files arrive over SFTP at irregular times. How do you load them reliably?"
+bank = "DE 185 263"
+
+[[iteration]]
+title = "Review: a daily batch pipeline"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practise the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer."
+terms = "batch processing, SLA, freshness, data volume, requirements, clarifying question"
+ask = "Design a daily batch pipeline from an API and a database into files in cheap storage."
+bank = "DE 132 143 251 286; AI 464 486; ML 479 500"

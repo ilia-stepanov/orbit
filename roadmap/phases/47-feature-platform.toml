@@ -1,0 +1,100 @@
+[phase]
+id = "47"
+slug = "feature-platform"
+title = "The feature platform"
+track = "Platform"
+stage = 8
+story = """
+By now Orbit has a dozen models, and each one computes its own features in its own way. The same 'orders in the last seven days' exists five times with five small differences. In this phase the features move into one shared place that gives the same values to training and to serving: the history as it was at any moment, and the newest values within milliseconds. Orbit already has the tools for this: a scheduler and Spark (an engine that spreads work over many machines) from the data platform, a stream of events, and Redis (a fast store that keeps everything in memory) from the backend phase. Here they get a new job. The phase ends with the model that needs all of it: catching a fraudulent payment while it happens.
+"""
+outcome = "A feature platform with an offline store, an online store and features computed from a live stream of events, and a fraud model that scores a payment within a tenth of a second."
+needs = ["features-and-data", "orchestration-dbt", "spark", "stream-processing-cdc", "backend-systems"]
+needs_note = "The tools arrive ready from earlier phases: The scheduler (Airflow, unless a trial replaced it), Spark and Kafka with a stream engine from the data phases, and Redis from 'Backend and distributed systems'. Here they are used for features."
+paper = "Martin Zinkevich, *Rules of Machine Learning: Best Practices for ML Engineering* (Google). Forty-three short rules, most of them about features and pipelines."
+
+[[iteration]]
+title = "The same feature, five times"
+type = "Lab"
+do = "Search the project for every place in which a feature is computed, and compare the versions. Count the differences and the bugs they caused or could cause. Then sketch the one place where a feature should be defined, with its two outputs."
+terms = "feature definition, duplication, feature store, offline and online store, feature reuse"
+ask = "What problems does a feature store solve?"
+
+[[iteration]]
+title = "Features as they were then"
+type = "Scratch"
+do = "To train on an order from March, you need the customer's numbers as they were in March, not as they are today. Write the join that picks, for every row, the latest value known at that moment. It is the join of 'The right version at the right time', and here a model stands at its other end. Then show what the careless join leaks."
+terms = "point-in-time correctness, as-of join, event time, feature timestamp, leakage from the future"
+ask = "What is a point-in-time join, and why does a feature store need it?"
+bank = "DE 477; ML 406"
+
+[[iteration]]
+title = "The offline store"
+type = "Build"
+do = "Write features as small definitions in code, compute their full history into tables of the lakehouse, and build any training set with one call. Record which version of the data and of the code produced each table, so that every model can name its ingredients."
+terms = "offline store, feature view, materialisation, training set builder, data versioning, lineage"
+ask = "How do you version data and track which data a model was trained on?"
+bank = "DE 481; ML 415"
+
+[[iteration]]
+title = "The online store"
+type = "Evolve"
+do = "Serving needs the newest value of a feature within a millisecond. Redis already runs in the product as a cache: give it a second job. Load the newest feature values into it, measure a lookup, and compare with what every model has done until now, computing its features inside its own service."
+terms = "online store, low-latency lookup, Redis, feature freshness, write path and read path"
+ask = "How do the offline and the online part of a feature store stay consistent?"
+change = "Online features: values computed inside each service are replaced by one online store in Redis."
+
+[[iteration]]
+title = "Features from a stream"
+type = "Build"
+do = "'Payments by this card in the last ten minutes' cannot wait for the nightly job. Add card payments to the event simulator of the streaming phases (it gives every payment a made-up card number, because the public data has none, and it gives the cards a pattern: a stolen card makes several payments within minutes, and the frauds of the public set are placed on such cards), compute such features with the stream engine as the events arrive, deal with events that arrive late, and write the results to the online store."
+terms = "real-time feature, stream processing, tumbling and sliding window, late event, watermark, feature freshness"
+ask = "How do you compute real-time features?"
+bank = "DE 375; ML 418"
+
+[[iteration]]
+title = "Drill: heavy hitters in a stream"
+type = "Drill"
+do = "Which ten addresses appear most often in a log of ten gigabytes, when you have memory for only a small part of it? Solve it by splitting the work. Then solve it with the small table that counts approximately, which you may have met in 'Counting roughly, but fast', written from a blank file this time."
+terms = "heavy hitters, count-min sketch, hash partitioning, external memory, approximate counting"
+ask = "Find the ten most frequent URLs in a 10 GB log with limited memory."
+bank = "ML 56 57"
+
+[[iteration]]
+title = "Scheduling the pipelines"
+type = "Build"
+do = "Features, training, evaluation and registration must run in the right order, every night, and try again when a step fails. Describe them as one graph of tasks in the scheduler that already runs Orbit's data pipelines (Airflow, unless your trial of Dagster or Prefect replaced it), and break a step on purpose to see what happens. Then look at what the schedulers made for machine learning add."
+terms = "orchestration, directed acyclic graph (DAG), task, retry, schedule, Airflow, Kubeflow"
+ask = "How do you orchestrate a training pipeline?"
+bank = "ML 409"
+
+[[iteration]]
+title = "Features with Spark"
+type = "Lab"
+do = "Recomputing two years of ride features is too much for one process. Run this backfill on the Spark cluster of the big-data phase, and meet a problem you know from there in a new place: a few busy places make a few workers do most of the work. Then check that the recomputed values equal the ones the nightly job wrote."
+terms = "backfill, Spark, partition, shuffle, data skew, salting, consistency check"
+ask = "When do you use Spark and not pandas? What is data skew?"
+bank = "ML 419 469"
+
+[[iteration]]
+title = "Our own store or a framework?"
+type = "Lab"
+do = "An honest trial. Rebuild two of our features in Feast, an open-source feature store, and compare with what we wrote: lines of code, speed, and what each one makes easy or hard. Keep the winner and write down why."
+terms = "Feast, feature registry, build or adopt, trial, decision record"
+ask = "Would you build a feature store or adopt an existing one?"
+change = "A trial of Feast next to our own feature store. The decision is recorded, whichever way it goes."
+
+[[iteration]]
+title = "Fraud in real time"
+type = "Build"
+do = "A payment must be approved or stopped within a tenth of a second. Frauds are rare, the true label arrives weeks later, and the fraudsters adapt. Build the model on streaming features, serve it inside the time limit, and walk the design out loud."
+terms = "fraud detection, real-time scoring, latency budget, delayed label, rule engine with a model, adversary"
+ask = "Design a real-time fraud detection system for payments."
+bank = "AI 313; ML 372"
+
+[[iteration]]
+title = "Review: design a feature store"
+type = "Review"
+do = "A quiz on the whole phase and a design round on the platform you have now built: a feature store for a company with fifty models. Then the same recipe, quickly, on a related problem: bots and stolen accounts."
+terms = "design round, feature platform, account takeover, bot detection"
+ask = "Design a feature store."
+bank = "ML 388 393"

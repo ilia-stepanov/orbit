@@ -1,0 +1,107 @@
+[phase]
+id = "26"
+slug = "gpus-and-training-runs"
+title = "GPUs and training runs"
+track = "Platform"
+stage = 4
+story = """
+Deep learning is limited by hardware, and a machine learning engineer is expected to know where the time and the memory go. Our server has eight graphics cards from 2017, which makes every limit easy to hit and to see. In this phase you measure a card, fit a network that is too big for it, find out why a card sits idle, and train on all eight cards at once. Everything large in the later phases stands on this.
+"""
+outcome = "A training setup that uses half precision, runs on one to eight GPUs, survives a crash and tells you where its time goes."
+needs = ["training-deep-nets"]
+paper = "Paulius Micikevicius and others, *Mixed Precision Training* (2017). Why half-size numbers work, and the trick that keeps small gradients alive."
+
+[[iteration]]
+title = "What a GPU is good at"
+type = "Lab"
+do = "Multiply two large tables of numbers on the processor and on a graphics card, and measure both. Learn the three numbers that describe a card, how its memory is layered, and how to tell whether a job waits for calculation or for memory. Then put our V100 next to the published figures of two newer cards and see which of the three numbers grew most."
+terms = "GPU, CUDA, FLOPS, memory bandwidth, VRAM, compute-bound and memory-bound, Tensor Core, memory hierarchy"
+ask = "How do newer GPUs such as the A100 and H100 differ from older ones, and what does that change for training?"
+bank = "AI 242; ML 426"
+
+[[iteration]]
+title = "Where does the memory go?"
+type = "Lab"
+do = "A network of 100 MB fills several gigabytes during training. Measure the four parts that add up to that: the weights, their gradients, the optimiser's own numbers and the saved results of every layer. Then predict the largest batch that fits, and test the prediction."
+terms = "parameter memory, gradient memory, optimiser state, activation memory, out of memory (OOM), peak memory"
+ask = "What takes up GPU memory during training?"
+bank = "ML 196"
+
+[[iteration]]
+title = "Half precision on a V100"
+type = "Lab"
+do = "Store numbers in two bytes instead of four and training runs several times faster on our cards. It also breaks: small gradients round to zero. Add the standard repair, and learn why newer cards prefer a different two-byte format that ours cannot use."
+terms = "fp32, fp16, bf16, mixed precision, autocast, underflow, loss scaling, GradScaler"
+ask = "What is the difference between fp16 and bf16, and why does fp16 training need loss scaling?"
+bank = "ML 175"
+
+[[iteration]]
+title = "Bigger batches than fit"
+type = "Lab"
+do = "The batch you want does not fit into memory. Collect the gradients of several small batches before each update, and cap gradients that grow too large. Then ask what the batch size does to the result, and how the learning rate must follow it."
+terms = "gradient accumulation, effective batch size, gradient clipping, large-batch training, linear scaling rule"
+ask = "How does the batch size affect training? What is gradient accumulation?"
+bank = "AI 291; ML 176 184"
+
+[[iteration]]
+title = "Trade time for memory"
+type = "Lab"
+do = "The saved results of every layer are the largest part of training memory. Throw them away and compute them again when the backward pass needs them. Measure how much memory you get back and how much time you pay."
+terms = "activation checkpointing, recomputation, memory-time trade-off, segment"
+ask = "What is activation (gradient) checkpointing, and when do you use it?"
+bank = "AI 291; ML 197"
+
+[[iteration]]
+title = "The card is idle: feeding data"
+type = "Lab"
+do = "The graphics card works 30% of the time, and the rest it waits for data. Find the queue that is empty, add workers that prepare batches in parallel, and move the slow preparation out of the training loop."
+terms = "GPU utilisation, data loading bottleneck, DataLoader worker, pinned memory, prefetching, preprocessing cache"
+ask = "GPU utilisation is low during training. How do you find the cause?"
+bank = "DE 493; ML 412"
+
+[[iteration]]
+title = "Drill: producers and consumers"
+type = "Drill"
+do = "The pattern inside every data loader, as an interview task: some threads produce work, others consume it, and a queue of limited size stands between them. Build it safely, then use it to fetch many pages at once from a small copy of a website on your own server, without visiting one twice."
+terms = "thread, lock, condition variable, bounded queue, producer-consumer, thread pool, race condition"
+ask = "Implement a bounded blocking queue for producers and consumers."
+bank = "ML 53"
+
+[[iteration]]
+title = "Find the slow line: profiling"
+type = "Lab"
+do = "Guessing where a program is slow is usually wrong. Use a profiler, a tool that measures every step, on the training loop. Learn why work on a GPU must be timed differently, and fix the worst line you find."
+terms = "profiler, hot spot, asynchronous GPU execution, synchronise, warm-up run, time per step"
+ask = "How do you profile a slow PyTorch training loop?"
+bank = "ML 427"
+
+[[iteration]]
+title = "Two GPUs, then eight"
+type = "Build"
+do = "Train one network on several cards at once: each card gets its own part of the batch, and after every step they average their gradients. Measure the speed with 1, 2, 4 and 8 cards, and find out why eight are not eight times faster."
+terms = "data parallelism, DistributedDataParallel (DDP), process rank, all-reduce, NCCL, NVLink, scaling efficiency"
+ask = "How does data-parallel training on several GPUs work?"
+bank = "ML 396 398"
+
+[[iteration]]
+title = "Runs that survive a crash"
+type = "Build"
+do = "A run of ten hours dies in the ninth. Your training loop already saves the weights, and that is not enough to continue as if nothing had happened. Save everything else that is needed: the optimiser, the step number, the state of the random numbers. Then kill the process on purpose and prove that the continued run ends in the same place."
+terms = "resume, fault tolerance, optimiser state, atomic save, terminal multiplexer (tmux)"
+ask = "How do you make a long training run tolerant to failures?"
+bank = "ML 413"
+
+[[iteration]]
+title = "A search on eight GPUs"
+type = "Build"
+do = "Eight cards can also train eight different networks. Run a search for good settings with one trial on each card, stop the weakest trials early and give their cards to new ones. You may know this way of searching from 'Tuning without fooling yourself', where the trials ran one after another."
+terms = "parallel trials, trial scheduler, early stopping of trials, GPU assignment"
+ask = "How would you run a hyperparameter search on a shared set of GPUs?"
+
+[[iteration]]
+title = "Review: GPUs and training runs"
+type = "Review"
+do = "A quiz on the whole phase, then the question that sums it up: the model does not fit on one card. List every way out, from the cheapest to the most complex, and say what each one costs."
+terms = "memory budget, options ladder, trade-off"
+ask = "Your model does not fit on one GPU. What are your options?"
+bank = "ML 399"

@@ -1,0 +1,107 @@
+[phase]
+id = "30"
+slug = "serving-and-releases"
+title = "Serving and safe releases"
+track = "Platform"
+stage = 5
+story = """
+The first model went live in one step, and nobody would have noticed if it had been broken. Real teams release a model the way a careful driver enters a junction: slowly, looking, and ready to brake. In this phase the serving path becomes fast and measurable, and every new model must pass automatic tests, run in the shadow of the old one, take a small share of the traffic, and be one command away from going back.
+"""
+outcome = "A new model is released through one pipeline: tests, a quality gate, a silent trial next to the old model (shadow mode), a trial on a small share of the requests (a canary) with automatic checks, and a way back that takes one command."
+needs = ["ship-the-first-model"]
+needs_note = "Two iterations use models of other phases: 'Batching requests on the fly' serves the small network from 'A filter for harmful text' on a graphics card, and 'A pipeline that guards the door' releases the arrival-time model from 'Features and data'."
+paper = "Eric Breck and others, *The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction* (2017)."
+
+[[iteration]]
+title = "Where do the milliseconds go?"
+type = "Lab"
+do = "A prediction takes 180 milliseconds and the limit is 50. Measure every part of the way: the network, the features, the model, the reply. Fix the largest part first, and look at the slowest one request in a hundred, not at the average."
+terms = "latency breakdown, tail latency, p99, serialisation, model runtime, caching"
+ask = "How do you reduce the latency of a model service?"
+bank = "ML 411"
+
+[[iteration]]
+title = "Batching requests on the fly"
+type = "Build"
+do = "A graphics card is wasted on one request at a time. Put the text filter from 'A filter for harmful text' on a graphics card, even if a processor was enough for it alone. Let its server wait a few milliseconds, collect the requests that arrive, and run them as one batch. Find the waiting time that gives the most answers per second without breaking the limit."
+terms = "dynamic batching, batch window, maximum batch size, throughput and latency, model server"
+ask = "What is dynamic batching, and how do you tune it?"
+
+[[iteration]]
+title = "Promises: SLA and SLO"
+type = "Lab"
+do = "'Fast and reliable' is not a promise that you can check. You may have promised how fresh a table is, in 'Freshness promises and unusual numbers'. Write the same kind of promise for Orbit's services: 99% of the answers within 50 milliseconds, measured over a month. Then work out how much failure that still allows, and how to spend it."
+terms = "service-level indicator (SLI), service-level objective (SLO), service-level agreement (SLA), error budget, availability"
+ask = "What are SLA and SLO, and how would you define them for an ML service?"
+bank = "ML 429"
+
+[[iteration]]
+title = "In a box: containers"
+type = "Build"
+do = "Since the first SQL phase you have started other people's programs in containers, sealed boxes that run the same anywhere. Now pack your own: put the model service with everything it needs into a container, and start the service and the databases it uses together with one command. 'It works on my machine' ends here."
+terms = "image, Dockerfile, image tag, reproducible deployment"
+ask = "Why are containers used to deploy models?"
+
+[[iteration]]
+title = "A pipeline that guards the door"
+type = "Build"
+do = "Every change to the code, the data or the model now runs through the same automatic checks: the tests, the data checks, a comparison with the current model, and the building of the box. A change that fails any of them does not get out. Prove it on a model that is not served yet: send the arrival-time model from 'Features and data' through the pipeline, so that it becomes the second model of the service."
+terms = "CI/CD for machine learning, quality gate, model validation step, build pipeline, promotion"
+ask = "What does a CI/CD pipeline for a machine learning model contain?"
+
+[[iteration]]
+title = "Shadow mode"
+type = "Build"
+do = "A release can only be practised on traffic, so start the script that replays a past month of orders as if they were arriving now. Let the new model see every request and answer it, but throw its answers away, and compare them with the old model's. On the way, start recording every prediction with its inputs: tomorrow's training data and the evidence for any dispute."
+terms = "shadow deployment, traffic mirroring, prediction log, disagreement rate, replay"
+ask = "What is a shadow deployment, and why log every prediction?"
+bank = "ML 420"
+
+[[iteration]]
+title = "Canary and blue-green"
+type = "Build"
+do = "Give the new model one percent of the users, check a list of numbers automatically, then five percent, then all. Compare this with the other classic way: two complete copies of the service and a single switch."
+terms = "canary release, traffic split, automatic promotion, blue-green deployment, release check"
+ask = "Compare shadow, canary and blue-green deployment."
+bank = "ML 404"
+
+[[iteration]]
+title = "Game day: roll back"
+type = "Drill"
+do = "A model that quietly makes worse predictions is put into production on purpose, and you are on call. Notice it from the prediction log and the checks of the release, go back to the last good version with one command, and write a short report on what happened and what will stop it next time."
+terms = "rollback, incident, on-call, postmortem, root cause, action item"
+ask = "A newly deployed model performs worse than the old one. What do you do?"
+bank = "ML 417"
+
+[[iteration]]
+title = "Many copies of a service"
+type = "Lab"
+do = "One copy of the service cannot carry the evening peak, and one crash takes everything down. Run several copies behind a balancer, add and remove copies with the load, and think through a second data centre in another region."
+terms = "replica, load balancer, health check, autoscaling, high availability, multi-region, failover"
+ask = "How do you make a model service highly available?"
+bank = "ML 422"
+
+[[iteration]]
+title = "Kubernetes in thirty minutes"
+type = "Lab"
+do = "Kubernetes is the system that most companies use to run many containers on many machines. A script installs a small cluster on our server beforehand. Put the model service on it, kill a copy and watch it come back by itself, and read how graphics cards are handed out to jobs."
+terms = "Kubernetes, pod, deployment, service, resource request, GPU scheduling, node"
+ask = "How does Kubernetes schedule workloads that need GPUs?"
+bank = "DE 333; ML 410"
+change = "A trial of Kubernetes next to Docker Compose (the tool that starts several containers with one command). Compose stays as the default way to start the project."
+
+[[iteration]]
+title = "Drill: iterators"
+type = "Drill"
+do = "Tasks about walking through data lazily, one item at a time: flatten a list of lists of any depth, look at the next item without taking it, and step through every address of a network range."
+terms = "iterator protocol, lazy flattening, peeking iterator, stack of iterators, address range"
+ask = "Implement an iterator that flattens a nested list."
+bank = "ML 51"
+
+[[iteration]]
+title = "Review: serving and releases"
+type = "Review"
+do = "A quiz on the whole phase. Then turn the game day into two interview stories, told in the standard form: an incident in production, and a time you stopped a release that was not ready."
+terms = "incident story, STAR method, blameless report, release decision"
+ask = "Tell me about a time you stopped the rollout of a model that was not ready."
+bank = "ML 473 486"

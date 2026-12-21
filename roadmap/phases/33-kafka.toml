@@ -1,0 +1,100 @@
+[phase]
+id = "33"
+slug = "kafka"
+title = "Streams I: Kafka"
+track = "DE"
+stage = 5
+story = """
+Until now data moved once a night. But rides happen all the time, and the business wants to see them within seconds. That needs a different kind of system, one that carries a continuous stream of events. The standard tool is Kafka. In this phase you first build a tiny version yourself to see the single idea underneath it, then run the real thing and learn the questions that every streaming interview asks: order, duplicates, and what happens when something falls behind.
+"""
+outcome = "Live ride events flowing through Kafka on your server, with a simulator that produces them and consumers that never lose a message and never count one twice."
+needs = ["python-pipelines"]
+paper = "Jay Kreps, Neha Narkhede and Jun Rao, *Kafka: a Distributed Messaging System for Log Processing* (2011)."
+
+[[iteration]]
+title = "A log from scratch"
+type = "Scratch"
+do = "Kafka rests on one simple idea: a file that is only ever added to at the end, where every reader remembers its own position. Build that in fifty lines and you understand most of Kafka."
+terms = "append-only log, offset, producer, consumer, sequential write, retention"
+ask = "What is a log, and why is it a good base for a streaming system?"
+bank = "DE 339"
+
+[[iteration]]
+title = "Kafka basics"
+type = "Build"
+do = "Start Kafka and a simulator that sends ride events. Read them with two programs at once, stop one, and watch the other take over its share of the work."
+terms = "Kafka, broker, topic, partition, consumer group, rebalancing, KRaft, throughput"
+ask = "Explain topics, partitions, offsets and consumer groups."
+bank = "DE 339 351 370 371"
+
+[[iteration]]
+title = "Order and keys"
+type = "Lab"
+do = "Kafka cuts every stream of messages into several parts, called partitions, and keeps messages in order only inside one partition. Send a ride's events without a key and watch them arrive in the wrong order: finished before started. Fix it with a key, and see the price when one key is far busier than the rest."
+terms = "message key, partitioner, ordering guarantee, hot partition, global order"
+ask = "How does Kafka guarantee the order of messages?"
+bank = "DE 340 378"
+
+[[iteration]]
+title = "Delivered once, twice or never"
+type = "Lab"
+do = "Kill a consumer at the worst possible moment. Depending on when it records its position, a message is lost or is processed twice. Produce both failures, then build processing whose result is the same as if every message had arrived exactly once."
+terms = "at-most-once, at-least-once, exactly-once, offset commit, idempotent sink, replay"
+ask = "What do at-least-once and exactly-once mean? How do you get exactly-once results?"
+bank = "DE 287 338 362"
+
+[[iteration]]
+title = "Safe writing: acknowledgements and transactions"
+type = "Lab"
+do = "How sure is the sender that a message was stored? Try the three settings, kill a broker (one of the Kafka servers), and count what was lost. Then solve a classic problem: saving to a database and sending a message so that either both happen or neither does."
+terms = "acknowledgement (acks), replica, in-sync replica (ISR), idempotent producer, transaction, outbox pattern"
+ask = "What do the acks settings mean, and what can you lose with each?"
+bank = "DE 343 344 367"
+
+[[iteration]]
+title = "Falling behind: lag and backpressure"
+type = "Lab"
+do = "Make the producer faster than the consumer. Watch the queue of unread messages grow, put an alert on it, and try the ways of catching up."
+terms = "consumer lag, backpressure, throughput, scaling consumers, stream monitoring"
+ask = "Consumer lag keeps growing. What do you do?"
+bank = "DE 342 350 364"
+
+[[iteration]]
+title = "The shape of messages"
+type = "Build"
+do = "A sender adds a field and every reader crashes. Register the shape of each message in a central place and enforce rules about which changes are allowed, so that old readers and new senders keep working together."
+terms = "schema registry, Avro, backward and forward compatibility, schema evolution, serialisation"
+ask = "How do you change the schema of a stream without downtime?"
+bank = "DE 349 372"
+
+[[iteration]]
+title = "Broken messages"
+type = "Build"
+do = "One message that cannot be read should not stop a million good ones behind it. Move it aside, with the reason, to a separate topic (a named stream inside Kafka), carry on, and decide later whether to repair it or drop it."
+terms = "poison message, dead-letter queue (DLQ), retry topic, skip, error handling"
+ask = "What is a dead-letter queue, and when do you use one?"
+bank = "DE 352"
+
+[[iteration]]
+title = "Keeping, cleaning and replaying"
+type = "Lab"
+do = "Decide how long events are kept. Keep only the newest value for each key in one topic. Then use the stored history to rebuild a table from zero by reading everything again from the start."
+terms = "retention, log compaction, tombstone, replay, reprocessing, tiered storage"
+ask = "What is log compaction, and when is it useful?"
+bank = "DE 353 357"
+
+[[iteration]]
+title = "A log or a queue?"
+type = "Lab"
+do = "Send the same messages through Kafka and through a classic message queue. In one a message is kept and can be read again, in the other it disappears when somebody takes it. Learn which jobs fit which, and how access to a topic is protected."
+terms = "message queue, RabbitMQ, SQS, Kinesis, Pub/Sub, work queue, publish and subscribe, access control"
+ask = "When would you choose Kafka, and when a message queue such as RabbitMQ or SQS?"
+bank = "DE 359 366 377"
+
+[[iteration]]
+title = "Review: streaming basics"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: collect a hundred thousand click events per second and make them available for analysis within five minutes. Then a story about taking care of a problem that was not yours."
+terms = "throughput estimate, partition count, ingestion design, ownership"
+ask = "Tell me about a time you took ownership of a problem outside your area."
+bank = "DE 245 252 267 275; AI 496"

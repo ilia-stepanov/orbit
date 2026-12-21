@@ -1,0 +1,103 @@
+[phase]
+id = "56"
+slug = "capstone"
+title = "The capstone"
+track = "Craft"
+stage = 9
+story = """
+The product is built. This last phase closes the loop and prepares you to present the work. The system starts to improve from its own use. The whole of Orbit starts with one command and gets a front page that a visitor can click through. You measure everything one final time, write it up so that a stranger understands it in five minutes, and sit a short mock interview for each of the three jobs, cut into thirty-minute parts.
+"""
+outcome = "A finished pet project that starts with one command and has a demo page, a table of final results and a write-up, and a mock interview for each of data, AI and machine learning engineering, cut to fit the half hour, behind you."
+needs = []
+needs_note = "Everything before it. Sit the mock interview of a job when you have finished the phases of that job."
+paper = "Your own project. Write its results as a two-page paper: the question, the method, the numbers, what did not work."
+
+[[iteration]]
+title = "The feedback loop"
+type = "Build"
+do = "You have done each step by hand: bad conversations became exam questions in 'Feedback from users', and good ones became training examples in 'Training data from your own system'. Now connect the ends, so that the loop runs by itself on a schedule: conversations and traces are recorded and copied into the lakehouse every night, the bad ones become new exam questions, the good ones become training examples, and each release is tested against both. The system now gets better because it is used."
+terms = "data flywheel, feedback loop, continuous improvement, trace mining, release cycle"
+ask = "How does your system get better over time?"
+bank = "AI 187 279"
+
+[[iteration]]
+title = "A clean start on an empty machine"
+type = "Build"
+do = "One command has started the assistant since the product phase. By now Orbit is far more: a data platform, a dozen models, several stores and a stream. Extend that command until the whole of Orbit starts on an empty machine, with small sample data included, and remove what the trials left behind: dead code, unused settings, models that lost. Plan the work here and do the first part. The rest is the longest job of the capstone and may take several sittings."
+terms = "one-command start, service dependencies, health check, sample data, dead code"
+ask = "How would a new colleague start your whole system on their first day?"
+
+[[iteration]]
+title = "The demo page"
+type = "Build"
+do = "The chat page becomes the front door of the whole project. Add one page here, and in later sittings the others: the pages where a visitor gets recommendations, searches the shop, has a ride's arrival time predicted and sees the live dashboards. People judge a project by what they can click."
+terms = "demo, web front end, API gateway, end-to-end request, first impression"
+ask = "Show me your project working."
+
+[[iteration]]
+title = "The final benchmark"
+type = "Lab"
+do = "The measuring runs for hours, so start the script here and come back to its table when it is done. It measures everything one last time under the same conditions: every model of the `scratch` library against its famous counterpart, every model of the platform on its exam, each skill of the assistant, each pipeline, every service under load. Put the numbers next to the first version in one table, with dates and settings, and state honestly what did not improve."
+terms = "benchmark table, baseline, before and after, reproducible measurement, like-for-like comparison, confidence interval, honest reporting"
+ask = "Show me the numbers of your project. Which one are you least sure about?"
+bank = "AI 482"
+
+[[iteration]]
+title = "The write-up"
+type = "Build"
+do = "Rewrite the front page of the project for a stranger with five minutes: what it is, a picture of the system, how to start it with one command, the table of results, the decisions with their numbers, and what did not work."
+terms = "README, architecture diagram, quick start, results section, honest limitations"
+ask = "Give me a two-minute tour of your project."
+
+[[iteration]]
+title = "Decisions that aged well, and badly"
+type = "Review"
+do = "Read your own decision records from the whole project. Choose two that turned out right and two that turned out wrong, and practise explaining what you would do differently now."
+terms = "decision record, hindsight, lesson learned, reversal"
+ask = "Tell me about an architecture decision that aged badly."
+bank = "AI 457 498; ML 496"
+
+[[iteration]]
+title = "The project deep dive"
+type = "Review"
+do = "The round you are most likely to get: forty minutes on your project. Rehearse the three layers of the answer (two minutes, ten minutes, any detail), and the questions that always follow: why this model, how you measured it, what you would change."
+terms = "project deep dive, layers of detail, ablation, impact, hindsight"
+ask = "Tell me about your most significant machine learning project."
+bank = "DE 127; AI 454 499; ML 471"
+
+[[iteration]]
+title = "Mock interview: data engineering"
+type = "Review"
+do = "A practice interview in four short parts against the clock, about seven minutes each: SQL, data modeling, a pipeline design and a deep dive into this project. Score yourself with the checklist and list what to repeat."
+terms = "mock interview, interview loop, self-assessment, weak spot"
+ask = "Walk me through the data platform you built, from source to dashboard."
+bank = "DE 241 251"
+
+[[iteration]]
+title = "Mock interview: AI engineering"
+type = "Review"
+do = "A practice interview in four short parts against the clock, about seven minutes each: fundamentals, a coding task, a system design and a deep dive into this project. Score yourself with the checklist and list what to repeat."
+terms = "mock interview, interview loop, self-assessment, weak spot"
+ask = "Tell me about something you built with AI outside work."
+bank = "AI 473 483"
+
+[[iteration]]
+title = "Mock interview: ML engineering, part one"
+type = "Review"
+do = "The first half of a complete interview loop, as one sitting: an algorithm task and an ML coding task, about ten minutes each, back to back, against the clock. Score yourself with the checklists of the earlier phases."
+terms = "interview loop, coding round, ML coding round, scoring checklist"
+ask = "Two coding rounds in a row: an algorithm task, then attention from a blank file."
+
+[[iteration]]
+title = "Mock interview: ML engineering, part two"
+type = "Review"
+do = "The second half: a design round cut to fifteen minutes, then five behavioural questions. Then write down the three weakest moments of the whole loop: they are your plan for the next week."
+terms = "design round, behavioural round, debrief, weak spots"
+ask = "A design round, then a behavioural round: how did each go, and why?"
+
+[[iteration]]
+title = "Review: what next"
+type = "Review"
+do = "The last quiz, drawn from every phase. Then make the plan that keeps the knowledge alive: which pages to repeat and when, which loops your target companies run, and which parts of the project you want to push further."
+terms = "spaced repetition, target company loop, gap list, next steps"
+ask = "What would you add to this project next, and why?"

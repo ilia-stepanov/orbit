@@ -1,0 +1,100 @@
+[phase]
+id = "52"
+slug = "scale"
+title = "Scale: clusters, cost and big training"
+track = "Platform"
+stage = 8
+story = """
+A senior engineer makes one model work. A staff engineer makes it possible for a hundred teams to do so, knows what it costs, and can say what breaks when everything grows tenfold. This phase is about that view from above: models too large for one card, the price of a cluster, who gets the cards, private data, and the decision to build a platform or to buy one. Much of it is practised as design and as stories, because that is how it is asked.
+"""
+outcome = "You can split a model over cards in three ways, put a price on a training run and on a cluster, and discuss platform decisions at the level of a staff interview, with Orbit's platform as your example."
+needs = ["gpus-and-training-runs", "serving-and-releases", "data-quality-governance", "platform-at-scale", "feature-platform"]
+needs_note = "This phase looks back at the whole platform. 'Private data, and where it may live' builds on the data rules of 'Trusted data' and 'The platform at scale', and the design rounds draw on every platform phase before them."
+paper = "Samyam Rajbhandari and others, *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models* (2020)."
+
+[[iteration]]
+title = "Three ways to split a model over cards"
+type = "Lab"
+do = "Every card holds the whole model and a part of the data: you trained that way in 'Two GPUs, then eight'. Or every card holds a slice of each layer: you may have served a model that way, in 'One model on several cards'. Or every card holds some of the layers, like stations on an assembly line. Put the three side by side: build a small case of each on our cards and compare what each one saves and costs."
+terms = "data parallelism, tensor parallelism, pipeline parallelism, communication overhead, pipeline bubble"
+ask = "Compare data, tensor and pipeline parallelism."
+bank = "ML 396"
+
+[[iteration]]
+title = "Sharing the weights: ZeRO and FSDP"
+type = "Lab"
+do = "With eight cards, eight full copies of the weights, the gradients and the optimiser's numbers are a waste. Cut them into eight parts, give each card one, and let the cards pass around what is needed. Train a model that does not fit on one card."
+terms = "ZeRO, sharded optimiser state, fully sharded data parallel (FSDP), gather and scatter, memory per GPU"
+ask = "What do ZeRO and FSDP do?"
+bank = "AI 292; ML 397"
+
+[[iteration]]
+title = "What a GPU cluster costs"
+type = "Lab"
+do = "You may have priced a million tokens of serving, in 'What does a million tokens cost?'. Now price the whole cluster: our big training run and a month of serving, for our own cards and for rented ones. The largest term is almost always the same: cards that stand idle. Find the three changes that would save the most."
+terms = "GPU-hour, on-demand, reserved and spot price, utilisation, total cost of ownership, cost per run"
+ask = "How do you estimate and reduce the cost of a GPU cluster?"
+bank = "ML 414"
+
+[[iteration]]
+title = "Who gets the cards?"
+type = "Scratch"
+do = "Ten teams and eight cards. Write a small scheduler and try three rules on the same week of jobs: first come first served, priorities, and a fair share with the right to interrupt. See who waits, and for how long."
+terms = "job scheduler, queue, priority, fair share, preemption, quota, starvation"
+ask = "How would you share a GPU cluster between many teams?"
+
+[[iteration]]
+title = "Design: a training platform for a hundred teams"
+type = "Review"
+do = "A staff-level design round. A hundred teams train models, and each one built its own tools. Design what they should share: computing, pipelines, tracking, a registry. Decide what the platform must not do for them."
+terms = "training platform, self-service, golden path, multi-tenancy, platform as a product"
+ask = "Design a training platform for a hundred teams."
+bank = "ML 389"
+
+[[iteration]]
+title = "Build or buy?"
+type = "Review"
+do = "You built everything yourself in order to learn. A company often should not. For each large part of Orbit, from the lakehouse to the model gateway to the feature store, decide again: write it ourselves, take an open-source tool, or pay a vendor. Use one table with the same questions for each part, put a cost on each choice, and defend one unpopular one."
+terms = "build or buy, open source and vendor, lock-in, total cost of ownership, maintenance cost, core competence"
+ask = "How do you decide whether to build something or buy it?"
+bank = "DE 468; AI 60 406 485 488; ML 428"
+
+[[iteration]]
+title = "Private data, and where it may live"
+type = "Lab"
+do = "The data platform already finds personal data, hides it and deletes it on request, and it has a plan for keeping each country's data at home. A trained model adds new problems: it can repeat a phone number it saw in training, and deleting a customer from a table does not delete them from the weights. Plant a made-up phone number in the training text of a small model and test whether the model gives it away. Plan what a request to be forgotten means for a model. Then meet, on paper, two ways to learn from data that you may not collect: training on the user's own device, and adding noise so that no single person can be recovered."
+terms = "personal data, GDPR, PDPL, data residency, memorised training data, right to erasure for a model, federated learning, differential privacy"
+ask = "How do privacy and data-residency rules change the design of an ML system?"
+bank = "ML 423"
+
+[[iteration]]
+title = "Ten times bigger"
+type = "Review"
+do = "Take each part of Orbit's platform and multiply the load by ten: users, models, data, teams. Find what breaks first in each part, and what you would have built differently had you known. This is a standard closing question of a project deep dive."
+terms = "scaling bottleneck, order of magnitude, redesign, hindsight"
+ask = "What would break if your system had ten times the load, and what would you do differently?"
+bank = "ML 496"
+
+[[iteration]]
+title = "Paying back a debt: a migration"
+type = "Evolve"
+do = "One early piece of the project is still held together with tape. Use the plan you wrote in 'A migration plan with a way back', now on a real piece: both versions run side by side, results are compared, traffic moves, and the old piece is deleted. It becomes a story."
+terms = "technical debt, migration plan, parallel run, cutover, deprecation"
+ask = "Tell me about a migration or a piece of technical debt that you led."
+bank = "ML 497"
+change = "The oldest part of the platform, the training script of the first model, moves onto the shared pipeline, and the old code is removed."
+
+[[iteration]]
+title = "A platform that others use"
+type = "Review"
+do = "Write the short guide a new team would need to train and release a model on Orbit's platform. Writing it will show where the platform is hard to use. Then shape two staff-level stories: a tool that other teams adopted, and a technical direction you set."
+terms = "platform documentation, developer experience, adoption, technical strategy, abstraction"
+ask = "Tell me about a platform or an abstraction you built that other teams use."
+bank = "AI 495; ML 485 498"
+
+[[iteration]]
+title = "Review: scale"
+type = "Review"
+do = "A quiz on the whole phase and on the platform phases before it. Then a mock design round at staff level, in which the task is vague on purpose: 'our training is too slow and too expensive'. Ask the questions, set the direction, and name the costs."
+terms = "staff-level round, ambiguous problem, setting direction, cost awareness"
+ask = "Our model training is too slow and too expensive. What do you do?"

@@ -8,6 +8,8 @@ story = """
 Before building anything, you need to be able to talk to a language model and to know what it is doing. In this phase you run a model on your own graphics cards, see how it reads and writes text piece by piece, turn it into a service that other programs can call, and learn to get answers in an exact format.
 """
 outcome = "A local model that any program can call over the network, a small Python client that survives errors, and answers that always match the format you asked for."
+needs = []
+paper = "Tom Brown and others, *Language Models are Few-Shot Learners* (2020). The GPT-3 paper: one model, steered only by the text you give it."
 
 [[iteration]]
 title = "Setup and first LLM call"
@@ -15,7 +17,7 @@ type = "Build"
 do = "Set up Python so that anyone can rebuild the same environment, measure the graphics cards, and get the first answer from a language model running on this server."
 terms = "GPU, VRAM, fp16 and bf16, memory bandwidth, virtual environment, lock file, inference"
 ask = "How do you estimate how much GPU memory you need to serve a model?"
-bank = "AI 219 223 243 290; DE 184; ML 175 301"
+bank = "DE 184; AI 219 223 243 290; ML 175 301"
 
 [[iteration]]
 title = "Tokens and generation"
@@ -23,12 +25,12 @@ type = "Lab"
 do = "See how text is cut into small pieces called tokens, and how the model picks each next piece. Turn the randomness up and down and watch the answers change."
 terms = "token, tokenizer, BPE, vocabulary, logit, softmax, temperature, top-k, top-p, greedy decoding, sampling, prefill and decode"
 ask = "Explain temperature, top-k and top-p. Which settings would you use to generate SQL?"
-bank = "AI 61 66 67 68 71 72 73 76 83 230; DE 499; ML 209 224 229 233 238 304"
+bank = "DE 499; AI 61 66 67 68 71 72 73 76 83 230; ML 209 224 229 233 238 304"
 
 [[iteration]]
 title = "Serve the model as an API"
 type = "Build"
-do = "Turn the model into a service: a program that waits for requests from other programs and answers them. Call it from the terminal and from Python, and watch the answer arrive word by word."
+do = "Turn the model into a service: a small program of your own, built around Transformers, the library that ran the model in 'Setup and first LLM call', that waits for requests from other programs and answers them. Call it from the terminal and from Python, and watch the answer arrive word by word."
 terms = "API, HTTP, server, OpenAI-compatible API, chat completion, streaming, server-sent events, time to first token"
 ask = "What happens between a request arriving at the server and the first word of the answer coming back?"
 bank = "AI 217 218; ML 305 313"
@@ -43,7 +45,7 @@ bank = "AI 67 74 99; ML 244"
 
 [[iteration]]
 title = "How a language model works"
-type = "Foundations"
+type = "Lab"
 do = "Build the big picture with small experiments: the model guesses the next token again and again, it learned to do that from a huge amount of text, and it can state false things with full confidence. See why."
 terms = "next-token prediction, parameter, pretraining, fine-tuning, instruction tuning, transformer, attention, hallucination, open and closed weights"
 ask = "How does a large language model work, and why does it sometimes make things up?"
@@ -63,15 +65,15 @@ type = "Build"
 do = "Programs need answers in an exact shape, for example a form with fixed fields. Make the model fill in such a form every time, check the result with code, and repair it when it is wrong."
 terms = "JSON, schema, JSON mode, constrained decoding, grammar, validation, Pydantic, retry with feedback"
 ask = "How do you get reliable JSON out of a language model?"
-bank = "AI 93 94 263 428 438; DE 177; ML 245"
+bank = "DE 177; AI 93 94 263 428 438; ML 245"
 
 [[iteration]]
 title = "A client that survives errors"
 type = "Build"
 do = "Networks fail and servers get busy. Write the small piece of Python that calls the model for the rest of the project: it waits a limited time, tries again politely, and can send many requests at once."
-terms = "timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, GIL"
-ask = "Write a client for a model API with timeouts, retries and a fallback."
-bank = "AI 319 365 424 425 426; DE 163; ML 460"
+terms = "timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, global interpreter lock (GIL)"
+ask = "Write a client for a model API with timeouts, retries and backoff."
+bank = "DE 163; AI 319 365 424 425 426; ML 460"
 
 [[iteration]]
 title = "Thinking models and choosing a model"
@@ -87,4 +89,4 @@ type = "Review"
 do = "A quiz on the whole phase, then two interview exercises: explain how a language model works to someone who has never programmed, and prepare the first version of your answer to 'tell me about yourself'."
 terms = "STAR method, elevator pitch"
 ask = "Explain how a language model works to a person with no technical background."
-bank = "AI 451 500; DE 126 145; ML 165"
+bank = "DE 126 145; AI 451 500; ML 165"

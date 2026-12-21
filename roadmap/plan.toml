@@ -4,39 +4,53 @@
 # stages and the evolution log. The phases and their iterations are in roadmap/phases/.
 # A stage has a `summary` (a few sentences, shown on the roadmap) and a `short` (one line, shown
 # in the table of the README).
+#
+# A few numbers in the texts below are filled in by the script, so that they cannot go stale:
+# {phases} and {iterations} (how many there are), {smallest} and {largest} (the size of the
+# smallest and of the largest phase), and {questions} (how many bank questions there are in all).
+#
 # After changing anything here, run:  uv run python scripts/build_roadmap.py
 
 intro = """
-This is the plan for the whole course: every iteration, in order. Each iteration takes 30 minutes and adds one small thing, either to the product or to your understanding.
+This is the plan for the whole course: every iteration, in order. Each iteration takes 30 minutes and adds one small thing, either to what you have built or to what you understand.
 
-**What we are building.** Orbit is a made-up company with one app that does two things: an online marketplace and taxi rides. We build two things for Orbit at the same time:
+**What we are building.** Orbit is a made-up company with one app: an online shop, taxi rides, payments, ads, a feed of short videos, and an assistant that customers and employees talk to. For Orbit we build four things, and they grow side by side:
 
-1. **A data platform** (the data engineering half): the pipelines and tables that collect Orbit's orders and rides, clean them, and make them ready for questions.
-2. **An AI assistant** (the AI engineering half) that sits on top of that platform. It has three skills: it answers questions from the company handbook, it answers questions about the numbers by writing SQL, and it helps customers with their orders.
+1. **A data platform** (the data engineering part): the pipelines and tables that collect Orbit's orders, rides and events, clean them, and make them ready for questions and for models.
+2. **An AI assistant** (the AI engineering part) that sits on top of that platform. It answers questions from the company handbook, answers questions about the numbers by writing SQL (the language for asking a database questions), and asks Orbit's own models for predictions. Later it also helps customers with their orders and searches the shop.
+3. **`scratch`: a library in which everything is written by hand** (the part for understanding). It holds the classic models of machine learning, an engine that works out by itself how every number inside a neural network must change (the method is called backpropagation), a tokenizer (the tool that cuts text into pieces for a model), a transformer (the kind of network inside every modern language model) and a GPT (a transformer that writes text one piece at a time). It also holds small versions of the tools under a data platform, such as a scheduler (a program that starts jobs at the right time and in the right order). No machine learning library does the work for us: we use only NumPy (a Python library for fast maths on tables of numbers), and, in the later parts that need a graphics card, the tensors of PyTorch (the standard library for neural networks). Every piece is tested against the well-known library or tool that does the same job, so you know that your version is right.
+4. **A machine learning platform** (the machine learning engineering part): the models that such a company runs (late deliveries, arrival times, fraud, recommendations, search, clicks on ads, and a language model of our own), and everything that turns a model into a product: features (the numbers a model reads), training runs on eight graphics cards, safe releases, monitoring and experiments.
 
-The data is real and public: orders from a Brazilian marketplace (the Olist dataset) for the shop, and New York taxi trips for the rides. The company and its handbook are invented. The full picture of the finished system is in [docs/architecture.md](docs/architecture.md).
+The four are one system, not four projects. The models are trained on tables that the data platform builds. The assistant uses the models as tools. The language model you train yourself is served next to the one the assistant runs on. Each tool (a scheduler, a stream of events, a fast store) is set up once, in the part of the course where it belongs, and every later part uses it.
 
-**Who this is for.** Everything is written so that a complete beginner can follow it: every new word is explained where it first appears. An experienced engineer can move faster and use the quizzes to find gaps.
+**Three jobs, one course.** The course prepares you for three kinds of interview: data engineer, AI engineer and machine learning engineer. The phases take turns between them, so that all three grow together and each idea is learned where it is first needed. If you are preparing for one of the jobs only, [docs/coverage/roles.md](docs/coverage/roles.md) lists the phases and the iterations that matter most for it.
 
-**The plan can change.** Iterations that are already built keep their numbers. The numbers of later iterations may shift when the plan is improved, so inside the course a later iteration is always referred to by its title.
+The data is real and public: orders from a Brazilian marketplace (the Olist dataset), a catalogue of products with photos and texts, taxi trips from New York, card payments, clicks on ads, a feed of short videos, shopping queries and web text. The company and its handbook are invented, and what the public data lacks is made up by a script, in the iteration that needs it. The picture of the finished system is in [docs/architecture.md](docs/architecture.md).
+
+**Who this is for.** Everything is written so that a complete beginner can follow it: every new word is explained where it first appears, and nothing needs more than school maths. An experienced engineer can move faster and use the quizzes to find gaps.
+
+**Not every iteration improves the product.** Many are there to learn: you write a model by hand that the product will never use, try an alternative that loses, or solve an interview task. The product at the end is still the best version we can build, because every replacement is decided by a measurement.
+
+**The plan can change.** Iterations that are already written keep their numbers. The numbers of later iterations may shift when the plan is improved, so inside the course a later iteration is always referred to by its title.
 """
 
 how_to_read = """
-- A **stage** is a large step in what you can do. After each stage the product works and you are ready for a wider set of interviews.
-- A **phase** is a group of 8 to 14 iterations on one topic. Phases alternate between data engineering and AI engineering, so that both halves grow together. Open a phase to see each of its iterations in detail.
+- A **stage** is a large step in what you can do. After each stage the product works and you are ready for a wider set of interview rounds.
+- A **phase** is a group of {smallest} to {largest} iterations on one topic. Open a phase to see each of its iterations in detail.
+- A **track** says which area of the job a phase belongs to: data engineering, AI engineering, classic machine learning and so on. The table below lists the tracks. Their phases take turns, so that everything grows together. Each phase also says which phases it needs first, so you can follow one track and leave the others for later.
 - An **iteration** is one 30-minute session in one file: a quiz, a short theory, something to build, a second quiz and interview questions. How to work through one is described in [iterations/README.md](iterations/README.md).
-- A ★ marks the iterations worth the most in interviews: the ones that teach the questions asked most often, according to the three question banks in [questions/](questions/). If you are short of time before an interview, do the ★ iterations of the phases you need.
-- Phases whose number starts with **M** are optional. They are for machine learning engineering roles, and you can skip them without losing anything on the main path.
+- A ★ marks the iterations worth the most in interviews: the ones that teach the questions asked most often, according to the three question banks in [questions/](questions/). If you are short of time before an interview, do the ★ iterations of the phases you need, or follow the fast path for your job in [docs/coverage/roles.md](docs/coverage/roles.md).
+- Each phase names **the paper of the phase**: one famous paper (now and then a book or an essay) to read on the side and to retell in three minutes. 'Tell me about a paper you read lately' is an interview question too.
 """
 
 evolution_intro = """
-The product is not built in a straight line. Many parts start as the simplest thing that works and are replaced later, when you can measure why something better is needed. Some iterations are trials: you try an alternative, compare honestly, and keep whichever wins, even if that means going back to what you had. Each change ends with a short written decision (an ADR, which stands for 'architecture decision record') in [docs/decisions/](docs/decisions/). Real systems grow this way, and 'why did you change it?' is a favourite interview question.
+The product is not built in a straight line. Almost every part starts as the simplest thing that works, often as something we wrote by hand, and is replaced later, when a measurement shows why something better is needed. Some iterations are trials: you try an alternative, compare honestly, and keep whichever wins, even if that means going back to what you had. Each change ends with a short written decision (an ADR, which stands for 'architecture decision record') in [docs/decisions/](docs/decisions/). Real systems grow this way, and 'why did you change it?' is a favourite interview question.
 
-The number in brackets is the iteration in which each step happens.
+The number in brackets is the iteration in which each step happens. The column *Tracks* shows which areas of the job a part passes through: many parts start in one area and are finished in another.
 """
 
 banks_intro = """
-The folder [questions/](questions/) holds three lists of 500 interview questions each, with an estimate of how often each question is asked. Every question is assigned to at least one iteration, and the script that builds this page refuses to finish if one is missing. The main path covers the data engineering and AI engineering lists completely, and the part of the machine learning list that deals with language models. The optional phases cover the rest of the machine learning list.
+The folder [questions/](questions/) holds three lists of interview questions, 500 in each: one for data engineers, one for AI engineers and one for machine learning engineers, all at the senior and staff level. For every question a list estimates how often the question is asked. The machine learning list does this for four kinds of company as well: large technology companies, AI labs, companies in the UAE and the Russian-speaking market. Every one of the {questions} questions is assigned to at least one iteration, and the script that builds this page refuses to finish if one is missing. The lists are written in Russian. The iteration pages retell each of their questions in English.
 """
 
 coverage_intro = """
@@ -47,47 +61,67 @@ Every question in the three question banks in [questions/](../../questions/) is 
 
 [[stage]]
 id = 1
-title = "Foundations"
-short = "Talk to a model, query a database, search documents, measure quality, write a pipeline, model data"
-summary = "The basics of both jobs. You talk to a model, query a database, search documents, measure quality, write a pipeline, teach the assistant to write SQL, and model data. At the end you have a small working assistant and you are ready for the first rounds of both kinds of interview: SQL, data modeling, RAG and evaluation."
+title = "First steps"
+short = "Talk to a model, query a database, train a first model, search documents, measure quality, write gradient descent and the first models by hand"
+summary = "The basics of all three jobs. You talk to a language model, query the shop's database, and walk the whole road of machine learning once with the smallest possible model. Then the assistant learns to answer from documents and gets an exam, your SQL grows to the level of an interview round, and you write gradient descent and the first models by hand. At the end you have a small working assistant and a first predictive model, and you are ready for the opening rounds: SQL, answering from documents, evaluation and linear models."
 
 [[stage]]
 id = 2
-title = "The core of both jobs"
-short = "An agent that chooses its own steps; scheduled pipelines, a lakehouse and Spark; security and trusted data"
-summary = "The assistant becomes an agent that chooses its own steps, and the data platform becomes a real one: scheduled pipelines, a lakehouse, Spark. Search gets better, and both halves get their safety nets: security for the assistant, quality and governance for the data."
+title = "First products"
+short = "A nightly pipeline, honest metrics, an assistant that writes SQL, a model served as an API, tables built for questions, boosted trees, an agent that chooses its own steps"
+summary = "Each part becomes something that other people could use. The data gets a nightly pipeline and tables designed for questions. The assistant learns to answer questions about the numbers by writing SQL, and then becomes an agent that chooses its own steps. The first model is measured honestly, goes live as a web service, and is replaced by boosted trees that you first write by hand. At the end the agent asks that model for a prediction: the first place where the three jobs meet."
 
 [[stage]]
 id = 3
-title = "Production"
-short = "A model gateway, live streams of events, quality measured on real traffic, a product with a chat page and a login"
-summary = "Everything learns to run all day for many users: a gateway in front of the models, live streams of events, quality measured on real traffic, and a product with a web page and a login. One shared phase covers classic system design."
+title = "The core of each job"
+short = "Scheduled pipelines and tested SQL, features, better search, statistics and a first A/B test, a lakehouse, the rest of the classic models, an agent platform"
+summary = "The daily work of each job. Pipelines run on a schedule, tables are built by tested SQL, and the data moves into a lakehouse. The assistant's search gets keywords, a stronger model that reorders the results, and an index that you first build by hand. The agent gets shared tools, memory and saved state. On the machine learning side you turn raw tables into features, learn the statistics that decide whether B is really better than A, and write the rest of the classic models by hand."
 
 [[stage]]
 id = 4
-title = "Depth"
-short = "The inside of a model and of a database, fast inference, data for AI, fine-tuning, platform design"
-summary = "You open the boxes: the inside of a language model and of a database, fast inference on your own graphics cards, the data machinery behind AI, fine-tuning, and platform design at the level of senior interviews."
+title = "Deep learning and big data"
+short = "Backpropagation and our own autograd engine, the tricks that make deep networks train, eight graphics cards, pictures, sequences and embeddings, generators and smaller models; Spark; trusted data; security for the assistant"
+summary = "You work out backpropagation with pen and paper, and then write your own engine that does it automatically. With PyTorch you learn what makes deep networks train, how to use one graphics card well and then all eight, and the classic networks for pictures and for sequences. Then networks that make pictures, models that stand on a trained one, and small, fast models such as a filter for harmful text. Next to this, the data platform learns to spread a large job over many machines with Spark, and to be trusted: every table gets checks, an owner and protection for personal data. The assistant gets its defences against attacks."
 
 [[stage]]
 id = 5
-title = "Capstone"
-short = "The system improves from its own use; a final benchmark, a write-up and two mock interviews"
-summary = "The system starts to improve from its own usage, you measure everything one last time, and you turn the project into a write-up, a set of stories and two full mock interviews."
+title = "Our own language model, and systems that run all day"
+short = "Our own tokenizer, transformer and GPT, trained from nothing on eight graphics cards; safe releases; a gateway in front of the models; live streams of events; quality measured on live traffic"
+summary = "Two things happen side by side. You build a language model from an empty file: the tokenizer, attention, the transformer, and a GPT of about a hundred million parameters trained on all eight cards. And everything built so far learns to run all day for many users: models are released in small steps that can be undone with one command, every call to a language model passes through one gateway, live events flow through Kafka, and the assistant's quality is measured on live traffic, which a crowd of made-up users provides."
 
 [[stage]]
 id = 6
-title = "Optional: machine learning engineering"
-short = "Classic models, deep learning, recommendations, experiments, the ML design round"
-summary = "Extra phases for machine learning roles: classic models, deep learning, recommendation and search ranking, experiments, model training and the ML design round. Each one says which phases it needs first."
+title = "From a language model to a finished assistant"
+short = "The modern parts of a language model, fine-tuning with LoRA and DPO, fast serving, stream processing and change capture, a product with a chat page and a login"
+summary = "Your GPT gets the parts that current models have, learns to answer in a chat, and is steered by preferences. A large open model is adapted to Orbit's house style on one graphics card, with training data taken from the assistant's own conversations, and it moves into an inference engine that serves many users at once. The data platform learns to process streams correctly and to pick up every change in the shop's database within seconds. The stage ends with a product: a chat page with a login, started by one command."
+
+[[stage]]
+id = 7
+title = "Recommendations, search and ads"
+short = "A two-stage recommender that goes live, product search with a trained ranker, click prediction and an auction; the inside of a database; backend and distributed systems"
+summary = "The largest use of machine learning in industry, and the most common design question. You build the shop's recommender from a list of best-sellers to two towers and a live service, and learn ranking for several goals on the feed of short videos. Then come product search, which the assistant gets as a new tool, and a small ad system in which the model's probabilities are multiplied by money. Two shorter phases open boxes that you have used for a long time: the inside of a database, and the building blocks of backend systems."
+
+[[stage]]
+id = 8
+title = "Production at scale"
+short = "A feature platform with a live stream, knowledge that stays fresh, monitoring and automatic retraining, an experimentation service, platform design, scale and cost"
+summary = "Everything learns to run every day without you. Features move into one platform that serves both training and live requests. The assistant's knowledge updates within minutes of a document changing. A model that slowly gets worse is noticed and trains itself again. Experiments are planned and read correctly. The last phases look at the data platform and at the training platform with the eyes of a staff engineer: scale, cost and many teams."
+
+[[stage]]
+id = 9
+title = "Interview craft and capstone"
+short = "The design round, every format of coding round, stories with numbers, one command that starts everything, a demo page, the final benchmark, mock interviews for all three jobs"
+summary = "You turn what you built into what an interview asks for: one-page designs and mock design rounds, every format of coding round against the clock, and stories with numbers. The project gets its last polish: the system improves from its own use, one command starts it on an empty machine, a page shows it, and one table measures it. The course ends with full mock interviews for data engineering, AI engineering and machine learning engineering."
 
 # ----------------------------------------------------------------------------- evolution log
 # Each step is ["what the part looks like", "the exact title of the iteration where it happens"].
+# The steps of a chain are in the order of the course. The script checks both things.
+
+# ------------------------------------------------------------ the data platform
 
 [[chain]]
 part = "Where analytical data lives"
-track = "DE"
-why = "A database built for taking orders is slow at adding up millions of rows. Plain files are cheap but unsafe, so they get a table format, then layers, then a fast store for questions that must be answered in under a second."
+why = "A database built for taking orders is slow at adding up millions of rows. Plain files are cheap but unsafe, so they get a table format, then layers, then a serving store for questions that must be answered in under a second."
 steps = [
   ["PostgreSQL", "Meet the data: load the shop into Postgres"],
   ["DuckDB on Parquet files", "Row store or column store?"],
@@ -98,39 +132,37 @@ steps = [
 
 [[chain]]
 part = "The engine that processes data"
-track = "DE"
 why = "You move to a cluster when one machine is no longer enough, and you move the small jobs back when you have measured that the cluster costs more than it gives."
 steps = [
   ["plain Python", "A small pipeline: read, check, write"],
-  ["pandas, Polars and DuckDB", "pandas, Polars and DuckDB"],
+  ["DuckDB on Parquet files", "Row store or column store?"],
+  ["Trino reads and writes the Iceberg tables", "Iceberg tables: safe changes on plain files"],
   ["Spark on a cluster", "Spark basics: lazy tables"],
   ["small jobs go back to DuckDB", "Do we need Spark at all?"],
 ]
 
 [[chain]]
 part = "Scheduling"
-track = "DE"
-why = "Cron cannot express 'run this after that'. Building a tiny scheduler shows what the real tools do, and trying a second tool shows what your first choice costs you."
+why = "Cron cannot express 'run this after that'. Building a tiny scheduler shows what the real tools do, and trying a second tool shows what your first choice costs you. Once the scheduler runs the data pipelines, the training of the models moves onto it as well."
 steps = [
   ["cron", "Run it every night: cron"],
   ["a home-made runner", "A scheduler from scratch"],
   ["Airflow", "Airflow: the first DAG"],
   ["trial of Dagster", "A second opinion: Dagster and Prefect"],
+  ["the same scheduler trains the models", "Scheduling the pipelines"],
 ]
 
 [[chain]]
 part = "How tables are built"
-track = "DE"
 why = "SQL hidden in scripts cannot be tested or reviewed, and a number defined in five places has five values."
 steps = [
-  ["SQL inside Python scripts", "A small pipeline: read, check, write"],
-  ["dbt models with tests", "dbt: SQL as code"],
+  ["SQL inside Python scripts", "A star schema for the shop"],
+  ["dbt models", "dbt: SQL as code"],
   ["one definition for each metric", "Define a number once: the semantic layer"],
 ]
 
 [[chain]]
 part = "How the shop's data arrives"
-track = "DE"
 why = "A nightly copy is a day old and misses rows that changed twice. Reading the database's own journal of changes gives every change within seconds."
 steps = [
   ["one load of files", "Meet the data: load the shop into Postgres"],
@@ -140,36 +172,34 @@ steps = [
 
 [[chain]]
 part = "Batch and streaming"
-track = "DE"
 why = "Two pipelines that compute the same number will sooner or later disagree. One pipeline is simpler, once the stream can be replayed."
 steps = [
-  ["nightly batch only", "Review: a daily batch pipeline"],
-  ["a stream next to the batch (Lambda)", "Kafka basics"],
-  ["one stream that can replay history (Kappa)", "Lambda, then Kappa"],
+  ["nightly batch only", "Run it every night: cron"],
+  ["a stream next to the batch", "Kafka basics"],
+  ["one stream that can replay history (the Kappa design)", "Lambda, then Kappa"],
 ]
 
 [[chain]]
 part = "Stream processing"
-track = "DE"
-why = "Hand-written consumers cannot cope with late events, windows and state. An engine can, and the choice between engines is made by measuring."
+why = "Hand-written consumers cannot cope with late events, windows and state. An engine can, and the choice between engines is made by measuring. Later the same engine computes the features of a model."
 steps = [
   ["hand-written consumers", "Kafka basics"],
   ["a stream processing engine", "Flink, Spark Structured Streaming or Kafka Streams?"],
+  ["the engine also computes features for the fraud model", "Features from a stream"],
 ]
 
 [[chain]]
 part = "Data quality"
-track = "DE"
-why = "Checks written inside one script protect one script. Quality has to become a property of every table, agreed with the teams that produce the data."
+why = "Checks written inside one script protect one script. Quality has to become a property of every table, agreed with the teams that produce the data, and a model needs the same protection before it trains."
 steps = [
   ["a few checks in Python", "A small pipeline: read, check, write"],
   ["tests inside dbt", "Tests, contracts and snapshots in dbt"],
-  ["a quality framework with contracts", "A data quality framework"],
+  ["checks that stop bad data before a model sees it", "Check the data before the model sees it"],
+  ["one quality framework for every table", "A data quality framework"],
 ]
 
 [[chain]]
 part = "The assistant's knowledge base"
-track = "DE"
 why = "Knowledge that is loaded by hand goes stale, and nobody notices until the assistant quotes a rule that was changed a month ago."
 steps = [
   ["a script run by hand", "The whole RAG pipeline"],
@@ -177,9 +207,22 @@ steps = [
   ["updates within minutes", "Fresh knowledge: updates and deletes"],
 ]
 
+# ------------------------------------------------------------ the assistant
+
+[[chain]]
+part = "What the assistant can do"
+why = "Each skill is added when the part of Orbit behind it exists: the handbook, the tables, the first model, the shop's search. This is where the three jobs meet: the assistant is only as good as the data and the models it can reach."
+steps = [
+  ["answers from the company handbook", "The whole RAG pipeline"],
+  ["answers about the numbers by writing SQL", "Text-to-SQL, version one"],
+  ["chooses between the handbook and the database by itself", "The data agent, version one"],
+  ["asks our own model for a prediction", "The agent asks a model"],
+  ["helps customers with their orders", "The support assistant"],
+  ["searches the shop and recommends products", "The assistant goes shopping"],
+]
+
 [[chain]]
 part = "Where vectors are stored"
-track = "AI"
 why = "Each step answers a limit of the one before: a file must be reloaded on every start, one database server is not enough for hundreds of millions of vectors, and vectors from two embedding models cannot be mixed."
 steps = [
   ["a NumPy file in memory", "Search by meaning in NumPy"],
@@ -189,8 +232,17 @@ steps = [
 ]
 
 [[chain]]
-part = "Search"
-track = "AI"
+part = "How the nearest vectors are found"
+why = "Comparing with every vector is exact and too slow for millions of products. Building the shortcuts by hand shows what a library does for you, and what it costs in missed neighbours."
+steps = [
+  ["every vector compared with the question", "Search by meaning in NumPy"],
+  ["two shortcuts built by hand: groups of vectors, and a network of neighbours", "How vector indexes work"],
+  ["groups of vectors for millions of products, plus hashes", "Nearest neighbours, approximately"],
+  ["FAISS, the standard library for vector search", "From our index to a library"],
+]
+
+[[chain]]
+part = "The assistant's search"
 why = "Each stage fixes a kind of question the stage before gets wrong, and each has to prove itself on the same exam."
 steps = [
   ["search by meaning only", "Search by meaning in NumPy"],
@@ -200,30 +252,29 @@ steps = [
 ]
 
 [[chain]]
-part = "How quality is measured"
-track = "AI"
+part = "How the assistant's quality is measured"
 why = "What you cannot measure you cannot improve, and what you measure by hand you soon stop measuring."
 steps = [
   ["reading answers by eye", "Why RAG fails"],
   ["a golden set with scores", "Build a golden set"],
   ["an automatic gate for every change", "The eval harness and the gate"],
   ["experiments on live traffic", "A/B testing an AI feature"],
-  ["the system writes its own exam", "The feedback loop"],
+  ["bad conversations become new exam questions", "Feedback from users"],
+  ["the whole loop runs by itself", "The feedback loop"],
 ]
 
 [[chain]]
 part = "Text-to-SQL"
-track = "AI"
 why = "A model that guesses how 'revenue' is defined will guess differently each time. Giving it one agreed definition removes a whole class of wrong answers."
 steps = [
   ["the model sees the raw tables", "Text-to-SQL, version one"],
   ["examples chosen for each question", "Examples that fit the question"],
   ["metrics come from the semantic layer", "Define a number once: the semantic layer"],
+  ["it reads the gold tables of the lakehouse", "Bronze, silver, gold"],
 ]
 
 [[chain]]
 part = "Who decides the next step"
-track = "AI"
 why = "An agent is worth its cost only where fixed steps are not enough. A framework or a team of agents is kept only if it wins the measurement."
 steps = [
   ["fixed steps written by us", "The whole RAG pipeline"],
@@ -234,7 +285,6 @@ steps = [
 
 [[chain]]
 part = "Tools"
-track = "AI"
 why = "Tools written inside one agent can be used by that agent only. A shared protocol lets any application use them."
 steps = [
   ["Python functions inside the agent", "Function calling"],
@@ -244,7 +294,6 @@ steps = [
 
 [[chain]]
 part = "Memory"
-track = "AI"
 why = "The whole history stops fitting into the context, a crash loses everything, and users expect to be remembered."
 steps = [
   ["the whole history in every prompt", "Messages, roles and the context window"],
@@ -254,19 +303,7 @@ steps = [
 ]
 
 [[chain]]
-part = "How the model is run"
-track = "AI"
-why = "Plain code serves one person at a time. An inference engine serves hundreds at once on the same hardware."
-steps = [
-  ["plain Python code", "Setup and first LLM call"],
-  ["a simple API server", "Serve the model as an API"],
-  ["the vLLM inference engine", "Inference engines"],
-  ["one base model with many adapters", "Many adapters, many tenants"],
-]
-
-[[chain]]
 part = "How applications call the model"
-track = "AI"
 why = "When every application calls the model directly, there is no single place to limit, measure or pay for anything."
 steps = [
   ["direct calls with retries", "A client that survives errors"],
@@ -275,41 +312,53 @@ steps = [
 ]
 
 [[chain]]
-part = "The model itself"
-track = "AI"
-why = "A large general model is the easiest start and the most expensive way to run one narrow task for ever."
+part = "How the assistant's model is run"
+why = "Plain code serves one person at a time. An inference engine serves hundreds at once on the same hardware, and one base model can then carry a small adapter for every team."
+steps = [
+  ["plain Python code", "Setup and first LLM call"],
+  ["a simple API server", "Serve the model as an API"],
+  ["the vLLM inference engine", "From our loop to an inference engine"],
+  ["one base model with many adapters", "Many adapters on one base"],
+]
+
+[[chain]]
+part = "The model behind the assistant"
+why = "A large general model is the easiest start and the most expensive way to run one narrow task for ever. Each step is kept only if the same exam says that it helped."
 steps = [
   ["a general model as downloaded", "Setup and first LLM call"],
-  ["the same model in fewer bits", "Quantization"],
-  ["a small model trained on our data", "Fine-tune on one graphics card"],
-  ["a small model taught by the large one", "Distillation"],
+  ["training examples taken from the assistant's own conversations", "Training data from your own system"],
+  ["adapted to Orbit's house style with small extra weights", "QLoRA on the large model"],
+  ["the small model behind the gateway is taught by the large one", "Made-up data that helps"],
+  ["the same model in fewer bits, measured on the exam", "Fewer bits for a big model"],
+  ["the adapted model answers the users, if a live comparison supports it", "Serve the fine-tuned model"],
 ]
 
 [[chain]]
 part = "How people use it"
-track = "AI"
 why = "Each step brings the product closer to a real user, and brings new problems: streaming, login, the limits of human patience."
 steps = [
   ["the command line", "Setup and first LLM call"],
   ["a web API", "The API service"],
   ["a chat page with a login", "The chat page"],
   ["voice", "Voice"],
+  ["one page that shows the whole of Orbit", "The demo page"],
 ]
+
+# ------------------------------------------------------------ what the parts share
 
 [[chain]]
 part = "Caching and fast storage"
-track = "DE+AI"
-why = "Building the small versions shows what the real tool does for you. The semantic cache is a trial, because a cache that returns a wrong answer is worse than no cache."
+why = "Building the small versions shows what the real tool does for you, and they are also the practical coding tasks of AI labs. The semantic cache is a trial, because a cache that returns a wrong answer is worse than no cache."
 steps = [
-  ["an LRU cache in memory", "Drill: an LRU cache"],
+  ["a cache in memory that forgets the answer unused for longest", "Drill: an LRU cache"],
   ["exact cache, trial of a semantic cache", "Caching: exact, then by meaning"],
-  ["our own key-value store", "Drill: a key-value store in four levels"],
-  ["Redis", "From our own store to Redis"],
+  ["our own key-value store, written as a drill", "Drill: a key-value store, levels three and four"],
+  ["Redis takes over the cache and the counters of the gateway", "From our own store to Redis"],
+  ["Redis also holds the newest features of the models", "The online store"],
 ]
 
 [[chain]]
 part = "Where chat history is stored"
-track = "DE+AI"
 why = "'SQL or NoSQL?' is easier to answer after storing the same data both ways and measuring."
 steps = [
   ["PostgreSQL tables", "State and checkpoints"],
@@ -318,11 +367,159 @@ steps = [
 
 [[chain]]
 part = "How everything is started"
-track = "DE+AI"
 why = "A project that only its author can start is not finished. Kubernetes is a trial: it solves problems that a single server does not have."
 steps = [
   ["one container", "Meet the data: load the shop into Postgres"],
-  ["one command for the whole product", "One command starts everything"],
-  ["trial of Kubernetes", "Kubernetes in one evening"],
+  ["a container for the model service, started together with the services around it", "In a box: containers"],
+  ["trial of Kubernetes, the system that runs containers on many machines", "Kubernetes in thirty minutes"],
+  ["one command for the whole assistant", "One command starts everything"],
   ["infrastructure described in code", "Infrastructure as code"],
+  ["the whole of Orbit starts on an empty machine", "A clean start on an empty machine"],
+]
+
+# ------------------------------------------------------------ the models
+
+[[chain]]
+part = "The first product model: will this order be late?"
+why = "The simplest guess sets the bar, and every later model must beat the one before on the same exam. On tables of data, boosted trees win."
+steps = [
+  ["the guess 'always on time'", "The first prediction"],
+  ["a ready-made logistic regression on three columns", "The first model, end to end"],
+  ["the same model written by hand, to see inside it (the product keeps the library's version)", "Logistic regression by hand"],
+  ["boosted trees, from the LightGBM library", "A stronger model takes over"],
+]
+
+[[chain]]
+part = "The neural network library"
+why = "You write the engine once to understand it, and then use the tool that everybody uses. Our engine stays as the reference that we understand line by line."
+steps = [
+  ["NumPy, with every gradient worked out by hand", "A two-layer network by hand"],
+  ["our own autograd engine", "Our own autograd: whole tensors"],
+  ["PyTorch", "From our engine to PyTorch"],
+]
+
+[[chain]]
+part = "How a network is trained"
+why = "Each step removes the limit of the one before: speed, the memory of one card, a crash in the ninth hour, a model that does not fit on a card."
+steps = [
+  ["one card, full precision", "The training loop, properly"],
+  ["half precision", "Half precision on a V100"],
+  ["eight cards at once", "Two GPUs, then eight"],
+  ["runs that continue after a crash", "Runs that survive a crash"],
+  ["weights shared out between the cards", "Sharing the weights: ZeRO and FSDP"],
+]
+
+[[chain]]
+part = "Our language model"
+why = "The same model grows from a table of counts into an assistant. Each step is small enough to understand, and each is measured against the one before."
+steps = [
+  ["a table that counts pairs of letters", "The simplest language model: counting pairs"],
+  ["a tiny GPT on Shakespeare", "A tiny GPT that writes"],
+  ["about 100 million parameters, trained on eight cards", "Start the big run"],
+  ["the parts that current models use", "A modern block"],
+  ["the modern version, trained on the same budget", "The second big run"],
+  ["answers in a chat", "From text predictor to assistant"],
+  ["steered by preferences", "DPO: preferences without a judge"],
+]
+
+[[chain]]
+part = "How our own model writes text"
+why = "Our own loop shows where the time and the memory go, and each step removes one waste. The loop stays ours to the end: it is the engine we understand line by line, next to the ready-made engine that serves the assistant."
+steps = [
+  ["a plain loop that computes everything again for each token", "A tiny GPT that writes"],
+  ["temperature, top-k and top-p", "Sampling: temperature, top-k and top-p"],
+  ["a KV cache", "The KV cache"],
+  ["many requests in one batch", "Many users at once: batching"],
+  ["answers sent piece by piece, and in an exact form", "Streaming and exact formats"],
+]
+
+[[chain]]
+part = "Recommendations"
+why = "Best-sellers are a strong baseline, and every step for the shop must beat them on the same exam. The ranker is first learned on the feed, where the logs say what was shown. The full system replaces them only when the numbers justify it."
+steps = [
+  ["best-sellers for everybody", "Most popular, and how to keep score"],
+  ["matrix factorisation", "Matrix factorisation by hand"],
+  ["two towers and a search for the nearest vectors", "Two towers"],
+  ["a ranker on top, learned on the feed of videos: boosted trees", "A ranker from boosted trees"],
+  ["a neural ranker with several goals", "Many goals, one score"],
+  ["one live service for the shop: candidates and a ranker", "The recommender goes live"],
+  ["a last step that reorders the list for variety", "Not ten of the same"],
+]
+
+[[chain]]
+part = "Product search"
+why = "Keywords fail on typos and on meaning, vectors fail on exact names, and neither knows which result people want. Each layer is added when the failed queries of the layer before demand it."
+steps = [
+  ["keywords", "Search, version one"],
+  ["the query is repaired and understood first", "Understand the query"],
+  ["plus search by meaning", "Search by meaning"],
+  ["a trained ranker on top", "Learning to rank for search"],
+]
+
+[[chain]]
+part = "The click model for ads"
+why = "A better order is not enough when a probability is multiplied by money. The probability itself must be right."
+steps = [
+  ["logistic regression on hashed ids", "Predicting clicks on ads"],
+  ["trees and a neural network, with repaired probabilities", "Honest probabilities for ads"],
+]
+
+# ------------------------------------------------------------ the machine learning platform
+
+[[chain]]
+part = "Where features come from"
+why = "A feature that is computed in five places has five values. One definition must serve both the training and the live request, and some features cannot wait for the nightly job."
+steps = [
+  ["computed inside each script", "The first model, end to end"],
+  ["one tested pipeline that is safe to run twice", "SQL for features"],
+  ["an offline store with the full history", "The offline store"],
+  ["an online store for live requests", "The online store"],
+  ["computed from a stream of events", "Features from a stream"],
+  ["trial of Feast, a ready-made feature store", "Our own store or a framework?"],
+]
+
+[[chain]]
+part = "How a model reaches users"
+why = "The first model went live in one step, and nobody would have noticed if it had been broken. Each later step makes a release slower to harm users and faster to undo."
+steps = [
+  ["a file loaded by a script", "The first model, end to end"],
+  ["a web service", "A prediction service"],
+  ["a container, and automatic checks on every change", "A pipeline that guards the door"],
+  ["shadow mode", "Shadow mode"],
+  ["a small share of the requests first (a canary)", "Canary and blue-green"],
+  ["a way back that takes one command, practised on a planted failure", "Game day: roll back"],
+]
+
+[[chain]]
+part = "How we decide that a model is better"
+why = "A higher score on old data is a hope. The decision gets safer with every step: a score on data set aside, a range around the score, and at last users who are split at random. Our users are simulated, and the method is the one used on real people."
+steps = [
+  ["one score on data set aside", "The first model, end to end"],
+  ["an honest range around the score", "Is the difference real?"],
+  ["an A/B test", "The first A/B test"],
+  ["a full experiment for a ranking model", "An A/B test for a ranking model"],
+  ["less noise, so shorter tests", "Less noise: CUPED"],
+]
+
+[[chain]]
+part = "How a model is trained again"
+why = "A model trained once gets worse while nobody is looking. Training becomes something that can be repeated exactly, then a schedule, then a loop that runs without a person, and at last the oldest script moves onto it too."
+steps = [
+  ["by hand, when somebody remembers", "The first model, end to end"],
+  ["every run recorded, and any past version can be built again", "Which model is the real one? A registry"],
+  ["every night, by the scheduler of the data platform", "Scheduling the pipelines"],
+  ["when an alarm says so, and released without a person", "Retraining without hands"],
+  ["the first training script moves onto the shared pipeline", "Paying back a debt: a migration"],
+]
+
+[[chain]]
+part = "What we watch"
+why = "Ordinary software fails loudly, and a model fails quietly. Each step lets you see an earlier sign of trouble."
+steps = [
+  ["the response time of one service", "A prediction service"],
+  ["speed, errors, cost and the quality of the assistant's answers", "Watching a live AI system"],
+  ["the speed and the queues of the inference engine", "Watching the service"],
+  ["four layers of numbers on one screen", "What to watch"],
+  ["drift measures we wrote ourselves", "The world moved: drift by hand"],
+  ["practised on a planted failure", "Game day: the silent feature"],
 ]

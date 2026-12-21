@@ -1,0 +1,116 @@
+[phase]
+id = "12"
+slug = "data-modeling"
+title = "Tables built for questions"
+track = "DE"
+stage = 2
+story = """
+The shop's database was designed for taking orders, not for answering questions. Analysts need tables shaped differently: one table of events in the middle, with tables that describe them around it. Designing such tables is called data modeling, and it has its own interview round. In this phase you build the shop's analytical model step by step, including the hardest part: remembering how things looked in the past.
+"""
+outcome = "A clean analytical model of the shop (a star schema) that keeps history correctly, and you can design such a model for an unfamiliar business on a whiteboard in thirty minutes."
+needs = ["analytics-sql"]
+paper = "Ralph Kimball and Margy Ross, *The Data Warehouse Toolkit* (third edition, 2013), chapters 1 and 3. A book this time: the first chapter explains facts and dimensions, and the third walks through the four steps of designing a star schema."
+
+[[iteration]]
+title = "Grain, facts and dimensions"
+type = "Scratch"
+do = "Every analytical table must answer one question first: what does one row mean? One order, one item in an order, or one day of sales? Decide this for the shop, then sort its columns into numbers you add up and descriptions you filter by."
+terms = "grain, fact table, dimension table, measure, additive, semi-additive and non-additive measure, date dimension"
+ask = "What is the grain of a fact table, and why do you decide it first?"
+bank = "DE 72 74 89"
+
+[[iteration]]
+title = "A star schema for the shop"
+type = "Build"
+do = "Build the model, in a schema of its own in the PostgreSQL database, next to the shop's tables: one table of order items in the middle, with customers, products, sellers and dates around it. Then write the same business question against the old tables and the new ones, and compare."
+terms = "star schema, snowflake schema, dimensional modeling, data warehouse, staging table, degenerate dimension, junk dimension"
+ask = "Design a star schema for an online shop."
+bank = "DE 71 77 90 99"
+
+[[iteration]]
+title = "Keys"
+type = "Build"
+do = "The source system's identifiers change, repeat and sometimes disappear. Give every row in your own tables a key that you control, and decide what to do with an order that points to a customer you have never seen."
+terms = "natural key, surrogate key, business key, hash key, unknown member, referential integrity"
+ask = "Surrogate key or natural key: which do you use, and why?"
+bank = "DE 78"
+
+[[iteration]]
+title = "One big table or a star?"
+type = "Lab"
+do = "Some teams put everything into one wide table with hundreds of columns. Build both versions and compare speed, size and how easy they are to change. Then look at the same choice for click events whose fields keep changing."
+terms = "one big table (OBT), wide table, denormalization, nested and repeated fields, entity-attribute-value (EAV), pre-aggregated rollup"
+ask = "When is one wide table better than a star schema?"
+bank = "DE 79 96 115 117 119"
+
+[[iteration]]
+title = "History: slowly changing dimensions"
+type = "Build"
+do = "A customer moves to another city. Should last year's orders now count for the new city? Usually not. Store each version of the customer with the dates it was valid, so that old orders keep pointing to the old city."
+terms = "slowly changing dimension (SCD), type 1, type 2, type 3, valid-from and valid-to dates, current flag, MERGE, mini-dimension"
+ask = "Explain slowly changing dimensions of type 1, 2 and 3. How do you load a type 2 table?"
+bank = "DE 63 73 75 103 104"
+
+[[iteration]]
+title = "The right version at the right time"
+type = "Build"
+do = "Join each order to the version of the customer that was valid on the day of the order, not today's version. Then handle the awkward cases: an order that arrives a week late, and an order for a customer whose record has not arrived yet."
+terms = "point-in-time join, as-of join, late-arriving fact, late-arriving dimension, placeholder row"
+ask = "How do you join a fact table to the correct version of a type 2 dimension?"
+bank = "DE 82 101"
+
+[[iteration]]
+title = "Kinds of fact table"
+type = "Build"
+do = "Not every fact is a single event. Build three kinds for the shop: one row per payment, one row per product per day of stock, and one row per order that is updated as the order moves from 'paid' to 'delivered'. Add refunds and a second currency without breaking the totals. A script makes up the stock levels, the refunds and the second currency for this exercise."
+terms = "transaction fact, periodic snapshot, accumulating snapshot, factless fact table, adjustment row, currency conversion"
+ask = "What are the three kinds of fact table, and when do you use each?"
+bank = "DE 83 91 94 108 109"
+
+[[iteration]]
+title = "Many-to-many and hierarchies"
+type = "Build"
+do = "One order can use several discount codes, and one code is used by many orders (a small made-up table of codes is added for this). A product sits in a category inside a larger category (the made-up table from 'CTEs, subqueries and views'). Model both without counting anything twice."
+terms = "many-to-many relationship, bridge table, weighting factor, hierarchy, parent-child table, closure table"
+ask = "How do you model a many-to-many relationship in a star schema?"
+bank = "DE 81 102"
+
+[[iteration]]
+title = "From a business question to a schema"
+type = "Build"
+do = "Start from what the business wants to know, not from the data you happen to have. Go from a goal to the numbers that measure it, then to the tables those numbers need. Practise on advertising clicks and on experiments, and review a badly designed schema."
+terms = "business process, metric, product sense, north-star metric, conceptual, logical and physical model, schema review"
+ask = "The product team wants to measure engagement. Which metrics do you propose, and which tables do they need?"
+bank = "DE 76 107 118 123 124 125"
+
+[[iteration]]
+title = "Drill: model five businesses"
+type = "Drill"
+do = "Interviewers pick a business you know as a user and ask you to model it in half an hour. Practise the first two minutes of that round five times: for taxi rides, a social network, subscriptions, a rental marketplace and food delivery, name the main tables and say how they connect."
+terms = "entity, relationship, cardinality, whiteboard design, assumption"
+ask = "Design the data model for a ride-sharing app."
+bank = "DE 80 88 92 93 100 106 122"
+
+[[iteration]]
+title = "Kimball, Inmon and Data Vault"
+type = "Scratch"
+do = "There are three well-known schools of warehouse design, and interviewers like to ask you to compare them. Model one small example in each style and see what each one makes easy and what it makes hard."
+terms = "Kimball, Inmon, Data Vault, hub, link and satellite, conformed dimension, bus matrix, data mart, activity schema, anchor modeling"
+ask = "Compare the Kimball, Inmon and Data Vault approaches."
+bank = "DE 84 85 86 105 111 112"
+
+[[iteration]]
+title = "Drill: intervals and stacks in Python"
+type = "Drill"
+do = "Two families of coding tasks that data engineers meet often: merging time ranges that overlap (bookings, sessions, shifts), and using a stack to check that brackets are balanced."
+terms = "interval, merge intervals, sweep line, stack, sorting, two pointers"
+ask = "Merge all overlapping intervals in a list. What is the complexity?"
+bank = "DE 149 158 166 168 169; AI 415; ML 4 45 59"
+
+[[iteration]]
+title = "Review: the data modeling round"
+type = "Review"
+do = "A quiz on the whole phase and a short mock modeling round: ten minutes, one unfamiliar business, your reasoning said out loud. Then two interview habits: a story about a task that was unclear at the start, and how to talk about salary."
+terms = "requirements gathering, ambiguity, salary range, notice period"
+ask = "Tell me about a time when the requirements were unclear."
+bank = "DE 133 144; AI 463 487; ML 477"

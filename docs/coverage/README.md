@@ -4,51 +4,102 @@
 
 Every question in the three question banks in [questions/](../../questions/) is assigned to the iterations that prepare you for it. These pages are built by `scripts/build_roadmap.py` from the plan in `roadmap/`, and the script fails if a question has no iteration.
 
-| Bank | Questions | Covered | Expected questions in one loop | Full list |
+| Bank | Questions | Covered | Expected in one interview loop | Every question |
 |---|---|---|---|---|
-| Data engineering (DE) | 500 | 500 | 54 | [de.md](de.md) |
-| AI engineering (AI) | 500 | 500 | 114 | [ai.md](ai.md) |
-| ML engineering (ML) | 500 | 500 | 57 | [ml.md](ml.md) |
+| Data engineering (DE) | 500 | 500 | about 54 | [de.md](de.md) |
+| AI engineering (AI) | 500 | 500 | about 114 | [ai.md](ai.md) |
+| Machine learning engineering (ML) | 500 | 500 | about 57 | [ml.md](ml.md) |
+
+*Expected in one interview loop* is the sum of the chances of all questions of a bank. A chance of 50% counts as half a question, so the sum says how many of the bank's questions you meet in one average loop.
+
+The same data from three more sides:
+
+- [The plan by section of a bank](sections.md): which iterations to do before which interview round or topic.
+- [The plan by job](roles.md): the phases and the fast path for a data engineer, an AI engineer and a machine learning engineer.
+- [Fast paths by kind of company](markets.md): the most valuable iterations for four kinds of company, for machine learning engineers.
+
+## How the stars are given
+
+A ★ marks the iterations that are worth the most in interviews. The script gives the stars out in four steps.
+
+1. A question belongs to the first iteration that covers it, because that is where it is taught.
+2. For each bank, the chances of the questions an iteration teaches are added up. An iteration that teaches three questions with chances of 50%, 20% and 10% is worth 0.8 *expected questions*: in one interview loop you can expect to meet 0.8 of them.
+3. For each bank, the iterations that teach at least one of its questions are put in order, the most expected questions first, and the best 30% are marked.
+4. An iteration gets a ★ if it is marked for at least one bank.
+
+The banks are ranked one by one because they do not count in the same way: the chances of the AI bank add up to about 114 questions, and those of the DE bank to about 54. One common ranking would hand most of the stars to one of the three jobs. The *Question bank* line of an iteration on its phase page shows which bank its questions come from, and so for which job it is worth the most.
+
+| Track | Iterations | With a ★ |
+|---|---|---|
+| DE | 148 | 56 |
+| AI | 118 | 65 |
+| ML | 106 | 32 |
+| DL | 52 | 10 |
+| LLM | 83 | 21 |
+| RecSys | 55 | 8 |
+| Platform | 76 | 8 |
+| Craft | 37 | 2 |
 
 ## Value by phase
 
-*New questions* counts the questions a phase teaches for the first time. *Covered so far* is the share of each bank's total chance that you have covered once you finish the phase. It shows how much interview value each phase adds, and where you could stop.
+*New questions* counts the questions a phase teaches for the first time, bank by bank. *Covered so far* is the share of each bank's total chance that you have covered once you finish the phase. It shows how much interview value each phase adds, and where you could stop.
 
 | Phase | Track | Iterations | New questions DE / AI / ML | Covered so far DE / AI / ML |
 |---|---|---|---|---|
 | [00 · Talk to a model](../../iterations/phase-00-llm-basics/README.md) | AI | 10 | 6 / 41 / 19 | 2% / 11% / 4% |
 | [01 · The shop's database](../../iterations/phase-01-sql-basics/README.md) | DE | 10 | 25 / 4 / 5 | 11% / 13% / 7% |
-| [02 · Ask the documents](../../iterations/phase-02-rag-basics/README.md) | AI | 10 | 3 / 27 / 11 | 12% / 22% / 11% |
-| [03 · Questions in SQL](../../iterations/phase-03-analytics-sql/README.md) | DE | 11 | 46 / 2 / 4 | 27% / 22% / 12% |
-| [04 · Prove it works](../../iterations/phase-04-evals/README.md) | AI | 11 | 3 / 36 / 11 | 27% / 30% / 14% |
-| [05 · The first pipeline](../../iterations/phase-05-python-pipelines/README.md) | DE | 12 | 32 / 4 / 13 | 36% / 31% / 17% |
-| [06 · Ask the data](../../iterations/phase-06-text-to-sql/README.md) | AI | 10 | 1 / 13 / 4 | 36% / 34% / 18% |
-| [07 · Tables built for questions](../../iterations/phase-07-data-modeling/README.md) | DE | 13 | 53 / 3 / 4 | 49% / 36% / 19% |
-| [08 · From chat to agent](../../iterations/phase-08-agents/README.md) | AI | 11 | 2 / 28 / 5 | 50% / 42% / 20% |
-| [09 · Pipelines on a schedule](../../iterations/phase-09-orchestration-dbt/README.md) | DE | 13 | 48 / 2 / 4 | 58% / 43% / 22% |
-| [10 · Better search](../../iterations/phase-10-retrieval/README.md) | AI | 13 | 5 / 30 / 15 | 59% / 49% / 24% |
-| [11 · The lakehouse](../../iterations/phase-11-lakehouse/README.md) | DE | 13 | 46 / 1 / 1 | 65% / 50% / 24% |
-| [12 · The agent platform](../../iterations/phase-12-agent-platform/README.md) | AI | 11 | 1 / 24 / 3 | 65% / 54% / 25% |
-| [13 · Big data: Spark](../../iterations/phase-13-spark/README.md) | DE | 14 | 55 / 4 / 9 | 75% / 55% / 27% |
-| [14 · Safety and security](../../iterations/phase-14-ai-security/README.md) | AI | 11 | 1 / 33 / 6 | 75% / 60% / 28% |
-| [15 · Trusted data](../../iterations/phase-15-data-quality-governance/README.md) | DE | 14 | 46 / 2 / 9 | 82% / 61% / 29% |
-| [16 · Running it for real](../../iterations/phase-16-llmops/README.md) | AI | 11 | 3 / 36 / 8 | 83% / 68% / 31% |
-| [17 · Streams I: Kafka](../../iterations/phase-17-kafka/README.md) | DE | 11 | 27 / 1 / 0 | 87% / 68% / 31% |
-| [18 · Quality in production](../../iterations/phase-18-online-evals/README.md) | AI | 11 | 1 / 25 / 18 | 87% / 73% / 34% |
-| [19 · Streams II: processing and change capture](../../iterations/phase-19-stream-processing-cdc/README.md) | DE | 13 | 38 / 1 / 0 | 92% / 73% / 34% |
-| [20 · The product](../../iterations/phase-20-product/README.md) | AI | 11 | 3 / 38 / 14 | 93% / 79% / 37% |
-| [21 · Backend and distributed systems](../../iterations/phase-21-backend-systems/README.md) | DE+AI | 11 | 6 / 15 / 10 | 93% / 81% / 39% |
-| [22 · Inside the model](../../iterations/phase-22-llm-internals/README.md) | AI | 12 | 0 / 25 / 34 | 93% / 85% / 46% |
-| [23 · Inside the database](../../iterations/phase-23-database-internals/README.md) | DE | 8 | 9 / 1 / 1 | 95% / 85% / 46% |
-| [24 · Fast and cheap](../../iterations/phase-24-inference/README.md) | AI | 12 | 1 / 33 / 27 | 95% / 90% / 50% |
-| [25 · Data for AI and ML](../../iterations/phase-25-data-for-ai/README.md) | DE | 13 | 18 / 7 / 17 | 96% / 91% / 54% |
-| [26 · Teaching the model](../../iterations/phase-26-fine-tuning/README.md) | AI | 14 | 0 / 49 / 38 | 96% / 97% / 63% |
-| [27 · The platform at scale](../../iterations/phase-27-platform-at-scale/README.md) | DE | 10 | 20 / 4 / 7 | 100% / 98% / 64% |
-| [28 · Flywheel and capstone](../../iterations/phase-28-capstone/README.md) | DE+AI | 10 | 1 / 11 / 4 | 100% / 100% / 65% |
-| [M1 · Classic machine learning](../../iterations/phase-m1-classic-ml/README.md) | ML | 13 | 0 / 0 / 49 | 100% / 100% / 75% |
-| [M2 · Deep learning](../../iterations/phase-m2-deep-learning/README.md) | ML | 9 | 0 / 0 / 34 | 100% / 100% / 81% |
-| [M3 · Recommendations, search and ads](../../iterations/phase-m3-recsys-search-ads/README.md) | ML | 11 | 0 / 0 / 42 | 100% / 100% / 90% |
-| [M4 · Experiments in depth](../../iterations/phase-m4-experiments/README.md) | ML | 6 | 0 / 0 / 21 | 100% / 100% / 92% |
-| [M5 · Training language models](../../iterations/phase-m5-llm-training/README.md) | ML | 4 | 0 / 0 / 9 | 100% / 100% / 93% |
-| [M6 · Machine learning system design](../../iterations/phase-m6-ml-system-design/README.md) | ML | 7 | 0 / 0 / 18 | 100% / 100% / 97% |
-| [M7 · Coding gym](../../iterations/phase-m7-coding-gym/README.md) | ML | 6 | 0 / 0 / 26 | 100% / 100% / 100% |
+| [02 · One model, end to end](../../iterations/phase-02-first-model/README.md) | ML | 8 | 0 / 1 / 6 | 11% / 13% / 11% |
+| [03 · Ask the documents](../../iterations/phase-03-rag-basics/README.md) | AI | 10 | 3 / 27 / 10 | 12% / 22% / 14% |
+| [04 · Questions in SQL](../../iterations/phase-04-analytics-sql/README.md) | DE | 11 | 46 / 2 / 4 | 27% / 23% / 15% |
+| [05 · Numbers, vectors and gradients](../../iterations/phase-05-numbers-and-gradients/README.md) | ML | 10 | 0 / 2 / 6 | 27% / 23% / 16% |
+| [06 · Prove it works](../../iterations/phase-06-evals/README.md) | AI | 10 | 3 / 34 / 7 | 27% / 30% / 17% |
+| [07 · Lines and curves: linear models by hand](../../iterations/phase-07-linear-models/README.md) | ML | 12 | 0 / 2 / 12 | 27% / 31% / 21% |
+| [08 · The first pipeline](../../iterations/phase-08-python-pipelines/README.md) | DE | 13 | 32 / 4 / 11 | 36% / 32% / 23% |
+| [09 · Is the model any good?](../../iterations/phase-09-measuring-models/README.md) | ML | 12 | 2 / 7 / 15 | 36% / 33% / 28% |
+| [10 · Ask the data](../../iterations/phase-10-text-to-sql/README.md) | AI | 10 | 1 / 13 / 4 | 36% / 36% / 29% |
+| [11 · Ship the first model](../../iterations/phase-11-ship-the-first-model/README.md) | Platform | 11 | 2 / 2 / 8 | 36% / 36% / 30% |
+| [12 · Tables built for questions](../../iterations/phase-12-data-modeling/README.md) | DE | 13 | 53 / 3 / 4 | 49% / 37% / 31% |
+| [13 · Trees, forests and boosting](../../iterations/phase-13-trees-and-boosting/README.md) | ML | 14 | 1 / 2 / 17 | 49% / 38% / 35% |
+| [14 · From chat to agent](../../iterations/phase-14-agents/README.md) | AI | 11 | 1 / 26 / 3 | 50% / 44% / 36% |
+| [15 · Pipelines on a schedule](../../iterations/phase-15-orchestration-dbt/README.md) | DE | 13 | 48 / 2 / 3 | 58% / 44% / 37% |
+| [16 · Features and data](../../iterations/phase-16-features-and-data/README.md) | ML | 8 | 0 / 1 / 8 | 58% / 44% / 38% |
+| [17 · Better search](../../iterations/phase-17-retrieval/README.md) | AI | 13 | 5 / 30 / 14 | 59% / 51% / 40% |
+| [18 · Chance, statistics and the first experiment](../../iterations/phase-18-statistics/README.md) | ML | 13 | 0 / 2 / 16 | 59% / 51% / 43% |
+| [19 · The lakehouse](../../iterations/phase-19-lakehouse/README.md) | DE | 12 | 41 / 1 / 1 | 65% / 52% / 44% |
+| [20 · The rest of the classic toolbox](../../iterations/phase-20-classic-toolbox/README.md) | ML | 15 | 1 / 1 / 18 | 65% / 52% / 46% |
+| [21 · The agent platform](../../iterations/phase-21-agent-platform/README.md) | AI | 11 | 1 / 24 / 3 | 65% / 56% / 47% |
+| [22 · Backpropagation and our own autograd](../../iterations/phase-22-backprop-and-autograd/README.md) | DL | 12 | 0 / 0 / 6 | 65% / 56% / 48% |
+| [23 · Big data: Spark](../../iterations/phase-23-spark/README.md) | DE | 14 | 57 / 2 / 4 | 76% / 57% / 49% |
+| [24 · Making deep networks train](../../iterations/phase-24-training-deep-nets/README.md) | DL | 14 | 0 / 6 / 20 | 76% / 58% / 53% |
+| [25 · Safety and security](../../iterations/phase-25-ai-security/README.md) | AI | 11 | 1 / 33 / 6 | 76% / 63% / 54% |
+| [26 · GPUs and training runs](../../iterations/phase-26-gpus-and-training-runs/README.md) | Platform | 12 | 1 / 2 / 12 | 76% / 63% / 56% |
+| [27 · Trusted data](../../iterations/phase-27-data-quality-governance/README.md) | DE | 13 | 46 / 1 / 2 | 83% / 63% / 57% |
+| [28 · Pictures, sequences and embeddings](../../iterations/phase-28-vision-sequences-embeddings/README.md) | DL | 14 | 0 / 4 / 13 | 83% / 64% / 59% |
+| [29 · Generative models, transfer and smaller models](../../iterations/phase-29-generative-and-small-models/README.md) | DL | 12 | 0 / 1 / 13 | 83% / 64% / 60% |
+| [30 · Serving and safe releases](../../iterations/phase-30-serving-and-releases/README.md) | Platform | 12 | 1 / 0 / 8 | 83% / 64% / 61% |
+| [31 · Running it for real](../../iterations/phase-31-llmops/README.md) | AI | 12 | 3 / 36 / 7 | 83% / 71% / 62% |
+| [32 · Tokens and attention](../../iterations/phase-32-tokens-and-attention/README.md) | LLM | 12 | 0 / 7 / 13 | 83% / 72% / 66% |
+| [33 · Streams I: Kafka](../../iterations/phase-33-kafka/README.md) | DE | 11 | 27 / 1 / 0 | 87% / 73% / 66% |
+| [34 · Our own GPT](../../iterations/phase-34-our-own-gpt/README.md) | LLM | 14 | 0 / 7 / 16 | 87% / 74% / 68% |
+| [35 · Quality in production](../../iterations/phase-35-online-evals/README.md) | AI | 10 | 1 / 24 / 11 | 87% / 78% / 70% |
+| [36 · Inside modern language models](../../iterations/phase-36-inside-modern-llms/README.md) | LLM | 16 | 0 / 8 / 16 | 87% / 79% / 73% |
+| [37 · Streams II: processing and change capture](../../iterations/phase-37-stream-processing-cdc/README.md) | DE | 13 | 38 / 1 / 0 | 92% / 79% / 73% |
+| [38 · Post-training: from a text predictor to an assistant](../../iterations/phase-38-post-training/README.md) | LLM | 20 | 1 / 23 / 22 | 92% / 83% / 76% |
+| [39 · Fast and cheap: serving language models](../../iterations/phase-39-llm-inference/README.md) | LLM | 21 | 0 / 33 / 19 | 92% / 87% / 79% |
+| [40 · The product](../../iterations/phase-40-product/README.md) | AI | 10 | 1 / 35 / 7 | 93% / 92% / 80% |
+| [41 · Recommendations I: finding candidates](../../iterations/phase-41-candidates/README.md) | RecSys | 14 | 0 / 0 / 15 | 93% / 92% / 83% |
+| [42 · Inside the database](../../iterations/phase-42-database-internals/README.md) | DE | 8 | 9 / 1 / 1 | 94% / 93% / 83% |
+| [43 · Recommendations II: ranking](../../iterations/phase-43-ranking/README.md) | RecSys | 11 | 0 / 0 / 9 | 94% / 93% / 85% |
+| [44 · Recommendations III: a system that lives](../../iterations/phase-44-living-recommender/README.md) | RecSys | 15 | 1 / 0 / 19 | 94% / 93% / 89% |
+| [45 · Search and ads](../../iterations/phase-45-search-and-ads/README.md) | RecSys | 15 | 0 / 1 / 15 | 94% / 93% / 91% |
+| [46 · Backend and distributed systems](../../iterations/phase-46-backend-systems/README.md) | Platform | 11 | 5 / 13 / 3 | 95% / 95% / 92% |
+| [47 · The feature platform](../../iterations/phase-47-feature-platform/README.md) | Platform | 11 | 3 / 1 / 5 | 95% / 95% / 92% |
+| [48 · Data for AI](../../iterations/phase-48-data-for-ai/README.md) | DE | 7 | 8 / 5 / 0 | 96% / 95% / 92% |
+| [49 · Monitoring, drift and retraining](../../iterations/phase-49-monitoring-and-retraining/README.md) | Platform | 8 | 2 / 1 / 5 | 96% / 96% / 94% |
+| [50 · Experiments in depth](../../iterations/phase-50-experiments/README.md) | ML | 14 | 0 / 0 / 19 | 96% / 96% / 96% |
+| [51 · The platform at scale](../../iterations/phase-51-platform-at-scale/README.md) | DE | 10 | 20 / 4 / 5 | 99% / 97% / 98% |
+| [52 · Scale: clusters, cost and big training](../../iterations/phase-52-scale/README.md) | Platform | 11 | 1 / 6 / 4 | 100% / 98% / 98% |
+| [53 · The ML design round](../../iterations/phase-53-ml-system-design/README.md) | Craft | 9 | 0 / 0 / 4 | 100% / 98% / 99% |
+| [54 · The coding rounds](../../iterations/phase-54-coding-gym/README.md) | Craft | 8 | 2 / 5 / 4 | 100% / 98% / 100% |
+| [55 · Stories and leadership](../../iterations/phase-55-stories/README.md) | Craft | 8 | 1 / 4 / 3 | 100% / 99% / 100% |
+| [56 · The capstone](../../iterations/phase-56-capstone/README.md) | Craft | 12 | 0 / 4 / 0 | 100% / 100% / 100% |

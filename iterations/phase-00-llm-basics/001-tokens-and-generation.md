@@ -368,14 +368,14 @@ An **agent** is an LLM that can also use **tools**: for example, run a SQL query
 
 ### Read more
 
-- Andrej Karpathy, *Let's build the GPT Tokenizer* (YouTube video): builds BPE from scratch, step by step.
+- Andrej Karpathy, [*Let's build the GPT Tokenizer*](https://www.youtube.com/watch?v=zduSFxRajkE) (YouTube video): builds BPE from scratch, step by step.
 - [Tiktokenizer](https://tiktokenizer.vercel.app): type any text and see how different models cut it into tokens.
 - Hugging Face blog, [*How to generate text*](https://huggingface.co/blog/how-to-generate): greedy, top-k and top-p, with examples.
-- Hugging Face Transformers docs, *Chat templates*.
+- Hugging Face Transformers docs, [*Chat templates*](https://huggingface.co/docs/transformers/chat_templating).
 
 ## Practice
 
-Type the commands in the terminal, inside the project folder (`cd ~/ai-data-agent`). `uv run python <file>` runs a Python file with the project's installed packages (see [Iteration 000](000-setup-and-first-llm-call.md)).
+Type the commands in the terminal, inside the project folder (`cd ~/orbit`). `uv run python <file>` runs a Python file with the project's installed packages (see [Iteration 000](000-setup-and-first-llm-call.md)).
 
 ### 1. Look at tokens (4 min)
 

@@ -1,0 +1,92 @@
+[phase]
+id = "06"
+slug = "evals"
+title = "Prove it works"
+track = "AI"
+stage = 1
+story = """
+The assistant answers questions, but how good is it? 'It looks fine to me' is not a measurement. In this phase you build an exam for the assistant: a fixed list of questions with known correct answers, and programs that score the search and the answers. From now on every change to the product must pass this exam. Interviewers ask about this more than about anything else in AI engineering, because it separates a demo from a product.
+"""
+outcome = "One command that runs the assistant on a fixed set of questions and prints a scorecard for the search and for the answers. A change that makes the scores worse is stopped before it reaches users."
+needs = ["rag-basics"]
+paper = "Lianmin Zheng and others, *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena* (2023). How far a grading model agrees with people, and where it is biased."
+
+[[iteration]]
+title = "Look at the answers first"
+type = "Lab"
+do = "Before measuring anything, read. In 'Why RAG fails' you sorted bad answers into two ready-made piles. Now let the piles come from your own notes: run fifty questions, read every answer, and write a short note next to each bad one. Group the notes: the groups are your real list of problems, and they tell you what to measure."
+terms = "evaluation (eval), error analysis, failure mode, open coding, success metric, trace"
+ask = "How do you evaluate an LLM application?"
+bank = "AI 166 169 215"
+
+[[iteration]]
+title = "Build a golden set"
+type = "Build"
+do = "Build the exam: sixty questions about the handbook, each with the correct answer and the page it comes from. Fifty come with this iteration: check them, and write the last ten yourself. Include easy ones, hard ones and questions that have no answer at all."
+terms = "golden set, ground truth, test case, coverage, unanswerable question, data split"
+ask = "How do you build a golden dataset for a RAG system?"
+bank = "DE 483; AI 48 168; ML 274"
+
+[[iteration]]
+title = "Search scores"
+type = "Build"
+do = "Score the search step on its own: was the right page among the top five results, and how close to the top? Write the three standard scores by hand, a few lines each."
+terms = "recall@k, precision@k, MRR (mean reciprocal rank), nDCG, relevance, hit rate"
+ask = "Explain recall@k, MRR and nDCG. Which one would you report, and why?"
+bank = "AI 19 202; ML 95"
+
+[[iteration]]
+title = "Answer scores"
+type = "Build"
+do = "Score the answer step on its own: does every claim come from the pages given to the model, does the answer address the question, and were the pages actually useful? See why counting matching words is a poor score."
+terms = "faithfulness, answer relevance, context precision, context recall, exact match, BLEU and ROUGE, BERTScore"
+ask = "What is the difference between faithfulness, answer relevance and context precision?"
+bank = "AI 20 167 183 209; ML 272"
+
+[[iteration]]
+title = "A model as the grader"
+type = "Build"
+do = "Reading a thousand answers by hand is too slow, so let the model do the grading, in a separate call that sees the question, the answer and the correct answer. Write clear marking rules for it, ask for 'pass' or 'fail' with a reason, and compare its marks with yours."
+terms = "LLM-as-judge, rubric, binary and Likert scale, reference answer, judge prompt"
+ask = "How do you design an LLM-as-judge evaluator?"
+bank = "AI 170 172 211; ML 273"
+
+[[iteration]]
+title = "Can we trust the grader?"
+type = "Lab"
+do = "A grading model has habits: it prefers long answers, the first option it sees, and its own writing. Measure how often it agrees with you on fifty answers, and find out where it is wrong."
+terms = "agreement, true positive rate, true negative rate, Cohen's kappa, position bias, verbosity bias, self-preference, pairwise comparison"
+ask = "How do you validate an LLM judge against human labels?"
+bank = "AI 171 173 188 192 197 210"
+
+[[iteration]]
+title = "Hallucinations: measure and reduce"
+type = "Lab"
+do = "A hallucination is a confident statement that is not true. Count how often the assistant makes one, then measure four ways to reduce the count. Two are already built, in 'Grounded answers and citations': switch the strict instructions and the permission to say 'I do not know' off and on, to see what each one is worth. Two are new: better pages, and a second check of the answer."
+terms = "hallucination, hallucination rate, groundedness, claim verification, self-check, abstention"
+ask = "How do you detect and reduce hallucinations?"
+bank = "AI 174 175"
+
+[[iteration]]
+title = "The eval harness and the gate"
+type = "Build"
+do = "Put all the scores behind one command. Then make the rule automatic: a script runs the exam on our own server before any change to the code or to a prompt is accepted, and a change that lowers the score is turned away."
+terms = "eval harness, regression test, continuous integration (CI), release gate, threshold, baseline, eval cost"
+ask = "How do you know that a prompt change made things better and not worse?"
+bank = "AI 179 180 196 201 206 214 434"
+
+[[iteration]]
+title = "Is the difference real?"
+type = "Scratch"
+do = "The score went from 81 to 83. Is the new version better, or was it luck? With sixty questions, luck is a real possibility. Learn a simple way to put an honest range around a score, and run each question several times, because the model does not answer the same way twice."
+terms = "sample size, variance, standard error, confidence interval, bootstrap, paired comparison, statistical significance, pass@k, non-determinism"
+ask = "Your eval set has 60 questions. How sure can you be that version B is better than version A?"
+bank = "AI 190 213 306; ML 107 151 450"
+
+[[iteration]]
+title = "Review: evaluation"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: an evaluation plan for a chatbot that a bank wants to launch. Then a story about raising the quality bar in a team."
+terms = "evaluation plan, offline and online evaluation, quality bar"
+ask = "Tell me about a time you raised the standards of your team."
+bank = "DE 140 244; AI 478 489"

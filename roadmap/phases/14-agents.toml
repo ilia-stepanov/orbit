@@ -1,0 +1,100 @@
+[phase]
+id = "14"
+slug = "agents"
+title = "From chat to agent"
+track = "AI"
+stage = 2
+story = """
+So far the program decides every step and the model only fills in text. An agent turns this around: the model decides which step comes next. It can call functions that you give it (search the handbook, run a query), look at the result, and decide again, in a loop. In this phase you build that loop yourself, in plain Python, so that nothing about agents is a mystery. You also learn when an agent is the wrong answer.
+"""
+outcome = "One assistant that decides by itself whether to search the handbook, query the database, ask a prediction model or combine them, stops when it should, survives failing tools, and leaves a record of every step it took."
+needs = ["text-to-sql"]
+needs_note = "One iteration, 'The agent asks a model', uses the prediction service from 'Ship the first model'."
+paper = "Shunyu Yao and others, *ReAct: Synergizing Reasoning and Acting in Language Models* (2022). The loop of thinking, acting and looking that agents still use."
+
+[[iteration]]
+title = "Function calling"
+type = "Build"
+do = "Describe a function to the model: its name, what it does and what it needs. Ask a question, and watch the model answer with a request to call that function instead of with text. Your code runs the function and sends back the result."
+terms = "tool, function calling, tool schema, tool call, tool result, argument"
+ask = "How does function calling work, and how does the model choose a tool?"
+bank = "AI 118 119"
+
+[[iteration]]
+title = "The agent loop from scratch"
+type = "Build"
+do = "An agent is a loop: ask the model, run the tool it asked for, show it the result, repeat until it gives a final answer. Write this loop in about forty lines with no framework."
+terms = "agent, agent loop, step, observation, final answer, agentic system, orchestrator"
+ask = "Implement a tool-calling agent loop from scratch. What makes a system agentic?"
+bank = "AI 116 117 151 152; ML 280"
+
+[[iteration]]
+title = "Workflow or agent?"
+type = "Lab"
+do = "Solve the same task twice: once with fixed steps written by you, once with an agent that chooses its own steps. Compare correctness, cost and time. Most real tasks are better served by fixed steps."
+terms = "workflow, prompt chaining, routing, autonomy, predictability, determinism"
+ask = "When is an agent the wrong solution?"
+bank = "AI 120 155"
+
+[[iteration]]
+title = "Knowing when to stop"
+type = "Build"
+do = "An agent can run in circles: the same call again and again, or steps that never reach an answer. Add limits on steps, time and money, detect repetition, and see how small mistakes pile up over many steps."
+terms = "termination condition, step limit, budget, loop detection, compounding error, timeout"
+ask = "How do you detect and stop an agent that is stuck in a loop?"
+bank = "AI 122 123 153 159; ML 281"
+
+[[iteration]]
+title = "When tools fail"
+type = "Build"
+do = "A tool times out, returns an error, or returns nothing. Decide for each case: try again, try something else, or tell the user. Make sure that a repeated call cannot do the same thing twice, such as sending two refunds."
+terms = "tool error, retry, idempotency key, error message as feedback, reflection, graceful degradation"
+ask = "How should an agent handle a tool that fails?"
+bank = "AI 124 158"
+
+[[iteration]]
+title = "Tools the model uses correctly"
+type = "Lab"
+do = "The model reads a tool's description the way a new colleague would read instructions. Rewrite poor descriptions and measure the difference. Then give the agent thirty tools and watch it get confused."
+terms = "tool description, tool parameter, enum, tool selection, tool retrieval, parallel tool calls"
+ask = "How do you design tool schemas that a model uses correctly?"
+bank = "AI 125 126 156"
+
+[[iteration]]
+title = "Think first or act first?"
+type = "Lab"
+do = "Two ways to run an agent: decide one step at a time, or write a whole plan first and then carry it out. Try both on easy and hard questions, and see when switching thinking on for the planning step (as in 'Thinking models and choosing a model') is worth its time."
+terms = "ReAct, plan-and-execute, planner, executor, replanning, reasoning model"
+ask = "Compare ReAct with plan-and-execute."
+bank = "AI 121 162"
+
+[[iteration]]
+title = "The data agent, version one"
+type = "Build"
+do = "Give the loop two tools you already built, document search and safe SQL, and let it answer questions that need both: 'did we keep our delivery promise last month?' needs the promise from the handbook and the numbers from the database."
+terms = "agentic RAG, retrieval as a tool, multi-tool question, tool routing"
+ask = "Design a chat assistant that uses both retrieval and tools."
+bank = "AI 28 368"
+
+[[iteration]]
+title = "The agent asks a model"
+type = "Build"
+do = "The agent can read the handbook and query the database. Give it a third tool: the prediction service of the late-delivery model. Now it can answer 'which of today's orders will probably arrive late, and what did we promise those customers?', a question that needs a prediction, a query and a page of the handbook."
+terms = "model as a tool, prediction service, tool schema, probability in an answer, tool routing"
+ask = "How would you let an agent use a machine learning model as one of its tools?"
+
+[[iteration]]
+title = "See what the agent did: tracing"
+type = "Build"
+do = "When an agent gives a wrong answer you need to see every step it took. Record each model call and each tool call with its inputs, outputs, time and cost, and view them as one timeline."
+terms = "trace, span, observability, OpenTelemetry, token usage, latency, cost per run"
+ask = "How do you monitor and debug agents in production?"
+bank = "AI 143 144 145"
+
+[[iteration]]
+title = "Review: agents"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: an agent that books meetings and sends e-mails for a team. Then a story about a disagreement with a colleague."
+terms = "system design, autonomy boundary, conflict, STAR method"
+ask = "Tell me about a conflict with a colleague and how you resolved it."
+bank = "DE 129; AI 148 460; ML 474"

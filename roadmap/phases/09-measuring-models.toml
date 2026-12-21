@@ -1,0 +1,107 @@
+[phase]
+id = "09"
+slug = "measuring-models"
+title = "Is the model any good?"
+track = "ML"
+stage = 2
+story = """
+A model that is right 97% of the time can be useless, and a model that looks brilliant in the notebook can fail on the first real day. Almost every interview for a machine learning role tests whether you can tell a good model from a lucky or a cheating one. In this phase you write the standard scores by hand and produce each classic mistake on purpose, so that you recognise it later.
+"""
+outcome = "Your own metrics module in `scratch`, an honest way to split data, and a checklist that catches leakage, overfitting and misleading scores."
+needs = ["linear-models"]
+paper = "Shachar Kaufman and others, *Leakage in Data Mining: Formulation, Detection, and Avoidance* (2012). How the answer sneaks into the data, with real competition stories."
+
+[[iteration]]
+title = "Precision and recall"
+type = "Scratch"
+do = "Sort every prediction into one of four boxes: caught, missed, false alarm, correctly ignored. From the four counts build the scores that matter when one class is rare, and see why a single number hides which kind of mistake the model makes."
+terms = "confusion matrix, true and false positive, true and false negative, precision, recall, F1 score"
+ask = "When do you care about precision, and when about recall?"
+bank = "AI 295; ML 94 120"
+
+[[iteration]]
+title = "The threshold is a business decision"
+type = "Lab"
+do = "A model gives a probability, and somebody must choose the line above which you act. Take the late-delivery model: a late parcel that nobody warned about costs far more than a warning that was not needed. Put prices on the four boxes and find the threshold that costs least."
+terms = "decision threshold, cost of an error, cost matrix, expected cost, operating point"
+ask = "How do you choose the decision threshold when the two kinds of mistake have different costs?"
+bank = "ML 164"
+
+[[iteration]]
+title = "ROC-AUC by hand"
+type = "Scratch"
+do = "One number that judges the model at every threshold at once. Compute it from a list of scores without any library, in two ways, and learn its plain meaning: the chance that a random late order gets a higher score than a random on-time one."
+terms = "ROC curve, true positive rate, false positive rate, area under the curve (AUC), ranking quality"
+ask = "Compute ROC-AUC from a list of scores and labels. What does the number mean?"
+bank = "ML 93"
+
+[[iteration]]
+title = "ROC or precision-recall?"
+type = "Lab"
+do = "Orbit Pay handles card payments, and only about one in six hundred is a fraud. Load the public set of card payments that plays this part and train one plain model on it. Watch ROC-AUC look close to perfect, and see how much lower the precision-recall curve is: it tells the truth about the rare frauds."
+terms = "precision-recall curve, PR-AUC, average precision, base rate, imbalanced data"
+ask = "When is PR-AUC a better choice than ROC-AUC?"
+bank = "AI 309; ML 121"
+
+[[iteration]]
+title = "Rare classes"
+type = "Lab"
+do = "Train on the fraud data three ways: as it is, with the rare class weighted up, and with the data resampled. Compare what each does to the scores and to the probabilities, and find out that moving the threshold is often all you needed."
+terms = "class imbalance, class weight, oversampling and undersampling, SMOTE, prior shift, threshold moving"
+ask = "How do you handle a dataset in which only 1% of the examples are positive?"
+bank = "AI 301; ML 119"
+
+[[iteration]]
+title = "Is 70% really 70%? Calibration"
+type = "Scratch"
+do = "Take all orders that the model gave a 70% chance of being late: were seven in ten really late? Draw the picture that shows it, repair a model that is too sure of itself in two ways, and see why money depends on this in advertising."
+terms = "calibration, reliability diagram, expected calibration error, Platt scaling, isotonic regression, Brier score"
+ask = "What is calibration, and how do you fix a model that is badly calibrated?"
+bank = "ML 139"
+
+[[iteration]]
+title = "An honest exam: validation"
+type = "Lab"
+do = "How you split the data decides whether your score means anything. Compare a random split, a split by time and a split by seller on the same model, and watch the 'best' score turn out to be the one that cheats."
+terms = "validation set, k-fold cross-validation, stratified split, time-based split, group split, holdout"
+ask = "How do you validate a model when the data has a time order or repeated users?"
+bank = "AI 300; ML 123"
+
+[[iteration]]
+title = "Leakage: when the answer hides in the data"
+type = "Lab"
+do = "Three leaks are planted in a dataset: a column filled in after the event, statistics computed before the split, and the same customer on both sides. The scores look wonderful. Find all three with a fixed set of checks."
+terms = "data leakage, target leakage, train-test contamination, feature available at prediction time, too-good-to-be-true check"
+ask = "What is data leakage? Give examples and say how you would detect it."
+bank = "DE 478; AI 297; ML 122"
+
+[[iteration]]
+title = "Overfitting, bias and variance"
+type = "Lab"
+do = "Make a model too simple, then too flexible, and draw both learning curves. Learn to read from two numbers, the training score and the validation score, what is wrong and what to try next."
+terms = "underfitting, overfitting, bias, variance, learning curve, model capacity, generalisation gap"
+ask = "How do you tell whether a model suffers from high bias or high variance, and what do you do in each case?"
+bank = "AI 294; ML 116 117"
+
+[[iteration]]
+title = "Drill: binary search without mistakes"
+type = "Drill"
+do = "Everybody knows binary search and most people get the edges wrong. Write it so that it is correct by construction, then use the same idea where nothing looks sorted: a peak in a list, a rotated list, the smallest threshold that meets a target."
+terms = "binary search, loop invariant, boundary condition, search on the answer, rotated array"
+ask = "Search for a value in a sorted array that has been rotated."
+bank = "DE 171; AI 441; ML 30 31 64"
+
+[[iteration]]
+title = "Drill: metrics from a blank file"
+type = "Drill"
+do = "Against the clock and without notes: precision, recall and F1 at a threshold, the best threshold for a cost, and ROC-AUC from scores. Then the follow-up question: how does each behave when the classes are very unequal?"
+terms = "blank-file exercise, tie handling, sorting by score, cumulative counts"
+ask = "Write a function that returns precision, recall and F1 for a given threshold."
+
+[[iteration]]
+title = "Review: measuring models"
+type = "Review"
+do = "A quiz on the whole phase and a mock round of rapid questions on metrics. Then look past the score: does the model still work on slightly different data, and does it know when it does not know?"
+terms = "robustness, distribution shift, slice analysis, error analysis, uncertainty"
+ask = "Beyond accuracy, how do you evaluate a model before you trust it?"
+bank = "ML 200"

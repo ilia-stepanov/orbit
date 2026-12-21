@@ -8,6 +8,10 @@ Orbit, our made-up company, runs an online shop. Every order, customer and payme
 
 **What works at the end:** The shop's data in PostgreSQL on your server, and you can answer everyday business questions with SQL without falling into the classic traps.
 
+**Do this phase after:** [00 · Talk to a model](../phase-00-llm-basics/README.md). Only its first iteration is needed: it sets up the project.
+
+**The paper of the phase:** Edgar Codd, *A Relational Model of Data for Large Shared Data Banks* (1970). The paper that invented tables with keys. The first few pages are enough.
+
 Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
 
 ## Iterations
@@ -36,7 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** After a join, total revenue doubled. What happened, and how do you fix it?
 - **Question bank:** [DE](../../docs/coverage/de.md) 7 (35%), 9 (30%), 25 (15%), 32 (15%) · [ML](../../docs/coverage/ml.md) 457 (10%)
 
-### 013 · NULL: the value that is not there
+### 013 · NULL: the value that is not there ★
 
 `Build` · A missing value behaves strangely: it is not equal to anything, not even to itself. See how it silently changes counts, joins and filters, and find rows with no match in three different ways.
 
@@ -46,9 +50,9 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 014 · Keys and normal forms
 
-`Foundations` · Why is the shop's data split into many tables instead of one big sheet? Take a messy sheet, find where it repeats itself, and split it step by step until each fact is stored once.
+`Scratch` · Why is the shop's data split into many tables instead of one big sheet? Take a messy sheet, find where it repeats itself, and split it step by step until each fact is stored once.
 
-- **New words:** primary key, foreign key, normalization, first, second and third normal form, redundancy, update anomaly, denormalization, entity-relationship diagram
+- **New words:** primary key, foreign key, normalization of tables, first, second and third normal form, redundancy, update anomaly, denormalization, entity-relationship diagram
 - **Interview question:** Explain the first three normal forms. When would you break them on purpose?
 - **Question bank:** [DE](../../docs/coverage/de.md) 50 (10%)
 
@@ -60,7 +64,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Explain the isolation levels. What can go wrong at each one?
 - **Question bank:** [DE](../../docs/coverage/de.md) 49 (10%), 67 (<5%)
 
-### 016 · Indexes and query plans
+### 016 · Indexes and query plans ★
 
 `Lab` · Make a slow query fast. Ask the database how it plans to run a query, add an index (like the index at the back of a book), and read the plan again to see what changed.
 
@@ -68,9 +72,9 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** A query is slow. How do you find out why?
 - **Question bank:** [DE](../../docs/coverage/de.md) 16 (25%), 36 (10%)
 
-### 017 · CTEs, subqueries and views
+### 017 · CTEs, subqueries and views ★
 
-`Build` · Break one long query into named steps that read from top to bottom. Use a step that calls itself to walk a tree of product categories. Save a query as a view so others can reuse it.
+`Build` · Break one long query into named steps that read from top to bottom. Use a step that calls itself to walk a tree of product categories (you first add a small made-up table that says which category sits inside which, because the shop's categories are flat). Save a query as a view so others can reuse it.
 
 - **New words:** subquery, correlated subquery, CTE, recursive CTE, temporary table, view, materialized view, stored procedure, user-defined function
 - **Interview question:** When do you use a CTE, a subquery, a temporary table or a view?
@@ -80,7 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Drill` · The most common Python interview task for data engineers: read a log file, count things with a dictionary, and find the top ten. Solve it against the clock and say how the running time grows with the input.
 
-- **New words:** dictionary, hash map, Counter, heap, top-K, Big-O notation, time and space complexity
+- **New words:** dictionary, hash map, Counter, heap, top-K, big O notation, time and space complexity
 - **Interview question:** Parse this log file and return the ten most frequent IP addresses. What is the complexity?
 - **Question bank:** [DE](../../docs/coverage/de.md) 146 (35%), 147 (25%), 150 (15%), 160 (15%) · [AI](../../docs/coverage/ai.md) 411 (60%), 414 (25%), 444 (40%) · [ML](../../docs/coverage/ml.md) 6 (15%), 9 (12%), 65 (70%)
 
@@ -94,4 +98,4 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ---
 
-Previous: [Phase 00: Talk to a model](../phase-00-llm-basics/README.md) · Next: [Phase 02: Ask the documents](../phase-02-rag-basics/README.md) · [The whole roadmap](../../ROADMAP.md)
+Previous: [Phase 00: Talk to a model](../phase-00-llm-basics/README.md) · Next: [Phase 02: One model, end to end](../phase-02-first-model/README.md) · [The whole roadmap](../../ROADMAP.md)

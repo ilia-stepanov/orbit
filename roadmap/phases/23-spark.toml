@@ -1,0 +1,125 @@
+[phase]
+id = "23"
+slug = "spark"
+title = "Big data: Spark"
+track = "DE"
+stage = 4
+story = """
+Some jobs are too large for one machine. Spark is the standard tool for spreading a job across many machines, and almost every data engineering interview asks about it. Your server has eighty processor threads, so you can run a small cluster in containers and see the real problems: data moving between machines, one machine receiving far more work than the others, and running out of memory. At the end you ask an honest question: for our size of data, do we need Spark at all?
+"""
+outcome = "A Spark cluster in containers that processes every ride record in the lake, a set of slow jobs that you diagnosed and fixed, and a measured answer to when Spark is the right tool and when DuckDB (a fast database that runs inside one program) is enough."
+needs = ["lakehouse"]
+paper = "Matei Zaharia and others, *Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing* (2012). The paper behind Spark."
+
+[[iteration]]
+title = "MapReduce from scratch"
+type = "Scratch"
+do = "Count words in a large collection of text with several processes, by hand: cut the input into pieces, process each piece separately, bring equal words together, and add them up. This is the idea underneath Spark."
+terms = "distributed computing, map, shuffle, reduce, MapReduce, partition, worker, fault tolerance"
+ask = "How does MapReduce work, and why did Spark replace it?"
+bank = "DE 218 236"
+
+[[iteration]]
+title = "Spark basics: lazy tables"
+type = "Build"
+do = "Start Spark and load the rides. Notice that nothing happens until you ask for a result: Spark first collects your instructions into a plan. Learn who does what: one program plans and many programs carry out the work."
+terms = "Spark, DataFrame, RDD, transformation, action, lazy evaluation, driver, executor, cluster manager"
+ask = "What is lazy evaluation in Spark, and why is it useful?"
+bank = "DE 183 190 195 201 222 225"
+
+[[iteration]]
+title = "Jobs, stages and tasks: the Spark UI"
+type = "Lab"
+do = "Run a query and open Spark's web page. See how the work was cut into jobs, stages and tasks, and learn to spot the slow part. This page is where every performance investigation begins."
+terms = "job, stage, task, physical plan, Exchange, Spark UI, task duration, shuffle read and write"
+ask = "A Spark job is slow. Where do you look first?"
+bank = "DE 186 191 209"
+
+[[iteration]]
+title = "The shuffle"
+type = "Lab"
+do = "Some operations need rows with the same key on the same machine, so Spark sends data across the network. This move, the shuffle, is the most expensive thing Spark does. Cause it, measure it, then avoid it."
+terms = "narrow and wide transformation, shuffle, repartition, coalesce, number of shuffle partitions, global sort, fetch failure"
+ask = "What is the difference between narrow and wide transformations?"
+bank = "DE 188 192 200 226 229"
+
+[[iteration]]
+title = "Joins in Spark"
+type = "Lab"
+do = "Join a huge table to a small one, then a huge one to another huge one. Spark chooses a different method each time. Learn to read which one it chose and how to help it choose well."
+terms = "broadcast hash join, sort-merge join, shuffle hash join, broadcast threshold, bucketing, null-safe equality, cartesian product, broadcast variable, accumulator"
+ask = "Compare broadcast join with sort-merge join. How would you join two tables of one terabyte each?"
+bank = "DE 189 193 203 216 221 228"
+
+[[iteration]]
+title = "Skew: a few giant keys"
+type = "Lab"
+do = "A few places, such as the airports, have many times more rides than most others, so the tasks that hold them get many times more work and the whole job waits for them. Reproduce this, then repair it in three different ways."
+terms = "data skew, hot key, salting, adaptive query execution (AQE), skew join optimisation, straggler"
+ask = "What is data skew, and how do you deal with it?"
+bank = "DE 58 187 197 290; ML 469"
+
+[[iteration]]
+title = "The optimizer, and why your own functions are slow"
+type = "Lab"
+do = "Spark rewrites your query into a faster one, but it cannot see inside a Python function that you wrote. Measure the same logic written three ways and see a difference of ten times or more."
+terms = "Catalyst optimizer, Tungsten, code generation, user-defined function (UDF), pandas UDF, Arrow, vectorisation, window function, explode"
+ask = "Why are Python UDFs slow in Spark, and what do you use instead?"
+bank = "DE 196 204 205 215 217 224"
+
+[[iteration]]
+title = "Memory, spills and crashes"
+type = "Lab"
+do = "Make a job run out of memory on purpose. Read the error, find out which part of memory was full, and repair the job without buying more memory."
+terms = "executor memory, memory overhead, out-of-memory error (OOM), spill to disk, garbage collection, executor sizing, dynamic allocation"
+ask = "A Spark executor dies with an out-of-memory error. What do you check?"
+bank = "DE 199 210 212 213 230"
+
+[[iteration]]
+title = "Caching and recovering from failure"
+type = "Lab"
+do = "Keep a result in memory to use it twice, and find the case where this makes the job slower. Then kill a worker in the middle of a job and watch Spark redo only the lost part."
+terms = "cache, persist, storage level, checkpoint, lineage, speculative execution, data locality"
+ask = "When does caching hurt in Spark?"
+bank = "DE 194 211 220 231"
+
+[[iteration]]
+title = "Writing tables with Spark"
+type = "Build"
+do = "Write the cleaned rides into Iceberg (the table format of the lakehouse) from Spark. Replace exactly one day without touching the others, process only what is new since the last run, and decide what to do with records that cannot be read."
+terms = "dynamic partition overwrite, incremental processing, schema merging, bad records, permissive mode, write mode"
+ask = "How do you reprocess one day of data without touching the rest of the table?"
+bank = "DE 206 207 208 214"
+
+[[iteration]]
+title = "Iceberg, Delta Lake and Hudi"
+type = "Lab"
+do = "Spark can write all three popular table formats. Create the same table in each of them and compare what they write to disk. They solve the same problem with different records of which files belong to the table, and interviewers expect you to know the main differences."
+terms = "Delta Lake, transaction log, checkpoint file, Apache Hudi, timeline, UniForm, MERGE, interoperability"
+ask = "Compare Iceberg, Delta Lake and Hudi."
+bank = "DE 223 427 450 460 463"
+
+[[iteration]]
+title = "Testing and paying for Spark jobs"
+type = "Build"
+do = "Test Spark code on a tiny sample that runs in seconds. Then work out what a job costs, and how cheap machines that can be taken away at any moment change both the price and the design."
+terms = "local mode, test fixture, cost per job, spot instance, YARN, Kubernetes, Databricks"
+ask = "How do you test Spark code?"
+bank = "DE 219 239 240 403"
+
+[[iteration]]
+title = "Do we need Spark at all?"
+type = "Evolve"
+do = "Run the same jobs in Spark and in DuckDB on one machine, at three sizes of data. Find the size at which Spark starts to win. Move the small jobs back to DuckDB and keep Spark for the large ones."
+terms = "single-node engine, scale up and scale out, overhead, break-even point, right-sizing"
+ask = "When would you choose DuckDB or Polars over Spark?"
+bank = "DE 234 235; ML 419"
+change = "Small and medium jobs move back from Spark to DuckDB. Spark stays for the largest tables."
+
+[[iteration]]
+title = "Review: Spark"
+type = "Review"
+do = "A quiz on the whole phase and a mock round: a slow job and its Spark page, explained out loud. Then a story about the largest system you have worked on: its size, its promises and its results."
+terms = "scale, throughput, SLA, measurable impact"
+ask = "Tell me about the largest system you have worked on."
+bank = "DE 241; AI 475 482; ML 483 496"

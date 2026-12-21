@@ -1,0 +1,92 @@
+[phase]
+id = "51"
+slug = "platform-at-scale"
+title = "The platform at scale"
+track = "DE"
+stage = 8
+story = """
+Senior and staff-level interviews change the question from 'how does this work?' to 'what would you do, in which order, and why?'. In this phase you practise that: rough calculations on paper, plans for disaster and migration, a platform that serves many teams, and the judgement to say what you would not build.
+"""
+outcome = "You can lead a data platform design discussion: estimate the sizes, name the risks, choose an order of work and defend the trade-offs."
+needs = ["data-quality-governance", "stream-processing-cdc"]
+paper = "Zhamak Dehghani, *How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh* (2019). An essay on what happens to a data platform when a hundred teams depend on it."
+
+[[iteration]]
+title = "Drill: estimates on paper"
+type = "Drill"
+do = "Ten billion events a day: how many is that per second, how much storage in a year, how many machines? Practise rough arithmetic until you can do it in two minutes with nothing but a pen."
+terms = "back-of-envelope estimate, order of magnitude, events per second, storage per year, peak and average load"
+ask = "A system receives ten billion events a day. Estimate the storage and the throughput."
+bank = "DE 266"
+
+[[iteration]]
+title = "Recovering from disaster"
+type = "Build"
+do = "Delete a whole layer of the lakehouse on purpose and rebuild it from the raw data. Measure how long that takes and how much could be lost, and write the plan you would follow in a real disaster."
+terms = "disaster recovery, recovery time objective (RTO), recovery point objective (RPO), backup, replay from raw data, runbook"
+ask = "How do you recover a data platform after a major failure?"
+bank = "DE 291"
+
+[[iteration]]
+title = "Several regions and data residency"
+type = "Lab"
+do = "Some countries require that their citizens' data stays inside the country. Design a platform that works in three regions under such rules, and decide what may be combined and where."
+terms = "multi-region, data residency, data sovereignty, replication between regions, latency, regional isolation"
+ask = "Design a data platform that must keep each country's data inside that country."
+bank = "DE 270; ML 422 423"
+
+[[iteration]]
+title = "A platform for many teams"
+type = "Lab"
+do = "One central data team cannot serve fifty product teams. Study the alternative, in which each team owns its data as a product on a shared platform, and decide what must stay central."
+terms = "data mesh, data product, self-service platform, domain ownership, platform team, data sharing"
+ask = "How would you organise data ownership across many teams?"
+bank = "DE 113 279 466 470; AI 363"
+
+[[iteration]]
+title = "Identity resolution"
+type = "Build"
+do = "A script makes up people who appear three times: as a shop customer, as a ride passenger and in the support system, with slightly different names and e-mail addresses. You may have found near copies inside one table, in 'Duplicates at scale'. Now link the records that belong together across three systems, and deal with the cases where the links are wrong."
+terms = "identity resolution, entity matching, deterministic and probabilistic matching, union-find, connected components, golden record"
+ask = "How do you recognise that records in different systems belong to the same person?"
+bank = "DE 121; ML 61"
+
+[[iteration]]
+title = "Places on a map"
+type = "Build"
+do = "Ride data is about places. The taxi records name only zones of the city, so a script scatters made-up drivers over the map as points. Divide the map into small cells, count the drivers in each cell, and find the nearest free drivers quickly. Then sketch how such live positions would reach the arrival-time model."
+terms = "geospatial data, latitude and longitude, H3 hexagonal grid, geohash, spatial join, nearest-neighbour query"
+ask = "How do you store and query location data at scale?"
+bank = "DE 120 285"
+
+[[iteration]]
+title = "A migration plan with a way back"
+type = "Lab"
+do = "Plan the move of a whole warehouse to a new platform: what moves first, how both systems run side by side, how you prove that the numbers match, and how you return if it goes wrong."
+terms = "migration, parallel run, reconciliation, cutover, rollback plan, decommissioning, risk register"
+ask = "How would you run a large migration, and what is your rollback plan?"
+bank = "DE 271 467 474; ML 497"
+
+[[iteration]]
+title = "A platform in ninety days"
+type = "Lab"
+do = "You join a young company that has no data platform. Decide what you build in the first week, the first month and the first quarter, and what you deliberately leave out."
+terms = "minimum viable platform, prioritisation, build order, quick win, technical roadmap"
+ask = "You are the first data engineer at a startup. What do you build in the first 90 days?"
+bank = "DE 260; ML 493"
+
+[[iteration]]
+title = "Fast, cheap or correct?"
+type = "Lab"
+do = "Every design gives up something. Take three of Orbit's pipelines and say for each what it gives up and why that is acceptable. Then defend the choices against hard questions."
+terms = "trade-off, latency, cost, correctness, good enough, requirement"
+ask = "Describe the hardest technical trade-off you have made."
+bank = "DE 295; ML 472"
+
+[[iteration]]
+title = "Review: the staff round"
+type = "Review"
+do = "A quiz on the whole phase and the stories senior candidates are asked for: a technical direction you set for several teams, a wrong decision at company level, how you got a proposal accepted, and how you helped engineers outside your team to grow."
+terms = "technical strategy, design document, RFC, decision record (ADR), cross-team project, sponsorship"
+ask = "Tell me about a technical direction you set that lasted for more than a year."
+bank = "DE 469 471 472 473 475; AI 467 468 497; ML 485"

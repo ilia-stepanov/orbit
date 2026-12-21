@@ -1,0 +1,121 @@
+[phase]
+id = "15"
+slug = "orchestration-dbt"
+title = "Pipelines on a schedule"
+track = "DE"
+stage = 3
+story = """
+Orbit now has a dozen pipelines, and they depend on each other: the report needs the orders table, which needs last night's download. Cron cannot express that. In this phase you first build a tiny scheduler of your own to see what the problem really is, then replace it with Airflow, the tool most companies use. You also move the SQL that builds your tables into dbt, a tool that treats SQL like program code: with versions, tests and reviews.
+"""
+outcome = "All pipelines run on a schedule in the right order, try again when they fail, and alert you when they give up. The tables are built by tested SQL, and a change is checked automatically before it reaches real data."
+needs = ["python-pipelines", "data-modeling"]
+needs_note = "One iteration, 'Define a number once: the semantic layer', hands its definitions to the SQL assistant and uses the exam from 'An exam made of your own queries', and 'CI/CD for data' starts from the check of 'The eval harness and the gate'."
+paper = "Maxime Beauchemin, *Functional Data Engineering: a modern paradigm for batch data processing* (2018). An essay by the author of Airflow on pipelines that can always be run again."
+
+[[iteration]]
+title = "A scheduler from scratch"
+type = "Scratch"
+do = "Write a small program that takes a list of tasks and their dependencies, works out a valid order, and runs them. The picture of tasks and arrows is called a DAG, and every scheduling tool is built around it."
+terms = "DAG (directed acyclic graph), dependency, topological sort, task, cycle, orchestrator"
+ask = "Write a function that runs tasks in dependency order."
+bank = "DE 170 179; ML 18"
+
+[[iteration]]
+title = "Airflow: the first DAG"
+type = "Evolve"
+do = "Replace cron and your own scheduler with Airflow. Move the nightly pipeline into it and look inside: one part decides what should run, another part runs it, and a database remembers what happened."
+terms = "Airflow, DAG file, operator, task instance, scheduler, executor, worker, metadata database"
+ask = "Describe the architecture of Airflow."
+bank = "DE 298 299 305; ML 409"
+change = "Scheduling moves from cron and the home-made runner to Airflow."
+
+[[iteration]]
+title = "Run for a date: backfill and catchup"
+type = "Build"
+do = "A run of a pipeline belongs to a day of data, not to the moment it happens to start. Use this to reload the last ninety days without creating duplicates and without overloading the source."
+terms = "logical date, data interval, backfill, catchup, partition by date, time zone, daylight saving time, throttling"
+ask = "How do you backfill 90 days of data without creating duplicates?"
+bank = "DE 254 293 296 297 332"
+
+[[iteration]]
+title = "Retries, alerts and limits"
+type = "Build"
+do = "Make failures boring. A task tries again by itself, a person is told only when it gives up, slow runs are noticed, and a heavy job cannot take every worker at once. Write the page of instructions for whoever is woken at three in the morning."
+terms = "retry, alert, SLA, pool, concurrency limit, trigger rule, runbook, on-call"
+ask = "A pipeline failed at 3 a.m. What happens next?"
+bank = "DE 249 277 300 315 316 317 335"
+
+[[iteration]]
+title = "Passing data and waiting for events"
+type = "Build"
+do = "Tasks sometimes need to hand a small value to the next task, or wait for a file that arrives at an unknown time. Do both properly, and let one pipeline start another when its table is ready."
+terms = "XCom, sensor, deferrable operator, dataset-driven scheduling, event-driven and schedule-driven, dynamic task mapping"
+ask = "The data from another team arrives late on some days. How does your pipeline cope?"
+bank = "DE 301 302 303 304 324 325"
+
+[[iteration]]
+title = "dbt: SQL as code"
+type = "Evolve"
+do = "Move the SQL that builds the shop's tables out of Python strings and into dbt. Each table becomes one file, tables refer to each other by name, and dbt works out the order to build them in."
+terms = "dbt, model, ref, source, staging, intermediate and mart layers, Jinja, macro, lineage graph"
+ask = "What is dbt, and what problem does it solve?"
+bank = "DE 114 306 321 326 327"
+change = "Table-building logic moves from Python scripts to dbt models."
+
+[[iteration]]
+title = "Rebuild everything or only what is new?"
+type = "Lab"
+do = "Rebuilding a large table from zero every night is simple and slow. Adding only the new rows is fast and easy to get wrong, especially when yesterday's data arrives today. Build both and measure."
+terms = "materialization, view, table, incremental model, ephemeral model, full refresh, late-arriving data, lookback window"
+ask = "How does an incremental model handle data that arrives late?"
+bank = "DE 256 307 308 406"
+
+[[iteration]]
+title = "Tests, contracts and snapshots in dbt"
+type = "Build"
+do = "Add checks that run with every build: this column is never empty, that one never repeats, every order belongs to a known customer. Fix the shape of a table with a contract, and let dbt keep history for you."
+terms = "data test, unique and not-null tests, relationship test, model contract, snapshot, code review"
+ask = "How do you test data transformations?"
+bank = "DE 309 310 328 329"
+
+[[iteration]]
+title = "CI/CD for data"
+type = "Build"
+do = "So far one script checks a change before it is accepted (it began in 'The eval harness and the gate'). Now give data the full routine of a software team: every change to a pipeline or a model is proposed on a separate branch, checked automatically, reviewed, and only then released. Build only the tables that the change touches, in a throwaway copy."
+terms = "git branch, pull request, continuous integration (CI), continuous delivery (CD), slim CI, deferral, deployment, environment"
+ask = "What does CI/CD look like for data pipelines?"
+bank = "DE 311 318; AI 447; ML 407"
+
+[[iteration]]
+title = "A bad deploy: undo wrong data"
+type = "Drill"
+do = "Release a mistake on purpose: a dbt model (one of the SQL files that build a table) that doubles revenue. Find out which tables and reports were touched, put back the correct data, and write a short report on the incident. Then load new data the safe way: check it before anyone can see it."
+terms = "rollback, write-audit-publish, blue-green deployment, incident, postmortem, blast radius, versioned dataset"
+ask = "A deploy wrote wrong data to production. How do you roll it back?"
+bank = "DE 320 330 331 396"
+
+[[iteration]]
+title = "Define a number once: the semantic layer"
+type = "Build"
+do = "Two teams compute 'active customers' differently and argue about whose number is right. Define each important number once, in a file that lives next to the dbt models, so that every report and the AI assistant use the same definition. Then give the definitions to the assistant's SQL tool, and run its exam again to see whether the answers got better."
+terms = "semantic layer, metric definition, dimension, measure, single source of truth, metrics store"
+ask = "Two teams disagree about the definition of a metric. What do you do?"
+bank = "DE 98 250"
+change = "The SQL assistant takes the definitions of the important numbers from the semantic layer. Until now it worked each one out again for every question."
+
+[[iteration]]
+title = "A second opinion: Dagster and Prefect"
+type = "Lab"
+do = "Rebuild one pipeline in Dagster, a newer tool that thinks in tables to be produced and not in tasks to be run. Compare honestly with Airflow, decide which to keep, and write the decision down."
+terms = "Dagster, software-defined asset, Prefect, task-centric and asset-centric orchestration, trade-off"
+ask = "Compare Airflow, Dagster and Prefect."
+bank = "DE 313 322 323"
+change = "A trial of Dagster next to Airflow. The decision is recorded, whichever way it goes."
+
+[[iteration]]
+title = "Review: orchestration"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: the scheduling for a company with a thousand pipelines. Then a story about an incident in production that you handled."
+terms = "incident response, root cause, blameless postmortem, STAR method"
+ask = "Tell me about a production incident you handled."
+bank = "DE 128; AI 476; ML 473"

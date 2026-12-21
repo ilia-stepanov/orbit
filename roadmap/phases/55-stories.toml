@@ -1,0 +1,76 @@
+[phase]
+id = "55"
+slug = "stories"
+title = "Stories and leadership"
+track = "Craft"
+stage = 9
+story = """
+The questions asked most often in all three question banks are not technical: tell me about your project, a hard decision, a failure, a conflict. You now have real material for every one of them, because this project made you decide, fail and repair things. In this phase you turn that material into stories with numbers, prepare the answers that are about the company and not about you, and practise the first call with a recruiter. The stories can be started at any time, and they get better every time you tell them.
+"""
+outcome = "A bank of ten stories with numbers, each mapped to the questions it answers, prepared answers for the recruiter call, and a recorded behavioural round that you have listened to and scored."
+needs = []
+needs_note = "As much of the course as you have done. The stories can be started at any time."
+paper = "Will Larson, *Staff Engineer: Leadership Beyond the Management Track* (2021). A book this time: read the part about what staff engineers do all day."
+
+[[iteration]]
+title = "The story bank"
+type = "Review"
+do = "You have written a story at the end of many phases. Collect them from the `interview/` folder first. Then add moments of your working life until there are ten, and bring each into the same four parts: the situation, your task, what you did, the result as a number. Mark which interview questions each story can answer."
+terms = "story bank, STAR method, measurable result, mapping stories to questions"
+ask = "Tell me about a result you achieved that had a measurable effect."
+bank = "ML 483"
+
+[[iteration]]
+title = "Hard choices"
+type = "Review"
+do = "Stories about deciding: the hardest technical trade-off you made, and a decision you took when the data was incomplete. Use the decision records of this project, which hold the options, the numbers and the reason."
+terms = "trade-off, decision under uncertainty, reversible and irreversible decision, decision record"
+ask = "Tell me about the hardest technical trade-off you have made."
+bank = "ML 472 480"
+
+[[iteration]]
+title = "People"
+type = "Review"
+do = "Stories about working with others: a conflict, a decision you disagreed with and carried out anyway, friction with a product manager or another team, a colleague who was struggling, and harsh criticism you received. Tell each one without a villain."
+terms = "conflict story, disagree and commit, feedback, cross-team friction, taking ownership"
+ask = "Tell me about a conflict with a colleague or a stakeholder."
+bank = "AI 490; ML 474 475 489 490"
+
+[[iteration]]
+title = "Leading without a title"
+type = "Review"
+do = "The stories that separate staff from senior: how you moved several teams without being their manager, whom you helped to grow, and how you interview and hire. If a story is missing, plan how to earn it."
+terms = "influence without authority, mentoring, hiring bar, staff-level scope"
+ask = "Tell me about a time you influenced several teams without having authority over them."
+bank = "AI 479; ML 476 478 499"
+
+[[iteration]]
+title = "From fog to plan"
+type = "Review"
+do = "Stories about scope: a vague task you made concrete, a deadline that forced you to choose, a deadline you missed, and a project you made smaller or stopped. Interviewers ask them to see how you think when not everything can be done."
+terms = "ambiguity, prioritisation, scope cut, missed deadline, stopping a project"
+ask = "Tell me about a time you had to narrow down a vague problem."
+bank = "DE 141; AI 469; ML 477 479 487 488"
+
+[[iteration]]
+title = "Why us?"
+type = "Review"
+do = "Prepare the answers that are about them and not about you: why this company, what you would do in the first ninety days, how you think about the people who use your work, and the questions you will ask at the end."
+terms = "motivation, company mission, customer focus, first ninety days, questions for the interviewer"
+ask = "Why do you want to work here?"
+bank = "ML 481 484 493 500"
+
+[[iteration]]
+title = "The recruiter call"
+type = "Review"
+do = "The first conversation decides whether there is a second. Practise a two-minute introduction, an answer about salary that does not harm you, your plans for the next few years, and good questions to ask at the end."
+terms = "recruiter screen, salary expectation, notice period, career goal, questions for the interviewer"
+ask = "What are your salary expectations?"
+bank = "DE 143 144; AI 484 486 487; ML 500"
+
+[[iteration]]
+title = "Mock: the behavioural round"
+type = "Review"
+do = "Five questions drawn at random, two minutes each, recorded. Listen to the recording: is there a number in every result, do you say 'I' where you mean yourself, does any story run too long?"
+terms = "behavioural round, answer length, specificity, self-review of a recording"
+ask = "Tell me about a failure."

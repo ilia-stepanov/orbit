@@ -1,10 +1,13 @@
 [project]
-name = "ai-data-agent"
+name = "orbit"
 version = "0.1.0"
-description = "A data platform and an AI assistant on local GPUs, built in 30-minute iterations to learn data engineering and AI engineering."
+description = "A data platform, an AI assistant, a machine learning platform and a library of models written by hand, on local GPUs: built in 30-minute iterations to learn data engineering, AI engineering and machine learning engineering."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
+# The list starts small on purpose. Each phase adds the libraries it needs in the iteration
+# that first uses them (for example pandas and scikit-learn in the first machine learning phase).
 dependencies = [
+    "numpy>=2.0",
     "torch>=2.6",
     "transformers>=4.51",
     "accelerate>=1.0",
@@ -27,8 +30,18 @@ explicit = true
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+# Two packages live in src/:
+#   scratch  every model and idea built by hand, to understand it
+#   orbit    the product's Python code: the assistant, Orbit's models, the machine learning
+#            platform and the Python parts of the data platform
 [tool.hatch.build.targets.wheel]
-packages = ["src/ai_data_agent"]
+packages = ["src/scratch", "src/orbit"]
 
 [tool.ruff]
 line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# GPU tests run only when asked for:  uv run pytest -m gpu
+markers = ["gpu: needs a GPU"]
+addopts = ["-m", "not gpu"]

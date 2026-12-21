@@ -1,0 +1,99 @@
+[phase]
+id = "43"
+slug = "ranking"
+title = "Recommendations II: ranking"
+track = "RecSys"
+stage = 7
+story = """
+Candidates can be found, and now a careful model puts them in order. It sees everything: the user, the item, the moment, and what the user did a minute ago. In this phase you build the features, compare trees with neural networks, and meet the trap that makes ranking special: people click the first result because it is first. Orbit recommends in two places, the shop and the feed of short videos. The candidates were built for the shop. Ranking is learned on the feed, because only the feed's logs say what was shown, clicked or skipped.
+"""
+outcome = "A ranking model for Orbit's feed that predicts several kinds of reaction at once, corrected for position bias, with ranking metrics you wrote yourself."
+needs = ["candidates", "trees-and-boosting", "tokens-and-attention"]
+needs_note = "'Ranking metrics by hand' continues 'Search scores', and 'Many goals, one score' continues 'One network, two jobs'. Both can be done without them."
+paper = "Heng-Tze Cheng and others, *Wide & Deep Learning for Recommender Systems* (2016)."
+
+[[iteration]]
+title = "Ranking metrics by hand"
+type = "Scratch"
+do = "A good result in tenth place is worth less than in first place. You wrote the first scores of this kind for the assistant's search. A feed needs more: several levels of 'good', and a list that is cut off after k places. Extend your scores from 'Search scores' to several levels of 'good', add the third standard score, check them on lists small enough to do in your head, and see which one cares about what."
+terms = "NDCG, discounted gain, mean reciprocal rank (MRR), mean average precision (MAP), cut-off k"
+ask = "Implement NDCG at k, MRR and MAP at k."
+bank = "ML 95"
+
+[[iteration]]
+title = "Features for ranking"
+type = "Build"
+do = "Build the four families of feature from the feed's logs: about the user, about the item, about the moment, and about the pair. Take care that every feature uses only what was known before the item was shown."
+terms = "user feature, item feature, context feature, cross feature, counting feature, impression log"
+ask = "Which features would you use to rank items for a user?"
+bank = "ML 331"
+
+[[iteration]]
+title = "A ranker from boosted trees"
+type = "Build"
+do = "Start with the tool you already trust: boosted trees that predict the chance of a click for each shown item. Order by that chance, score the order with your own metrics, and keep the result as the number to beat."
+terms = "click prediction, ranking by predicted probability, impression, negative example, ranking baseline"
+ask = "How would you build the first version of a ranking model?"
+
+[[iteration]]
+title = "Three ways to learn an order"
+type = "Scratch"
+do = "Teach a model to order things in three ways: score each item alone, compare two items, or judge the whole list. Write the middle one by hand and see how each choice changes what the model is punished for."
+terms = "learning to rank, pointwise, pairwise and listwise loss, RankNet, LambdaMART"
+ask = "Compare pointwise, pairwise and listwise learning to rank."
+bank = "ML 338"
+
+[[iteration]]
+title = "Neural rankers"
+type = "Build"
+do = "Trees do not handle a million different user and item ids well, and neural networks do. Build the classic design with a wide part that memorises and a deep part that generalises, then one of its successors, and compare with the trees."
+terms = "Wide and Deep, DeepFM, DCN, feature interaction, embedding of sparse features, memorisation and generalisation"
+ask = "Explain Wide and Deep. How do DeepFM and DCN differ from it?"
+bank = "ML 332"
+
+[[iteration]]
+title = "What you did a minute ago"
+type = "Build"
+do = "The order of a user's last actions says more than their totals. Reuse your own transformer block to read the last fifty items a user watched and predict the next one."
+terms = "sequential recommendation, SASRec, session, next-item prediction, self-attention over a history"
+ask = "How do sequential recommenders such as SASRec work?"
+bank = "ML 333"
+
+[[iteration]]
+title = "Many goals, one score"
+type = "Build"
+do = "A click, a like, a long view and a 'not interested' are different signals. Predict all of them with one network that shares its lower layers, then combine the predictions into the single score that orders the feed."
+terms = "multi-task ranking, shared layers, task head, MMoE, final score formula, weights of the goals"
+ask = "How do you rank for several goals at once, and how do you combine them into one score?"
+bank = "ML 334"
+
+[[iteration]]
+title = "Clicked because it was first"
+type = "Lab"
+do = "Items at the top get clicked more, whatever they are. A model trained on such logs learns to repeat the old order. Measure the effect on the part of the data in which the items were chosen at random, then correct for it in two ways."
+terms = "position bias, examination, inverse propensity weighting, position as a feature, unbiased learning to rank, randomised exposure"
+ask = "What is position bias, and how do you correct for it?"
+bank = "ML 337"
+
+[[iteration]]
+title = "Better offline, worse online"
+type = "Lab"
+do = "A new ranker can win on every offline score and still lose when people start to use it. Go through the usual reasons one by one with small experiments, and define with care the numbers that count online: clicks, time spent, and who comes back."
+terms = "offline and online metric, click-through rate (CTR), dwell time, retention, metric mismatch, distribution shift"
+ask = "Your offline metric improved and the online metric dropped. Why could that be?"
+bank = "ML 339 439 452"
+
+[[iteration]]
+title = "Drill: merging streams and running medians"
+type = "Drill"
+do = "Blending several sorted lists of candidates is a classic interview task. So is keeping the middle value of a stream of numbers, and the largest value in a moving window. All three use a heap or a queue with two ends."
+terms = "k-way merge, min-heap, two heaps for a median, monotonic deque, sliding window maximum"
+ask = "Merge k sorted lists into one sorted list."
+bank = "ML 23 32 33"
+
+[[iteration]]
+title = "Review: ranking"
+type = "Review"
+do = "A quiz on the whole phase and rapid questions on ranking. Then the second half of the big design answer at a whiteboard: features, the model, the loss, several goals, and how you would know that it works."
+terms = "ranking stage, whiteboard design, objective and metric"
+ask = "Design the ranking stage of a recommender."

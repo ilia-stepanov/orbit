@@ -1,0 +1,125 @@
+[phase]
+id = "13"
+slug = "trees-and-boosting"
+title = "Trees, forests and boosting"
+track = "ML"
+stage = 2
+story = """
+On tables of data, such as orders, payments and customers, the strongest models are still built from decision trees: chains of yes-or-no questions. In interviews for the Russian-speaking market, 'compare boosting with a random forest' is asked in every second interview. You build a tree, a forest and gradient boosting by hand, then race your versions against the famous libraries and let the winner replace your first model.
+"""
+outcome = "Your own decision tree, random forest and gradient boosting in `scratch`, a LightGBM model in the product, and an ablation table that shows what each improvement was worth."
+needs = ["measuring-models"]
+needs_note = "One iteration, 'A stronger model takes over', puts the new model into the service and the registry of 'Ship the first model', and uses the honest range around a score from 'Is the difference real?'."
+paper = "Tianqi Chen and Carlos Guestrin, *XGBoost: A Scalable Tree Boosting System* (2016)."
+
+[[iteration]]
+title = "A decision tree: the best question"
+type = "Scratch"
+do = "A tree asks a chain of yes-or-no questions, such as 'is the distance more than 500 km?'. Write the part that tries every possible question and picks the one that separates late orders from on-time orders most cleanly."
+terms = "decision tree, split, Gini impurity, entropy, information gain, leaf"
+ask = "How does a decision tree choose where to split?"
+bank = "ML 85"
+
+[[iteration]]
+title = "Grow the tree, then stop it"
+type = "Scratch"
+do = "Apply the best question again and again until a full tree stands. Left alone, it learns the training data by heart. Add the brakes, grow a tree that predicts a number instead of a class, and cut branches that do not pay for themselves."
+terms = "recursion, tree depth, minimum samples per leaf, pruning, regression tree, overfitting"
+ask = "How do you stop a decision tree from overfitting?"
+bank = "ML 127"
+
+[[iteration]]
+title = "Drill: trees level by level"
+type = "Drill"
+do = "Interview tasks on trees of the other kind, the data structure: read a tree level by level. Then see how the same loop answers three more questions: what you would see from the right side of the tree, which nodes fall into the same column, and how long the longest path between two nodes is."
+terms = "binary tree, breadth-first traversal, queue, depth-first traversal, level order, diameter"
+ask = "Return the values you see when you look at a binary tree from the right."
+bank = "DE 180; AI 413; ML 13 14 16"
+
+[[iteration]]
+title = "A forest of random trees"
+type = "Scratch"
+do = "One tree is unstable: change a few rows and it changes shape. Grow a hundred trees, each on a random sample of the rows and with a new random choice of columns at every question, and let them vote. Get a free validation score from the rows each tree never saw."
+terms = "ensemble, bootstrap sample, bagging, random forest, feature subsampling, out-of-bag error"
+ask = "How does a random forest work, and what is the out-of-bag error?"
+bank = "ML 126"
+
+[[iteration]]
+title = "Boosting on stumps"
+type = "Scratch"
+do = "The opposite idea: build tiny trees with a single question, one after another, each one trained on the mistakes that are still left. Watch the error fall step by step, and see what the step size does."
+terms = "boosting, weak learner, decision stump, residual, additive model, shrinkage (learning rate)"
+ask = "Implement gradient boosting on decision stumps."
+bank = "ML 112"
+
+[[iteration]]
+title = "Gradient boosting for any loss"
+type = "Scratch"
+do = "Why is it called gradient boosting? Because each new tree learns the slope of the loss. Extend your version to predict probabilities, add row sampling, and compare it with your forest on the same data: accuracy, speed and how each one fails."
+terms = "gradient boosting, pseudo-residual, loss gradient, subsampling, early stopping, bias and variance of ensembles"
+ask = "Compare gradient boosting with a random forest."
+bank = "ML 124"
+
+[[iteration]]
+title = "XGBoost, LightGBM and CatBoost"
+type = "Lab"
+do = "Race the three famous libraries and your own boosting on Orbit's orders. Then open them up: how each one grows its trees, finds splits quickly and deals with categories, and which settings matter most."
+terms = "XGBoost, LightGBM, CatBoost, histogram-based split, leaf-wise and level-wise growth, ordered boosting, second-order gradient"
+ask = "What are the differences between XGBoost, LightGBM and CatBoost?"
+bank = "ML 125"
+
+[[iteration]]
+title = "A stronger model takes over"
+type = "Evolve"
+do = "The late-delivery model moves from logistic regression to boosted trees. Do it as a real replacement: same exam, same service, a new version in the registry, and a written decision with the numbers that justify it, including an honest range around the difference between the two models."
+terms = "model replacement, like-for-like comparison, regression test for a model, decision record"
+ask = "You have a new model that scores better offline. What do you check before replacing the old one?"
+change = "The late-delivery model: logistic regression is replaced by LightGBM, served through the same API."
+
+[[iteration]]
+title = "Tuning without fooling yourself"
+type = "Lab"
+do = "Every model has settings that you choose. Search for good ones in four ways, from trying everything to a search that learns where to look, and see how a model can overfit to the validation set when you search for too long. If the tuned model wins on the same exam, it becomes the next version in the registry."
+terms = "hyperparameter, grid search, random search, Bayesian optimisation, successive halving, Optuna, nested validation"
+ask = "How do you tune hyperparameters without overfitting to the validation set?"
+bank = "ML 155"
+
+[[iteration]]
+title = "Which features matter"
+type = "Lab"
+do = "Ask the model which columns it relies on, in three different ways, and watch the three answers disagree. Learn what each one really measures and which one to trust for which purpose."
+terms = "feature importance, gain importance, permutation importance, SHAP value, correlated features"
+ask = "Compare gain, permutation and SHAP feature importance."
+bank = "ML 138"
+
+[[iteration]]
+title = "A model that must explain itself"
+type = "Lab"
+do = "Orbit Pay starts to lend money to the shop's sellers. It must tell a seller why a loan was refused, and the regulator may ask to see the model. Build a credit model twice on a public set of loans, as a black box and as one that a person can read, and measure what the clarity costs."
+terms = "credit scoring, interpretable model, scorecard, monotonic constraint, reason code, regulator, fairness check"
+ask = "Design a credit scoring model for a bank. How do you balance accuracy and interpretability?"
+bank = "ML 162 382"
+
+[[iteration]]
+title = "Stacking and blending"
+type = "Lab"
+do = "Combine models that make different mistakes. Average them, then train a small model on top of their predictions, without letting any model see the answers to its own exam."
+terms = "stacking, blending, meta-model, out-of-fold prediction, model diversity"
+ask = "What is stacking, and how do you avoid leakage when you build it?"
+bank = "ML 156"
+
+[[iteration]]
+title = "Drill: ancestors and trees as text"
+type = "Drill"
+do = "Two more tree tasks that come up again and again: find the nearest common ancestor of two nodes, and write a tree into a line of text and read it back without losing its shape."
+terms = "lowest common ancestor, parent pointer, serialisation, preorder traversal, null marker"
+ask = "Find the lowest common ancestor of two nodes in a binary tree."
+bank = "ML 15 17"
+
+[[iteration]]
+title = "Review: trees and boosting"
+type = "Review"
+do = "A quiz on the whole phase and rapid questions on trees, including one that looks ahead: boosted trees or a neural network for a table of data? (You build neural networks later. Here you learn the short answer and the reason.) Then practise the deep-dive question on your own work: why this model, what did you compare it with, and what did each change bring? Build the table that answers it."
+terms = "ablation table, model selection, small and large data, baseline comparison"
+ask = "Why did you choose this model, and which alternatives did you try?"
+bank = "AI 310; ML 161 494"

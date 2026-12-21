@@ -1,0 +1,124 @@
+[phase]
+id = "50"
+slug = "experiments"
+title = "Experiments in depth"
+track = "ML"
+stage = 8
+story = """
+An A/B test looks simple: two groups and a comparison. In practice there are a dozen ways to fool yourself, and interviewers for machine learning roles know them all, above all in the Russian-speaking market. In this phase you produce every trap with simulated users, so that you recognise it when you meet it, and you build the tools that let a test finish in half the time. Together they become Orbit's experimentation service.
+"""
+outcome = "An experimentation service that assigns users, checks its own health and reads results correctly, and you can plan a test, name what can go wrong and decide what a result means."
+needs = ["statistics"]
+needs_note = "The first experiment is planned for the recommender, so it reads best after 'Recommendations III: a system that lives'."
+paper = "Alex Deng, Ya Xu, Ron Kohavi and Toby Walker, *Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data* (2013). The CUPED paper."
+
+[[iteration]]
+title = "An A/B test for a ranking model"
+type = "Build"
+do = "You have run A/B tests twice, in 'The first A/B test' and 'A/B testing an AI feature', each with its own quick split. Now turn the split into the part that every later test stands on: a small service that puts each user into a group and remembers the choice. Then plan a complete experiment for the new recommender with it (who is in it, how long it runs, which number decides and which numbers must not get worse) and run it on simulated users, whose true reaction you know."
+terms = "experiment design, unit of randomisation, assignment, primary and guardrail metric, experiment duration"
+ask = "How would you A/B test a new ranking model?"
+bank = "ML 431"
+
+[[iteration]]
+title = "Is the split broken?"
+type = "Scratch"
+do = "You asked for half and half and got 50.6% against 49.4%. With a million users that is not chance: something is broken, and the result cannot be trusted. Write the check that every experiment should run first, and plant three bugs that cause it."
+terms = "sample ratio mismatch (SRM), chi-square test, assignment bug, logging loss, experiment health check"
+ask = "What is a sample ratio mismatch, and what causes it?"
+bank = "ML 438"
+
+[[iteration]]
+title = "Do not peek"
+type = "Lab"
+do = "Look at a running test every day and stop when it looks significant, and you will find effects that do not exist a third of the time. Measure that by simulation. Then use a method that is built for looking early."
+terms = "peeking, optional stopping, inflated false positive rate, sequential testing, alpha spending"
+ask = "What is wrong with checking an A/B test every day and stopping when it is significant?"
+bank = "ML 436"
+
+[[iteration]]
+title = "Less noise: CUPED"
+type = "Scratch"
+do = "Much of the noise in a test comes from users being different before the test began. Subtract the part that their earlier behaviour explains, and the same test needs far fewer users. Write the method and measure the gain."
+terms = "variance reduction, CUPED, covariate, pre-experiment data, adjusted metric"
+ask = "What is CUPED, and why does it help?"
+bank = "ML 437"
+
+[[iteration]]
+title = "Ratios are tricky"
+type = "Scratch"
+do = "Clicks per view is a ratio of two sums, and the views of one user are not independent of each other. The usual test is wrong for it. Compute the uncertainty in two correct ways, one with a formula and one by resampling."
+terms = "ratio metric, unit of analysis, delta method, bootstrap for metrics, dependent observations"
+ask = "How do you compute a confidence interval for a ratio metric such as CTR?"
+bank = "ML 444 450"
+
+[[iteration]]
+title = "New and shiny"
+type = "Lab"
+do = "People click a new button because it is new, and resist a new layout because it is unfamiliar. Both effects fade. See them in a simulated test, learn to tell them from a lasting effect, and keep a small group on the old version for months."
+terms = "novelty effect, primacy effect, effect over time, long-term holdout"
+ask = "What are novelty and primacy effects, and how do you account for them?"
+bank = "ML 434 442"
+
+[[iteration]]
+title = "Users who influence each other"
+type = "Lab"
+do = "In a ride service, a driver taken by one group is missing for the other, so the groups are not independent. Show how a plain A/B test gets the answer wrong, and run the two repairs: split by region, or switch the whole city back and forth in time."
+terms = "network effect, interference, cluster randomisation, switchback test, marketplace experiment"
+ask = "How do you run an experiment when users affect each other?"
+bank = "ML 435 443"
+
+[[iteration]]
+title = "Reading a result"
+type = "Lab"
+do = "The test is over. The result is not significant, or five numbers went up and two went down, or the change helped new users and hurt old ones. Practise each case, with decision rules written down before the test began."
+terms = "non-significant result, confidence interval of the effect, multiple metrics, heterogeneous effect, pre-registered decision rule"
+ask = "Your experiment shows no significant difference. What do you conclude?"
+bank = "ML 440 441 445 455"
+
+[[iteration]]
+title = "Who should get the discount? Uplift"
+type = "Lab"
+do = "A discount sent to everybody is wasted on the people who would have bought anyway. A script plays a finished discount experiment on made-up shoppers, each with a hidden reaction to the discount. Use it to train a model that predicts, for each user, how much the discount changes what they do, and send it only where it works. Score the model with the curve made for this task, because nobody can be seen both with and without the discount."
+terms = "uplift, treatment effect for one user, persuadable user, two-model approach, uplift curve, Qini coefficient"
+ask = "How would you decide which users should receive a promotion?"
+
+[[iteration]]
+title = "Two rankers in one list"
+type = "Scratch"
+do = "A faster way to compare two rankers: mix their results into one list, like two captains picking teams, and count whose items get the clicks. Write it, and measure how much less traffic it needs than an A/B test."
+terms = "interleaving, team-draft interleaving, preference between rankers, sensitivity"
+ask = "What is interleaving, and when is it better than an A/B test?"
+bank = "ML 353"
+
+[[iteration]]
+title = "A bandit or an A/B test?"
+type = "Lab"
+do = "A bandit (you may have written three, in 'Try new things: bandits') moves traffic to the better option while the test is still running. That wastes less, and it tells you less afterwards. Run both on the same simulated choice and write down when each is the right tool."
+terms = "bandit experiment, adaptive allocation, regret and learning, statistical validity"
+ask = "When would you use a bandit and not an A/B test?"
+bank = "ML 446"
+
+[[iteration]]
+title = "When you cannot run a test"
+type = "Scratch"
+do = "A change went live in one city without any experiment (a script adds the change to two years of real taxi rides, with an effect only it knows). Estimate its effect anyway: compare the before and after of that city with the before and after of a similar city, and learn what this method silently assumes."
+terms = "causal inference, difference-in-differences, parallel trends, control group, observational data"
+ask = "How do you estimate the effect of a change when you cannot run an A/B test?"
+bank = "ML 454"
+
+[[iteration]]
+title = "The one number to steer by"
+type = "Review"
+do = "Every team optimises its own number, and the company needs one that they all serve. Choose a north-star metric for Orbit's feed and one for its marketplace, attack your own choice, and defend it."
+terms = "north-star metric, input metric, counter-metric, gaming a metric"
+ask = "Choose a north-star metric for a marketplace and defend it."
+bank = "ML 448"
+
+[[iteration]]
+title = "Review: design an experimentation platform"
+type = "Review"
+do = "A quiz on the whole phase and a design round: an experimentation platform for a company with a hundred tests a week. Then the deep-dive question for your own project: how did you measure the effect of your work?"
+terms = "experimentation platform, assignment service, metric pipeline, overlapping experiments"
+ask = "How did you measure the impact of your model?"
+bank = "ML 390 495"

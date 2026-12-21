@@ -1,0 +1,106 @@
+[phase]
+id = "32"
+slug = "tokens-and-attention"
+title = "Tokens and attention"
+track = "LLM"
+stage = 5
+story = """
+A language model does one thing: it guesses the next piece of text, again and again. In this phase you build every part of one by hand: the tool that cuts text into pieces, the mechanism that lets each piece look at all the pieces before it, and the block that modern models stack dozens of times. At the end your own small model writes text in the style of Shakespeare. 'Implement attention' is the single most common coding task at AI labs.
+"""
+outcome = "Your own tokenizer and your own transformer in `scratch`, and a small GPT, trained on one GPU in minutes, that writes text letter by letter."
+needs = ["training-deep-nets", "gpus-and-training-runs"]
+paper = "Ashish Vaswani and others, *Attention Is All You Need* (2017)."
+
+[[iteration]]
+title = "The simplest language model: counting pairs"
+type = "Scratch"
+do = "Count which letter follows which in a book, and you have a language model. Let it write, and give it a score for how surprised it is by real text. It writes nonsense, and every language model you build after it is measured against it."
+terms = "language model, next-token prediction, bigram, sampling, negative log-likelihood, baseline"
+ask = "What does a language model predict, and how do you measure how good it is?"
+
+[[iteration]]
+title = "Text into pieces: BPE by hand"
+type = "Scratch"
+do = "Models do not read letters or words. They read pieces in between, as you may have seen in 'Tokens and generation'. Build the dictionary of pieces yourself: start with single bytes and keep gluing together the pair that appears most often. Then cut new text with it."
+terms = "token, tokenizer, vocabulary, byte-pair encoding (BPE), merge rule, encode and decode"
+ask = "Implement the training and the encoding step of a BPE tokenizer."
+bank = "AI 105; ML 76"
+
+[[iteration]]
+title = "Tokenizers in the wild"
+type = "Lab"
+do = "Compare the three common families of tokenizer and several dictionary sizes. Count how many pieces the same sentence costs in English, Russian and Arabic. Then see why a model that reads pieces cannot count the letters in a word."
+terms = "WordPiece, Unigram tokenizer, vocabulary size, tokens per word, multilingual tokenization, special token, SentencePiece (a library that trains tokenizers)"
+ask = "How do you choose a vocabulary size? Why are language models bad at counting letters?"
+bank = "ML 209 233 238"
+
+[[iteration]]
+title = "Drill: a calculator from text"
+type = "Drill"
+do = "Cutting text into pieces and giving them meaning is also a classic interview task. Write a program that reads '3+2*2' and gives 7, then one that sums a list of lists by depth, then grow the calculator into a tiny interpreter with variables."
+terms = "tokenizing an expression, operator precedence, stack evaluation, recursion, interpreter"
+ask = "Evaluate an arithmetic expression given as a string."
+bank = "ML 27 29 52"
+
+[[iteration]]
+title = "Attention: every piece looks at every piece"
+type = "Scratch"
+do = "To understand 'it' in a sentence, a model must look back at the right word. Build the mechanism in NumPy, step by step, with real numbers: each piece asks a question, every piece offers an answer, and the best matches count most."
+terms = "self-attention, query, key and value, attention weight, scaled dot-product attention, scaling by the square root of the dimension"
+ask = "Walk through self-attention step by step. Why do we divide by the square root of the key dimension?"
+bank = "AI 103; ML 71 201 202"
+
+[[iteration]]
+title = "Masks: no looking ahead"
+type = "Scratch"
+do = "A model that predicts the next piece must not see it. First move your attention from NumPy to PyTorch, because from here on every part is trained. Then add the mask that hides the future, and the one that hides the filler at the end of short texts, plant the two classic mask bugs, and watch the loss look impossibly good."
+terms = "causal mask, padding mask, attention mask, minus infinity before softmax, information leak"
+ask = "Implement causal and padding masks correctly."
+bank = "AI 65; ML 73"
+
+[[iteration]]
+title = "Many heads"
+type = "Scratch"
+do = "One attention can follow one kind of relation. Run several side by side, each on its own slice of the numbers, without a loop. All the difficulty is in reshaping the arrays, which is what the interviewer watches."
+terms = "multi-head attention, head, reshape and transpose, head dimension, output projection"
+ask = "Implement multi-head attention."
+bank = "AI 64; ML 72"
+
+[[iteration]]
+title = "Where am I? Position"
+type = "Scratch"
+do = "Attention alone does not know the order of the words: 'dog bites man' and 'man bites dog' look the same to it. Prove this, then give the model a sense of position in the two original ways, fixed waves and learned vectors."
+terms = "positional encoding, sinusoidal encoding, learned position embedding, permutation invariance, absolute and relative position"
+ask = "Why does a transformer need positional encodings, and what kinds exist?"
+bank = "AI 70; ML 204"
+
+[[iteration]]
+title = "The transformer block"
+type = "Scratch"
+do = "Put the parts together into the block that is stacked dozens of times: attention, a small network, two shortcuts and two normalisations. Try both places for the normalisation, and see why one of them trains deep stacks more easily."
+terms = "transformer block, feed-forward network, residual stream, pre-norm and post-norm, layer stack"
+ask = "Implement a transformer block. What is the difference between pre-norm and post-norm?"
+bank = "AI 88; ML 74 217"
+
+[[iteration]]
+title = "A tiny GPT that writes"
+type = "Build"
+do = "Stack your blocks, add a table of token vectors at the bottom and a prediction layer at the top, and train on the works of Shakespeare for a few minutes on one card. Watch the text go from noise to something like English."
+terms = "GPT, decoder-only transformer, token embedding, context length, language-model head, training on shifted targets"
+ask = "Explain how a small character-level GPT is trained."
+bank = "ML 102"
+
+[[iteration]]
+title = "Drill: attention from a blank file"
+type = "Drill"
+do = "The task you are most likely to get at an AI lab. Empty file, fifteen minutes: attention with a mask, then with several heads. Then the follow-ups: the shapes at every line, the cost, and what breaks without the mask."
+terms = "blank-file exercise, shape annotation, complexity of attention"
+ask = "Implement scaled dot-product attention with a mask."
+bank = "AI 104"
+
+[[iteration]]
+title = "Review: tokens and attention"
+type = "Review"
+do = "A quiz on the whole phase, then explain a transformer at a whiteboard from the text that goes in to the probabilities that come out. Read the paper of the phase again, now that you have built almost everything in it."
+terms = "whiteboard explanation, end-to-end data flow"
+ask = "Explain the transformer architecture from input text to output probabilities."

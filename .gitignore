@@ -5,13 +5,22 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Data and models stay out of git
-data/
-models/
+# Data, models and the results of training runs stay out of git.
+# The first two start with "/" so that they mean only the folders at the top of the repo:
+# src/orbit/data/ and src/orbit/models/ hold code, and code belongs in git.
+/data/
+/models/
+runs/
+mlruns/
+checkpoints/
 *.parquet
 *.duckdb
 *.safetensors
 *.gguf
+*.pt
+*.bin
+*.npy
+*.npz
 
 # Secrets and local settings
 .env

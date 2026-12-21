@@ -1,0 +1,109 @@
+[phase]
+id = "31"
+slug = "llmops"
+title = "Running it for real"
+track = "AI"
+stage = 5
+story = """
+A demo answers one person once. A product answers thousands of people all day, and things fail: the model server is busy, a provider is down, somebody sends a million requests, the bill doubles. In this phase you build the layer between your applications and the models that keeps the service running and the cost under control. This area is usually called LLMOps.
+"""
+outcome = "A gateway that every model call passes through, with rate limits, fallbacks, caching, budgets for each feature and full tracing, and a dashboard that shows quality, speed and cost live."
+needs = ["agents"]
+needs_note = "'Promises and incidents' builds on the promises and the game day of 'Serving and safe releases'."
+paper = "Lingjiao Chen, Matei Zaharia and James Zou, *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance* (2023)."
+
+[[iteration]]
+title = "The LLM gateway"
+type = "Build"
+do = "Put one small service between all your applications and all your models. Start a second, much smaller model of the same family next to the main one, so that the gateway has two models to choose from. The applications no longer care which model answers or where it runs, and you get one place to add limits, logs and budgets."
+terms = "LLM gateway, proxy, provider abstraction, unified API, vendor lock-in, model deprecation"
+ask = "What is an LLM gateway, and why would you build one?"
+bank = "AI 316 330 331 333"
+
+[[iteration]]
+title = "A crowd of made-up users"
+type = "Build"
+do = "A service that nobody uses has nothing to limit, to cache or to watch, and Orbit's assistant has no users yet. Make some up: a script that sends the assistant questions all day, which the language model wrote beforehand in the voices of many different people. None of the questions comes from the exam. Mark every request of the crowd, so that it can always be told apart from a run of the exam and from your own tries. Now and then, at an hour the script picks by chance, the crowd moves to new topics, so that you cannot know when. From here on, this crowd plays the users of the assistant."
+terms = "synthetic traffic, load generator, simulated user, persona, traffic label, arrival rate"
+ask = "How do you test an AI service under realistic load before it has any real users?"
+
+[[iteration]]
+title = "Rate limiting"
+type = "Build"
+do = "One user must not be able to take the whole service for themselves. Build the standard limiter: a bucket that refills with tokens at a steady rate, and every request must take one. Keep the buckets in the gateway's own memory for now. Then limit by the amount of text and not only by the number of requests."
+terms = "rate limit, token bucket, sliding window, quota, HTTP 429, fairness, throttling"
+ask = "Design a rate limiter."
+bank = "DE 173; AI 317 359 390 422; ML 47 322"
+
+[[iteration]]
+title = "Fallbacks and circuit breakers"
+type = "Build"
+do = "When the main model stops answering, switch to the small one automatically. Stop sending requests to a broken server for a while, so that it can recover. Add one switch that turns a feature off at once."
+terms = "fallback, graceful degradation, circuit breaker, health check, kill switch, timeout"
+ask = "Your model provider has an outage. What does your system do?"
+bank = "AI 318 334 361; ML 325"
+
+[[iteration]]
+title = "Caching: exact, then by meaning"
+type = "Lab"
+do = "The same question asked twice should not be paid for twice. First store answers to identical questions, in the gateway's own memory. Then try storing answers to similar questions, find the cases where this returns a wrong answer, and decide whether it stays."
+terms = "exact cache, semantic cache, cache key, similarity threshold, false hit, invalidation, time to live"
+ask = "Design a semantic cache. What are the risks?"
+bank = "AI 27 320 321 409; ML 287"
+change = "A trial of a semantic cache on top of the exact cache. It stays only if it gives no wrong answers on the test set."
+
+[[iteration]]
+title = "Budgets and who spent what"
+type = "Build"
+do = "Count the tokens and the cost of every request, by feature of the assistant and by kind of user in the crowd. Give each feature a monthly budget, warn at eighty percent and stop at a hundred."
+terms = "token accounting, cost attribution, budget, spending cap, cost per request, unit economics"
+ask = "How do you control and attribute LLM spending?"
+bank = "AI 261 324 325"
+
+[[iteration]]
+title = "A small model or a large one?"
+type = "Lab"
+do = "Most questions are easy and a small, cheap model answers them well. Send each question to the smallest model that can handle it, and measure how much money this saves and how much quality it costs."
+terms = "model routing, cascade, difficulty classifier, escalation, cost and quality trade-off"
+ask = "How do you route requests between small and large models?"
+bank = "AI 234; ML 288"
+
+[[iteration]]
+title = "Watching a live AI system"
+type = "Build"
+do = "Build the dashboard you would want at two in the morning: how fast, how many errors, how expensive, and how good the answers are right now. Notice when the questions that users ask start to change (the crowd does that now and then, without telling you)."
+terms = "monitoring, metric, percentile latency (p50, p95, p99), error rate, input drift, dashboard, alert"
+ask = "How do you monitor an LLM application in production?"
+bank = "AI 322 323 357 358; ML 323"
+
+[[iteration]]
+title = "Prompts as code"
+type = "Build"
+do = "A prompt is part of the program. Keep prompts in files with versions, test every change against the exam, release a new version to a few users first, and be able to go back in one step."
+terms = "prompt registry, prompt version, feature flag, gradual rollout, CI/CD for AI, rollback"
+ask = "How is CI/CD for an AI application different from ordinary CI/CD?"
+bank = "AI 326 327 328; ML 300"
+
+[[iteration]]
+title = "Promises and incidents"
+type = "Build"
+do = "Write down what the assistant promises, in the form you used for the model service (answers start within two seconds, 99.9% of the time), and measure it. Then practise an incident that only an AI system has: the assistant has given wrong refund advice for three hours, and nothing crashed. Who does what, and in which order?"
+terms = "error budget, incident response, severity, postmortem, flaky failure"
+ask = "Walk me through your response to an AI system giving wrong answers in production."
+bank = "AI 335 356 449"
+
+[[iteration]]
+title = "Slow work in the background"
+type = "Build"
+do = "Summarising ten thousand reviews should not make anyone wait at a screen. Put the work into a queue (a table in the database is enough for now), process it in the background when the graphics cards have time, and tell the user when it is finished. Paid model services sell such patient work at a lower price."
+terms = "queue, background job, worker, batch inference, asynchronous processing, message broker"
+ask = "When do you use a queue in an AI system?"
+bank = "DE 491; AI 244 332 392; ML 403"
+
+[[iteration]]
+title = "Review: LLMOps"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: a gateway for a whole company, with the trade-off between cost, speed and quality drawn out. Then a story about making a system cheaper or faster, with numbers."
+terms = "cost, latency and quality triangle, operational metric, business metric"
+ask = "Tell me about a time you reduced the cost or latency of a production system."
+bank = "DE 142; AI 195 402 458 459"

@@ -28,12 +28,13 @@ Check:  uv run python scripts/build_roadmap.py --check
 
 How the script works, from top to bottom:
 
-    1. read_bank()        reads the three question banks
+    1. read_bank()        reads one question bank: its sections and its questions
     2. read_plan()        reads the plan and gives every iteration its number
     3. link_questions()   connects questions to iterations and gives out the stars
-    4. check_files()      compares the plan with the iteration pages that already exist
-    5. render_...()       turn the data into the text of each page
-    6. main()             runs the steps above and writes the pages
+    4. check_plan()       looks for mistakes inside the plan itself
+    5. check_files()      compares the plan with the iteration pages that already exist
+    6. render_...()       turn the data into the text of each page
+    7. main()             runs the steps above and writes the pages
 """
 
 import re
@@ -46,39 +47,145 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "roadmap"
 
-# The three question banks. Short code -> (name, file in questions/).
+# The three question banks: 500 interview questions each, one bank for each job the course
+# prepares for. Short code -> (name, the job, the file in questions/).
 # The plan refers to a question by its code and number, for example "DE 17".
 BANKS = {
-    "DE": ("Data engineering", "top500_de_engineer.md"),
-    "AI": ("AI engineering", "top500_ai_engineer.md"),
-    "ML": ("ML engineering", "top500_ml_engineer.md"),
+    "DE": ("Data engineering", "data engineer", "top500_de_engineer.md"),
+    "AI": ("AI engineering", "AI engineer", "top500_ai_engineer.md"),
+    "ML": ("Machine learning engineering", "machine learning engineer", "top500_ml_engineer.md"),
+}
+
+# The DE and AI banks are written as tables. The chance of a question stands in a different
+# cell in each: counting from 0, it is cell 4 of a row in the DE bank and cell 5 in the AI bank.
+# The ML bank is a numbered list, so it has no entry here.
+CHANCE_CELL = {"DE": 4, "AI": 5}
+
+# Every bank is divided into sections, P1, P2 and so on. A section is one kind of interview
+# round or one topic. The banks are written in Russian. These are the English names that the
+# pages of this repo use for the sections.
+SECTIONS = {
+    "DE": {
+        "P1": "SQL for analytics",
+        "P2": "Python and small pipelines",
+        "P3": "Data modeling",
+        "P4": "Spark and batch processing",
+        "P5": "Streaming",
+        "P6": "The lakehouse",
+        "P7": "Orchestration, dbt and CI/CD",
+        "P8": "Data quality, governance, security and cost",
+        "P9": "Data system design",
+        "P10": "Machine learning, AI and language models",
+        "P11": "Behavioural questions and the staff level",
+    },
+    "AI": {
+        "P1": "RAG over company documents",
+        "P2": "Language model foundations, prompts and context",
+        "P3": "Agents, tools and MCP",
+        "P4": "Evaluation",
+        "P5": "Inference and serving",
+        "P6": "Fine-tuning and machine learning foundations",
+        "P7": "The gateway, LLMOps and safety",
+        "P8": "AI system design and backend",
+        "P9": "Coding",
+        "P10": "Behavioural questions, leadership and the project deep dive",
+    },
+    "ML": {
+        "P1": "Coding: algorithms and practical coding",
+        "P2": "ML coding from scratch (NumPy and PyTorch)",
+        "P3": "Classic machine learning and statistics",
+        "P4": "Deep learning",
+        "P5": "Language models: architecture and pretraining",
+        "P6": "Language models: post-training and fine-tuning",
+        "P7": "RAG, agents and evals",
+        "P8": "Language models: inference and serving",
+        "P9": "Recommendations, search and ads",
+        "P10": "ML system design",
+        "P11": "MLOps, infrastructure and distributed training",
+        "P12": "A/B tests and metrics",
+        "P13": "SQL, Python and data",
+        "P14": "Behavioural questions, leadership and the project deep dive",
+    },
+}
+
+# One bank, the ML bank, also estimates how often a question is asked in four groups of
+# companies ("markets"). Short code -> (name, the words in the bank's notes that mean this
+# market). Example: the note "(Anthropic 60%)" belongs to the market "Labs".
+MARKET_BANK = "ML"
+MARKETS = {
+    "BT": ("Big Tech (Meta, Google, Amazon)", {"BT", "Meta", "Amazon", "Google"}),
+    "Labs": ("AI labs (Anthropic, OpenAI)", {"Labs", "Anthropic", "OpenAI"}),
+    "UAE": ("Companies in the UAE", {"UAE"}),
+    "RU": ("Russian-speaking market", {"RU", "Авито", "Ozon"}),
 }
 
 # The six kinds of iteration, with the sentence that explains each one on the roadmap.
 TYPES = {
+    "Scratch": (
+        "Build a model or an idea by hand, in a few lines of code, to see how it works inside. "
+        "Where a well-known tool does the same job, test your version against it"
+    ),
     "Build": "Add one working piece to the product",
-    "Lab": "Run an experiment: measure the options, compare them, write down the decision",
-    "Foundations": "Build an idea from scratch, in a few lines of code, to see how it works inside",
+    "Lab": "Run an experiment or a study: measure or weigh the options, compare them, write down what you found",
     "Evolve": "Replace a part of the product with a better one, or undo an earlier choice",
-    "Drill": "Solve an interview-style task against the clock",
-    "Review": "Practise for the interview: a design exercise, a mock interview, a story",
+    "Drill": "Work against the clock: a coding task, a model from a blank file, or an incident",
+    "Review": "Practise for the interview: a design round, a mock interview, a story",
 }
 
-# A track says which job a phase prepares you for. Phases of the ML track are optional.
+# A track says which area of the job a phase belongs to.
 TRACKS = {
-    "DE": "Data engineering",
-    "AI": "AI engineering",
-    "DE+AI": "Both: skills that data engineers and AI engineers share",
-    "ML": "Machine learning engineering (optional)",
+    "DE": "Data engineering: pipelines, tables, the lakehouse, streams",
+    "AI": "AI engineering: the assistant, search in documents, agents, measuring quality",
+    "ML": "Classic machine learning, statistics and experiments",
+    "DL": "Deep learning",
+    "LLM": "Language models from the inside: build, train, tune, serve",
+    "RecSys": "Recommendations, search and ads",
+    "Platform": "The platform under the models: releases, serving, features, monitoring, backend",
+    "Craft": "Interview craft and the capstone: design rounds, coding rounds, stories",
 }
 
 # A star marks the iterations that prepare you for the questions asked most often.
 # This is the share of iterations that get one: 0.30 means the best 30 percent.
 STAR_SHARE = 0.30
+# How many iterations a "fast path" lists (see render_roles and render_markets).
+FAST_PATH = 40
+# Words the course never uses, because they tell the reader that something is easy when it
+# may not be easy for them. The script looks for them in the plan (see check_plan).
+BANNED_WORDS = ("simply", "obviously", "just")
 
 
 # A dataclass is a short way to describe a record: a named group of values.
 # The lines inside list the values and what kind each one is (str = text, int = whole number).
+
+
+@dataclass
+class Section:
+    """One section of a bank, for example P3 "Data modeling" of the DE bank."""
+
+    bank: str  # "DE", "AI" or "ML"
+    code: str  # "P1", "P2", ...
+    # How much more often the section is asked in each market: {"BT": 1.2, "Labs": 0.6, ...}.
+    # Only the ML bank has these numbers.
+    factor: dict = field(default_factory=dict)
+    # Ranges of questions with their own factor: [(market, first, last, factor), ...].
+    # The ML bank has one: in P1, questions 47 to 53 are asked three times as often in AI labs.
+    exceptions: list = field(default_factory=list)
+    questions: list = field(default_factory=list)  # the questions of the section
+
+    @property
+    def name(self) -> str:
+        """The English name of the section, or its code if the bank got a new section."""
+        return SECTIONS[self.bank].get(self.code, self.code)
+
+    @property
+    def heading(self) -> str:
+        """The heading of the section on the coverage pages: "DE P3: Data modeling"."""
+        return f"{self.bank} {self.code}: {self.name}"
+
+    @property
+    def expected(self) -> float:
+        """How many questions of the section you can expect in one interview loop."""
+        return sum(q.percent for q in self.questions) / 100
 
 
 @dataclass
@@ -90,14 +197,33 @@ class Question:
     text: str
     percent: int  # chance, in percent, that the question comes up in one interview loop
     label: str  # the chance as the bank writes it: "55", "<5", or "6 (UAE/RU 15%)" with a note
+    section: Section
     where: list = field(default_factory=list)  # iterations that cover it, in plan order
+
+    def chance_in(self, market: str) -> float:
+        """The chance of this question, in percent, in one market such as "Labs".
+
+        If the bank's note names the market, that number wins: "(Labs 35%)" gives 35.
+        Otherwise it is the base chance times the factor of the section. Example: a question
+        with 10% in a section whose factor for "RU" is 1.4 gets 14% there.
+        """
+        words = MARKETS[market][1]
+        # A note looks like "(UAE/RU 20%)" or "(Anthropic ~70%)": names, then a percentage.
+        for names, percent in re.findall(r"\(([^()]+?) ~?(\d+)%\)", self.label):
+            if words & set(re.split(r"[/ ]", names)):
+                return float(percent)
+        factor = self.section.factor.get(market, 1.0)
+        for name, first, last, special in self.section.exceptions:
+            if name == market and first <= self.num <= last:
+                factor = special
+        return min(100.0, self.percent * factor)
 
 
 @dataclass
 class Iteration:
     """One 30-minute step of the course, as the plan describes it."""
 
-    id: str  # "000", "001", ... on the main path; "M01", "M02", ... for the optional ML part
+    id: str  # "000", "001", ... in the order of the plan
     title: str
     slug: str  # the title in a form that is safe in file names: "tokens-and-generation"
     type: str  # one of TYPES
@@ -107,7 +233,10 @@ class Iteration:
     bank: dict  # the bank questions it covers, for example {"DE": [1, 2], "AI": [430]}
     change: str  # what changes in the product (only for iterations that swap a part of it)
     phase: "Phase"
-    score: float = 0.0  # expected number of interview questions this iteration prepares you for
+    # For each bank: how many of its questions you can expect to meet in one interview loop
+    # from the ones this iteration teaches. Example: {"DE": 0.8, "AI": 0.0, "ML": 0.25}.
+    expected: dict = field(default_factory=dict)
+    market: dict = field(default_factory=dict)  # the same for each market of the ML bank
     star: bool = False
 
     @property
@@ -128,26 +257,26 @@ class Iteration:
 
 @dataclass
 class Phase:
-    """A group of about ten iterations with one theme, for example "Streams I: Kafka"."""
+    """A group of about a dozen iterations with one theme, for example "Streams I: Kafka"."""
 
-    id: str  # "00" to "28" on the main path, "m1" to "m7" for the optional ML part
+    id: str  # "00", "01", ...
     slug: str
     title: str
     track: str  # one of TRACKS
     stage: int  # the number of the stage the phase belongs to
     story: str  # why the phase exists, in a few sentences
     outcome: str  # what works at the end of it
-    needs: str  # which phases to do first, if that is not obvious
+    # The phases to do first, if you do not follow the order of the plan. The plan names them
+    # by their slugs, and read_plan() replaces the slugs by the phases themselves.
+    needs: list
+    needs_note: str  # one or two sentences that make `needs` more exact
+    paper: str  # the paper of the phase: one famous paper to read and to retell
     iterations: list = field(default_factory=list)
 
     @property
     def folder(self) -> str:
         """The folder with the phase page and the iteration pages."""
         return f"phase-{self.id}-{self.slug}"
-
-    @property
-    def optional(self) -> bool:
-        return self.track == "ML"
 
     @property
     def span(self) -> str:
@@ -187,33 +316,91 @@ def cell(text: str) -> str:
 # --------------------------------------------------------------------------- the question banks
 
 
-def read_bank(code: str) -> dict:
-    """Read one question bank into {number: Question}.
+def read_bank(code: str, errors: list) -> tuple:
+    """Read one question bank. Return ({number: Question}, {section code: Section}).
 
-    The banks were written by hand in two layouts. The ML bank is a numbered list; the DE and AI
-    banks are Markdown tables with seven columns. This function understands both, and skips every
-    line that is not a question (headings, notes, the header row of a table).
+    A bank is a Markdown file, written by hand. Two kinds of line matter in it.
+
+    A line that starts with "### P" and a number opens a section:
+
+        ### P1 SQL-аналитика                                      in the DE bank
+        ### P1. Production RAG over company docs (№1–60)          in the AI bank
+        ### P3. Классический ML и статистика (116–165) · ... · ×BT 0.9, ×Labs 0.5, ...
+                                                                  in the ML bank
+
+    A question is a table row with seven cells in the DE and AI banks, and a line of a
+    numbered list in the ML bank:
+
+        | 17 | the question | ... | 55 | ... |
+        124. Gradient boosting vs random forest ~30% (RU 50%)
+
+    A question belongs to the section opened above it. Every other line (the introduction,
+    other tables, the study plan) is skipped. `code` says which bank to read. Mistakes found
+    in the file are added to the list `errors`.
     """
-    path = ROOT / "questions" / BANKS[code][1]
-    questions = {}
-    for line in path.read_text().splitlines():
-        if code == "ML":  # a numbered list: "24. LRU Cache (+TTL, +thread-safe) ~18%"
-            # The pattern reads: a number, a dot, the question, then "~" and the chance in percent.
-            found = re.match(r"^(\d+)\. (.+?) ~(\d+)%(.*)$", line)
-            if found:
-                num, text, percent, extra = found.groups()
-                label = percent + (f" {extra.strip()}" if extra.strip() else "")
-                questions[int(num)] = Question(code, int(num), text.strip(), int(percent), label)
+    file = BANKS[code][2]
+    questions, sections = {}, {}
+    section = None  # the section we are inside while going down the file
+    stated = {}  # section code -> (first, last), if the heading says which numbers it holds
+    for line in (ROOT / "questions" / file).read_text().splitlines():
+        head = re.match(r"^### (P\d+)\.? (.*)$", line)
+        if head:
+            section = sections[head[1]] = Section(code, head[1])
+            # "(116–165)" or "(№1–60)": the numbers of the first and the last question.
+            numbers = re.search(r"\(№?(\d+)–(\d+)\)", head[2])
+            if numbers:
+                stated[section.code] = (int(numbers[1]), int(numbers[2]))
+            # "×BT 1.2" means: in Big Tech these questions are asked 1.2 times as often.
+            # "×Labs 0.6 (кроме 47–53: ×3)" adds: except questions 47 to 53, which get ×3.
+            pattern = r"×(\w+) ([\d.]+)(?: \(кроме (\d+)–(\d+): ×([\d.]+)\))?"
+            for market, factor, ex_first, ex_last, ex_factor in re.findall(pattern, head[2]):
+                section.factor[market] = float(factor)
+                if ex_first:
+                    section.exceptions.append(
+                        (market, int(ex_first), int(ex_last), float(ex_factor))
+                    )
             continue
-        # A table row: "| 17 | question | ... |". Cut it into its cells.
-        parts = [p.strip() for p in line.strip().strip("|").split("|")]
-        if len(parts) != 7 or not re.fullmatch(r"\d+\*?", parts[0]):
-            continue  # not a question row
-        num = int(parts[0].rstrip("*"))
-        label = parts[4] if code == "DE" else parts[5]  # the chance is in a different column
-        percent = 3 if label.startswith("<") else int(label)  # "<5" means 1 to 4 percent
-        questions[num] = Question(code, num, parts[1].rstrip("*").strip(), percent, label)
-    return questions
+        if line.startswith("## "):  # a new chapter of the file: the last section is over
+            section = None
+        if section is None:
+            continue
+        if code in CHANCE_CELL:
+            # A table row: "| 17 | question | ... |". Cut it into its cells.
+            parts = [p.strip() for p in line.strip().strip("|").split("|")]
+            # Some numbers and some questions carry a "*": the bank's mark for a question
+            # that its author added without a source. The mark is not part of the question.
+            if len(parts) != 7 or not re.fullmatch(r"\d+\*?", parts[0]):
+                continue  # not a question row
+            num, text = int(parts[0].rstrip("*")), parts[1].rstrip("*").strip()
+            label = parts[CHANCE_CELL[code]]
+            percent = 3 if label.startswith("<") else int(label)  # "<5" means 1 to 4 percent
+        else:
+            # The pattern reads: a number, a dot, the question, then "~" and the chance.
+            found = re.match(r"^(\d+)\. (.+?) ~(\d+)%(.*)$", line)
+            if not found:
+                continue
+            num, text, percent = int(found[1]), found[2].strip(), int(found[3])
+            label = found[3] + (f" {found[4].strip()}" if found[4].strip() else "")
+        if num in questions:
+            errors.append(f"questions/{file}: question {num} appears twice")
+        questions[num] = Question(code, num, text, percent, label, section)
+        section.questions.append(questions[num])
+    # Two checks on the file itself, so that a change in a bank does not go unnoticed.
+    for name, (first, last) in stated.items():
+        found = [q.num for q in sections[name].questions]
+        if found != list(range(first, last + 1)):
+            errors.append(
+                f"questions/{file}: section {name} says it holds questions {first}–{last}, "
+                f"but {len(found)} questions were found in it"
+            )
+    if set(sections) != set(SECTIONS[code]):
+        errors.append(
+            f"questions/{file}: its sections are {sorted(sections)}, but SECTIONS in "
+            f"scripts/build_roadmap.py names {sorted(SECTIONS[code])}"
+        )
+    # Hand back the sections in the order P1, P2, P3, ..., whatever their order in the file.
+    ordered = {name: sections[name] for name in sorted(sections, key=lambda name: int(name[1:]))}
+    return questions, ordered
 
 
 def parse_bank_refs(spec: str, where: str, errors: list) -> dict:
@@ -252,10 +439,8 @@ def read_plan(errors: list) -> tuple:
     """
     plan = tomllib.loads((PLAN / "plan.toml").read_text())
     phases = []
-    # Phase files in order: 00, 01, ... 28 first, then the optional ones m1 ... m7.
-    files = sorted((PLAN / "phases").glob("*.toml"), key=lambda f: (f.name[0] == "m", f.name))
-    counters = {False: 0, True: 0}  # the next number for core and for optional iterations
-    for file in files:
+    number = 0  # the number the next iteration gets
+    for file in sorted((PLAN / "phases").glob("*.toml")):  # 00-..., 01-..., in order
         data = tomllib.loads(file.read_text())
         head = data["phase"]
         phase = Phase(
@@ -266,16 +451,19 @@ def read_plan(errors: list) -> tuple:
             stage=head["stage"],
             story=head["story"].strip(),
             outcome=head["outcome"].strip(),
-            needs=head.get("needs", "").strip(),
+            needs=list(head.get("needs", [])),
+            needs_note=head.get("needs_note", "").strip(),
+            paper=head.get("paper", "").strip(),
         )
         if file.stem != f"{phase.id}-{phase.slug}":
             errors.append(f"{file.name}: the file name does not match id '{phase.id}-{phase.slug}'")
+        if phase.id != f"{len(phases):02d}":
+            errors.append(f"{file.name}: the phases must be numbered 00, 01, 02, ... with no gap")
         if phase.track not in TRACKS:
             errors.append(f"{file.name}: unknown track '{phase.track}'")
         for item in data.get("iteration", []):
-            number = counters[phase.optional]
-            counters[phase.optional] += 1
-            it_id = f"M{number + 1:02d}" if phase.optional else f"{number:03d}"
+            it_id = f"{number:03d}"
+            number += 1
             where = f"{file.name} / {it_id} {item.get('title', '?')}"
             for key in ("title", "type", "do", "terms", "ask"):
                 if not item.get(key, "").strip():
@@ -299,27 +487,49 @@ def read_plan(errors: list) -> tuple:
         if not phase.iterations:
             errors.append(f"{file.name}: the phase has no iterations")
         phases.append(phase)
+    # A phase names the phases it needs by their slugs, for example needs = ["sql-basics"].
+    # Replace every slug by the phase itself. A needed phase must come earlier in the plan.
+    by_slug = {phase.slug: phase for phase in phases}
+    for position, phase in enumerate(phases):
+        needed = []
+        for slug in phase.needs:
+            if slug not in by_slug:
+                errors.append(f"phase {phase.id}: it needs '{slug}', but no phase has this slug")
+            elif phases.index(by_slug[slug]) >= position:
+                errors.append(f"phase {phase.id}: it needs '{slug}', which does not come before it")
+            else:
+                needed.append(by_slug[slug])
+        phase.needs = sorted(needed, key=phases.index)  # in the order of the course
     return plan, phases
 
 
 def link_questions(phases: list, banks: dict, errors: list) -> None:
     """Attach iterations to the questions they cover, score the iterations, give out stars.
 
+    `banks` is {"DE": {number: Question}, "AI": {...}, "ML": {...}}.
+
     The score of an iteration is the number of interview questions you can expect to meet from
     the ones it teaches. Example: it teaches three questions with a chance of 50%, 20% and 10%.
     In one interview loop you then expect 0.5 + 0.2 + 0.1 = 0.8 questions from this iteration.
-    The iterations with the highest scores get a star.
+    This sum is made for each bank separately, and for the ML bank once more for each market.
+
+    The stars are given out bank by bank, because the banks do not count in the same way:
+    the chances of one bank add up to about twice as many questions as those of another.
+    One common ranking would hand most of the stars to one of the three jobs.
     """
     iterations = [it for phase in phases for it in phase.iterations]
     # Step 1: write on every question which iterations cover it.
     for it in iterations:
+        it.expected = dict.fromkeys(BANKS, 0.0)
+        it.market = dict.fromkeys(MARKETS, 0.0)
         for code, nums in it.bank.items():
             for num in nums:
                 if num not in banks[code]:
                     errors.append(f"{it.id} {it.title}: {code} {num} is not in the bank")
                 else:
                     banks[code][num].where.append(it)
-    # Step 2: every question must be covered, and its chance goes to the score of one iteration.
+    # Step 2: every question must be covered, and its chance goes to the score of one iteration:
+    # the first one that covers it, because that is where the question is taught.
     for code, questions in banks.items():
         missing = [q.num for q in questions.values() if not q.where]
         if missing:
@@ -327,19 +537,69 @@ def link_questions(phases: list, banks: dict, errors: list) -> None:
         for question in questions.values():
             if not question.where:
                 continue
-            first = question.where[0]  # the first iteration that covers a question gets the credit
-            # The main path is scored with the DE and AI banks, the optional part with the ML bank.
-            counts = (code == "ML") if first.phase.optional else (code != "ML")
-            if counts:
-                first.score += question.percent / 100
-    # Step 3: the stars, separately for the main path and for the optional part.
-    for optional in (False, True):
-        group = sorted(
-            (it for it in iterations if it.phase.optional == optional),
-            key=lambda it: -it.score,
-        )
-        for it in group[: round(len(group) * STAR_SHARE)]:
-            it.star = it.score > 0
+            first = question.where[0]
+            first.expected[code] += question.percent / 100
+            if code == MARKET_BANK:
+                for market in MARKETS:
+                    first.market[market] += question.chance_in(market) / 100
+    # Step 3: the stars. For each bank, take the iterations that teach at least one of its
+    # questions, put the ones with the highest scores first, and mark the best 30 percent.
+    # An iteration gets a star if it is marked for at least one bank.
+    for code in BANKS:
+        teachers = [it for it in iterations if it.expected[code] > 0]
+        teachers.sort(key=lambda it: -it.expected[code])
+        for it in teachers[: round(len(teachers) * STAR_SHARE)]:
+            it.star = True
+
+
+def check_plan(plan: dict, phases: list, errors: list) -> None:
+    """Look for mistakes inside the plan itself. They are added to the list `errors`."""
+    everything = [it for p in phases for it in p.iterations]
+    # 1. Titles must be unique, because the plan and the pages refer to an iteration by its title.
+    titles = [it.title for it in everything]
+    for title in sorted({t for t in titles if titles.count(t) > 1}):
+        errors.append(f"two iterations share the title '{title}'")
+    # 2. The evolution log names iterations by their titles. Each title must exist, and the
+    # steps of one chain must stand in the order of the course.
+    position = {it.title: number for number, it in enumerate(everything)}
+    for chain in plan["chain"]:
+        where = f"evolution log '{chain['part']}'"
+        last = None  # the title of the step before this one
+        for _, title in chain["steps"]:
+            if title not in position:
+                errors.append(f"{where}: no iteration called '{title}'")
+                continue
+            if last and position[title] < position[last]:
+                errors.append(f"{where}: '{title}' comes before '{last}' in the course")
+            last = title
+    # 3. The stages: every phase belongs to a stage that exists, the stages follow each other
+    # in the order of the phases, and no stage is empty.
+    stage_ids = [stage["id"] for stage in plan["stage"]]
+    for before, phase in zip([None, *phases], phases):
+        if phase.stage not in stage_ids:
+            errors.append(f"phase {phase.id}: there is no stage {phase.stage} in plan.toml")
+        elif before and before.stage in stage_ids and phase.stage < before.stage:
+            errors.append(
+                f"phase {phase.id}: its stage is lower than the stage of phase {before.id}"
+            )
+    for stage_id in stage_ids:
+        if not any(phase.stage == stage_id for phase in phases):
+            errors.append(f"stage {stage_id} in plan.toml has no phases")
+    # 4. The words the course never uses. Each text is named, to say where a word was found.
+    texts = {f"plan.toml / {key}": plan[key] for key in plan if isinstance(plan[key], str)}
+    for stage in plan["stage"]:
+        texts[f"plan.toml / stage {stage['id']}"] = f"{stage['short']} {stage['summary']}"
+    for chain in plan["chain"]:
+        steps = " ".join(what for what, _ in chain["steps"])
+        texts[f"plan.toml / evolution log '{chain['part']}'"] = f"{chain['why']} {steps}"
+    for phase in phases:
+        texts[f"phase {phase.id}"] = f"{phase.story} {phase.outcome} {phase.needs_note}"
+        for it in phase.iterations:
+            texts[f"{it.id} {it.title}"] = f"{it.title} {it.do} {it.terms} {it.ask} {it.change}"
+    pattern = re.compile(rf"\b({'|'.join(BANNED_WORDS)})\b", re.IGNORECASE)
+    for where, text in texts.items():
+        for word in sorted({found.lower() for found in pattern.findall(text)}):
+            errors.append(f"{where}: the course does not use the word '{word}'")
 
 
 def check_files(phases: list, errors: list) -> None:
@@ -361,16 +621,16 @@ def check_files(phases: list, errors: list) -> None:
                 errors.append(f"iterations/{name}: not in the plan")
 
 
-# --------------------------------------------------------------------------- the pages
+# --------------------------------------------------------------------------- small text helpers
 
 
 def phase_heading(phase: Phase) -> str:
     """The heading of a phase, the same on every page: "Phase 01: The shop's database"."""
-    return f"Phase {phase.id.upper()}: {phase.title}"
+    return f"Phase {phase.id}: {phase.title}"
 
 
 def iteration_heading(it: Iteration) -> str:
-    """The heading of an iteration on its phase page: "030 · Top N per group ★"."""
+    """The heading of an iteration on its phase page: "030 · Search by meaning in NumPy ★"."""
     return f"{it.id} · {it.title}" + (" ★" if it.star else "")
 
 
@@ -386,8 +646,39 @@ def hours(count: int) -> str:
     return f"{value:.0f}" if value == int(value) else f"{value:.1f}"
 
 
+def ranges(numbers: list) -> str:
+    """Write a list of numbers in a short way: [1, 2, 3, 7, 8] becomes "1–3, 7–8"."""
+    parts = []
+    for num in sorted(numbers):
+        if parts and num == parts[-1][1] + 1:
+            parts[-1][1] = num  # the number continues the run before it
+        else:
+            parts.append([num, num])  # a new run starts
+    return ", ".join(f"{first}–{last}" if last > first else str(first) for first, last in parts)
+
+
+def with_article(noun: str) -> str:
+    """Put "a" or "an" in front of a noun: "a data engineer", but "an AI engineer"."""
+    return ("an " if noun[0].lower() in "aeiou" else "a ") + noun
+
+
+def fill_facts(text: str, facts: dict) -> str:
+    """Put the numbers of the plan into a text from plan.toml.
+
+    The texts there hold a few names in curly brackets. Each one is replaced by the number
+    it stands for, so that the text cannot go out of date: with facts = {"iterations": 600},
+    "{iterations} iterations" becomes "600 iterations".
+    """
+    for name, value in facts.items():
+        text = text.replace("{" + name + "}", str(value))
+    return text
+
+
 def bank_line(it: Iteration, banks: dict, base: str) -> str:
-    """'DE 1 (55%), 2 (45%) · AI 430 (20%)' with a link to each bank's coverage page."""
+    """'DE 1 (55%), 2 (45%) · AI 430 (20%)' with a link to each bank's coverage page.
+
+    `base` is the way from the page that shows the line to the top folder of the repo.
+    """
     parts = []
     for code in BANKS:
         nums = it.bank.get(code)
@@ -398,18 +689,47 @@ def bank_line(it: Iteration, banks: dict, base: str) -> str:
     return " · ".join(parts)
 
 
+def page_of(it: Iteration) -> str:
+    """The best place to open for an iteration, as a path from the top folder of the repo.
+
+    If the iteration's page is written, that page. If not, its entry on the page of its phase.
+    """
+    folder = f"iterations/{it.phase.folder}"
+    if it.built:
+        return f"{folder}/{it.file}"
+    return f"{folder}/README.md#{anchor(iteration_heading(it))}"
+
+
+def needs_line(phase: Phase, link) -> str:
+    """The sentence that says which phases to do before this one, or "" if there is none.
+
+    `link` is a function that turns a phase into a Markdown link. It is handed in because the
+    link looks different on each page: the same phase is "#phase-01-..." on the roadmap and
+    "../phase-01-.../README.md" on a phase page.
+    """
+    names = [link(needed) for needed in phase.needs]
+    # "A", "A and B", "A, B and C"
+    listing = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + "".join(names[-1:])
+    text = " ".join(part for part in (listing + "." if listing else "", phase.needs_note) if part)
+    return f"**Do this phase after:** {text}" if text else ""
+
+
+# --------------------------------------------------------------------------- the pages
+
+GENERATED = (
+    "<!-- Generated by scripts/build_roadmap.py. Edit the plan in roadmap/, not this file. -->"
+)
+
+
 def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
     """The text of ROADMAP.md: the overview, the stages, the evolution log, every iteration.
 
     All render_... functions work the same way: they collect the lines of the page in the
     list `out` and join them at the end.
     """
-    core = [p for p in phases if not p.optional]
-    extra = [p for p in phases if p.optional]
-    n_core = sum(len(p.iterations) for p in core)
-    n_extra = sum(len(p.iterations) for p in extra)
-    by_track = {t: sum(len(p.iterations) for p in phases if p.track == t) for t in TRACKS}
-    by_type = {t: sum(it.type == t for p in phases for it in p.iterations) for t in TYPES}
+    everything = [it for p in phases for it in p.iterations]
+    total = len(everything)
+    by_type = {t: sum(it.type == t for it in everything) for t in TYPES}
     out = [
         "# Roadmap",
         "",
@@ -418,9 +738,8 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
         plan["intro"].strip(),
         "",
         (
-            f"**The size of the plan:** {n_core} iterations of 30 minutes on the main path "
-            f"(about {hours(n_core)} hours), plus {n_extra} optional ones for machine learning "
-            f"(about {hours(n_extra)} hours)."
+            f"**The size of the plan:** {total} iterations of 30 minutes (about {hours(total)} "
+            f"hours) in {len(phases)} phases."
         ),
         "",
         "## How to read this plan",
@@ -429,10 +748,14 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
         "",
         "### Tracks",
         "",
-        "| Track | What it is | Iterations |",
-        "|---|---|---|",
+        "| Track | What it is | Phases | Iterations |",
+        "|---|---|---|---|",
     ]
-    out += [f"| **{t}** | {TRACKS[t]} | {by_track[t]} |" for t in TRACKS]
+    for track, what in TRACKS.items():
+        mine = [p for p in phases if p.track == track]
+        links = ", ".join(f"[{p.id}](#{anchor(phase_heading(p))})" for p in mine)
+        count = sum(len(p.iterations) for p in mine)
+        out.append(f"| **{track}** | {what} | {links} | {count} |")
     out += [
         "",
         "### Kinds of iteration",
@@ -455,29 +778,45 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
         ]
         for p in mine:
             out.append(
-                f"| [{p.id.upper()} · {p.title}](#{anchor(phase_heading(p))}) | {p.track} "
+                f"| [{p.id} · {p.title}](#{anchor(phase_heading(p))}) | {p.track} "
                 f"| {p.span} | {cell(p.outcome)} |"
             )
         out.append("")
     out += ["## How the product evolves", "", plan["evolution_intro"].strip(), ""]
-    ids = {it.title: it.id for p in phases for it in p.iterations}
-    out += ["| What changes | Track | The path | Why |", "|---|---|---|---|"]
+    by_title = {it.title: it for it in everything}
+    out += ["| What changes | Tracks | The path | Why |", "|---|---|---|---|"]
     for chain in plan["chain"]:
-        path = " → ".join(f"{what} ({ids[title]})" for what, title in chain["steps"])
-        out.append(
-            f"| **{chain['part']}** | {chain['track']} | {cell(path)} | {cell(chain['why'])} |"
-        )
+        steps = [(what, by_title[title]) for what, title in chain["steps"]]
+        path = " → ".join(f"{what} ({it.id})" for what, it in steps)
+        # The tracks a chain passes through, each named once, in the order of its steps.
+        tracks = ", ".join(dict.fromkeys(it.phase.track for _, it in steps))
+        out.append(f"| **{chain['part']}** | {tracks} | {cell(path)} | {cell(chain['why'])} |")
     out += ["", "## The interview question banks", "", plan["banks_intro"].strip(), ""]
-    out += ["| Bank | Questions | Covered | Where |", "|---|---|---|---|"]
-    for code, (name, _) in BANKS.items():
-        total = len(banks[code])
+    out += [
+        "| Bank | Questions | Covered | Expected in one interview loop | Every question |",
+        "|---|---|---|---|---|",
+    ]
+    for code, (name, _, _) in BANKS.items():
         covered = sum(bool(q.where) for q in banks[code].values())
+        expected = sum(q.percent for q in banks[code].values()) / 100
         out.append(
-            f"| {name} ({code}) | {total} | {covered} | [docs/coverage/{code.lower()}.md]"
-            f"(docs/coverage/{code.lower()}.md) |"
+            f"| {name} ({code}) | {len(banks[code])} | {covered} | about {expected:.0f} "
+            f"| [docs/coverage/{code.lower()}.md](docs/coverage/{code.lower()}.md) |"
         )
-    out += ["", "The summary by phase is in [docs/coverage/](docs/coverage/README.md).", ""]
-    out += ["## Every iteration", ""]
+    out += [
+        "",
+        (
+            "*Expected in one interview loop* is the sum of the chances of all questions of a "
+            "bank: how many of them you meet in one average loop. More views of the same data "
+            "are in [docs/coverage/](docs/coverage/README.md): the value of each phase, the plan "
+            "[by section of a bank](docs/coverage/sections.md), the plan "
+            "[by job](docs/coverage/roles.md), and the "
+            "[fast paths](docs/coverage/markets.md) for four kinds of company."
+        ),
+        "",
+        "## Every iteration",
+        "",
+    ]
     for p in phases:
         out += [
             f"### {phase_heading(p)}",
@@ -490,8 +829,9 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
             p.story,
             "",
         ]
-        if p.needs:
-            out += [f"**Do this phase after:** {p.needs}", ""]
+        needs = needs_line(p, lambda q: f"[{q.id} · {q.title}](#{anchor(phase_heading(q))})")
+        if needs:
+            out += [needs, ""]
         out += ["| # | Iteration | Type | What you do |", "|---|---|---|---|"]
         for it in p.iterations:
             star = " ★" if it.star else ""
@@ -503,7 +843,7 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
     return "\n".join(out)
 
 
-def render_phase(plan: dict, phase: Phase, phases: list, banks: dict) -> str:
+def render_phase(phase: Phase, phases: list, banks: dict) -> str:
     """The text of one phase page: iterations/phase-NN-name/README.md."""
     position = phases.index(phase)
     out = [
@@ -511,16 +851,18 @@ def render_phase(plan: dict, phase: Phase, phases: list, banks: dict) -> str:
         "",
         "<!-- Generated by scripts/build_roadmap.py from roadmap/phases/. Edit the file there. -->",
         "",
-        f"`{phase.track}` · iterations {phase.span} · about {hours(len(phase.iterations))} hours"
-        + (" · optional" if phase.optional else ""),
+        f"`{phase.track}` · iterations {phase.span} · about {hours(len(phase.iterations))} hours",
         "",
         phase.story,
         "",
         f"**What works at the end:** {phase.outcome}",
         "",
     ]
-    if phase.needs:
-        out += [f"**Do this phase after:** {phase.needs}", ""]
+    needs = needs_line(phase, lambda q: f"[{q.id} · {q.title}](../{q.folder}/README.md)")
+    if needs:
+        out += [needs, ""]
+    if phase.paper:
+        out += [f"**The paper of the phase:** {phase.paper}", ""]
     out += [
         (
             "Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions "
@@ -536,12 +878,7 @@ def render_phase(plan: dict, phase: Phase, phases: list, banks: dict) -> str:
         heading = iteration_heading(it)
         if it.built:  # the page exists, so the title becomes a link to it
             heading = heading.replace(it.title, f"[{it.title}]({it.file})")
-        out += [
-            f"### {heading}",
-            "",
-            f"`{it.type}` · {it.do}",
-            "",
-        ]
+        out += [f"### {heading}", "", f"`{it.type}` · {it.do}", ""]
         if it.change:
             out.append(f"- **What changes in the product:** {it.change}")
         out += [f"- **New words:** {it.terms}", f"- **Interview question:** {it.ask}"]
@@ -561,76 +898,143 @@ def render_phase(plan: dict, phase: Phase, phases: list, banks: dict) -> str:
     return "\n".join(out)
 
 
-def page_of(it: Iteration) -> str:
-    """The best place to open for an iteration, as a path from the top folder of the repo.
-
-    If the iteration's page is written, that page. If not, its entry on the page of its phase.
-    """
-    folder = f"iterations/{it.phase.folder}"
-    if it.built:
-        return f"{folder}/{it.file}"
-    return f"{folder}/README.md#{anchor(iteration_heading(it))}"
-
-
-def render_coverage(code: str, banks: dict) -> str:
+def render_bank(code: str, questions: dict, sections: dict) -> str:
     """The text of docs/coverage/<bank>.md: every question and the iterations that cover it."""
-    name, file = BANKS[code]
-    questions = banks[code]
+    name, _, file = BANKS[code]
     out = [
-        f"# Coverage: {name} question bank",
+        f"# Coverage: the {name.lower() if code == 'ML' else name} question bank",
         "",
-        "<!-- Generated by scripts/build_roadmap.py. Edit the plan in roadmap/, not this file. -->",
+        GENERATED,
         "",
         (
             f"Every question from [questions/{file}](../../questions/{file}) and the iterations "
-            "that prepare you for it. **Chance** is the bank's own estimate of how likely the "
-            "question is to come up in one full interview loop. The first iteration in the list "
-            "is where the question is taught; later ones come back to it. The questions are "
-            "quoted exactly as the bank writes them, so some of them are not in English."
+            "that prepare you for it, section by section. **Chance** is the bank's own estimate "
+            "of how likely the question is to come up in one full interview loop. The first "
+            "iteration in the list is where the question is taught; later ones come back to it. "
+            "The questions are quoted exactly as the bank writes them, so most of them are in "
+            "Russian."
         ),
         "",
-        "| # | Question | Chance | Iterations |",
-        "|---|---|---|---|",
     ]
-    for q in sorted(questions.values(), key=lambda q: q.num):
-        where = ", ".join(f"[{it.id}](../../{page_of(it)})" for it in q.where)
-        out.append(f"| {q.num} | {cell(q.text)} | {chance(q)} | {where or '**not covered**'} |")
-    out.append("")
+    for section in sections.values():
+        out += [
+            f"## {section.heading}",
+            "",
+            (
+                f"Questions {ranges([q.num for q in section.questions])}. In one interview loop "
+                f"you can expect about {section.expected:.1f} of them."
+            ),
+            "",
+            "| # | Question | Chance | Iterations |",
+            "|---|---|---|---|",
+        ]
+        for q in sorted(section.questions, key=lambda q: q.num):
+            where = ", ".join(f"[{it.id}](../../{page_of(it)})" for it in q.where)
+            out.append(f"| {q.num} | {cell(q.text)} | {chance(q)} | {where or '**not covered**'} |")
+        out.append("")
+    # A question that stands in no section would be missing above, so say it out loud.
+    lost = sorted(set(questions) - {q.num for s in sections.values() for q in s.questions})
+    if lost:
+        out += [f"**Questions outside every section:** {ranges(lost)}", ""]
     return "\n".join(out)
 
 
 def render_coverage_summary(plan: dict, phases: list, banks: dict) -> str:
-    """The text of docs/coverage/README.md: how much of each bank every phase covers."""
+    """The text of docs/coverage/README.md: the banks, the stars, and the value of each phase."""
     # For each bank: the number of its questions you can expect in one interview loop.
     totals = {code: sum(q.percent for q in qs.values()) / 100 for code, qs in banks.items()}
+    codes = " / ".join(BANKS)  # "DE / AI / ML", for the headings of the table
+    low, high = min(totals, key=totals.get), max(totals, key=totals.get)
+    everything = [it for p in phases for it in p.iterations]
     out = [
         "# Question coverage",
         "",
-        "<!-- Generated by scripts/build_roadmap.py. Edit the plan in roadmap/, not this file. -->",
+        GENERATED,
         "",
         plan["coverage_intro"].strip(),
         "",
-        "| Bank | Questions | Covered | Expected questions in one loop | Full list |",
+        "| Bank | Questions | Covered | Expected in one interview loop | Every question |",
         "|---|---|---|---|---|",
     ]
-    for code, (name, _) in BANKS.items():
+    for code, (name, _, _) in BANKS.items():
         covered = sum(bool(q.where) for q in banks[code].values())
         out.append(
-            f"| {name} ({code}) | {len(banks[code])} | {covered} | {totals[code]:.0f} "
+            f"| {name} ({code}) | {len(banks[code])} | {covered} | about {totals[code]:.0f} "
             f"| [{code.lower()}.md]({code.lower()}.md) |"
         )
+    out += [
+        "",
+        (
+            "*Expected in one interview loop* is the sum of the chances of all questions of a "
+            "bank. A chance of 50% counts as half a question, so the sum says how many of the "
+            "bank's questions you meet in one average loop."
+        ),
+        "",
+        "The same data from three more sides:",
+        "",
+        (
+            "- [The plan by section of a bank](sections.md): which iterations to do before "
+            "which interview round or topic."
+        ),
+        (
+            "- [The plan by job](roles.md): the phases and the fast path for a data engineer, "
+            "an AI engineer and a machine learning engineer."
+        ),
+        (
+            "- [Fast paths by kind of company](markets.md): the most valuable iterations for "
+            "four kinds of company, for machine learning engineers."
+        ),
+        "",
+        "## How the stars are given",
+        "",
+        (
+            "A ★ marks the iterations that are worth the most in interviews. The script gives "
+            "the stars out in four steps."
+        ),
+        "",
+        (
+            "1. A question belongs to the first iteration that covers it, because that is where "
+            "it is taught."
+        ),
+        (
+            "2. For each bank, the chances of the questions an iteration teaches are added up. "
+            "An iteration that teaches three questions with chances of 50%, 20% and 10% is worth "
+            "0.8 *expected questions*: in one interview loop you can expect to meet 0.8 of them."
+        ),
+        (
+            "3. For each bank, the iterations that teach at least one of its questions are put "
+            f"in order, the most expected questions first, and the best {100 * STAR_SHARE:.0f}% "
+            "are marked."
+        ),
+        "4. An iteration gets a ★ if it is marked for at least one bank.",
+        "",
+        (
+            "The banks are ranked one by one because they do not count in the same way: the "
+            f"chances of the {high} bank add up to about {totals[high]:.0f} questions, and those "
+            f"of the {low} bank to about {totals[low]:.0f}. One common ranking would hand most "
+            "of the stars to one of the three jobs. The *Question bank* line of an iteration on "
+            "its phase page shows which bank its questions come from, and so for which job it "
+            "is worth the most."
+        ),
+        "",
+        "| Track | Iterations | With a ★ |",
+        "|---|---|---|",
+    ]
+    for track in TRACKS:
+        mine = [it for it in everything if it.phase.track == track]
+        out.append(f"| {track} | {len(mine)} | {sum(it.star for it in mine)} |")
     out += [
         "",
         "## Value by phase",
         "",
         (
-            "*New questions* counts the questions a phase teaches for the first time. "
-            "*Covered so far* is the share of each bank's total chance that you have covered "
-            "once you finish the phase. It shows how much interview value each phase adds, and "
-            "where you could stop."
+            "*New questions* counts the questions a phase teaches for the first time, bank by "
+            "bank. *Covered so far* is the share of each bank's total chance that you have "
+            "covered once you finish the phase. It shows how much interview value each phase "
+            "adds, and where you could stop."
         ),
         "",
-        "| Phase | Track | Iterations | New questions DE / AI / ML | Covered so far DE / AI / ML |",
+        f"| Phase | Track | Iterations | New questions {codes} | Covered so far {codes} |",
         "|---|---|---|---|---|",
     ]
     done = dict.fromkeys(BANKS, 0.0)  # the running total, bank by bank, as the phases go by
@@ -641,12 +1045,199 @@ def render_coverage_summary(plan: dict, phases: list, banks: dict) -> str:
                 if q.where and q.where[0].phase is p:
                     new[code] += 1
                     done[code] += q.percent / 100
-        share = " / ".join(f"{100 * done[c] / totals[c]:.0f}%" for c in BANKS)
+        counts = " / ".join(str(new[code]) for code in BANKS)
+        share = " / ".join(f"{100 * done[code] / totals[code]:.0f}%" for code in BANKS)
         out.append(
-            f"| [{p.id.upper()} · {p.title}](../../iterations/{p.folder}/README.md) | {p.track} "
-            f"| {len(p.iterations)} | {new['DE']} / {new['AI']} / {new['ML']} | {share} |"
+            f"| [{p.id} · {p.title}](../../iterations/{p.folder}/README.md) | {p.track} "
+            f"| {len(p.iterations)} | {counts} | {share} |"
         )
     out.append("")
+    return "\n".join(out)
+
+
+def render_sections(phases: list, all_sections: dict) -> str:
+    """The text of docs/coverage/sections.md: for each section of each bank, its iterations.
+
+    `all_sections` is {"DE": {section code: Section}, "AI": {...}, "ML": {...}}.
+    """
+    out = [
+        "# The plan by section of a bank",
+        "",
+        GENERATED,
+        "",
+        (
+            "Every question bank is divided into sections, and a section matches a kind of "
+            "interview round or a topic. This page turns the plan around: for each section, the "
+            "iterations that teach its questions, in the order of the course. Use it when you "
+            "know which round is coming. The number after an iteration is how many questions of "
+            "that section it teaches for the first time. The names of the sections use the words "
+            "that interviewers use, and each of these words is explained in the iterations "
+            "listed under it."
+        ),
+        "",
+    ]
+    order = [it for p in phases for it in p.iterations]
+    for code, (name, job, _) in BANKS.items():
+        out += [
+            f"## {name}",
+            "",
+            f"The bank for the job of {with_article(job)}: [every question]({code.lower()}.md).",
+            "",
+            "| Section | Questions | Expected in one loop | Iterations |",
+            "|---|---|---|---|",
+        ]
+        for section in all_sections[code].values():
+            teachers = {q.where[0].id for q in section.questions if q.where}
+            out.append(
+                f"| [{section.code} · {section.name}](#{anchor(section.heading)}) "
+                f"| {len(section.questions)} | {section.expected:.1f} | {len(teachers)} |"
+            )
+        out.append("")
+        for section in all_sections[code].values():
+            count = {}  # iteration id -> how many questions of this section it teaches first
+            for q in section.questions:
+                if q.where:
+                    count[q.where[0].id] = count.get(q.where[0].id, 0) + 1
+            out += [
+                f"### {section.heading}",
+                "",
+                (
+                    f"Questions {ranges([q.num for q in section.questions])}. "
+                    f"{len(count)} iterations."
+                ),
+                "",
+                "| # | Iteration | Type | Phase | Questions |",
+                "|---|---|---|---|---|",
+            ]
+            for it in order:
+                if it.id in count:
+                    star = " ★" if it.star else ""
+                    out.append(
+                        f"| {it.id} | [{cell(it.title)}](../../{page_of(it)}){star} | {it.type} "
+                        f"| {it.phase.id} · {cell(it.phase.title)} | {count[it.id]} |"
+                    )
+            out.append("")
+    return "\n".join(out)
+
+
+def render_roles(phases: list, banks: dict) -> str:
+    """The text of docs/coverage/roles.md: for each of the three jobs, its phases and fast path."""
+    everything = [it for p in phases for it in p.iterations]
+    out = [
+        "# The plan by job",
+        "",
+        GENERATED,
+        "",
+        (
+            "The course prepares you for three jobs, and each job has its own question bank. "
+            "This page shows the plan for one job at a time. *Expected questions* is the number "
+            "of questions from the bank of that job that you can expect to meet in one interview "
+            "loop: a question with a chance of 50% counts as half a question. A question counts "
+            "for the iteration that teaches it first."
+        ),
+        "",
+        (
+            "Each job has two tables. **Its phases** lists every phase that teaches at least one "
+            "question of the bank, with the share of the bank it carries: the large shares are "
+            f"the phases to do first. **Its fast path** lists the {FAST_PATH} iterations whose "
+            "questions are asked most often. Both are in the order of the course, so you can work "
+            "through them from top to bottom. They do not replace the course: an iteration may "
+            "need earlier ones, and each phase page says which phases it builds on."
+        ),
+        "",
+    ]
+    for code, (name, job, _) in BANKS.items():
+        total = sum(q.percent for q in banks[code].values()) / 100
+        out += [
+            f"## {job[0].upper() + job[1:]}",
+            "",
+            (
+                f"The bank: [{name}]({code.lower()}.md), {len(banks[code])} questions, about "
+                f"{total:.0f} of them expected in one interview loop."
+            ),
+            "",
+            "### Its phases",
+            "",
+            "| Phase | Track | New questions | Expected questions | Share of the bank |",
+            "|---|---|---|---|---|",
+        ]
+        for p in phases:
+            new = [q for q in banks[code].values() if q.where and q.where[0].phase is p]
+            if new:
+                expected = sum(q.percent for q in new) / 100
+                out.append(
+                    f"| [{p.id} · {p.title}](../../iterations/{p.folder}/README.md) | {p.track} "
+                    f"| {len(new)} | {expected:.1f} | {100 * expected / total:.1f}% |"
+                )
+        best = sorted(everything, key=lambda it: -it.expected[code])[:FAST_PATH]
+        chosen = {it.id for it in best if it.expected[code] > 0}
+        share = sum(it.expected[code] for it in best) / total
+        out += [
+            "",
+            "### Its fast path",
+            "",
+            (
+                f"These {len(chosen)} iterations carry {100 * share:.0f}% of the questions you "
+                f"can expect as {with_article(job)}."
+            ),
+            "",
+            "| # | Iteration | Type | Phase | Expected questions |",
+            "|---|---|---|---|---|",
+        ]
+        for it in everything:
+            if it.id in chosen:
+                out.append(
+                    f"| {it.id} | [{cell(it.title)}](../../{page_of(it)}) | {it.type} "
+                    f"| {it.phase.id} · {cell(it.phase.title)} | {it.expected[code]:.2f} |"
+                )
+        out.append("")
+    return "\n".join(out)
+
+
+def render_markets(phases: list) -> str:
+    """The text of docs/coverage/markets.md: the most valuable iterations for each market."""
+    everything = [it for p in phases for it in p.iterations]
+    name, job, _ = BANKS[MARKET_BANK]
+    out = [
+        "# Fast paths: what to do first for which kind of company",
+        "",
+        GENERATED,
+        "",
+        (
+            f"One of the three banks, the [{name.lower()}]({MARKET_BANK.lower()}.md) bank, "
+            "estimates the chance of every question for four kinds of company. So this page is "
+            f"about interviews for the job of {with_article(job)}. For each kind of company it "
+            f"lists the {FAST_PATH} iterations whose questions are asked most often there. "
+            "*Expected questions* is the number of questions from the iteration that you can "
+            "expect to meet in one interview loop at such a company. The lists are in the order "
+            "of the course, so you can work through one from top to bottom. They do not replace "
+            "the course: an iteration may need earlier ones. For the other two jobs, see "
+            "[the plan by job](roles.md)."
+        ),
+        "",
+    ]
+    for market, (title, _) in MARKETS.items():
+        best = sorted(everything, key=lambda it: -it.market[market])[:FAST_PATH]
+        chosen = {it.id for it in best if it.market[market] > 0}
+        share = sum(it.market[market] for it in best) / sum(it.market[market] for it in everything)
+        out += [
+            f"## {title}",
+            "",
+            (
+                f"These {len(chosen)} iterations carry {100 * share:.0f}% of the questions you "
+                "can expect there."
+            ),
+            "",
+            "| # | Iteration | Type | Phase | Expected questions |",
+            "|---|---|---|---|---|",
+        ]
+        for it in everything:
+            if it.id in chosen:
+                out.append(
+                    f"| {it.id} | [{cell(it.title)}](../../{page_of(it)}) | {it.type} "
+                    f"| {it.phase.id} · {cell(it.phase.title)} | {it.market[market]:.2f} |"
+                )
+        out.append("")
     return "\n".join(out)
 
 
@@ -688,14 +1279,13 @@ def render_status(phases: list) -> str:
 
 def render_plan_summary(plan: dict, phases: list) -> str:
     """The size of the plan and a table of its stages, for README.md."""
+    total = sum(len(p.iterations) for p in phases)
     count = {t: sum(len(p.iterations) for p in phases if p.track == t) for t in TRACKS}
-    core = count["DE"] + count["AI"] + count["DE+AI"]
+    tracks = ", ".join(f"{count[t]} {t}" for t in TRACKS)
     out = [
         (
-            f"**{core} iterations** of 30 minutes on the main path (about {hours(core)} hours): "
-            f"{count['DE']} for data engineering, {count['AI']} for AI engineering and "
-            f"{count['DE+AI']} for skills that both jobs share. Another **{count['ML']} optional** "
-            f"iterations (about {hours(count['ML'])} hours) are for machine learning engineering."
+            f"**{total} iterations** of 30 minutes (about {hours(total)} hours) in "
+            f"{len(phases)} phases. By track: {tracks}."
         ),
         "",
         "| Stage | What it adds | Phases | Iterations |",
@@ -703,9 +1293,7 @@ def render_plan_summary(plan: dict, phases: list) -> str:
     ]
     for stage in plan["stage"]:
         mine = [p for p in phases if p.stage == stage["id"]]
-        span = (
-            f"{mine[0].id.upper()}–{mine[-1].id.upper()}" if len(mine) > 1 else mine[0].id.upper()
-        )
+        span = f"{mine[0].id}–{mine[-1].id}" if len(mine) > 1 else mine[0].id
         out.append(
             f"| **{stage['id']} · {stage['title']}** | {cell(stage['short'])} | {span} "
             f"| {sum(len(p.iterations) for p in mine)} |"
@@ -746,7 +1334,7 @@ def render_phase_list(plan: dict, phases: list) -> str:
     for p in phases:
         written = sum(it.built for it in p.iterations)
         out.append(
-            f"| {p.stage} · {stages[p.stage]} | [{p.id.upper()} · {p.title}]({p.folder}/README.md) "
+            f"| {p.stage} · {stages[p.stage]} | [{p.id} · {p.title}]({p.folder}/README.md) "
             f"| {p.track} | {p.span} | {written} of {len(p.iterations)} |"
         )
     return "\n".join(out)
@@ -767,35 +1355,52 @@ def main() -> int:
     """Read everything, check it, and write the pages. Return 0 if all is well, 1 if not."""
     check_only = "--check" in sys.argv
     errors = []  # every check adds its problems here; they are all shown together at the end
-    banks = {code: read_bank(code) for code in BANKS}
+    banks, sections = {}, {}
+    for code in BANKS:
+        banks[code], sections[code] = read_bank(code, errors)
     plan, phases = read_plan(errors)
     link_questions(phases, banks, errors)
+    check_plan(plan, phases, errors)
     check_files(phases, errors)
-    # Titles must be unique, because the plan and the pages refer to an iteration by its title.
-    titles = [it.title for p in phases for it in p.iterations]
-    for title in sorted({t for t in titles if titles.count(t) > 1}):
-        errors.append(f"two iterations share the title '{title}'")
-    for chain in plan["chain"]:
-        for _, title in chain["steps"]:
-            if title not in titles:
-                errors.append(f"evolution log '{chain['part']}': no iteration called '{title}'")
 
+    everything = [it for p in phases for it in p.iterations]
     by_track = {t: sum(len(p.iterations) for p in phases if p.track == t) for t in TRACKS}
-    print("Iterations by track: " + ", ".join(f"{t} {n}" for t, n in by_track.items()))
+    by_type = {t: sum(it.type == t for it in everything) for t in TYPES}
+    print(f"Iterations: {len(everything)} in {len(phases)} phases")
+    print("By track: " + ", ".join(f"{t} {n}" for t, n in by_track.items()))
+    print("By type:  " + ", ".join(f"{t} {n}" for t, n in by_type.items()))
     for code in BANKS:
         covered = sum(bool(q.where) for q in banks[code].values())
         print(f"{code} bank: {covered} of {len(banks[code])} questions covered")
     if errors:
         return show_problems(errors)
 
+    # Put the numbers of the plan into the texts of plan.toml (see fill_facts).
+    sizes = [len(p.iterations) for p in phases]
+    facts = {
+        "phases": len(phases),
+        "iterations": len(everything),
+        "smallest": min(sizes),
+        "largest": max(sizes),
+        "questions": f"{sum(len(questions) for questions in banks.values()):,}",  # "1,500"
+    }
+    for key in ("intro", "how_to_read", "evolution_intro", "banks_intro", "coverage_intro"):
+        plan[key] = fill_facts(plan[key], facts)
+        for name in re.findall(r"\{[a-z_]+\}", plan[key]):
+            errors.append(f"plan.toml / {key}: the script does not know the number {name}")
+
     # Build the text of every page in memory first: {where the page goes: its text}.
     pages = {ROOT / "ROADMAP.md": render_roadmap(plan, phases, banks)}
     for phase in phases:
         page = ROOT / "iterations" / phase.folder / "README.md"
-        pages[page] = render_phase(plan, phase, phases, banks)
+        pages[page] = render_phase(phase, phases, banks)
+    coverage = ROOT / "docs" / "coverage"
+    pages[coverage / "README.md"] = render_coverage_summary(plan, phases, banks)
     for code in BANKS:
-        pages[ROOT / "docs" / "coverage" / f"{code.lower()}.md"] = render_coverage(code, banks)
-    pages[ROOT / "docs" / "coverage" / "README.md"] = render_coverage_summary(plan, phases, banks)
+        pages[coverage / f"{code.lower()}.md"] = render_bank(code, banks[code], sections[code])
+    pages[coverage / "sections.md"] = render_sections(phases, sections)
+    pages[coverage / "roles.md"] = render_roles(phases, banks)
+    pages[coverage / "markets.md"] = render_markets(phases)
     # Two pages are written by hand. Only their marked blocks are filled in.
     readme = ROOT / "README.md"
     text = fill_block(readme.read_text(), "status", render_status(phases), "README.md", errors)
@@ -806,7 +1411,6 @@ def main() -> int:
         index.read_text(), "phases", render_phase_list(plan, phases), "iterations/README.md", errors
     )
     # Every iteration page that is written gets its line of links at the bottom.
-    everything = [it for p in phases for it in p.iterations]
     for it in everything:
         if it.built:
             where = str(it.path.relative_to(ROOT))

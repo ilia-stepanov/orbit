@@ -1,0 +1,106 @@
+[phase]
+id = "29"
+slug = "generative-and-small-models"
+title = "Generative models, transfer and smaller models"
+track = "DL"
+stage = 4
+story = """
+Three practical arts of deep learning close this stage. Networks that create new pictures instead of sorting old ones. Starting from somebody else's trained network instead of from nothing, which is how most real projects begin. And making a trained network small and fast enough to run in production. The phase ends with a real product piece: a filter for harmful text.
+"""
+outcome = "Three small generators of pictures, a classifier adapted from a pretrained network, a model squeezed to a quarter of its size, and a text filter for Orbit's reviews."
+needs = ["vision-sequences-embeddings"]
+paper = "Geoffrey Hinton, Oriol Vinyals and Jeff Dean, *Distilling the Knowledge in a Neural Network* (2015)."
+
+[[iteration]]
+title = "Squeeze and rebuild: autoencoders"
+type = "Scratch"
+do = "Force a picture through a bottleneck of a few numbers and rebuild it on the other side. The bottleneck becomes a map of all clothes. Then make the map smooth, so that a random point on it turns into a new, believable picture."
+terms = "autoencoder, encoder and decoder, latent space, reconstruction loss, variational autoencoder (VAE), KL term"
+ask = "What is the difference between an autoencoder and a variational autoencoder?"
+bank = "ML 191"
+
+[[iteration]]
+title = "Two networks that fight"
+type = "Lab"
+do = "One network forges pictures and a second one tries to catch the forgeries, and each learns from the other. Train a small pair and watch the well-known troubles appear: one side wins too early, or the forger keeps drawing the same shoe."
+terms = "generative adversarial network (GAN), generator, discriminator, mode collapse, training instability"
+ask = "Why are GANs hard to train?"
+bank = "ML 193"
+
+[[iteration]]
+title = "From noise to picture: diffusion"
+type = "Scratch"
+do = "Add a little noise to a picture, again and again, until nothing is left. Train a network to undo one step. Run it backwards from pure noise and a new picture appears. Build the small version, with each of its three parts."
+terms = "diffusion model, forward (noising) process, noise schedule, denoising network, sampling steps"
+ask = "Explain how a diffusion model generates an image."
+bank = "ML 192"
+
+[[iteration]]
+title = "Stand on a trained model"
+type = "Lab"
+do = "You have two hundred labelled photos of a new product category. Training from nothing fails. Take a network that has seen a million photos, and try three ways: use it as it is, retrain only its last layer, or gently retrain all of it."
+terms = "transfer learning, pretrained model, feature extraction, freezing layers, fine-tuning, layer-wise learning rate"
+ask = "When you fine-tune a pretrained network, which layers do you freeze, and why?"
+bank = "ML 181"
+
+[[iteration]]
+title = "One network, two jobs"
+type = "Lab"
+do = "Predict the category of a product and its price range from its photo, with one shared network (the price comes from the shop's orders). Sometimes the two jobs help each other, and sometimes one starves the other. Balance their losses, and learn to notice when sharing hurts."
+terms = "multi-task learning, shared trunk, task head, loss weighting, negative transfer"
+ask = "How do you weight the losses in multi-task learning?"
+bank = "ML 187"
+
+[[iteration]]
+title = "More weight on the hard examples: focal loss"
+type = "Scratch"
+do = "When 99% of the examples are easy, they drown out the few that matter. Change the loss so that examples the model already gets right count for almost nothing. Write it, and compare it with class weights on the fraud data."
+terms = "focal loss, easy and hard example, focusing parameter, class weighting"
+ask = "What is focal loss, and when does it help?"
+bank = "ML 188"
+
+[[iteration]]
+title = "A small model learns from a big one"
+type = "Lab"
+do = "A big network is accurate and slow. Train a small one to copy not only its answers but its doubts, such as 'probably a shirt, perhaps a coat'. The small one ends up better than when it learns from the labels alone."
+terms = "knowledge distillation, teacher and student, soft target, distillation temperature"
+ask = "What is knowledge distillation, and why does it work?"
+bank = "ML 185"
+
+[[iteration]]
+title = "Fewer bits: quantisation by hand"
+type = "Scratch"
+do = "Store each weight in one byte instead of four. Write the conversion and its way back, find out where the rounding hurts, and measure the size, the speed and the lost accuracy of a real network."
+terms = "quantisation, int8, scale and zero-point, post-training quantisation, quantisation error, calibration data"
+ask = "Quantise a tensor to int8 and back. What do you lose?"
+bank = "ML 114 186"
+
+[[iteration]]
+title = "Cut the weights: pruning"
+type = "Lab"
+do = "Most weights of a trained network are close to zero. Remove the smallest half, then more, retraining a little in between, and find the point where accuracy starts to fall. Then ask why a network with holes is not faster on its own."
+terms = "pruning, magnitude pruning, sparsity, structured and unstructured pruning, fine-tuning after pruning"
+ask = "Compare quantisation and pruning as ways to shrink a model."
+
+[[iteration]]
+title = "Small enough for production"
+type = "Lab"
+do = "Combine the tools: distil, quantise, and measure on a processor and on a graphics card. Find out when a GPU is worth its price for a small model, and write down the cheapest setup that still answers in time."
+terms = "model compression, latency budget, CPU and GPU inference, batch of one, cost per prediction"
+ask = "How do you shrink a model for production, and when is a CPU enough?"
+bank = "AI 235; ML 318 421"
+
+[[iteration]]
+title = "A filter for harmful text"
+type = "Build"
+do = "Orbit's reviews and seller messages need a filter for abuse and spam (a public set of comments labelled for abuse plays this part, and a script makes up a few seller messages). Adapt a small pretrained language network, decide what it removes by itself and what goes to a person, and measure a problem that is rare and that hides."
+terms = "content moderation, text classifier, fine-tuning a text encoder, human review queue, precision at the top, appeal"
+ask = "Design a system that detects harmful content or spam."
+bank = "ML 369 376"
+
+[[iteration]]
+title = "Review: deep learning"
+type = "Review"
+do = "A quiz on the four deep learning phases and a mock round of deep learning questions. Then tell the story of one thing that went wrong while you trained these networks, in the form interviewers ask for."
+terms = "mock round, breadth round, failure story"
+ask = "Tell me about a time a model you trained did not work. How did you find the cause?"

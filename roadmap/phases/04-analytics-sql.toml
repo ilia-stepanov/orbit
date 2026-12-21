@@ -1,0 +1,100 @@
+[phase]
+id = "04"
+slug = "analytics-sql"
+title = "Questions in SQL"
+track = "DE"
+stage = 1
+story = """
+The shop's managers ask questions every day: who are our best sellers, how many customers come back, where do people drop out before paying? These are also the questions that SQL interviews are made of. In this phase you answer them one pattern at a time. Every query you write is saved together with its question in plain English: later the agent will learn from this library, and the library will be used to test the agent.
+"""
+outcome = "A library of about forty verified question-and-SQL pairs on the shop's data, and you can solve the standard SQL interview tasks within fifteen minutes each."
+needs = ["sql-basics"]
+paper = "Viktor Leis and others, *Efficient Processing of Window Functions in Analytical SQL Queries* (2015). What a database does when you write OVER (...)."
+
+[[iteration]]
+title = "Window functions: ranking"
+type = "Build"
+do = "Rank sellers inside each city and keep the top three. A window function looks at a group of rows without squashing them into one, and this task is the most common one in SQL interviews."
+terms = "window function, OVER, PARTITION BY, ROW_NUMBER, RANK, DENSE_RANK, ties, top N per group, QUALIFY"
+ask = "Find the top 3 sellers by revenue in each city. What happens when two sellers tie?"
+bank = "DE 1 2 3 30 45 59; AI 430; ML 456 458"
+
+[[iteration]]
+title = "Window functions: running totals"
+type = "Build"
+do = "Add up revenue day after day, and smooth a jumpy chart with a seven-day average. Learn which rows a window function really looks at, because the default choice surprises almost everyone."
+terms = "running total, moving average, window frame, ROWS and RANGE, default frame, FIRST_VALUE and LAST_VALUE, share of total"
+ask = "Calculate a 7-day moving average of revenue. What is the difference between ROWS and RANGE?"
+bank = "DE 4 14 21 26 37"
+
+[[iteration]]
+title = "Window functions: comparing rows in time"
+type = "Build"
+do = "Compare each day with the day before and each month with the same month a year ago. Find every customer's second order and how long they waited before placing it."
+terms = "LAG, LEAD, day-over-day, month-over-month, year-over-year, growth rate"
+ask = "Calculate month-over-month revenue growth."
+bank = "DE 5 27 51 52"
+
+[[iteration]]
+title = "Duplicates and upserts"
+type = "Build"
+do = "The same order arrived twice. Keep only the newest version of each row. Then load new data so that existing rows are updated and new ones are added, and list what changed between two versions of a table."
+terms = "duplicate, deduplication, upsert, MERGE, INSERT ON CONFLICT, row hash, table diff"
+ask = "A table has several versions of each record. Keep only the latest one."
+bank = "DE 6 28 35"
+
+[[iteration]]
+title = "Product metrics: active users, retention, churn"
+type = "Build"
+do = "The orders say who bought, not who visited the shop. So first run a script that makes up a few months of visits: page views, baskets and payments, each with a visitor, a device and a time. Then count how many people use the shop each day and each month, how many return a week after their first visit, and how many stopped coming. These numbers are asked for in almost every product company."
+terms = "DAU, MAU, stickiness, cohort, retention, churn, histogram"
+ask = "Calculate day-1, day-7 and day-30 retention by signup cohort."
+bank = "DE 11 12 39 41; ML 452 457"
+
+[[iteration]]
+title = "Funnels and pivots"
+type = "Build"
+do = "Follow shoppers through the steps to a purchase and see where they give up. Turn rows into columns to build a report. Learn why the average of percentages is not the percentage of the totals."
+terms = "funnel, conversion rate, conditional aggregation, CASE WHEN, pivot, ratio of sums, GROUPING SETS, ROLLUP, CUBE"
+ask = "Build a conversion funnel from page view to payment in one query."
+bank = "DE 15 20 31 64 66"
+
+[[iteration]]
+title = "Sessions, streaks and overlaps"
+type = "Build"
+do = "Group clicks into visits: a new visit starts after thirty quiet minutes. Find the visitors who came three days in a row. Find the largest number of people online at the same moment."
+terms = "sessionization, gaps and islands, streak, overlapping intervals, concurrent sessions"
+ask = "Find the users who were active on at least three days in a row."
+bank = "DE 13 22 38 43"
+
+[[iteration]]
+title = "Time, dates and missing days"
+type = "Build"
+do = "A chart must show zero on a day with no orders, not skip the day. A day starts at a different moment in Manaus and in Sao Paulo, two cities of Brazil. And 'did the customer buy within ten minutes of the click?' needs a careful join."
+terms = "date spine, time zone, UTC, as-of join, range join, attribution, first touch and last touch"
+ask = "Report daily orders, including the days that had none."
+bank = "DE 23 33 44 56 57"
+
+[[iteration]]
+title = "Messy data in SQL"
+type = "Build"
+do = "Real data is untidy. The shop's data is clean in some of these places, so a script first adds a small made-up table of customer contacts, with e-mail addresses and lists of interests packed into one cell. The usual problems: text that needs cutting up, lists packed into one cell, extreme values. Pull the mail provider out of e-mail addresses, unpack lists, find the middle value, and flag unusual days."
+terms = "regular expression, JSON, array, UNNEST, LATERAL, median, percentile, standard deviation, outlier, reproducible sampling"
+ask = "Find the median order value per category."
+bank = "DE 24 29 53 54 55 70"
+
+[[iteration]]
+title = "Why did the number drop?"
+type = "Lab"
+do = "Yesterday's revenue is ten percent lower than usual. Investigate like a detective: split the number by state, product and seller until you find where the drop comes from, or find that the data itself is wrong."
+terms = "root cause analysis, segmentation, drill-down, data problem or real change, correlated subquery"
+ask = "A key metric dropped 10% overnight. How do you investigate?"
+bank = "DE 40 62"
+
+[[iteration]]
+title = "Review: the SQL round"
+type = "Review"
+do = "A quiz on the whole phase and a short mock SQL round: one task against the clock, with your reasoning said out loud. Then tell one story about finding the real cause of a problem."
+terms = "mock interview, root cause, STAR method"
+ask = "Tell me about a time you had to dig deep to find the root cause of a problem."
+bank = "DE 138 242; AI 494; ML 480"

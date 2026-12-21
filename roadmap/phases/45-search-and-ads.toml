@@ -1,0 +1,131 @@
+[phase]
+id = "45"
+slug = "search-and-ads"
+title = "Search and ads"
+track = "RecSys"
+stage = 7
+story = """
+Search and advertising are close relatives of recommendation, with one twist each. In search the user tells you what they want, in a few badly spelled words. In advertising the model's probability is multiplied by money, so it must be exactly right and not merely well ordered. You build both for Orbit's shop: search over real shopping queries, and an ad system with a click model, an auction and a budget.
+"""
+outcome = "A product search with query understanding, hybrid retrieval and a trained ranker, an autocomplete, an assistant that can search the shop and recommend products, and a small ad system whose click probabilities you can charge money on."
+needs = ["ranking", "retrieval", "living-recommender"]
+needs_note = "The search half starts from the keyword and hybrid search of 'Better search'. One iteration, 'The assistant goes shopping', gives the assistant's agent two new tools, in the form that tools took in 'MCP: tools as servers'. One of them calls the recommender of 'The recommender goes live'."
+paper = "Xinran He and others, *Practical Lessons from Predicting Clicks on Ads at Facebook* (2014)."
+
+[[iteration]]
+title = "Search, version one"
+type = "Build"
+do = "Build the first product search from a part you already have: the keyword scoring you wrote for the assistant's search, now over product titles and descriptions. Score it on real shopping queries with human relevance labels, and collect the queries it fails on."
+terms = "search engine, inverted index, relevance label, query, search baseline, failure analysis"
+ask = "How do you evaluate a search engine?"
+
+[[iteration]]
+title = "Understand the query"
+type = "Build"
+do = "'iphone 13 case blck' has a product, a model and a typo. Before searching, repair the spelling, guess the category and pull out the brand and the attributes. Measure how much each step helps the search."
+terms = "query understanding, spelling correction, query classification, entity extraction, query expansion, intent"
+ask = "What happens to a search query before retrieval?"
+bank = "ML 346"
+
+[[iteration]]
+title = "Search by meaning"
+type = "Build"
+do = "'Something to keep coffee hot' contains no word of the product title 'thermos'. Add retrieval by vectors next to the keywords, train the vectors on query-product pairs, and merge both lists."
+terms = "embedding-based retrieval, query tower and product tower, semantic match, hybrid retrieval for search"
+ask = "When does embedding-based retrieval beat keyword search, and how do you combine them?"
+bank = "ML 348"
+
+[[iteration]]
+title = "Learning to rank for search"
+type = "Build"
+do = "Train the model that puts the retrieved products in order: it sees the keyword score, the vector score, popularity, price and how well the query's attributes match. Then walk the full design of a shop's search out loud."
+terms = "learning to rank for search, ranking feature, relevance and business signals, click data as labels"
+ask = "Design the search ranking for an online shop."
+bank = "ML 370"
+
+[[iteration]]
+title = "Drill: a trie and autocomplete"
+type = "Drill"
+do = "Suggest endings while the user is still typing. The classic structure stores words letter by letter in a tree. Build it with insert and search, then return the most popular completions of a prefix quickly."
+terms = "trie (prefix tree), prefix search, autocomplete, top completions per node"
+ask = "Implement a trie with insert, search and autocomplete."
+bank = "AI 416; ML 37"
+
+[[iteration]]
+title = "Typeahead with a model"
+type = "Build"
+do = "Turn the drill into a feature (a script makes up a log of searches by user and time from the public queries): candidates from the tree, ordered by a small model that knows what is popular now and what this user searched before, all within the few milliseconds between two keystrokes."
+terms = "query autocomplete, typeahead, candidate completions, personalised ranking, keystroke latency"
+ask = "Design a query autocomplete system."
+bank = "ML 347 385"
+
+[[iteration]]
+title = "The assistant goes shopping"
+type = "Build"
+do = "The assistant answers from the handbook and from the database, and Orbit's shop now has a search and a recommender. Join them: give the agent two new tools, 'search the shop' and 'recommend for this customer', so that 'find me a quiet kettle under fifty dollars' ends in a short list of real products with a reason for each. Add questions of this kind to the exam and score the new skill."
+terms = "shopping assistant, search as a tool, recommender as a tool, grounded product answer, tool result format"
+ask = "Design a shopping assistant that uses the shop's search and its recommender as tools."
+bank = "ML 379"
+
+[[iteration]]
+title = "Predicting clicks on ads"
+type = "Build"
+do = "Train the first click model on tens of millions of real ad impressions. The features are ids with millions of values, so squeeze them into a table of fixed size with a hash, and start with the model that the industry ran for years: logistic regression."
+terms = "click-through rate prediction, sparse feature, feature hashing, hash collision, log loss, negative downsampling"
+ask = "How do you predict the click-through rate of ads from very sparse features?"
+bank = "ML 342"
+
+[[iteration]]
+title = "Honest probabilities for ads"
+type = "Lab"
+do = "Replace the linear model with trees and with a neural network, and watch the order improve. Then check the probabilities themselves: after training on a thinned-out sample they are too high, and money is charged on them. Repair them."
+terms = "calibration of click models, downsampling correction, predicted and observed CTR, normalised entropy"
+ask = "Why must click probabilities be calibrated, and how do you fix them after downsampling?"
+
+[[iteration]]
+title = "The auction"
+type = "Scratch"
+do = "Several advertisers want the same slot. Rank them by bid times the predicted chance of a click, and charge the winner the least that would still have won. Simulate a day and see how a click model that is ten percent too optimistic moves real money."
+terms = "ad auction, bid, eCPM, second-price auction, expected revenue, quality score"
+ask = "How does an ad auction rank ads, and why does it use the predicted click-through rate?"
+bank = "ML 343"
+
+[[iteration]]
+title = "Conversions that arrive late"
+type = "Lab"
+do = "A click happens now, and the purchase perhaps in five days. If you train today, the fresh clicks look like failures. Public ad logs rarely say when the purchase came, so add a delay of your own to the clicks of the ad data: most purchases within a day, some after a week. Then compare the ways to train without waiting a month."
+terms = "conversion, delayed feedback, attribution window, false negative label, delay model"
+ask = "How do you train a conversion model when conversions arrive with a delay?"
+bank = "ML 344"
+
+[[iteration]]
+title = "Spending a budget evenly"
+type = "Scratch"
+do = "An advertiser has a budget for the day. Spend it all by nine in the morning and the best evening visitors are missed. Write a small controller that slows down and speeds up the spending during the day."
+terms = "budget pacing, spend rate, throttling, bid adjustment, feedback controller"
+ask = "What is budget pacing, and how would you implement it?"
+bank = "ML 345"
+
+[[iteration]]
+title = "Two sides of a marketplace"
+type = "Lab"
+do = "In 'Fair to sellers' you limited how unequal the views may be. Now the sellers get a will of their own: what is best for buyers can starve sellers, and a seller without sales leaves. Balance both sides in a simulation. Then add place, on paper: in a marketplace of restaurants or groceries, which Orbit does not have, what is near and open now matters more than what is best."
+terms = "two-sided marketplace, supply and demand, seller health, location-aware recommendation, delivery radius"
+ask = "How is recommending in a two-sided marketplace different?"
+bank = "ML 355 358"
+
+[[iteration]]
+title = "Drill: every combination"
+type = "Drill"
+do = "Try all possibilities in an organised way, and step back when a path fails: all subsets, all orderings, all sums that reach a target, and a word hidden in a grid of letters."
+terms = "backtracking, recursion tree, choose and un-choose, pruning, permutation and combination"
+ask = "Generate all subsets of a set."
+bank = "ML 38 39"
+
+[[iteration]]
+title = "Review: design an ad click system"
+type = "Review"
+do = "A quiz on the whole phase, then the outline of a design round (a real one takes forty-five minutes; here, ten): predict clicks on ads for a large platform, from the logs to the auction, with fresh models, honest probabilities and a tight time limit."
+terms = "design round, ads ranking, model freshness, calibration in production"
+ask = "Design a system that predicts the click-through rate of ads."
+bank = "ML 368"

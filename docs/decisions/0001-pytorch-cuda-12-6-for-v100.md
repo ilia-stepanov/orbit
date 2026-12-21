@@ -14,4 +14,4 @@ Install PyTorch from the `cu126` wheel index, set in `[tool.uv.sources]` in `pyp
 
 - PyTorch 2.14.1+cu126 includes `sm_70` kernels and runs on all 8 GPUs.
 - Use fp16, not bf16: Volta has no bf16 hardware.
-- Inference engines that require compute capability 8.0+ will not run here. Check Volta support before choosing one (the iteration *Inference engines*).
+- Inference engines that require compute capability 8.0+ will not run here. Check Volta support before choosing one (the iteration *From our loop to an inference engine*).

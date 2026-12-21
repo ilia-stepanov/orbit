@@ -1,0 +1,183 @@
+[phase]
+id = "39"
+slug = "llm-inference"
+title = "Fast and cheap: serving language models"
+track = "LLM"
+stage = 6
+story = """
+Training happens once, and serving happens on every request for ever. So most of the money a language model costs is spent on running it. In this phase you measure where the time and the memory go when a model writes, then apply the standard ways to serve more people from the same graphics cards: batching, a real inference engine, fewer bits, clever caches. The engine also takes over the model behind the assistant, which has run in the simplest possible way since the first phase. Every claim ends as a number measured on our own server.
+"""
+outcome = "The assistant's model runs in an inference engine on our cards, next to our own GPT in the generator we wrote, with measured speed and cost per million tokens, a load test and a written comparison with a paid API. You can plan the hardware for a model of any size."
+needs = ["our-own-gpt", "gpus-and-training-runs", "llmops", "post-training", "serving-and-releases"]
+needs_note = "'Fewer bits for a big model' continues 'Fewer bits: quantisation by hand', and 'Cache tricks' continues 'Reuse the start of the prompt'. Both can be done without them."
+paper = "Woosuk Kwon and others, *Efficient Memory Management for Large Language Model Serving with PagedAttention* (2023). The paper behind vLLM."
+
+[[iteration]]
+title = "Memory for a 70B model"
+type = "Scratch"
+do = "How many graphics cards does a model with seventy billion parameters need? Work it out on paper: the weights in each number format, then the cache that grows with every token of every conversation. Check your formula against the model on our server."
+terms = "weight memory, bytes per parameter, KV cache memory, concurrent requests, context length, headroom"
+ask = "How much GPU memory do you need to serve a 70B model?"
+bank = "AI 222 247; ML 301"
+
+[[iteration]]
+title = "Prefill and decode"
+type = "Lab"
+do = "Measure one request from start to finish: waiting in line, reading the whole prompt at once, and then writing token by token. The two phases of answering have different limits. Learn the three numbers every serving team watches: the wait for the first token, the time per token after that, and the total per second. Then see why some large services run the two phases on different machines."
+terms = "prefill, decode, time to first token (TTFT), time per output token (TPOT), throughput, queueing time, compute-bound and memory-bound, disaggregated serving"
+ask = "What is the difference between prefill and decode? Define TTFT, TPOT and throughput."
+bank = "AI 216 236 253; ML 289 304 305"
+
+[[iteration]]
+title = "The speed limit of a card"
+type = "Lab"
+do = "Every card has two limits: how fast it calculates and how fast it reads its memory. Draw them as one picture, place our jobs on it, and read off which limit each job hits and so what could make it faster."
+terms = "roofline model, arithmetic intensity, bandwidth limit, compute limit, operations per byte"
+ask = "What is arithmetic intensity, and what does the roofline model tell you?"
+bank = "AI 241; ML 314"
+
+[[iteration]]
+title = "Many users at once: batching"
+type = "Lab"
+do = "Answer eight requests together and the card does almost eight times the work in the same time, while each user waits a little longer. Measure the trade. Then build the better scheme, in which a new request joins the batch the moment another one finishes."
+terms = "static batching, batch size and latency, continuous batching, request scheduler, queueing delay"
+ask = "What is continuous batching? How do you trade throughput against latency?"
+bank = "AI 220 245 259; ML 302 312"
+
+[[iteration]]
+title = "Streaming and exact formats"
+type = "Build"
+do = "You built streaming into the simple server in 'Serve the model as an API', and asked for exact formats as a caller in 'Structured output'. Now build both inside our own generator, before a ready-made engine takes this work over. Send the answer piece by piece while it is being written, so that the user sees the first words at once. Then force the model to answer in an exact shape, such as a form with fixed fields, by allowing at each step only the tokens that keep the form valid."
+terms = "streaming, server-sent events, structured output, JSON schema, constrained decoding, function calling"
+ask = "How do you get reliable structured output from a language model?"
+bank = "ML 245 313"
+
+[[iteration]]
+title = "From our loop to an inference engine"
+type = "Evolve"
+do = "Our own generator serves one user well, and so does the simple server that has run the assistant's model since the first phase. Put the assistant's model into vLLM, a program built only for serving, and measure the difference under load. Our own GPT stays in the generator we wrote, as the engine that we understand line by line. Then learn the main idea of vLLM, memory for the cache handed out in small pages as an operating system does, and how the other engines of this kind differ."
+terms = "inference engine, vLLM, PagedAttention, memory fragmentation, TGI, TensorRT-LLM and SGLang, load test, OpenAI-compatible API"
+ask = "What problem does PagedAttention solve?"
+bank = "AI 221 233; ML 303"
+change = "How the assistant's language model is run: the simple server is replaced by the vLLM inference engine. Our own GPT stays in our own generation loop."
+
+[[iteration]]
+title = "Fewer bits for a big model"
+type = "Lab"
+do = "You may have turned weights into single bytes by hand, in 'Fewer bits: quantisation by hand'. You loaded the large model in four bits for training in 'QLoRA on the large model'; here the question is serving. Stored in eight or four bits, it needs a half or a quarter of the memory. Try the methods our V100 cards support, read about the ones that need newer cards (such as FP8), measure speed and memory, and check on a fixed exam how much quality each one gives up."
+terms = "INT8, INT4, FP8, AWQ, GPTQ, calibration set, quality after quantisation"
+ask = "Compare the ways of quantising a language model. How do you check what you lost?"
+bank = "AI 225 226; ML 306"
+
+[[iteration]]
+title = "Guess ahead: speculative decoding"
+type = "Lab"
+do = "A tiny model (the small model that runs next to the large one behind the gateway, the service every model call passes through) writes a few tokens ahead, and the large model checks them all in one step and keeps the ones it agrees with. The answers follow exactly the large model's choices (the very same text when it always picks the likeliest token), only sooner. Measure when it helps and when it does not."
+terms = "speculative decoding, draft model, target model, acceptance rate, verification step"
+ask = "How does speculative decoding work, and why does it not change the output?"
+bank = "AI 227; ML 307"
+
+[[iteration]]
+title = "One model on several cards"
+type = "Lab"
+do = "Split the large model over two and four cards, so that each card holds a slice of every layer. Measure the speed and how much the cards talk to each other, and see what the fast links between our cards are for."
+terms = "tensor parallelism, model sharding, communication cost, NVLink, per-layer synchronisation"
+ask = "How does tensor parallelism work at inference time, and what limits it?"
+bank = "AI 228; ML 308"
+
+[[iteration]]
+title = "Cache tricks"
+type = "Lab"
+do = "Every request to an assistant starts with the same long instructions. You may have made the simple server keep its work on them, in 'Reuse the start of the prompt'. The inference engine does the same by itself for every request: measure how often it finds a start that it already knows. Then go further: store the cache in fewer bits, move the cache of a waiting conversation off the card, and decide whose cache to drop when memory is full."
+terms = "shared prompt prefix, KV cache quantisation, cache offloading, cache eviction, cache hit rate"
+ask = "What is prefix caching, and what else can you do with the KV cache?"
+bank = "AI 246; ML 309"
+
+[[iteration]]
+title = "What does a million tokens cost?"
+type = "Lab"
+do = "Turn measured speed into money: the price of the hardware, the electricity and the share of time the cards are busy. Compute the cost for the large model and for a small one, and decide which requests really need the large one: the routing of 'A small model or a large one?' now gets a price."
+terms = "cost per million tokens, utilisation, amortised hardware cost, small and large model, latency target"
+ask = "How do you estimate the cost of serving a million tokens? When do you choose a smaller model?"
+bank = "ML 235 315 317"
+
+[[iteration]]
+title = "Our own cards or an API?"
+type = "Lab"
+do = "You know what a million tokens cost on your own cards. Compare that with the price of a commercial API and find the amount of traffic at which owning becomes cheaper. Then list what the price does not show: where private data goes, how long users wait, and who is woken at night."
+terms = "total cost of ownership, cost per million tokens, utilisation, break-even point, GPU type, on-device inference"
+ask = "Self-hosting or an API: how do you decide?"
+bank = "AI 229 248 264; ML 315 318 320 414"
+
+[[iteration]]
+title = "Many adapters on one base"
+type = "Build"
+do = "Five teams would have five fine-tuned versions of the same model. You have one adapter of your own; train four tiny ones for a few minutes each, so that there are five. Loading five full models would need five times the memory. Keep one base model in memory and switch small adapters for each request."
+terms = "multi-LoRA serving, adapter per request, shared base weights, adapter cache"
+ask = "How do you serve many fine-tuned variants of one model efficiently?"
+bank = "AI 237; ML 316"
+
+[[iteration]]
+title = "Serve the fine-tuned model"
+type = "Build"
+do = "Put the adapter you trained in the post-training phase behind the gateway, as one of the adapters on the shared base model. Roll it out to a few users first, and compare its cost and quality with the plain model on the traffic of the crowd from 'A crowd of made-up users'. Write down the whole flow, from recorded conversations to a served model."
+terms = "model deployment, adapter loading, fine-tuning pipeline, model card, rollout"
+ask = "Design a pipeline for fine-tuning: from data to a deployed model."
+bank = "AI 287 293"
+change = "A fine-tuned adapter takes over one task from the plain large model, if the live comparison supports it."
+
+[[iteration]]
+title = "Drill: a rate limiter"
+type = "Drill"
+do = "One user sends a thousand requests a second and everybody else waits. The gateway already has a guard against that. Now write it from a blank file, in the two classic designs, as an interview task that grows: one user, many users, and then a budget counted in tokens and not in requests."
+terms = "rate limiting, token bucket, sliding window, burst, per-user limit, token budget"
+ask = "Implement a rate limiter."
+bank = "ML 47"
+
+[[iteration]]
+title = "Watching the service"
+type = "Build"
+do = "The assistant already has a dashboard for quality, speed and cost. Add the numbers of the engine underneath it: the wait for the first token, the time per token, the length of the queue and how busy the cards are. Put them on one screen, and set an alarm for each."
+terms = "observability, metric, dashboard, percentile latency, queue depth, alert"
+ask = "Which metrics would you monitor for a service that serves a language model?"
+bank = "ML 323"
+
+[[iteration]]
+title = "Load test and capacity"
+type = "Lab"
+do = "Turn up the crowd of made-up users: send more and more of its traffic until the service breaks. From the result, work out how many cards a given number of users needs, and what to do when traffic suddenly grows ten times."
+terms = "load test, requests per second, capacity planning, autoscaling, cold start, load balancing, traffic spike"
+ask = "Estimate how many GPUs you need to serve a given number of requests per second."
+bank = "AI 232 250 251 257; ML 310 321"
+
+[[iteration]]
+title = "A serving platform for many teams"
+type = "Review"
+do = "A design round. Many teams share the same cards and models. Decide how requests are spread over copies of a model, how each team gets a fair share, when new copies start and how long that takes, and what happens when a model or a provider fails. Then add users in three regions who are all promised the same short wait for the first token."
+terms = "multi-tenancy, load balancing, replica, autoscaling, cold start, fair share, fallback, multi-region serving"
+ask = "Design a multi-tenant platform for serving language models."
+bank = "AI 238 239; ML 310 311 321 322 325"
+
+[[iteration]]
+title = "Embeddings as a service"
+type = "Build"
+do = "The assistant's search turns texts into vectors a few at a time, and recommendations will need millions. Serve an embedding model for all of them: short requests in very large numbers, batched in the background as in 'Batching requests on the fly', with speed measured in texts per second."
+terms = "embedding model, embedding service, dynamic batching, throughput, vector dimension"
+ask = "How would you serve an embedding model at scale?"
+bank = "AI 254 260; ML 324"
+
+[[iteration]]
+title = "Small machines and compiled models"
+type = "Lab"
+do = "Run a tiny quantised model on a processor alone, as a phone would, and meet the limits: memory and speed (a real phone adds heat and a battery). Then go the other way on the server: let a compiler rewrite the model for the card, and measure what it gains."
+terms = "on-device inference, memory limit, quantised small model, GGUF, torch.compile, ONNX, TensorRT, graph optimisation"
+ask = "What limits a model that runs on a device? What do tools such as torch.compile and TensorRT do?"
+bank = "ML 319 320"
+
+[[iteration]]
+title = "Review: serving language models"
+type = "Review"
+do = "A quiz on the whole phase and a capacity exercise against the clock: a product needs a model of a given size for a given number of users with a given wait. Say how many cards, in what number format, with which engine, at what cost. Then the same exercise for a different load: a service that makes pictures for millions of users, where a request takes seconds and may wait in a queue."
+terms = "capacity planning, back-of-the-envelope estimate, service-level target, queue of slow jobs"
+ask = "Plan the hardware for serving a language model to ten thousand users a day."
+bank = "AI 240 258 404"

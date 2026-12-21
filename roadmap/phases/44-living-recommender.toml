@@ -1,0 +1,132 @@
+[phase]
+id = "44"
+slug = "living-recommender"
+title = "Recommendations III: a system that lives"
+track = "RecSys"
+stage = 7
+story = """
+A recommender is not a model that you train once. It shapes what people see, what they see shapes the next training data, and new users and new products arrive every minute. This phase deals with what happens after the first launch: newcomers, exploring, loops that feed on themselves, variety, fairness to sellers, and the question of what you are really optimising. It starts with the launch, and it ends with the design round that is asked more often than any other: design a feed.
+"""
+outcome = "The recommender of Orbit's shop works end to end, from candidates to a varied final list, handles new users and new items, explores, and you can design a feed on a whiteboard from experience."
+needs = ["ranking"]
+paper = "Zhe Zhao and others, *Recommending What Video to Watch Next: A Multitask Ranking System* (2019)."
+
+[[iteration]]
+title = "The recommender goes live"
+type = "Evolve"
+do = "Put the parts into one service for the shop: candidates from several sources and a ranker, with a time limit for each. The ranker of the feed cannot move over as it is, because it learned from videos. Train the boosted-tree ranker again on the shop's own data: the products that were bought are the good examples, and the other candidates are the bad ones. The service replaces the list of best-sellers as the recommender of Orbit's shop, with the numbers that justify it."
+terms = "end-to-end recommender, stage timeout, fallback list, service composition"
+ask = "Walk me through one request to your recommender, from the click to the list."
+change = "Recommendations in the shop: the list of best-sellers is replaced by a two-stage system of candidates and a ranker."
+
+[[iteration]]
+title = "The same features in training and in serving"
+type = "Build"
+do = "For ranking, a feature that differs slightly between training and serving is the most common hidden bug. You may have produced it on purpose once, in 'One feature, two codes: training-serving skew'. A ranker has hundreds of features, so here you remove the cause for good. Record the features at the moment of serving, train from that record, and add a check that compares the two worlds every day."
+terms = "feature logging, point of serving, feature consistency check, skew report"
+ask = "How do you keep features consistent between training and serving?"
+bank = "ML 363"
+
+[[iteration]]
+title = "Nobody knows the newcomer: cold start"
+type = "Lab"
+do = "A new product has no history, so it is never shown, so it never gets a history. A new user is a blank page. Break both circles: use descriptions and pictures, sensible starting guesses, and the first three clicks."
+terms = "cold start, new user and new item, content features, prior, onboarding signal, warm-up"
+ask = "How do you recommend for a new user, and how do you recommend a new item?"
+bank = "ML 335"
+
+[[iteration]]
+title = "Try new things: bandits"
+type = "Scratch"
+do = "Always showing what worked so far means never learning what else works. Write three strategies that spend a small share of views on trying, and race them on simulated users: by a fixed share, by optimism, and by sampling from what you believe."
+terms = "exploration and exploitation, multi-armed bandit, epsilon-greedy, upper confidence bound (UCB), Thompson sampling, regret"
+ask = "How do you balance exploration and exploitation in a recommender?"
+bank = "ML 336"
+
+[[iteration]]
+title = "The rich get richer: feedback loops"
+type = "Lab"
+do = "Train a recommender on its own results for ten rounds in a simulation. Popular items get more views, so more clicks, so more views. Measure how the catalogue narrows, and test what slows the loop down."
+terms = "feedback loop, popularity bias, exposure, simulation of a recommender, degenerate loop"
+ask = "How does a recommender create a feedback loop, and how do you limit it?"
+bank = "ML 341"
+
+[[iteration]]
+title = "Not ten of the same"
+type = "Build"
+do = "The ranker's ten best items are ten nearly identical phone cases. Add a last step that reorders the list for variety and gives new items a chance, and measure what it costs in clicks and what it wins."
+terms = "re-ranking, diversity, maximal marginal relevance (MMR), freshness, business rule, slate"
+ask = "How do you add diversity and freshness to recommendations?"
+bank = "ML 340"
+
+[[iteration]]
+title = "Hide this: negative signals"
+type = "Lab"
+do = "On the feed of videos, a skip after one second or a tap on 'not interested' is rarer than a click and more honest. Add them as labels and as features of the feed's ranker, and see what the feed stops showing."
+terms = "negative feedback, skip, hide, explicit and implicit negative, label design"
+ask = "How do you use negative signals such as skips and hides?"
+bank = "ML 350"
+
+[[iteration]]
+title = "Clicks today or customers next year?"
+type = "Lab"
+do = "A feed tuned for clicks fills with bait, and people leave a month later. Build a simulation in which the short-term and the long-term reward pull apart, and look for signals of today that predict who is still here next month."
+terms = "long-term value, short-term proxy, clickbait, retention signal, surrogate metric"
+ask = "How do you optimise for long-term value and not only for clicks?"
+bank = "ML 351"
+
+[[iteration]]
+title = "Judging a new recommender from old logs"
+type = "Scratch"
+do = "Could we know how a new recommender would have done without showing it to anyone? Yes, if the logs record how likely each item was to be shown. Write the estimator that reweights old data, and test it where the truth is known."
+terms = "counterfactual evaluation, logging policy, propensity, inverse propensity scoring (IPS), off-policy estimate, variance of the estimate"
+ask = "How do you evaluate a new ranking policy from logged data?"
+bank = "ML 354"
+
+[[iteration]]
+title = "Fresh signals"
+type = "Lab"
+do = "A user starts looking at tents, and a model trained last night still shows kettles. Replay the log event by event, as if it were arriving now, and add features that follow the last few minutes. Compare that with a model that keeps learning as the events arrive. The real machinery for such features is built later, in 'Features from a stream'."
+terms = "real-time feature, session feature, feature freshness, online learning, incremental update"
+ask = "When do you need real-time features or online learning?"
+bank = "DE 494; ML 349"
+
+[[iteration]]
+title = "Fair to sellers"
+type = "Lab"
+do = "Ten sellers get ninety percent of all views. Measure how unequal the exposure is, decide what 'fair' could mean here, and add a limit that helps small sellers without ruining the experience of buyers."
+terms = "exposure fairness, provider-side fairness, Gini coefficient, fairness constraint, trade-off curve"
+ask = "How do you measure and improve the fairness of exposure in a recommender?"
+bank = "ML 364"
+
+[[iteration]]
+title = "Language models in recommendations"
+type = "Lab"
+do = "Three places where language models enter this field: their vectors as features for items with no history, a language model as the final judge of a short list, and a new design in which the model writes the 'name' of the next item piece by piece. Try the first two on Orbit's products and measure them against the recommender. Read about the third."
+terms = "text embedding as a feature, LLM reranker, semantic ID, generative retrieval, generative recommendation"
+ask = "How can language models be used in a recommender system?"
+bank = "ML 359 360"
+
+[[iteration]]
+title = "Recommendations by push"
+type = "Lab"
+do = "A notification interrupts, so a bad one costs more than a bad item in a feed. Decide which message to send to whom, how many are too many, and the hour at which each user is most likely to welcome it."
+terms = "notification ranking, send-time optimisation, notification fatigue, opt-out rate, volume cap"
+ask = "Design a system that decides which notification to send to a user, and when."
+bank = "ML 357 386"
+
+[[iteration]]
+title = "Drill: group and count"
+type = "Drill"
+do = "Two tasks solved by counting things in a dictionary: put words made of the same letters together, and schedule tasks so that the same kind never runs twice in a row too soon."
+terms = "hash key, frequency count, greedy scheduling, cooldown, most frequent first"
+ask = "Group the words that are anagrams of each other."
+bank = "ML 36 46"
+
+[[iteration]]
+title = "Review: design a video feed"
+type = "Review"
+do = "A quiz on the whole phase and the design round asked most often of all: recommend short videos, from the first requirement to monitoring. A real round takes forty-five minutes, and here you walk its outline in ten. Then the same recipe, quickly, on a news feed and on the home page of a shop."
+terms = "design round, feed ranking, engagement and satisfaction, cold start in the design"
+ask = "Design the recommendation system for a short-video feed."
+bank = "ML 366 367 375"

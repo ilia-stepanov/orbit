@@ -1,0 +1,89 @@
+[phase]
+id = "05"
+slug = "numbers-and-gradients"
+title = "Numbers, vectors and gradients"
+track = "ML"
+stage = 1
+story = """
+Almost every model in this course is made of the same few things: lists of numbers, tables of numbers, and one rule for improving them a little at a time. In this phase you build those tools by hand in NumPy, the Python library for fast maths on tables of numbers. Nothing here needs more than school maths, and every formula is run with real numbers.
+"""
+outcome = "You can write maths on whole tables of numbers without loops, and you have written gradient descent, the algorithm that trains the linear models and every neural network in this course."
+needs = ["llm-basics"]
+needs_note = "Only its first iteration is needed: it sets up the project."
+paper = "Charles Harris and others, *Array programming with NumPy* (Nature, 2020). Why arrays, and how the library works inside."
+
+[[iteration]]
+title = "Vectors: lists of numbers with a direction"
+type = "Scratch"
+do = "A customer, a product and a word can each be written as a list of numbers. You may have met such lists as embeddings, in 'Embeddings: meaning as numbers'. Write the three operations used everywhere: length, dot product and the angle between two lists. Then find the ten products most similar to a given one, first with a loop and then in one line."
+terms = "vector, dimension, dot product, norm, cosine similarity, NumPy array"
+ask = "Given a table of embeddings, find the k rows most similar to a query."
+bank = "ML 105"
+
+[[iteration]]
+title = "Matrices: tables that transform"
+type = "Scratch"
+do = "A matrix is a table of numbers that turns one vector into another. Multiply two matrices with three loops, then with NumPy, and time both. Learn to read shapes, because most bugs in machine learning code are shapes that do not fit."
+terms = "matrix, shape, matrix multiplication, transpose, identity matrix, linear transformation"
+ask = "What are the shapes of the result when you multiply two matrices, and what does the product cost?"
+
+[[iteration]]
+title = "Broadcasting: maths without loops"
+type = "Scratch"
+do = "Compute the distance between every pair of 5,000 points. The loop takes a minute, the NumPy version a fraction of a second. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory."
+terms = "vectorisation, broadcasting, axis, view and copy, pairwise distance, memory layout"
+ask = "Rewrite this double loop as one NumPy expression."
+bank = "ML 104 468"
+
+[[iteration]]
+title = "Drill: running totals"
+type = "Drill"
+do = "A family of tasks solved by adding numbers up once and reusing the sums: count the stretches of a list that add up to k, and multiply all numbers except the current one. Start from the slow double loop and make it fast, as the interviewer will ask."
+terms = "prefix sum, running total, hash map of sums, from quadratic to linear time"
+ask = "Count the subarrays whose sum equals k."
+bank = "AI 435; ML 8 35 70"
+
+[[iteration]]
+title = "Slopes: the derivative"
+type = "Scratch"
+do = "A derivative says how much the result changes when you nudge the input. Measure it by nudging, for one input and then for many, and check the rule for chains of calculations that all of deep learning rests on."
+terms = "function, derivative, slope, partial derivative, gradient, chain rule, numerical derivative"
+ask = "What is a gradient, in plain words?"
+
+[[iteration]]
+title = "Gradient descent by hand"
+type = "Scratch"
+do = "Find the lowest point of a bowl-shaped function by taking small steps downhill. Make the step too small and wait for ever, make it too large and fly out of the bowl. This loop is how the linear models and every neural network in the course learn."
+terms = "loss function, gradient descent, learning rate, step, convergence, divergence"
+ask = "What happens when the learning rate is too high, and when it is too low?"
+bank = "ML 153"
+
+[[iteration]]
+title = "Batches, noise and bumpy ground"
+type = "Lab"
+do = "Real training looks at a handful of examples at a time, not at all of them. Fit a line to a thousand points in three ways: with all the points at every step, with one point, and with a handful. Watch the noisy ways win on speed. Then swap the bowl for a bumpy surface and see why the starting point begins to matter."
+terms = "batch of examples, stochastic gradient descent (SGD), mini-batch, epoch, convex and non-convex function, local minimum, saddle point"
+ask = "Compare batch, stochastic and mini-batch gradient descent."
+bank = "ML 154"
+
+[[iteration]]
+title = "Randomness you can repeat"
+type = "Scratch"
+do = "Models are trained with random numbers: random starting values, random order, random splits. Learn to control them, so that a result can be reproduced, and measure how much a score moves when only the random seed changes."
+terms = "random seed, random number generator, sampling, mean, variance, standard deviation, reproducibility"
+ask = "Two runs of the same training give different scores. Why, and what do you do about it?"
+
+[[iteration]]
+title = "Drill: tables in place"
+type = "Drill"
+do = "Two classic tasks on a grid of numbers: turn it by ninety degrees without a second grid, and read it in a spiral. They train the care with indexes that matrix code needs."
+terms = "in-place change, index arithmetic, layer by layer, boundary"
+ask = "Rotate a square matrix by ninety degrees in place."
+bank = "AI 417; ML 62"
+
+[[iteration]]
+title = "Review: numbers and gradients"
+type = "Review"
+do = "A quiz on the whole phase and a small mock of the ML coding round: vectorise a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file."
+terms = "ML coding round, blank-file exercise"
+ask = "Implement gradient descent for a simple function and explain each line."

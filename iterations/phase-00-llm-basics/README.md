@@ -8,6 +8,8 @@ Before building anything, you need to be able to talk to a language model and to
 
 **What works at the end:** A local model that any program can call over the network, a small Python client that survives errors, and answers that always match the format you asked for.
 
+**The paper of the phase:** Tom Brown and others, *Language Models are Few-Shot Learners* (2020). The GPT-3 paper: one model, steered only by the text you give it.
+
 Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
 
 ## Iterations
@@ -28,9 +30,9 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Explain temperature, top-k and top-p. Which settings would you use to generate SQL?
 - **Question bank:** [DE](../../docs/coverage/de.md) 499 (<5%) · [AI](../../docs/coverage/ai.md) 61 (55%), 66 (40%), 67 (25%), 68 (25%), 71 (50%), 72 (25%), 73 (20%), 76 (30%), 83 (45%), 230 (30%) · [ML](../../docs/coverage/ml.md) 209 (15%), 224 (20%), 229 (12%), 233 (6%), 238 (5%), 304 (15%)
 
-### 002 · Serve the model as an API
+### 002 · Serve the model as an API ★
 
-`Build` · Turn the model into a service: a program that waits for requests from other programs and answers them. Call it from the terminal and from Python, and watch the answer arrive word by word.
+`Build` · Turn the model into a service: a small program of your own, built around Transformers, the library that ran the model in 'Setup and first LLM call', that waits for requests from other programs and answers them. Call it from the terminal and from Python, and watch the answer arrive word by word.
 
 - **New words:** API, HTTP, server, OpenAI-compatible API, chat completion, streaming, server-sent events, time to first token
 - **Interview question:** What happens between a request arriving at the server and the first word of the answer coming back?
@@ -46,7 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 004 · How a language model works ★
 
-`Foundations` · Build the big picture with small experiments: the model guesses the next token again and again, it learned to do that from a huge amount of text, and it can state false things with full confidence. See why.
+`Lab` · Build the big picture with small experiments: the model guesses the next token again and again, it learned to do that from a huge amount of text, and it can state false things with full confidence. See why.
 
 - **New words:** next-token prediction, parameter, pretraining, fine-tuning, instruction tuning, transformer, attention, hallucination, open and closed weights
 - **Interview question:** How does a large language model work, and why does it sometimes make things up?
@@ -72,8 +74,8 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Networks fail and servers get busy. Write the small piece of Python that calls the model for the rest of the project: it waits a limited time, tries again politely, and can send many requests at once.
 
-- **New words:** timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, GIL
-- **Interview question:** Write a client for a model API with timeouts, retries and a fallback.
+- **New words:** timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, global interpreter lock (GIL)
+- **Interview question:** Write a client for a model API with timeouts, retries and backoff.
 - **Question bank:** [DE](../../docs/coverage/de.md) 163 (10%) · [AI](../../docs/coverage/ai.md) 319 (25%), 365 (20%), 424 (25%), 425 (20%), 426 (15%) · [ML](../../docs/coverage/ml.md) 460 (10%)
 
 ### 008 · Thinking models and choosing a model ★

@@ -1,0 +1,74 @@
+[phase]
+id = "49"
+slug = "monitoring-and-retraining"
+title = "Monitoring, drift and retraining"
+track = "Platform"
+stage = 8
+story = """
+A model starts to age on the day it is released. The world it learned from moves on: prices rise, habits change, a pandemic empties the streets. Ordinary software fails loudly, and a model fails quietly, with predictions that are a little worse every week. In this phase you learn to see that happening, to decide when to train again, and to let the system do it without you. The taxi data holds a real example: the spring of 2020.
+"""
+outcome = "Dashboards and alarms for Orbit's models in production, drift detection you wrote yourself, and a pipeline that retrains, checks and releases a model without a person, with a person able to stop it."
+needs = ["serving-and-releases", "features-and-data", "lakehouse", "feature-platform"]
+needs_note = "The two years of rides come from 'The lakehouse'. One iteration, 'Retraining without hands', builds on the nightly schedule of 'Scheduling the pipelines'."
+paper = "João Gama and others, *A Survey on Concept Drift Adaptation* (2014)."
+
+[[iteration]]
+title = "What to watch"
+type = "Build"
+do = "Decide what to measure for a model in production, in four layers: is the service alive, is the incoming data normal, are the predictions normal, and are the predictions right. Put the four on one screen for the arrival-time model."
+terms = "model monitoring, service metric, data metric, prediction distribution, outcome metric, dashboard"
+ask = "Which metrics do you monitor for a model in production?"
+bank = "ML 402"
+
+[[iteration]]
+title = "The world moved: drift by hand"
+type = "Scratch"
+do = "Compare this week's data with the data the model was trained on. Write the two standard measures of how far a column has moved, and learn the difference between inputs that changed and a rule that changed."
+terms = "data drift, concept drift, population stability index (PSI), Kolmogorov-Smirnov test, reference window"
+ask = "What is the difference between data drift and concept drift, and how do you detect them?"
+bank = "DE 422 488; AI 312; ML 401"
+
+[[iteration]]
+title = "A real drift: the rides of 2020"
+type = "Lab"
+do = "Train the arrival-time model on the rides of 2019 and replay 2020 week by week. Watch the streets empty in March, the error grow and your drift measures react. Find out which signal would have warned you first."
+terms = "replay of history, degradation curve, early-warning signal, seasonal change and real drift"
+ask = "How would you notice that a model has degraded in production?"
+
+[[iteration]]
+title = "Labels that arrive late"
+type = "Lab"
+do = "Whether a payment was a fraud becomes known weeks later, and whether a customer left only after months. Until then you cannot measure accuracy. Build the substitute signals, and estimate today's quality from the labels you already have."
+terms = "delayed ground truth, proxy signal, prediction drift, label lag, partial labels"
+ask = "How do you monitor a model when the true labels arrive weeks later?"
+
+[[iteration]]
+title = "When to train again"
+type = "Lab"
+do = "Every night, every month, or only when an alarm rings? Replay two years of rides under each rule, and add up the quality you got and the computing you paid for. The best rule depends on how fast the world moves."
+terms = "retraining schedule, retraining trigger, training window, cost of retraining, staleness"
+ask = "How often should a model be retrained, and what should trigger it?"
+bank = "ML 408"
+
+[[iteration]]
+title = "Retraining without hands"
+type = "Build"
+do = "Join the pieces into one loop: an alarm or the calendar starts the training, the new model must beat the current one on fresh data, and then it passes the silent trial and the trial on a small share of requests (shadow and canary) by itself. A person is told, and can stop it."
+terms = "continuous training, automated pipeline, champion and challenger, approval step, audit trail"
+ask = "Describe an automated retraining pipeline and its safety checks."
+
+[[iteration]]
+title = "Game day: the silent feature"
+type = "Drill"
+do = "After a release, a business number drops. Somewhere a feature has changed its unit, or a source has started sending empty values, and nothing crashed. Find the cause against the clock with your dashboards and checks, then write the report."
+terms = "silent failure, upstream change, debugging a metric drop, bisecting, incident report"
+ask = "After a launch the metrics dropped. How do you find the cause?"
+bank = "ML 453"
+
+[[iteration]]
+title = "Review: design monitoring for ML"
+type = "Review"
+do = "A quiz on the whole phase, then a design round on a monitoring platform for all the models of a company: what it collects, how it decides to raise an alarm without crying wolf, and who is woken up."
+terms = "design round, observability platform, alert fatigue, ownership"
+ask = "Design a monitoring system for machine learning models."
+bank = "ML 387"

@@ -1,0 +1,92 @@
+[phase]
+id = "35"
+slug = "online-evals"
+title = "Quality in production"
+track = "AI"
+stage = 5
+story = """
+The exam you built earlier runs before a release. But users ask things you never thought of, and an agent can reach the right answer in a wrong way. In this phase you learn to measure quality where it matters: on the conversations that the assistant really had, with experiments on its users, and with a careful look at the cases where good scores hide bad results. Our users are the made-up crowd from 'A crowd of made-up users', and the methods are the ones that teams use on real people.
+"""
+outcome = "Scores for whole agent runs, a way to replay any past run, safe rollout of new versions to a small share of users, and an experiment that shows with numbers whether a change helped."
+needs = ["llmops", "statistics", "serving-and-releases"]
+paper = "Shreya Shankar and others, *Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences* (2024)."
+
+[[iteration]]
+title = "Evaluating agents"
+type = "Build"
+do = "An agent's answer can be right although it took a wasteful or risky route, or wrong although every step looked sensible. Score both the result and the route: was the right tool used, with the right arguments, in a sensible number of steps?"
+terms = "task success, trajectory, tool-call accuracy, step efficiency, outcome and process evaluation"
+ask = "How do you evaluate an agent?"
+bank = "AI 141 142 208; ML 293"
+
+[[iteration]]
+title = "Replay: the same run again"
+type = "Build"
+do = "To test a repair you must repeat the exact situation that failed. Record every answer from the model and from each tool during a run, then run the agent again with the recorded answers, so that it behaves in exactly the same way every time."
+terms = "deterministic replay, recording, mock, snapshot test, reproducibility"
+ask = "How do you test something that does not give the same answer twice?"
+bank = "AI 160"
+
+[[iteration]]
+title = "Long conversations and summaries"
+type = "Build"
+do = "A chat can go wrong at the tenth message although every single answer looked fine. Score whole conversations. Then score summaries: did the summary add anything that was not in the original text?"
+terms = "multi-turn evaluation, conversation-level metric, summarisation quality, factual consistency"
+ask = "How do you evaluate a multi-turn conversation?"
+bank = "AI 184 186"
+
+[[iteration]]
+title = "Test questions written by a model"
+type = "Lab"
+do = "Writing hundreds of test questions by hand is slow. You have let the language model write questions twice already: for the crowd, and as training pairs in 'Fine-tune the search model'. Now use the same method for the exam, and compare its questions with the ones you wrote by hand in 'Build a golden set': they are often too easy and too similar to the text."
+terms = "synthetic data, question generation, distribution mismatch, diversity, human review"
+ask = "What are the risks of using synthetic data for evaluation?"
+bank = "AI 49 189; ML 231"
+
+[[iteration]]
+title = "A/B testing an AI feature"
+type = "Build"
+do = "Run the A/B test from the statistics phase on the assistant: show the new version to half of the users and the old one to the other half, chosen at random, and compare. Choose in advance the one number that decides the result and the numbers that must not get worse, such as cost and waiting time. See what a language model makes harder: the same question gets a different answer each time, and quality needs a grader."
+terms = "A/B test, experiment on a language model, primary metric, guardrail metric, experiment duration"
+ask = "How do you A/B test a new model or a new prompt?"
+bank = "DE 268; AI 177 178; ML 295 432 447"
+
+[[iteration]]
+title = "Shadow, canary and safe rollout"
+type = "Build"
+do = "The release machinery of the serving phase was built for a model that returns a number, and in 'Prompts as code' a new prompt reached a few users through a plain switch. Now put the assistant through the full machinery. A new prompt or a new model answers silently next to the old one, and a grader compares the answers. Then give it to one percent of users, watch, and increase step by step. Go back automatically if the scores fall."
+terms = "shadow deployment, canary release, gradual rollout, automatic rollback, model version, online score"
+ask = "How do you roll out a new model safely?"
+bank = "AI 205 249; ML 404 417"
+
+[[iteration]]
+title = "Feedback from users"
+type = "Build"
+do = "Teach the crowd to react as people do: to press 'good' or 'bad', to ask again in other words, or to leave. Then collect what users tell you directly (thumbs up or down) and what their behaviour tells you, and turn the bad cases into new exam questions."
+terms = "explicit feedback, implicit feedback, signal, rephrase rate, feedback loop, labelling queue"
+ask = "Which feedback signals do you collect, and how do you use them?"
+bank = "AI 187; ML 296"
+
+[[iteration]]
+title = "When the scores lie"
+type = "Lab"
+do = "The exam score rose and users complain more. Study the ways this happens: the exam no longer resembles real questions, the system was tuned to the exam, or the model saw the exam during its training."
+terms = "Goodhart's law, overfitting to the eval, eval drift, benchmark contamination, memorisation, held-out set"
+ask = "Your eval scores went up, but users are complaining. What do you do?"
+bank = "AI 181 182 191 194 212; ML 230 294 439"
+
+[[iteration]]
+title = "How sure is the model?"
+type = "Lab"
+do = "A model can report how confident it was about each word. Check whether high confidence really means a correct answer, and use it to decide when the assistant should say 'I am not sure' instead of answering."
+terms = "log probability, confidence, calibration, abstention threshold, selective answering"
+ask = "What are log probabilities, and how can you use them in production?"
+bank = "AI 85 193"
+
+[[iteration]]
+title = "Review: quality in production"
+type = "Review"
+do = "A quiz on the whole phase, then a design exercise: an evaluation platform used by every team in a company. Then a story about receiving hard feedback and what you did with it."
+terms = "offline and online evaluation, evaluation platform, business impact, feedback"
+ask = "Tell me about a piece of critical feedback you received and how you acted on it."
+bank = "AI 59 176 198 470; ML 275 380 489"
