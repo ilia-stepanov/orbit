@@ -4,7 +4,7 @@ Run:  CUDA_VISIBLE_DEVICES=0 uv run python scripts/next_token.py
 
 What the script does:
     1. Runs the model once on a prompt and takes its score for every possible next token.
-    2. Turns the scores into chances at three temperatures, and prints the favourites.
+    2. Turns the scores into chances at three temperatures, and prints the favorites.
     3. Lets the model continue the prompt in three ways, three times each, to compare them.
 
 Words used below:
@@ -15,8 +15,8 @@ Words used below:
     softmax      the formula that turns scores into probabilities
     probability  a chance from 0% to 100%; over all tokens the chances add up to 100%
     temperature  a number that the scores are divided by before softmax: low makes the
-                 favourite win more clearly, high makes all tokens more equal
-    tensor       PyTorch's word for a block of numbers (PyTorch is the Python package for AI maths)
+                 favorite win more clearly, high makes all tokens more equal
+    tensor       PyTorch's word for a block of numbers (PyTorch is the Python package for AI math)
 """
 
 from pathlib import Path
@@ -63,14 +63,14 @@ def main() -> None:
         # .logits has three axes: [text, position, vocabulary]. For every position in the text
         # it holds one score for every token that could come next. [0, -1] takes the first text
         # and the last position. .float() turns the scores from fp16 into fp32, so that the
-        # maths below is more exact.
+        # math below is more exact.
         logits = model(**inputs).logits[0, -1].float()  # scores for the token after the prompt
     print(f"Prompt: {PROMPT!r}")
     print(f"The model returns {logits.shape[0]:,} scores, one per vocabulary token.\n")
 
     # 2. Temperature divides the scores before softmax turns them into probabilities.
     for temperature in (0.2, 1.0, 2.0):
-        # Dividing by a number below 1 makes the gaps between the scores bigger, so the favourite
+        # Dividing by a number below 1 makes the gaps between the scores bigger, so the favorite
         # wins more clearly. Dividing by a number above 1 makes the gaps smaller.
         # dim=-1 means "along the last axis": here, over all the tokens.
         probs = torch.softmax(logits / temperature, dim=-1)

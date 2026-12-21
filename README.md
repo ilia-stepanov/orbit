@@ -16,7 +16,11 @@ Everything runs on our own server, on 8 NVIDIA V100 graphics cards (a graphics c
 **The course.** Every iteration is one page: a quiz, a short theory, something to build, a second quiz and interview questions. Everything is written in plain English, and every new word is explained where it first appears. A complete beginner can follow it, and an experienced engineer can use the quizzes to find gaps. The plan covers three lists of 500 interview questions each, for data engineers, AI engineers and machine learning engineers.
 
 <!-- status:start (written by scripts/build_roadmap.py, do not edit by hand) -->
-> **Status:** the plan is complete, and 2 of its 675 iterations are written so far. See the [roadmap](ROADMAP.md) and the [progress table](iterations/README.md#progress).
+> **Status:** the plan is complete, and 2 of its 681 iterations are written so far. See the [roadmap](ROADMAP.md) and the [progress table](iterations/README.md#progress).
+>
+> **Your progress:** 0 iterations finished. You have studied 0 of the 1,500 bank questions. In a typical interview loop, that is about 0% of the questions you can expect as a data engineer, 0% as an AI engineer and 0% as a machine learning engineer.
+>
+> **Next milestone:** *A language model answers you from your own server.* (Setup and first LLM call, the next iteration)
 <!-- status:end -->
 
 ## Architecture
@@ -53,7 +57,7 @@ This is where the project is going, not where it starts. [docs/architecture.md](
 |---|---|
 | **Data platform** | Batch pipelines, live streams and change capture into a lakehouse; tested SQL models; scheduling; one definition for each business number; data quality, lineage and privacy |
 | **AI assistant** | Models served on our own cards behind one gateway; search over documents; an agent with tools, memory and safety checks; evaluations that guard every change; fine-tuning on our own data; a chat page |
-| **`scratch`** | Gradient descent, linear and logistic regression, trees, forests and gradient boosting, neighbours, Naive Bayes, margins, clusters, PCA, metrics and statistics. Then our own autograd engine, optimisers, normalisation, convolution, word vectors, a tokenizer, attention, a transformer, a GPT with a KV cache, LoRA and the DPO loss. And small versions of the tools under a data platform and a search: a scheduler, a log, MapReduce, a B-tree, an LSM tree, keyword search, a vector index |
+| **`scratch`** | Gradient descent, linear and logistic regression, trees, forests and gradient boosting, neighbors, Naive Bayes, margins, clusters, PCA, metrics and statistics. Then our own autograd engine, optimizers, normalization, convolution, word vectors, a tokenizer, attention, a transformer, a GPT with a KV cache, LoRA and the DPO loss. And small versions of the tools under a data platform and a search: a scheduler, a log, MapReduce, a B-tree, an LSM tree, keyword search, a vector index |
 | **Orbit's models** | A late-delivery model and an arrival-time model, a forecast of rides, a fraud check on a live stream, a two-stage recommender, product search with autocomplete, an ad system with an auction, and a filter for harmful text |
 | **Language models** | A GPT of about a hundred million parameters trained from nothing on all eight cards, taught to chat and steered by preferences. A large open model adapted on one card, with training examples from the assistant's own conversations, and served by an inference engine |
 | **Machine learning platform** | An offline and an online feature store fed by a stream, tracked experiments and a model registry, training that survives a crash, a release pipeline with shadow mode and canaries, monitoring with drift detection, automatic retraining, and an experimentation service |
@@ -65,18 +69,18 @@ This is where the project is going, not where it starts. [docs/architecture.md](
 [ROADMAP.md](ROADMAP.md) describes every iteration: what you do, the new words and the interview question it prepares you for.
 
 <!-- plan:start (written by scripts/build_roadmap.py, do not edit by hand) -->
-**675 iterations** of 30 minutes (about 337.5 hours) in 57 phases. By track: 148 DE, 118 AI, 106 ML, 52 DL, 83 LLM, 55 RecSys, 76 Platform, 37 Craft.
+**681 iterations** of 30 minutes (about 340.5 hours) in 57 phases. By track: 152 DE, 119 AI, 106 ML, 52 DL, 83 LLM, 55 RecSys, 77 Platform, 37 Craft.
 
 | Stage | What it adds | Phases | Iterations |
 |---|---|---|---|
 | **1 · First steps** | Talk to a model, query a database, train a first model, search documents, measure quality, write gradient descent and the first models by hand | 00–07 | 81 |
-| **2 · First products** | A nightly pipeline, honest metrics, an assistant that writes SQL, a model served as an API, tables built for questions, boosted trees, an agent that chooses its own steps | 08–14 | 84 |
+| **2 · First products** | A nightly pipeline, honest metrics, an assistant that writes SQL, a model served as an API, the Orbit console, tables built for questions, boosted trees, an agent that chooses its own steps | 08–14 | 85 |
 | **3 · The core of each job** | Scheduled pipelines and tested SQL, features, better search, statistics and a first A/B test, a lakehouse, the rest of the classic models, an agent platform | 15–21 | 85 |
-| **4 · Deep learning and big data** | Backpropagation and our own autograd engine, the tricks that make deep networks train, eight graphics cards, pictures, sequences and embeddings, generators and smaller models; Spark; trusted data; security for the assistant | 22–29 | 102 |
-| **5 · Our own language model, and systems that run all day** | Our own tokenizer, transformer and GPT, trained from nothing on eight graphics cards; safe releases; a gateway in front of the models; live streams of events; quality measured on live traffic | 30–35 | 71 |
-| **6 · From a language model to a finished assistant** | The modern parts of a language model, fine-tuning with LoRA and DPO, fast serving, stream processing and change capture, a product with a chat page and a login | 36–40 | 80 |
+| **4 · Deep learning and big data** | Backpropagation and our own autograd engine, the tricks that make deep networks train, eight graphics cards, pictures, sequences and embeddings, generators and smaller models; Spark; trusted data; security for the assistant | 22–29 | 104 |
+| **5 · Our own language model, and systems that run all day** | Our own tokenizer, transformer and GPT, trained from nothing on eight graphics cards; safe releases; a gateway in front of the models; live streams of events; quality measured on live traffic | 30–35 | 72 |
+| **6 · From a language model to a finished assistant** | The modern parts of a language model, fine-tuning with LoRA and DPO, fast serving, stream processing and change capture, a product with a chat page and a login | 36–40 | 81 |
 | **7 · Recommendations, search and ads** | A two-stage recommender that goes live, product search with a trained ranker, click prediction and an auction; the inside of a database; backend and distributed systems | 41–46 | 74 |
-| **8 · Production at scale** | A feature platform with a live stream, knowledge that stays fresh, monitoring and automatic retraining, an experimentation service, platform design, scale and cost | 47–52 | 61 |
+| **8 · Production at scale** | A feature platform with a live stream, knowledge that stays fresh, monitoring and automatic retraining, an experimentation service, platform design, scale and cost | 47–52 | 62 |
 | **9 · Interview craft and capstone** | The design round, every format of coding round, stories with numbers, one command that starts everything, a demo page, the final benchmark, mock interviews for all three jobs | 53–56 | 37 |
 <!-- plan:end -->
 
@@ -95,7 +99,7 @@ There are six kinds of iteration:
 | **Lab** | Run an experiment or a study: measure or weigh the options, compare them, write down what you found |
 | **Evolve** | Replace a part of the product with a better one, or undo an earlier choice |
 | **Drill** | Work against the clock: a coding task, a model from a blank file, or an incident |
-| **Review** | Practise for the interview: a design round, a mock interview, a story |
+| **Review** | Practice for the interview: a design round, a mock interview, a story |
 
 ## What you build with your own hands
 
@@ -104,7 +108,7 @@ A few of the moments the plan leads to:
 - **An assistant that answers from Orbit's own documents and tables.** It finds the right page of the handbook and shows its sources, and it writes a database query when the question is about numbers. Then it becomes an agent: a program in which the model chooses the next step by itself and uses tools.
 - **A data platform that grows up.** One script becomes a nightly pipeline, then tables designed for questions, then a lakehouse, then live streams in which every change of the shop's database arrives within seconds.
 - **Small versions of famous tools.** A scheduler, a log like the one inside Kafka, MapReduce, a B-tree, a key-value store, a keyword search and a vector index: each is written by hand first, so that you know what the real tool does for you. If these names are new, that is expected: each one is explained in the iteration that builds it.
-- **Backpropagation, three times.** With pen and paper, then in NumPy (a Python library for fast maths on tables of numbers), then as your own engine that works out the gradients of any calculation. A network trained on that engine reads handwritten digits.
+- **Backpropagation, three times.** With pen and paper, then in NumPy (a Python library for fast math on tables of numbers), then as your own engine that works out the gradients of any calculation. A network trained on that engine reads handwritten digits.
 - **Every classic model.** Each one is written without a machine learning library and compared with scikit-learn, the standard library of ready-made models.
 - **A GPT trained overnight on eight graphics cards.** You count its parameters and plan its budget first, start the run, and read its loss curve in the morning. Then you rebuild it with the parts that current models use and train it again, on the same budget, to see what the changes were worth.
 - **Your own model learns to chat.** It is shown conversations, then steered by examples of which answer people prefer. A model of eight billion parameters is adapted on a single card, with training examples taken from the assistant's own conversations.

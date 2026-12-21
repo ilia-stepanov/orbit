@@ -5,7 +5,7 @@ title = "One model, end to end"
 track = "ML"
 stage = 1
 story = """
-Machine learning means letting a program find a rule in examples, instead of writing the rule yourself. Before going deep, you walk the whole road once with the smallest possible model: look at the data, train, measure, save, predict. Everything later in the machine learning phases makes one of these steps better. You also practise the three things almost every interview has: a design question, a coding task and the story of your project.
+Machine learning means letting a program find a rule in examples, instead of writing the rule yourself. Before going deep, you walk the whole road once with the smallest possible model: look at the data, train, measure, save, predict. Everything later in the machine learning phases makes one of these steps better. You also practice the three things almost every interview has: a design question, a coding task and the story of your project.
 """
 outcome = "A first model that predicts which of Orbit's orders will arrive late, and a seven-step recipe for any ML design question."
 needs = ["llm-basics", "sql-basics"]
@@ -60,7 +60,7 @@ bank = "ML 9 66"
 [[iteration]]
 title = "How to read a paper"
 type = "Review"
-do = "New ideas in this field arrive as research papers, and interviewers ask about the last one you read. Learn to read one in three passes, and practise on the paper of this phase: retell it in three minutes, and say what you would question."
+do = "New ideas in this field arrive as research papers, and interviewers ask about the last one you read. Learn to read one in three passes, and practice on the paper of this phase: retell it in three minutes, and say what you would question."
 terms = "research paper, abstract, three-pass reading, claim and evidence, ablation, arXiv"
 ask = "Tell me about a paper you read recently. What did you like about it?"
 bank = "AI 115; ML 491"

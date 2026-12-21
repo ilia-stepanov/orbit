@@ -15,7 +15,7 @@ paper = "Chip Huyen, *Designing Machine Learning Systems* (2022), chapters 1 and
 [[iteration]]
 title = "The design round, minute by minute"
 type = "Review"
-do = "Learn how the forty-five minutes are spent and what the interviewer writes down at each stage. Practise only the first ten minutes, the questions and the framing, on three different problems, because most rounds are won or lost there."
+do = "Learn how the forty-five minutes are spent and what the interviewer writes down at each stage. Practice only the first ten minutes, the questions and the framing, on three different problems, because most rounds are won or lost there."
 terms = "clarifying question, functional and non-functional requirement, scope, success metric, time plan"
 ask = "Walk me through how you approach a machine learning design question."
 

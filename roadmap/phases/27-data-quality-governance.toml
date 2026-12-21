@@ -52,6 +52,20 @@ ask = "How do you define and monitor freshness for a data product?"
 bank = "DE 134 388 395"
 
 [[iteration]]
+title = "The gremlin: a script that breaks things on purpose"
+type = "Build"
+do = "Write a small script, the gremlin, that waits for a random moment and then does one hidden thing from a list: it holds back a nightly file, copies some rows twice, renames a column, or changes prices from reais (the money of Brazil, where the shop's data comes from) to cents. It writes what it did into a sealed file that you open only after you have found the problem yourself. Try each trick once in the open, then let the gremlin choose."
+terms = "fault injection, chaos engineering, incident, sealed log"
+ask = "How do you check that your data quality alerts really fire?"
+
+[[iteration]]
+title = "Mystery: the numbers are wrong"
+type = "Drill"
+do = "The gremlin has broken something in the data while you were away, and you do not know what or when. Find it with only what a real team has: the quality checks, the freshness promises, the lineage and the dashboards. Then open the sealed file, compare, and write a short incident report: what happened, when, how you found it, how you fixed it, and what would catch it sooner. Every later mystery ends with the same kind of report."
+terms = "incident report, root cause, time to detect, time to repair, blameless review"
+ask = "Tell me about a data problem you found. How did you find its cause?"
+
+[[iteration]]
 title = "Lineage and the catalog"
 type = "Build"
 do = "Draw the map automatically: which tables feed which other tables and which reports. Use it to answer 'if I change this column, what breaks?'. Add a searchable list of all tables with owners and descriptions."
@@ -63,7 +77,7 @@ bank = "DE 294 386 392 393 411 418; ML 415"
 title = "Personal data: find it and hide it"
 type = "Build"
 do = "In 'Personal data in prompts and logs' you hid names and numbers in the assistant's prompts. Now find the columns that hold personal information across the whole platform, automatically. Then protect them in three ways and learn when each is right: hide part of the value, replace it with a meaningless token, or encrypt it."
-terms = "classification, masking, tokenization, hashing, encryption, key management, anonymisation, k-anonymity"
+terms = "classification, masking, tokenization, hashing, encryption, key management, anonymization, k-anonymity"
 ask = "How do you protect personal data in a data platform?"
 bank = "DE 384 399 415 424 425"
 

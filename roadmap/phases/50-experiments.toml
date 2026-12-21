@@ -5,7 +5,7 @@ title = "Experiments in depth"
 track = "ML"
 stage = 8
 story = """
-An A/B test looks simple: two groups and a comparison. In practice there are a dozen ways to fool yourself, and interviewers for machine learning roles know them all, above all in the Russian-speaking market. In this phase you produce every trap with simulated users, so that you recognise it when you meet it, and you build the tools that let a test finish in half the time. Together they become Orbit's experimentation service.
+An A/B test looks simple: two groups and a comparison. In practice there are a dozen ways to fool yourself, and interviewers for machine learning roles know them all, above all in the Russian-speaking market. In this phase you produce every trap with simulated users, so that you recognize it when you meet it, and you build the tools that let a test finish in half the time. Together they become Orbit's experimentation service.
 """
 outcome = "An experimentation service that assigns users, checks its own health and reads results correctly, and you can plan a test, name what can go wrong and decide what a result means."
 needs = ["statistics"]
@@ -16,7 +16,7 @@ paper = "Alex Deng, Ya Xu, Ron Kohavi and Toby Walker, *Improving the Sensitivit
 title = "An A/B test for a ranking model"
 type = "Build"
 do = "You have run A/B tests twice, in 'The first A/B test' and 'A/B testing an AI feature', each with its own quick split. Now turn the split into the part that every later test stands on: a small service that puts each user into a group and remembers the choice. Then plan a complete experiment for the new recommender with it (who is in it, how long it runs, which number decides and which numbers must not get worse) and run it on simulated users, whose true reaction you know."
-terms = "experiment design, unit of randomisation, assignment, primary and guardrail metric, experiment duration"
+terms = "experiment design, unit of randomization, assignment, primary and guardrail metric, experiment duration"
 ask = "How would you A/B test a new ranking model?"
 bank = "ML 431"
 
@@ -39,7 +39,7 @@ bank = "ML 436"
 [[iteration]]
 title = "Less noise: CUPED"
 type = "Scratch"
-do = "Much of the noise in a test comes from users being different before the test began. Subtract the part that their earlier behaviour explains, and the same test needs far fewer users. Write the method and measure the gain."
+do = "Much of the noise in a test comes from users being different before the test began. Subtract the part that their earlier behavior explains, and the same test needs far fewer users. Write the method and measure the gain."
 terms = "variance reduction, CUPED, covariate, pre-experiment data, adjusted metric"
 ask = "What is CUPED, and why does it help?"
 bank = "ML 437"
@@ -64,14 +64,14 @@ bank = "ML 434 442"
 title = "Users who influence each other"
 type = "Lab"
 do = "In a ride service, a driver taken by one group is missing for the other, so the groups are not independent. Show how a plain A/B test gets the answer wrong, and run the two repairs: split by region, or switch the whole city back and forth in time."
-terms = "network effect, interference, cluster randomisation, switchback test, marketplace experiment"
+terms = "network effect, interference, cluster randomization, switchback test, marketplace experiment"
 ask = "How do you run an experiment when users affect each other?"
 bank = "ML 435 443"
 
 [[iteration]]
 title = "Reading a result"
 type = "Lab"
-do = "The test is over. The result is not significant, or five numbers went up and two went down, or the change helped new users and hurt old ones. Practise each case, with decision rules written down before the test began."
+do = "The test is over. The result is not significant, or five numbers went up and two went down, or the change helped new users and hurt old ones. Practice each case, with decision rules written down before the test began."
 terms = "non-significant result, confidence interval of the effect, multiple metrics, heterogeneous effect, pre-registered decision rule"
 ask = "Your experiment shows no significant difference. What do you conclude?"
 bank = "ML 440 441 445 455"
@@ -110,7 +110,7 @@ bank = "ML 454"
 [[iteration]]
 title = "The one number to steer by"
 type = "Review"
-do = "Every team optimises its own number, and the company needs one that they all serve. Choose a north-star metric for Orbit's feed and one for its marketplace, attack your own choice, and defend it."
+do = "Every team optimizes its own number, and the company needs one that they all serve. Choose a north-star metric for Orbit's feed and one for its marketplace, attack your own choice, and defend it."
 terms = "north-star metric, input metric, counter-metric, gaming a metric"
 ask = "Choose a north-star metric for a marketplace and defend it."
 bank = "ML 448"

@@ -5,7 +5,7 @@ title = "Is the model any good?"
 track = "ML"
 stage = 2
 story = """
-A model that is right 97% of the time can be useless, and a model that looks brilliant in the notebook can fail on the first real day. Almost every interview for a machine learning role tests whether you can tell a good model from a lucky or a cheating one. In this phase you write the standard scores by hand and produce each classic mistake on purpose, so that you recognise it later.
+A model that is right 97% of the time can be useless, and a model that looks brilliant in the notebook can fail on the first real day. Almost every interview for a machine learning role tests whether you can tell a good model from a lucky or a cheating one. In this phase you write the standard scores by hand and produce each classic mistake on purpose, so that you recognize it later.
 """
 outcome = "Your own metrics module in `scratch`, an honest way to split data, and a checklist that catches leakage, overfitting and misleading scores."
 needs = ["linear-models"]
@@ -79,7 +79,7 @@ bank = "DE 478; AI 297; ML 122"
 title = "Overfitting, bias and variance"
 type = "Lab"
 do = "Make a model too simple, then too flexible, and draw both learning curves. Learn to read from two numbers, the training score and the validation score, what is wrong and what to try next."
-terms = "underfitting, overfitting, bias, variance, learning curve, model capacity, generalisation gap"
+terms = "underfitting, overfitting, bias, variance, learning curve, model capacity, generalization gap"
 ask = "How do you tell whether a model suffers from high bias or high variance, and what do you do in each case?"
 bank = "AI 294; ML 116 117"
 

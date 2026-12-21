@@ -94,6 +94,13 @@ ask = "When is streaming not worth its cost?"
 bank = "DE 281 379 380 419"
 
 [[iteration]]
+title = "Mystery: events go missing"
+type = "Drill"
+do = "New tricks for the gremlin, this time in the stream: stop one consumer (a program that reads the stream), send some events late, or send them out of order. The next morning the lakehouse counts more rides than the live dashboard showed. Find out why with the lag, the watermarks and the counts at each step, and write the incident report."
+terms = "consumer lag, late event, reconciliation, end-to-end count"
+ask = "Your live numbers and your nightly numbers disagree. How do you find out which one is wrong?"
+
+[[iteration]]
 title = "Lambda, then Kappa"
 type = "Evolve"
 do = "Orbit now has two pipelines that compute the same numbers: a fast one and a nightly one that corrects it. They sometimes disagree. Remove the nightly one and recompute history by replaying the stream. Write down what was gained and what was lost."
@@ -105,7 +112,7 @@ change = "The two parallel pipelines (Lambda) are replaced by a single streaming
 [[iteration]]
 title = "Answers in under a second: a serving store"
 type = "Evolve"
-do = "A live dashboard asks the same heavy question every few seconds. Add ClickHouse, a database built for that, feed it from the stream, and compare with asking the lakehouse directly."
+do = "A live dashboard asks the same heavy question every few seconds. Add ClickHouse, a database built for that, feed it from the stream, and compare with asking the lakehouse directly. Add a tab to the console: *Live*, orders and rides per minute, read from the serving store."
 terms = "serving layer, real-time OLAP, ClickHouse, Druid, Pinot, materialized view, pre-aggregation, counter"
 ask = "Design a dashboard that shows data less than a minute old."
 bank = "DE 258 269 282 283 361"

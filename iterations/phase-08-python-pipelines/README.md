@@ -49,7 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** unit test, pytest, fixture, edge case, integration test, data test, type hint
 - **Interview question:** How do you test a data pipeline?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#183--check-the-data-before-the-model-sees-it).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it).
 - **Question bank:** [DE](../../docs/coverage/de.md) 164 (10%), 312 (15%) · [ML](../../docs/coverage/ml.md) 66 (45%), 467 (6%)
 
 ### 085 · Idempotency: safe to run twice
@@ -93,9 +93,9 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Lab` · Solve the same task with three popular tools for tables in Python, and compare the time and the memory each one needs. Make a slow pandas version fast: drop the loop over rows and choose better column types. Then write a join of two small tables by hand, to see what the tools do for you.
 
-- **New words:** DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorised operation, column type (dtype)
+- **New words:** DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorized operation, column type (dtype)
 - **Interview question:** Join two lists of dictionaries without pandas. What is the complexity?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Join algorithms by hand](../../iterations/phase-42-database-internals/README.md#520--join-algorithms-by-hand).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Join algorithms by hand](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand).
 - **Question bank:** [DE](../../docs/coverage/de.md) 154 (15%), 174 (10%), 175 (5%), 178 (<5%) · [AI](../../docs/coverage/ai.md) 429 (20%) · [ML](../../docs/coverage/ml.md) 463 (6%)
 
 ### 090 · Python traps that interviewers love
@@ -120,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Tell the server to run the pipeline at two o'clock every night using cron, the oldest scheduler there is. Then write down everything that goes wrong: nobody is told about a failure, a late file is missed, and two runs can overlap.
 
+- **Milestone:** Your pipeline runs by itself every night.
 - **New words:** cron, schedule, shell script, exit code, log file, run lock (a file that stops two runs at once), SFTP
 - **Interview question:** Files arrive over SFTP at irregular times. How do you load them reliably?
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
@@ -127,7 +128,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 093 · Review: a daily batch pipeline ★
 
-`Review` · A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practise the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer.
+`Review` · A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practice the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer.
 
 - **New words:** batch processing, SLA, freshness, data volume, requirements, clarifying question
 - **Interview question:** Design a daily batch pipeline from an API and a database into files in cheap storage.

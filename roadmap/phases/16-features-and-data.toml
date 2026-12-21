@@ -30,7 +30,7 @@ bank = "ML 136 137"
 [[iteration]]
 title = "Features from time and place"
 type = "Build"
-do = "Predict how long a ride takes in Orbit's taxi service. The raw data has a start time and two zones of the city: the one where the ride began and the one where it ended. Turn them into what matters: hour, weekday, holiday, the pair of zones, and the distance over the globe between the centres of the two zones."
+do = "Predict how long a ride takes in Orbit's taxi service. The raw data has a start time and two zones of the city: the one where the ride began and the one where it ended. Turn them into what matters: hour, weekday, holiday, the pair of zones, and the distance over the globe between the centers of the two zones."
 terms = "feature engineering, cyclical feature, haversine distance, taxi zone, estimated time of arrival (ETA)"
 ask = "Which features would you build to predict the duration of a ride?"
 
@@ -53,7 +53,7 @@ bank = "ML 61 466"
 [[iteration]]
 title = "Check the data before the model sees it"
 type = "Build"
-do = "The tests from 'Test the pipeline' guard the pipeline's own code. A model also needs a guard against its sources: one of them renames a column, or starts sending kilometres instead of metres. Write the checks that stop bad data at the door: the expected columns and types, allowed ranges, the share of gaps, and a comparison with last week."
+do = "The tests from 'Test the pipeline' guard the pipeline's own code. A model also needs a guard against its sources: one of them renames a column, or starts sending kilometers instead of meters. Write the checks that stop bad data at the door: the expected columns and types, allowed ranges, the share of gaps, and a comparison with last week."
 terms = "data validation, schema, range check, null rate, distribution check, fail fast"
 ask = "How do you validate data quality in a training pipeline?"
 bank = "ML 416"

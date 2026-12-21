@@ -30,7 +30,7 @@ ask = "How would a new colleague start your whole system on their first day?"
 [[iteration]]
 title = "The demo page"
 type = "Build"
-do = "The chat page becomes the front door of the whole project. Add one page here, and in later sittings the others: the pages where a visitor gets recommendations, searches the shop, has a ride's arrival time predicted and sees the live dashboards. People judge a project by what they can click."
+do = "The console, which has grown a tab in every stage, becomes the front door of the whole project, next to the chat page. Add a guest mode, in which a visitor can click through every tab on made-up data but cannot change anything, and a short tour that explains each tab in one sentence. People judge a project by what they can click."
 terms = "demo, web front end, API gateway, end-to-end request, first impression"
 ask = "Show me your project working."
 
@@ -52,7 +52,7 @@ ask = "Give me a two-minute tour of your project."
 [[iteration]]
 title = "Decisions that aged well, and badly"
 type = "Review"
-do = "Read your own decision records from the whole project. Choose two that turned out right and two that turned out wrong, and practise explaining what you would do differently now."
+do = "Read your own decision records from the whole project. Choose two that turned out right and two that turned out wrong, and practice explaining what you would do differently now."
 terms = "decision record, hindsight, lesson learned, reversal"
 ask = "Tell me about an architecture decision that aged badly."
 bank = "AI 457 498; ML 496"
@@ -91,9 +91,9 @@ ask = "Two coding rounds in a row: an algorithm task, then attention from a blan
 [[iteration]]
 title = "Mock interview: ML engineering, part two"
 type = "Review"
-do = "The second half: a design round cut to fifteen minutes, then five behavioural questions. Then write down the three weakest moments of the whole loop: they are your plan for the next week."
-terms = "design round, behavioural round, debrief, weak spots"
-ask = "A design round, then a behavioural round: how did each go, and why?"
+do = "The second half: a design round cut to fifteen minutes, then five behavioral questions. Then write down the three weakest moments of the whole loop: they are your plan for the next week."
+terms = "design round, behavioral round, debrief, weak spots"
+ask = "A design round, then a behavioral round: how did each go, and why?"
 
 [[iteration]]
 title = "Review: what next"

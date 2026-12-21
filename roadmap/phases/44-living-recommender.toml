@@ -5,7 +5,7 @@ title = "Recommendations III: a system that lives"
 track = "RecSys"
 stage = 7
 story = """
-A recommender is not a model that you train once. It shapes what people see, what they see shapes the next training data, and new users and new products arrive every minute. This phase deals with what happens after the first launch: newcomers, exploring, loops that feed on themselves, variety, fairness to sellers, and the question of what you are really optimising. It starts with the launch, and it ends with the design round that is asked more often than any other: design a feed.
+A recommender is not a model that you train once. It shapes what people see, what they see shapes the next training data, and new users and new products arrive every minute. This phase deals with what happens after the first launch: newcomers, exploring, loops that feed on themselves, variety, fairness to sellers, and the question of what you are really optimizing. It starts with the launch, and it ends with the design round that is asked more often than any other: design a feed.
 """
 outcome = "The recommender of Orbit's shop works end to end, from candidates to a varied final list, handles new users and new items, explores, and you can design a feed on a whiteboard from experience."
 needs = ["ranking"]
@@ -14,7 +14,7 @@ paper = "Zhe Zhao and others, *Recommending What Video to Watch Next: A Multitas
 [[iteration]]
 title = "The recommender goes live"
 type = "Evolve"
-do = "Put the parts into one service for the shop: candidates from several sources and a ranker, with a time limit for each. The ranker of the feed cannot move over as it is, because it learned from videos. Train the boosted-tree ranker again on the shop's own data: the products that were bought are the good examples, and the other candidates are the bad ones. The service replaces the list of best-sellers as the recommender of Orbit's shop, with the numbers that justify it."
+do = "Put the parts into one service for the shop: candidates from several sources and a ranker, with a time limit for each. The ranker of the feed cannot move over as it is, because it learned from videos. Train the boosted-tree ranker again on the shop's own data: the products that were bought are the good examples, and the other candidates are the bad ones. The service replaces the list of best-sellers as the recommender of Orbit's shop, with the numbers that justify it. Add a tab to the console: *For you*: pick a made-up shopper and see what the shop recommends, and why."
 terms = "end-to-end recommender, stage timeout, fallback list, service composition"
 ask = "Walk me through one request to your recommender, from the click to the list."
 change = "Recommendations in the shop: the list of best-sellers is replaced by a two-stage system of candidates and a ranker."
@@ -46,7 +46,7 @@ bank = "ML 336"
 [[iteration]]
 title = "The rich get richer: feedback loops"
 type = "Lab"
-do = "Train a recommender on its own results for ten rounds in a simulation. Popular items get more views, so more clicks, so more views. Measure how the catalogue narrows, and test what slows the loop down."
+do = "Train a recommender on its own results for ten rounds in a simulation. Popular items get more views, so more clicks, so more views. Measure how the catalog narrows, and test what slows the loop down."
 terms = "feedback loop, popularity bias, exposure, simulation of a recommender, degenerate loop"
 ask = "How does a recommender create a feedback loop, and how do you limit it?"
 bank = "ML 341"
@@ -72,7 +72,7 @@ title = "Clicks today or customers next year?"
 type = "Lab"
 do = "A feed tuned for clicks fills with bait, and people leave a month later. Build a simulation in which the short-term and the long-term reward pull apart, and look for signals of today that predict who is still here next month."
 terms = "long-term value, short-term proxy, clickbait, retention signal, surrogate metric"
-ask = "How do you optimise for long-term value and not only for clicks?"
+ask = "How do you optimize for long-term value and not only for clicks?"
 bank = "ML 351"
 
 [[iteration]]
@@ -111,7 +111,7 @@ bank = "ML 359 360"
 title = "Recommendations by push"
 type = "Lab"
 do = "A notification interrupts, so a bad one costs more than a bad item in a feed. Decide which message to send to whom, how many are too many, and the hour at which each user is most likely to welcome it."
-terms = "notification ranking, send-time optimisation, notification fatigue, opt-out rate, volume cap"
+terms = "notification ranking, send-time optimization, notification fatigue, opt-out rate, volume cap"
 ask = "Design a system that decides which notification to send to a user, and when."
 bank = "ML 357 386"
 

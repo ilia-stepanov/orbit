@@ -23,8 +23,8 @@ bank = "ML 467"
 [[iteration]]
 title = "Tests for machine learning code"
 type = "Build"
-do = "The tests you wrote in 'Test the pipeline' check exact results, and a model has none. Write the three kinds of test that do work: on the data, on the training code, and on the behaviour of the finished model. Then add them to the automatic check that runs before every change (it began in 'The eval harness and the gate')."
-terms = "data test, behaviour test, smoke test"
+do = "The tests you wrote in 'Test the pipeline' check exact results, and a model has none. Write the three kinds of test that do work: on the data, on the training code, and on the behavior of the finished model. Then add them to the automatic check that runs before every change (it began in 'The eval harness and the gate')."
+terms = "data test, behavior test, smoke test"
 ask = "How do you test machine learning code?"
 bank = "ML 407"
 
@@ -32,7 +32,7 @@ bank = "ML 407"
 title = "Track every experiment"
 type = "Build"
 do = "After twenty training runs nobody remembers which settings gave which score. Record every run automatically: the settings, the scores, the charts and the model file. Then compare runs in a table instead of in your memory."
-terms = "experiment tracking, run, parameter of a run, metric, artefact, MLflow"
+terms = "experiment tracking, run, parameter of a run, metric, artifact, MLflow"
 ask = "How do you keep track of your experiments?"
 bank = "ML 425"
 
@@ -50,6 +50,13 @@ type = "Build"
 do = "The late-delivery model becomes a service, as the language model did in the first phase: a program that waits for requests from other programs and answers with a prediction. This time you build it with FastAPI, a library made for web services, which checks every request against a fixed form. Check what comes in, measure how long an answer takes, and look at the slowest requests, because they are what users remember."
 terms = "API, HTTP, endpoint, request and response schema, FastAPI, latency, p50 and p99"
 ask = "What happens between a request arriving and the prediction going back?"
+
+[[iteration]]
+title = "The Orbit console"
+type = "Build"
+do = "Give Orbit one place where its employees can see everything you have built: the console, a small web page with one tab for each part. Start with three tabs: ask the assistant about the handbook, ask the data a question in plain English, and let the late-delivery model judge an order. The page is plain HTML (the language web pages are written in) with a little JavaScript (the language that makes a page react to clicks), served by the same FastAPI program, so nothing new has to be installed. From now on, every stage adds a tab, and the evolution log in the roadmap lists them."
+terms = "web page, HTML, JavaScript, front end, back end, internal tool"
+ask = "What should an internal tool for a data and machine learning team show, and why build it early?"
 
 [[iteration]]
 title = "Online or batch?"

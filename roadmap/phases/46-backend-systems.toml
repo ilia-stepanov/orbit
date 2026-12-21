@@ -89,7 +89,7 @@ bank = "DE 319"
 [[iteration]]
 title = "Review: classic system design"
 type = "Review"
-do = "The standard recipe for a system design interview, practised on one classic in full and two more as short sketches: a link shortener, a payment system that never charges twice and a service that delivers notifications to other companies' servers."
+do = "The standard recipe for a system design interview, practiced on one classic in full and two more as short sketches: a link shortener, a payment system that never charges twice and a service that delivers notifications to other companies' servers."
 terms = "functional and non-functional requirements, capacity estimate, load balancer, database choice, bottleneck"
 ask = "Design a URL shortener."
 bank = "DE 272; AI 389; ML 430"

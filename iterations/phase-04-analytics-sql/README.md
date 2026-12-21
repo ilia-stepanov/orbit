@@ -58,7 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** DAU, MAU, stickiness, cohort, retention, churn, histogram
 - **Interview question:** Calculate day-1, day-7 and day-30 retention by signup cohort.
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../../iterations/phase-41-candidates/README.md#503--most-popular-and-how-to-keep-score).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score).
 - **Question bank:** [DE](../../docs/coverage/de.md) 11 (30%), 12 (30%), 39 (10%), 41 (10%) · [ML](../../docs/coverage/ml.md) 452 (8%), 457 (10%)
 
 ### 043 · Funnels and pivots ★

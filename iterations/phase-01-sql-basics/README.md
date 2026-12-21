@@ -85,7 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** subquery, correlated subquery, CTE, recursive CTE, temporary table, view, materialized view, stored procedure, user-defined function
 - **Interview question:** When do you use a CTE, a subquery, a temporary table or a view?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#134--many-to-many-and-hierarchies).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies).
 - **Question bank:** [DE](../../docs/coverage/de.md) 19 (20%), 42 (10%), 60 (5%), 65 (<5%)
 
 ### 018 · Drill: count things with Python ★
@@ -94,7 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dictionary, hash map, Counter, heap, top-K, big O notation, time and space complexity
 - **Interview question:** Parse this log file and return the ten most frequent IP addresses. What is the complexity?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [How fast is your code?](../../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [How fast is your code?](../../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 146 (35%), 147 (25%), 150 (15%), 160 (15%) · [AI](../../docs/coverage/ai.md) 411 (60%), 414 (25%), 444 (40%) · [ML](../../docs/coverage/ml.md) 6 (15%), 9 (12%), 65 (70%)
 
 ### 019 · Review: SQL basics ★

@@ -36,11 +36,11 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 030 · Search by meaning in NumPy ★
 
-`Build` · Write the smallest possible search engine with NumPy, the Python library for fast maths on tables of numbers: compare the question with every stored piece of text and return the closest five. No database, about twenty lines.
+`Build` · Write the smallest possible search engine with NumPy, the Python library for fast math on tables of numbers: compare the question with every stored piece of text and return the closest five. No database, about twenty lines.
 
-- **New words:** nearest-neighbour search, brute-force search, top-k results, vectorisation
-- **Interview question:** Implement cosine nearest-neighbour search in NumPy.
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbours](../../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours).
+- **New words:** nearest-neighbor search, brute-force search, top-k results, vectorization
+- **Interview question:** Implement cosine nearest-neighbor search in NumPy.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbors](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 52 (25%), 436 (5%) · [ML](../../docs/coverage/ml.md) 84 (12%), 104 (12%), 468 (6%)
 
 ### 031 · Chunking ★
@@ -56,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Connect the parts into one program: load the documents, cut them up, turn them into vectors, find the best pieces for a question, and let the model answer from them.
 
+- **Milestone:** The assistant answers from the handbook and shows where it found the answer.
 - **New words:** ingestion, indexing, retriever, generator (the part of RAG that writes the answer), context budget, RAG pipeline
 - **Interview question:** Write a minimal RAG pipeline while I watch.
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
@@ -91,7 +92,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 036 · Drill: build a RAG from an empty file ★
 
-`Drill` · Companies often send a take-home task: build a small RAG in a few hours, then defend it. Rebuild yours from an empty file against the clock, and practise explaining each choice you made.
+`Drill` · Companies often send a take-home task: build a small RAG in a few hours, then defend it. Rebuild yours from an empty file against the clock, and practice explaining each choice you made.
 
 - **New words:** take-home assignment, trade-off, README, defending a design
 - **Interview question:** Walk me through your take-home solution. What would you do with one more week?

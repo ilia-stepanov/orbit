@@ -18,6 +18,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Set up Python so that anyone can rebuild the same environment, measure the graphics cards, and get the first answer from a language model running on this server.
 
+- **Milestone:** A language model answers you from your own server.
 - **New words:** GPU, VRAM, fp16 and bf16, memory bandwidth, virtual environment, lock file, inference
 - **Interview question:** How do you estimate how much GPU memory you need to serve a model?
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the model as an API](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-).
@@ -29,7 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** token, tokenizer, BPE, vocabulary, logit, softmax, temperature, top-k, top-p, greedy decoding, sampling, prefill and decode
 - **Interview question:** Explain temperature, top-k and top-p. Which settings would you use to generate SQL?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p).
 - **Question bank:** [DE](../../docs/coverage/de.md) 499 (<5%) · [AI](../../docs/coverage/ai.md) 61 (55%), 66 (40%), 67 (25%), 68 (25%), 71 (50%), 72 (25%), 73 (20%), 76 (30%), 83 (45%), 230 (30%) · [ML](../../docs/coverage/ml.md) 209 (15%), 224 (20%), 229 (12%), 233 (6%), 238 (5%), 304 (15%)
 
 ### 002 · Serve the model as an API ★
@@ -38,7 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** API, HTTP, server, OpenAI-compatible API, chat completion, streaming, server-sent events, time to first token
 - **Interview question:** What happens between a request arriving at the server and the first word of the answer coming back?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt), [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt), [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 217 (30%), 218 (30%) · [ML](../../docs/coverage/ml.md) 305 (12%), 313 (5%)
 
 ### 003 · Messages, roles and the context window ★
@@ -74,7 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** JSON, schema, JSON mode, constrained decoding, grammar, validation, Pydantic, retry with feedback
 - **Interview question:** How do you get reliable JSON out of a language model?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats).
 - **Question bank:** [DE](../../docs/coverage/de.md) 177 (5%) · [AI](../../docs/coverage/ai.md) 93 (40%), 94 (15%), 263 (5%), 428 (15%), 438 (15%) · [ML](../../docs/coverage/ml.md) 245 (10%)
 
 ### 007 · A client that survives errors ★
@@ -83,16 +84,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, global interpreter lock (GIL)
 - **Interview question:** Write a client for a model API with timeouts, retries and backoff.
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async).
 - **Question bank:** [DE](../../docs/coverage/de.md) 163 (10%) · [AI](../../docs/coverage/ai.md) 319 (25%), 365 (20%), 424 (25%), 425 (20%), 426 (15%) · [ML](../../docs/coverage/ml.md) 460 (10%)
 
 ### 008 · Thinking models and choosing a model ★
 
 `Lab` · Some models can reason step by step before answering. Switch that on and off, measure what it costs in time and what it buys in quality, and write down how to choose a model for a task.
 
-- **New words:** reasoning model, test-time compute, thinking tokens, benchmark, model licence, latency, cost per token
+- **New words:** reasoning model, test-time compute, thinking tokens, benchmark, model license, latency, cost per token
 - **Interview question:** How do you choose a model for a product?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/README.md#160--think-first-or-act-first).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 81 (35%), 262 (15%), 360 (35%) · [ML](../../docs/coverage/ml.md) 226 (12%), 235 (15%)
 
 ### 009 · Review: talking to a model ★

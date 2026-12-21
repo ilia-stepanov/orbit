@@ -77,7 +77,7 @@ bank = "AI 70; ML 204"
 [[iteration]]
 title = "The transformer block"
 type = "Scratch"
-do = "Put the parts together into the block that is stacked dozens of times: attention, a small network, two shortcuts and two normalisations. Try both places for the normalisation, and see why one of them trains deep stacks more easily."
+do = "Put the parts together into the block that is stacked dozens of times: attention, a small network, two shortcuts and two normalizations. Try both places for the normalization, and see why one of them trains deep stacks more easily."
 terms = "transformer block, feed-forward network, residual stream, pre-norm and post-norm, layer stack"
 ask = "Implement a transformer block. What is the difference between pre-norm and post-norm?"
 bank = "AI 88; ML 74 217"

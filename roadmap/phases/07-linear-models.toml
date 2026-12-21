@@ -23,7 +23,7 @@ bank = "ML 82"
 title = "Linear regression by gradient descent"
 type = "Scratch"
 do = "Find the same line by improving a guess step by step. It fails until the columns are put on the same scale: see why. Then check your weights against scikit-learn to four decimal places."
-terms = "feature scaling, standardisation, gradient of the loss, convergence check, reference implementation"
+terms = "feature scaling, standardization, gradient of the loss, convergence check, reference implementation"
 ask = "Why does gradient descent need the features to be scaled?"
 
 [[iteration]]
@@ -59,18 +59,18 @@ ask = "How do you interpret the coefficients of a logistic regression?"
 bank = "ML 128"
 
 [[iteration]]
-title = "Regularisation: L1 and L2"
+title = "Regularization: L1 and L2"
 type = "Scratch"
 do = "Stop the model from trusting any single feature too much by adding a price for large weights. Add both kinds to your model, watch one of them switch useless features off completely, and plot how the weights shrink as the price goes up."
-terms = "regularisation, L1 (lasso), L2 (ridge), sparsity, regularisation path, elastic net, AIC and BIC"
-ask = "What is the difference between L1 and L2 regularisation, and why does L1 give sparse weights?"
+terms = "regularization, L1 (lasso), L2 (ridge), sparsity, regularization path, elastic net, AIC and BIC"
+ask = "What is the difference between L1 and L2 regularization, and why does L1 give sparse weights?"
 bank = "ML 118 152"
 
 [[iteration]]
 title = "Likelihood and priors"
 type = "Scratch"
-do = "Two ways to choose the best weights: the ones that make the data most likely, or the ones that also fit what you believed beforehand. Flip a coin three times to feel the difference, then show that L2 regularisation is exactly the second way."
-terms = "likelihood, maximum likelihood estimate (MLE), prior, posterior, maximum a posteriori (MAP), Bayesian view of regularisation"
+do = "Two ways to choose the best weights: the ones that make the data most likely, or the ones that also fit what you believed beforehand. Flip a coin three times to feel the difference, then show that L2 regularization is exactly the second way."
+terms = "likelihood, maximum likelihood estimate (MLE), prior, posterior, maximum a posteriori (MAP), Bayesian view of regularization"
 ask = "What is the difference between MLE and MAP?"
 bank = "ML 143"
 
@@ -93,8 +93,8 @@ bank = "ML 1 3"
 [[iteration]]
 title = "Drill: logistic regression from a blank file"
 type = "Drill"
-do = "The most common ML coding task of all. Close every page, open an empty file, and write training and prediction in fifteen minutes. Then answer the follow-up questions: regularisation, stopping, and what you would test."
-terms = "blank-file exercise, vectorised gradient, sanity check, stopping rule"
+do = "The most common ML coding task of all. Close every page, open an empty file, and write training and prediction in fifteen minutes. Then answer the follow-up questions: regularization, stopping, and what you would test."
+terms = "blank-file exercise, vectorized gradient, sanity check, stopping rule"
 ask = "Write logistic regression from scratch, and tell me how you would test it."
 
 [[iteration]]

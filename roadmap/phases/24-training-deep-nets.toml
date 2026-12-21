@@ -7,7 +7,7 @@ stage = 4
 story = """
 Backpropagation gives the direction. It does not promise that a deep network actually learns. For years deep networks did not, until a handful of tricks arrived: better starting values, better ways to step, layers that keep numbers in range, shortcuts around layers. You write each trick by hand, switch it off to see what breaks, and learn the fixed order of checks for a network that refuses to learn.
 """
-outcome = "A training loop you trust, your own optimisers and normalisation layers in `scratch`, and a debugging checklist that finds a planted bug in minutes."
+outcome = "A training loop you trust, your own optimizers and normalization layers in `scratch`, and a debugging checklist that finds a planted bug in minutes."
 needs = ["backprop-and-autograd", "measuring-models"]
 paper = "Diederik Kingma and Jimmy Ba, *Adam: A Method for Stochastic Optimization* (2014)."
 
@@ -15,7 +15,7 @@ paper = "Diederik Kingma and Jimmy Ba, *Adam: A Method for Stochastic Optimizati
 title = "From our engine to PyTorch"
 type = "Evolve"
 do = "Our engine taught us how gradients work, and from here on we use the real tool. Rewrite the digit network in PyTorch piece by piece, and find for each piece the part of your own engine that it replaces."
-terms = "nn.Module, Parameter, optimiser, device, state dict, moving to the GPU"
+terms = "nn.Module, Parameter, optimizer, device, state dict, moving to the GPU"
 ask = "What are the main building blocks of a PyTorch training script?"
 change = "The neural network library: our own autograd engine is replaced by PyTorch. Our engine stays in `scratch` as the reference we understand."
 
@@ -28,7 +28,7 @@ ask = "Write a training loop from scratch, with evaluation and checkpoints."
 bank = "AI 303; ML 98"
 
 [[iteration]]
-title = "Optimisers by hand: momentum and Adam"
+title = "Optimizers by hand: momentum and Adam"
 type = "Scratch"
 do = "Plain downhill steps are slow in narrow valleys. Write the improvements one by one: a memory of the last steps, a step size for each weight, the small correction at the start, and the right way to add weight decay. Race them on one problem."
 terms = "momentum, RMSProp, Adam, bias correction, AdamW, weight decay, adaptive learning rate"
@@ -44,11 +44,11 @@ ask = "Why do we use learning-rate warm-up, and what is a cosine schedule?"
 bank = "ML 173"
 
 [[iteration]]
-title = "Where to start: initialisation"
+title = "Where to start: initialization"
 type = "Lab"
 do = "Start all weights at zero and nothing learns. Start them too large and the numbers blow up. Measure the size of the signal layer by layer for four ways of starting, and see why the right scale depends on the width of the layer."
-terms = "weight initialisation, symmetry breaking, Xavier (Glorot) initialisation, He initialisation, activation statistics"
-ask = "Why does weight initialisation matter? Explain Xavier and He initialisation."
+terms = "weight initialization, symmetry breaking, Xavier (Glorot) initialization, He initialization, activation statistics"
+ask = "Why does weight initialization matter? Explain Xavier and He initialization."
 bank = "ML 169"
 
 [[iteration]]
@@ -68,10 +68,10 @@ ask = "What causes vanishing and exploding gradients? Why do residual connection
 bank = "AI 299; ML 167 174"
 
 [[iteration]]
-title = "Normalisation by hand"
+title = "Normalization by hand"
 type = "Scratch"
 do = "Keep the numbers inside a network in a steady range. Write the three layers that do it, with their backward passes, and see how each behaves with a tiny batch and at prediction time, which is where the bugs hide."
-terms = "batch normalisation, layer normalisation, RMSNorm, running statistics, training and inference behaviour"
+terms = "batch normalization, layer normalization, RMSNorm, running statistics, training and inference behavior"
 ask = "Compare batch norm, layer norm and RMSNorm. Why do transformers not use batch norm?"
 bank = "AI 108 308; ML 90 170"
 
@@ -86,15 +86,15 @@ bank = "AI 296 308; ML 91 171 182 198"
 [[iteration]]
 title = "Drill: a network that does not learn"
 type = "Drill"
-do = "Six training scripts run without an error, and none of them learns. Each hides one classic bug. Find all six with a fixed order of checks, starting with the most useful one: can the network memorise a single batch?"
-terms = "sanity check, overfit one batch, silent bug, loss at initialisation, frozen parameter, shuffled labels"
+do = "Six training scripts run without an error, and none of them learns. Each hides one classic bug. Find all six with a fixed order of checks, starting with the most useful one: can the network memorize a single batch?"
+terms = "sanity check, overfit one batch, silent bug, loss at initialization, frozen parameter, shuffled labels"
 ask = "Your model trains without errors, but the loss does not go down. What do you check, and in what order?"
 bank = "ML 99"
 
 [[iteration]]
 title = "The loss is NaN"
 type = "Drill"
-do = "'Not a number' appears in the loss and never leaves. Produce it in four different ways, then practise the order of the search: the data, the learning rate, the loss function, the number format."
+do = "'Not a number' appears in the loss and never leaves. Produce it in four different ways, then practice the order of the search: the data, the learning rate, the loss function, the number format."
 terms = "NaN, infinity, exploding loss, log of zero, division by zero, anomaly detection, gradient clipping"
 ask = "The loss is NaN. In what order do you look for the cause?"
 bank = "ML 183"
@@ -102,8 +102,8 @@ bank = "ML 183"
 [[iteration]]
 title = "Strange curves: double descent and grokking"
 type = "Lab"
-do = "Two results that break the textbook picture. A model that gets worse and then better again as it grows, and a network that memorises for a long time and then, much later, suddenly understands. Reproduce a small case of each."
-terms = "double descent, interpolation threshold, over-parameterised model, grokking, delayed generalisation"
+do = "Two results that break the textbook picture. A model that gets worse and then better again as it grows, and a network that memorizes for a long time and then, much later, suddenly understands. Reproduce a small case of each."
+terms = "double descent, interpolation threshold, over-parameterized model, grokking, delayed generalization"
 ask = "What is double descent?"
 bank = "ML 195"
 

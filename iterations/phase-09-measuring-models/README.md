@@ -4,7 +4,7 @@
 
 `ML` · iterations 094–105 · about 6 hours
 
-A model that is right 97% of the time can be useless, and a model that looks brilliant in the notebook can fail on the first real day. Almost every interview for a machine learning role tests whether you can tell a good model from a lucky or a cheating one. In this phase you write the standard scores by hand and produce each classic mistake on purpose, so that you recognise it later.
+A model that is right 97% of the time can be useless, and a model that looks brilliant in the notebook can fail on the first real day. Almost every interview for a machine learning role tests whether you can tell a good model from a lucky or a cheating one. In this phase you write the standard scores by hand and produce each classic mistake on purpose, so that you recognize it later.
 
 **What works at the end:** Your own metrics module in `scratch`, an honest way to split data, and a checklist that catches leakage, overfitting and misleading scores.
 
@@ -92,7 +92,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Lab` · Make a model too simple, then too flexible, and draw both learning curves. Learn to read from two numbers, the training score and the validation score, what is wrong and what to try next.
 
-- **New words:** underfitting, overfitting, bias, variance, learning curve, model capacity, generalisation gap
+- **New words:** underfitting, overfitting, bias, variance, learning curve, model capacity, generalization gap
 - **Interview question:** How do you tell whether a model suffers from high bias or high variance, and what do you do in each case?
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 116 (40%), ML 117 (35%), AI 294 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 294 (20%) · [ML](../../docs/coverage/ml.md) 116 (40%), 117 (35%)

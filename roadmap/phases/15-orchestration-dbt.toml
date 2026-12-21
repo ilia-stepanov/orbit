@@ -97,7 +97,7 @@ bank = "DE 320 330 331 396"
 [[iteration]]
 title = "Define a number once: the semantic layer"
 type = "Build"
-do = "Two teams compute 'active customers' differently and argue about whose number is right. Define each important number once, in a file that lives next to the dbt models, so that every report and the AI assistant use the same definition. Then give the definitions to the assistant's SQL tool, and run its exam again to see whether the answers got better."
+do = "Two teams compute 'active customers' differently and argue about whose number is right. Define each important number once, in a file that lives next to the dbt models, so that every report and the AI assistant use the same definition. Then give the definitions to the assistant's SQL tool, and run its exam again to see whether the answers got better. Add a tab to the console: *Numbers*, the company's key numbers, each computed from its one definition."
 terms = "semantic layer, metric definition, dimension, measure, single source of truth, metrics store"
 ask = "Two teams disagree about the definition of a metric. What do you do?"
 bank = "DE 98 250"

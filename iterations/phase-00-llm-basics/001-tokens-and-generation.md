@@ -150,7 +150,7 @@ token IDs:  [785, 821, 30112]
 
 - In English, one token is about ¾ of a word, or about 4 letters. So 100 words ≈ 130 tokens.
 - Everything about an LLM is measured in tokens, not words: the price you pay, the speed, and how much text it can handle at once.
-- The tokenizer is not "smart". It is a simple lookup: find the pieces in the dictionary, write down their numbers. It does not need a **GPU** (the graphics card that does the heavy maths for the model). An ordinary **CPU** (the computer's main processor) does it in a blink. Only the model itself needs the GPU.
+- The tokenizer is not "smart". It is a simple lookup: find the pieces in the dictionary, write down their numbers. It does not need a **GPU** (the graphics card that does the heavy math for the model). An ordinary **CPU** (the computer's main processor) does it in a blink. Only the model itself needs the GPU.
 
 **Four things you can see when you look at tokens**
 
@@ -158,7 +158,7 @@ token IDs:  [785, 821, 30112]
 
 2. **The model does not see letters.** "strawberry" arrives as three pieces, `str | aw | berry`, which are just three numbers to the model. Ask it "how many r's are in strawberry?" and it has to *remember* how each piece is spelled, the way you might remember that the number 7 is spelled "s-e-v-e-n". It often has not learned that well, so it gets the answer wrong.
 
-3. **Digits are cut one by one.** In Qwen (and Llama 3), every digit is its own token. The date "2026-12-19 12:27:33" became 19 tokens, one per character. Why? Imagine "2026" were one token but "2027" were split into "20" + "27". The model would see similar numbers in completely different shapes, which makes maths harder to learn. One digit per token keeps numbers consistent.
+3. **Digits are cut one by one.** In Qwen (and Llama 3), every digit is its own token. The date "2026-12-19 12:27:33" became 19 tokens, one per character. Why? Imagine "2026" were one token but "2027" were split into "20" + "27". The model would see similar numbers in completely different shapes, which makes math harder to learn. One digit per token keeps numbers consistent.
 
 4. **The space goes with the next word.** The token is ` data` (space + data), not `data` plus a separate space.
 
@@ -269,7 +269,7 @@ How to read it: `e` is a special number (about 2.718); `e^x` grows very fast as 
 
 | Setting | What it does | Typical value |
 |---|---|---|
-| **Temperature (T)** | All logits are divided by T. Small T (below 1) makes the favourite even more likely. Big T (above 1) evens the chances out | 0 for SQL and data extraction; 0.7–1.0 for creative writing |
+| **Temperature (T)** | All logits are divided by T. Small T (below 1) makes the favorite even more likely. Big T (above 1) evens the chances out | 0 for SQL and data extraction; 0.7–1.0 for creative writing |
 | **Top-k** | Keep only the k most likely tokens, throw away the rest | 20–50 |
 | **Top-p** (also called **nucleus sampling**) | Keep the most likely tokens, adding them one by one until their chances add up to p | 0.9–0.95 |
 | **Greedy** (`do_sample=False`) | No dice roll: always take the most likely token | Tasks with one right answer |
@@ -280,18 +280,18 @@ How to read it: `e` is a special number (about 2.718); `e^x` grows very fast as 
 
 **Top-p example.** Chances are: ` SQL` 50%, ` Postgres` 30%, ` Excel` 15%, and then thousands of tokens with tiny chances. With top-p = 0.9: keep ` SQL` (50%), add ` Postgres` (now 80%), add ` Excel` (now 95%, past 90%), stop. Only those three can be picked. When the model is very sure, the kept set may be a single token; when unsure, it may be hundreds. Top-k, by contrast, always keeps exactly k tokens. If you set both, both filters apply.
 
-**What temperature changes, and what it doesn't.** Dividing all scores by the same number never changes their *order*: the favourite stays the favourite. It only changes how far apart the chances are. Measured on Qwen3-8B for *"The most popular database for analytics is"*:
+**What temperature changes, and what it doesn't.** Dividing all scores by the same number never changes their *order*: the favorite stays the favorite. It only changes how far apart the chances are. Measured on Qwen3-8B for *"The most popular database for analytics is"*:
 
 | Next token | T = 0.2 | T = 1.0 | T = 2.0 |
 |---|---|---|---|
 | ` SQL` | 84.8% | 9.9% | 0.7% |
 | ` Oracle` | 4.0% | 5.4% | 0.5% |
 
-At T = 0.2 the gaps between scores got 5 times bigger, so ` SQL` dominates. At T = 2.0 the gaps were halved, so the chances spread out over all 150,000 tokens and even the favourite has less than 1%.
+At T = 0.2 the gaps between scores got 5 times bigger, so ` SQL` dominates. At T = 2.0 the gaps were halved, so the chances spread out over all 150,000 tokens and even the favorite has less than 1%.
 
 **The long tail.** In any given spot, almost all of the 150,000 tokens are wrong: Chinese characters, code symbols, random word pieces. Each one has a tiny chance. This crowd of unlikely tokens is called the **long tail**. One tiny chance does not matter, but 150,000 tiny chances added together can be most of the total, especially at high temperature. So when the model rolls the die over the whole dictionary, it often lands on nonsense. And once one nonsense token is in the text, the next guesses build on it and the text goes completely off the rails. That is what we saw at temperature 1.5 without top-p: random words in random languages. **Top-p and top-k fix this by cutting off the tail** before the roll.
 
-**Greedy always gives the same answer**, because there is no dice roll: the same text always gives the same scores, and the top one is always picked. A small caveat: GPUs do maths with **floating-point numbers** (numbers with a limited number of decimal places, so tiny rounding happens). When a server processes many users' requests together (**batching**), the order of the maths can change, and the rounding with it. Very rarely, that flips which token is on top.
+**Greedy always gives the same answer**, because there is no dice roll: the same text always gives the same scores, and the top one is always picked. A small caveat: GPUs do math with **floating-point numbers** (numbers with a limited number of decimal places, so tiny rounding happens). When a server processes many users' requests together (**batching**), the order of the math can change, and the rounding with it. Very rarely, that flips which token is on top.
 
 **Beam search: a third way to pick.** Greedy looks only one token ahead: it takes the best token now, even if that leads to a worse sentence later. **Beam search** keeps several unfinished answers at the same time, for example 4 (this number is called the **beam width**). At every step it tries to continue each of them, scores every result by the chance of the *whole* text so far, and keeps only the best 4. At the end it returns the text with the highest total chance. Like a chess player who thinks through a few promising lines of play, not only the best-looking next move. The price: about 4 times more work. And for chat models the most likely whole text is often dull and repeats itself, so chat LLMs use sampling. You still meet beam search where one exact answer is wanted, such as machine translation and turning speech into text.
 
@@ -311,7 +311,7 @@ That is why a long answer takes longer than a short one: every token is one more
 Generation has two phases:
 
 - **Prefill:** the model reads your whole prompt in one go. All tokens are processed at the same time (**in parallel**), so this is fast. While reading, it saves notes about every token in memory, called the **KV cache**, so it never has to re-read the prompt from scratch.
-- **Decode:** the model writes the answer, one token after another (**sequentially**, which cannot be done in parallel, since each token needs the previous one). This is the slow part. The limit is not the maths but how fast the GPU can read the model's 8 billion weights from its memory for every single token (**memory bandwidth**, from Iteration 000).
+- **Decode:** the model writes the answer, one token after another (**sequentially**, which cannot be done in parallel, since each token needs the previous one). This is the slow part. The limit is not the math but how fast the GPU can read the model's 8 billion weights from its memory for every single token (**memory bandwidth**, from Iteration 000).
 
 Two speed numbers come from this:
 
@@ -345,7 +345,7 @@ An **agent** is an LLM that can also use **tools**: for example, run a SQL query
 | **Logit** | The model's raw score for one possible next token; higher means more likely |
 | **Softmax** | A formula that turns scores into chances that are all positive and add up to 100% |
 | **Sampling** | Picking the next token at random, weighted by the chances, like a loaded die |
-| **Temperature** | A number all scores are divided by: low makes the favourite win more, high makes picks more random |
+| **Temperature** | A number all scores are divided by: low makes the favorite win more, high makes picks more random |
 | **Top-k / top-p** | Keep only the k most likely tokens / keep the most likely tokens until their chances add up to p |
 | **Greedy decoding** | Always picking the single most likely token; no randomness |
 | **Beam search** | Keeping the few best unfinished answers at every step, and returning the most likely whole text |
@@ -383,7 +383,7 @@ Type the commands in the terminal, inside the project folder (`cd ~/orbit`). `uv
 uv run python scripts/explore_tokens.py
 ```
 
-This runs on the CPU, without a GPU. A tokenizer is a simple lookup in a dictionary of pieces, not a neural network, so it needs no heavy maths. Read [`scripts/explore_tokens.py`](../../scripts/explore_tokens.py).
+This runs on the CPU, without a GPU. A tokenizer is a simple lookup in a dictionary of pieces, not a neural network, so it needs no heavy math. Read [`scripts/explore_tokens.py`](../../scripts/explore_tokens.py).
 
 What you will see (each line: number of characters → number of tokens, then the tokens separated by `|`):
 
@@ -437,7 +437,7 @@ Read [`scripts/next_token.py`](../../scripts/next_token.py). Each time the model
 logits  ->  divide by temperature  ->  softmax  ->  probabilities  ->  keep top-p  ->  pick one
 ```
 
-- **Temperature:** a number all scores are divided by. Low (like 0.2) makes the favourite even more likely; high (like 2.0) makes all tokens more equal.
+- **Temperature:** a number all scores are divided by. Low (like 0.2) makes the favorite even more likely; high (like 2.0) makes all tokens more equal.
 - **Softmax:** a formula that turns the scores into **probabilities** (chances in %) that add up to 100%.
 - **Top-p:** keep only the most likely tokens until their chances add up to p (for example 90%), and throw away the rest.
 - **Pick one:** choose a token at random, weighted by the chances, like rolling a loaded die. This is called **sampling**.
@@ -452,7 +452,7 @@ What you will see for *"The most popular database for analytics is"* (the chance
 
 - **Low temperature** makes the chances sharper: the top token takes almost everything.
 - **High temperature** flattens them: 150,000 unlikely tokens, each with a tiny chance, together win most of the probability. This crowd of unlikely tokens is called the **long tail**.
-- The order never changes: ` SQL` is the favourite at every temperature.
+- The order never changes: ` SQL` is the favorite at every temperature.
 
 Then the script writes text three ways:
 
@@ -654,8 +654,8 @@ Open each part only after you have answered its questions.
 **3. A.** Softmax takes any list of scores and turns them into chances. Every chance becomes positive, they all add up to 1 (100%), and higher scores get much bigger chances. Example: scores 3, 2 and 1 become about 67%, 24% and 9%. The formula is P(i) = e^(score i) / (sum of e^(score) for all tokens): raise the special number e (about 2.718) to the power of each score, then divide by the total.
 *Why not the others:* B: order does not matter to softmax, and nothing is sorted alphabetically. C: negative scores are not removed, they just become small chances. D: picking the top token is greedy decoding, a separate step that may come after softmax.
 
-**4. D.** Before softmax, every score is divided by the temperature. Dividing by a small number like 0.2 is the same as multiplying by 5, so the gaps between scores get 5 times bigger, and the favourite token wins by a lot more. The output becomes more predictable. At a temperature close to 0, the favourite gets almost 100%, which is the same as always picking the top token (greedy).
-*Why not the others:* A: temperature does not set the length; `max_new_tokens` does. B: the maths takes the same time at any temperature. C: that is what *raising* the temperature does.
+**4. D.** Before softmax, every score is divided by the temperature. Dividing by a small number like 0.2 is the same as multiplying by 5, so the gaps between scores get 5 times bigger, and the favorite token wins by a lot more. The output becomes more predictable. At a temperature close to 0, the favorite gets almost 100%, which is the same as always picking the top token (greedy).
+*Why not the others:* A: temperature does not set the length; `max_new_tokens` does. B: the math takes the same time at any temperature. C: that is what *raising* the temperature does.
 
 **5. A.** Top-p (also called nucleus sampling) sorts the tokens from most to least likely and keeps adding them until their chances add up to p, here 90%. Only those tokens can be picked. Example: ` SQL` 50%, ` Postgres` 30%, ` Excel` 15%: after three tokens the total is 95%, so only these three stay in. The nice thing is that it adapts: when the model is very sure, maybe one token is kept; when it is unsure, maybe hundreds.
 *Why not the others:* B: almost no token ever has more than 90%, so usually nothing would be left. C: the answer length is set by `max_new_tokens`. D: "keep the 90 most likely" would be top-k with k = 90, a different setting.
@@ -684,16 +684,16 @@ Now go back up and read the [theory](#theory).
 **1. B.** The tokenizer's dictionary was learned from text that was mostly English. So it contains many long English pieces (` warehouse` is a single token), but fewer long Arabic pieces. Arabic words therefore get cut into smaller parts, and the same sentence becomes more tokens even though it has fewer characters. In practice, that means Arabic-speaking users pay more, wait longer and fit less text, which is worth knowing if your users write in Arabic.
 *Why not the others:* A: the number of tokens depends on how the words are cut, not mainly on how many words there are. C: the direction of writing does not matter to the tokenizer; it just reads bytes in order. D: the same model handles both; it just needs more tokens for Arabic.
 
-**2. C.** Imagine the dictionary had "2026" as one token but had to split "2027" into "20" + "27". Then two almost identical numbers would look completely different to the model, and learning maths like "2026 + 1" would be much harder. When every digit is its own token, every number is built the same way, from the same 10 pieces, so the model can learn the rules of numbers more easily. The cost is more tokens: the date became 19 tokens, one per character.
+**2. C.** Imagine the dictionary had "2026" as one token but had to split "2027" into "20" + "27". Then two almost identical numbers would look completely different to the model, and learning math like "2026 + 1" would be much harder. When every digit is its own token, every number is built the same way, from the same 10 pieces, so the model can learn the rules of numbers more easily. The cost is more tokens: the date became 19 tokens, one per character.
 *Why not the others:* A: it actually uses *more* tokens, so it does not save anything. B: dates are very common in training text. D: it was a deliberate design choice, also used in Llama 3.
 
 **3. A.** GPUs calculate fastest when the sizes of the tables of numbers they work with are "round" in computer terms, like multiples of 64 or 128. 151,669 is not round, so the designers made the output layer 151,936 = 128 × 1,187. The extra 267 slots are like spare compartments in a box: they exist, but no token ever lives there. During training the model learned to give them very low scores, so they are never picked.
 *Why not the others:* B: special tokens are inside the 151,669 dictionary entries already. C: the model and tokenizer come as a pair from the same files. D: nothing was deleted; the extra slots were never used.
 
-**4. C.** The model's scores were exactly the same in both runs; it did not change its mind. Temperature only divides all scores by the same number before softmax. Dividing by 0.2 made the gaps between scores 5 times bigger, so ` SQL` stood far above the rest (84.8%). Dividing by 2.0 halved the gaps, so the scores became close to each other, and the chances spread out over all 150,000 tokens; even the favourite got only 0.7%. Note that ` SQL` stayed the most likely token at every temperature: temperature never changes the order, only how spread out the chances are.
+**4. C.** The model's scores were exactly the same in both runs; it did not change its mind. Temperature only divides all scores by the same number before softmax. Dividing by 0.2 made the gaps between scores 5 times bigger, so ` SQL` stood far above the rest (84.8%). Dividing by 2.0 halved the gaps, so the scores became close to each other, and the chances spread out over all 150,000 tokens; even the favorite got only 0.7%. Note that ` SQL` stayed the most likely token at every temperature: temperature never changes the order, only how spread out the chances are.
 *Why not the others:* A: temperature never removes tokens; that is what top-k and top-p do. B: the model's scores do not depend on the temperature at all. D: this is exactly what temperature is supposed to do.
 
-**5. D.** Greedy decoding has no dice roll: at every step it simply takes the token with the highest score. The same text always gives the same scores, so the same token wins every time, and the whole answer comes out the same. (Small caveat: on a busy GPU server, tiny rounding differences in the maths, for example when many users' requests are processed together, can very rarely change which token is on top.)
+**5. D.** Greedy decoding has no dice roll: at every step it simply takes the token with the highest score. The same text always gives the same scores, so the same token wins every time, and the whole answer comes out the same. (Small caveat: on a busy GPU server, tiny rounding differences in the math, for example when many users' requests are processed together, can very rarely change which token is on top.)
 *Why not the others:* A: you could run greedy a thousand times and get the same text. B: a seed only matters when there is randomness; greedy has none. C: nothing was cached between runs.
 
 **6. D.** Out of 150,000 tokens, almost all are wrong in any given spot: Chinese characters, code symbols, random word pieces. Each has a tiny chance, but there are so many of them that together they can add up to most of the total. This crowd is called the long tail. A high temperature makes the tail even bigger, so the random pick often lands on nonsense. Once one nonsense token is in the text, the next guesses build on it and everything goes off the rails. Top-p (keep only tokens that add up to 90%) or top-k (keep only the top 20–50) throws the tail away before the pick, so only sensible tokens remain.
@@ -706,9 +706,9 @@ Now go back up and read the [theory](#theory).
 *Why not the others:* B: top-p only cuts off unlikely tokens; "True or False?" was a likely continuation for a quiz-like text. C: temperature changes how random the pick is, not what kind of text the model thinks it is writing. D: inside the chat format, the model answers normally.
 
 **9. D.** SQL is a language for asking databases questions, not a database. (Databases are things like PostgreSQL or Oracle.) The model still put " SQL" on top, because in the text it learned from, "SQL" very often appears in sentences about databases and analytics. The model predicts what *sounds* likely, not what is *checked* to be true. An answer that sounds right but is false is called a hallucination. That is why our agent will look up real data with tools instead of trusting the model's memory.
-*Why not the others:* A: the model did exactly what it was built to do: predict likely text. B: SQL is a language, not a database. C: at a low temperature " SQL" would be picked even more often; temperature cannot make a wrong favourite right.
+*Why not the others:* A: the model did exactly what it was built to do: predict likely text. B: SQL is a language, not a database. C: at a low temperature " SQL" would be picked even more often; temperature cannot make a wrong favorite right.
 
-**10. A.** A tokenizer does not do heavy maths. It looks up pieces of text in its dictionary and applies its merge rules, the same kind of simple text work your computer does when you press Ctrl+F. The computer's main processor (CPU) does this in a blink. A GPU is only needed for the model itself, which does billions of multiplications for every token.
+**10. A.** A tokenizer does not do heavy math. It looks up pieces of text in its dictionary and applies its merge rules, the same kind of simple text work your computer does when you press Ctrl+F. The computer's main processor (CPU) does this in a blink. A GPU is only needed for the model itself, which does billions of multiplications for every token.
 *Why not the others:* B: no model was loaded in that script, only the tokenizer. C: caching only saves downloading the files; the tokenizer would not need a GPU even the first time. D: nothing was moved to the GPU.
 
 **Score: ___ / 10.** Write it in the [progress table](../README.md#progress) next to your quiz-before score.
@@ -726,7 +726,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 3. **Prefill.** The model reads all the prompt tokens at once, **in parallel** (at the same time, not one by one), so this part is fast. The model is built from many **layers** (stages the text passes through, one after another). At each layer it computes two lists of numbers for every token, called **keys and values**: notes that later tokens use to "look back" at this one. It saves them in the **KV cache** (K for keys, V for values), so it never has to re-read the prompt from scratch.
 4. **Decode loop.** Now the model writes the answer, one token at a time:
    - It outputs a **logit** (a raw score) for every token in its dictionary, about 152,000 scores. Higher score = the model thinks that token fits better next.
-   - The scores are divided by the **temperature** (a setting: low makes the favourite win more, high makes the pick more random).
+   - The scores are divided by the **temperature** (a setting: low makes the favorite win more, high makes the pick more random).
    - **Softmax** (a formula) turns the scores into **probabilities**: chances that are all positive and add up to 100%. Example: scores 3, 2, 1 become about 67%, 24%, 9%.
    - **Top-k** or **top-p** (filters, see question 2) throw away the unlikely tokens.
    - One token is picked, like rolling a loaded die.
@@ -738,9 +738,9 @@ Why this matters: decode is one trip through the model per token. That is why lo
 #### 2. Explain temperature, top-k and top-p. Which settings would you use for SQL generation, and which for a marketing slogan?
 
 **Temperature** divides the logits (the raw scores) before softmax.
-- Below 1 makes the output **sharper** and more predictable: the gaps between scores grow, so the favourite wins more often.
+- Below 1 makes the output **sharper** and more predictable: the gaps between scores grow, so the favorite wins more often.
 - Above 1 makes it **flatter** and more random: the gaps shrink, so unlikely tokens get picked more.
-- Example from our run on Qwen3-8B, next word after "The most popular database for analytics is": ` SQL` had 84.8% at temperature 0.2, 9.9% at 1.0, and only 0.7% at 2.0. The favourite stays the favourite; only its share changes.
+- Example from our run on Qwen3-8B, next word after "The most popular database for analytics is": ` SQL` had 84.8% at temperature 0.2, 9.9% at 1.0, and only 0.7% at 2.0. The favorite stays the favorite; only its share changes.
 
 **Top-k** keeps only the k most likely tokens and throws away the rest. With k = 40, only the top 40 tokens can ever be picked, however sure or unsure the model is.
 
@@ -768,7 +768,7 @@ Result: common words become one token, rare words stay as several pieces. Becaus
 - **Better coverage of other languages**: more of their words get their own entry instead of being cut into many pieces. In our test, "The data warehouse is ready." was 6 tokens in English but 9 in Russian.
 
 **The costs:**
-- **Larger embedding and output layers.** The **embedding layer** is the model's first step: a table that turns each token ID into a list of numbers. The **output layer** is the last step: it gives one score per token. Both have one row per dictionary entry, so a bigger dictionary means more weights (the learned numbers inside the model): **more memory and more compute per token** (more maths for every token).
+- **Larger embedding and output layers.** The **embedding layer** is the model's first step: a table that turns each token ID into a list of numbers. The **output layer** is the last step: it gives one score per token. Both have one row per dictionary entry, so a bigger dictionary means more weights (the learned numbers inside the model): **more memory and more compute per token** (more math for every token).
 - **Rare tokens get less training.** With more entries, each one appears less often in the training text, so the model learns it less well.
 
 #### 4. Why do LLMs hallucinate, and how can you reduce it?
@@ -788,7 +788,7 @@ Result: common words become one token, rare words stay as several pieces. Becaus
 
 - Use **greedy decoding** (temperature 0: always take the top token, no randomness), **or a fixed random seed**. A **seed** is the starting number for the random-number generator. Same seed = the same "random" dice rolls every time, like shuffling a deck in exactly the same way.
 - **Pin the model version and the prompt**: always use exactly the same model (e.g. `Qwen3-8B`, not "the latest") and the same prompt text. **Log both** (save them with each result), so you can see later what produced an answer.
-- **Know the limit.** GPUs (the graphics cards that do the model's maths) use **floating-point** numbers: numbers with limited decimal places, so tiny rounding happens. When a server runs your request together with other users' requests (**batching**), the order of the maths can change, and the rounding with it. Very rarely, this flips which token is on top, and the rest of the answer changes from there. That is why paid APIs **rarely promise exact determinism** (exactly the same output every time).
+- **Know the limit.** GPUs (the graphics cards that do the model's math) use **floating-point** numbers: numbers with limited decimal places, so tiny rounding happens. When a server runs your request together with other users' requests (**batching**), the order of the math can change, and the rounding with it. Very rarely, this flips which token is on top, and the rest of the answer changes from there. That is why paid APIs **rarely promise exact determinism** (exactly the same output every time).
 - **For tests, compare meaning or structure, not exact strings.** Example: instead of checking the SQL text letter by letter, run it and check that the result is right, or check that a JSON answer has the right fields.
 
 #### 6. You must run an LLM over 10 million documents through a paid API. How do you estimate the cost before you start?
@@ -823,4 +823,6 @@ Result: common words become one token, rare words stay as several pieces. Becaus
 
 <!-- nav:start (written by scripts/build_roadmap.py, do not edit by hand) -->
 **Previous:** [000 · Setup and first LLM call](000-setup-and-first-llm-call.md) · **Next:** *Serve the model as an API* (planned) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 21 iterations)
 <!-- nav:end -->

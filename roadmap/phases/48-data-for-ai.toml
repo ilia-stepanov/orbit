@@ -7,7 +7,7 @@ stage = 8
 story = """
 An AI system is only as good as the data behind it, and keeping that data correct, fresh and permitted is data engineering work. In this phase you rebuild the assistant's knowledge base as a proper pipeline: scheduled, tested, updated within minutes, and with permissions that follow the source. You also run a language model inside a pipeline, and build the flow in which people label data. The data machinery for trained models has phases of its own: 'The feature platform' and 'Monitoring, drift and retraining'.
 """
-outcome = "The assistant's knowledge updates by itself within minutes of a document changing, deleted documents disappear from its answers, the search index can move to a new embedding model without downtime, and there is a labelling flow with measured agreement between two labellers."
+outcome = "The assistant's knowledge updates by itself within minutes of a document changing, deleted documents disappear from its answers, the search index can move to a new embedding model without downtime, and there is a labeling flow with measured agreement between two labellers."
 needs = ["retrieval", "data-quality-governance", "stream-processing-cdc"]
 paper = "Nithya Sambasivan and others, *'Everyone wants to do the model work, not the data work': Data Cascades in High-Stakes AI* (2021)."
 
@@ -55,9 +55,9 @@ bank = "DE 489"
 [[iteration]]
 title = "Labels and human review"
 type = "Build"
-do = "Models learn from examples that people have labelled. You measured how often you and a model agree in 'Which answer is better? Preference data'. Now turn that into a flow that runs every week: choose the examples the model is least sure about, send them to a review queue, write a labelling guideline and keep the settled labels as the gold set."
-terms = "labelling, annotation guideline, inter-annotator agreement, review queue, active learning, gold label"
-ask = "How do you build a data labelling pipeline?"
+do = "Models learn from examples that people have labeled. You measured how often you and a model agree in 'Which answer is better? Preference data'. Now turn that into a flow that runs every week: choose the examples the model is least sure about, send them to a review queue, write a labeling guideline and keep the settled labels as the gold set."
+terms = "labeling, annotation guideline, inter-annotator agreement, review queue, active learning, gold label"
+ask = "How do you build a data labeling pipeline?"
 bank = "DE 497; ML 391"
 
 [[iteration]]

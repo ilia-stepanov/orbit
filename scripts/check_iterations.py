@@ -61,6 +61,12 @@ MIN_EXPLANATION = 80  # an explanation shorter than this many characters explain
 MIN_KEY_TERMS = 5  # rows in the "Key terms" table
 # The "### " heading of the table that lists the bank questions an iteration answers.
 BANK_TABLE = "From the question banks"
+# Pages 000 and 001 were written before two rules of the format existed: the ticket at the top
+# and the review questions in the first quiz. Every later page must follow them.
+OLD_FORMAT = {"000", "001"}
+REVIEW_QUESTIONS = 2  # questions in "Quiz before" that bring back an earlier iteration
+# A review question says where it comes from: **3.** *(review: 'Joins and their traps')* ...
+REVIEW_MARK = re.compile(r"\*\(review: '([^']+)'\)\*")
 
 
 # ------------------------------------------------------------------------------ small helpers
@@ -296,8 +302,38 @@ def check_interview(section: str, model_answers: str, it: build_roadmap.Iteratio
     return problems
 
 
-def check_page(path: Path, it: build_roadmap.Iteration) -> list:
-    """Check one iteration page from top to bottom. Return the list of problems found."""
+def check_new_rules(top: str, quiz: str, it: build_roadmap.Iteration, earlier: set) -> list:
+    """Check the two rules that pages after 001 follow: the ticket and the review questions.
+
+    The ticket is a short message from a colleague at Orbit, at the top of the page, as a quote
+    that starts with "> **From ", for example "> **From Maya, head of data:** ...".
+    The review questions are two questions in "Quiz before" about earlier iterations. Each one
+    names its iteration, for example "*(review: 'Joins and their traps')*". `earlier` holds the
+    titles of all the iterations that come before this one.
+    """
+    if it.id in OLD_FORMAT:
+        return []
+    problems = []
+    if not any(line.startswith("> **From ") for line in top.splitlines()):
+        problems.append("the top of the page needs the ticket: a quote that starts '> **From '")
+    titles = REVIEW_MARK.findall(quiz)
+    if len(titles) != REVIEW_QUESTIONS:
+        problems.append(
+            f"Quiz before: expected {REVIEW_QUESTIONS} review questions marked "
+            f"*(review: 'Title')*, found {len(titles)}"
+        )
+    for title in titles:
+        if title not in earlier:
+            problems.append(f"Quiz before: '{title}' is not an earlier iteration of the plan")
+    return problems
+
+
+def check_page(path: Path, it: build_roadmap.Iteration, earlier: set | None = None) -> list:
+    """Check one iteration page from top to bottom. Return the list of problems found.
+
+    `earlier` holds the titles of the iterations before this one. Without it, the rules for
+    the ticket and the review questions are not checked.
+    """
     parts = split_by_heading(path.read_text(), 2)
     names = [heading for heading, _ in parts[1:]]
     problems = check_top(parts[0][1], it)
@@ -318,6 +354,8 @@ def check_page(path: Path, it: build_roadmap.Iteration) -> list:
 
     problems += check_quiz("Quiz before", section["Quiz before"], answers["Answers: quiz before"])
     problems += check_quiz("Quiz after", section["Quiz after"], answers["Answers: quiz after"])
+    if earlier is not None:
+        problems += check_new_rules(parts[0][1], section["Quiz before"], it, earlier)
     problems += check_theory(section["Theory"])
     problems += check_interview(
         section["Interview questions"], answers["Answers: interview questions"], it
@@ -341,6 +379,7 @@ def main() -> int:
     errors = []
     _, phases = build_roadmap.read_plan(errors)
     planned = {it.path: it for phase in phases for it in phase.iterations}
+    order = [it for phase in phases for it in phase.iterations]
 
     pages = sorted(p for p in ROOT.glob("iterations/phase-*/*.md") if p.name != "README.md")
     total = 0
@@ -348,7 +387,9 @@ def main() -> int:
         if page not in planned:
             problems = ["this page is not in the plan (see roadmap/phases/)"]
         else:
-            problems = check_page(page, planned[page])
+            it = planned[page]
+            earlier = {other.title for other in order[: order.index(it)]}
+            problems = check_page(page, it, earlier)
         total += len(problems)
         print(f"{page.relative_to(ROOT)}: " + ("ok" if not problems else ""))
         for problem in problems:

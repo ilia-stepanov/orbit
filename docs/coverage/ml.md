@@ -10,75 +10,75 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 1 | Valid Palindrome II (≤1 удаление) | 10% | [078](../../iterations/phase-07-linear-models/README.md#078--drill-two-pointers-on-text-), [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) |
-| 2 | Minimum Remove to Make Valid Parentheses | 10% | [288](../../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-) |
+| 1 | Valid Palindrome II (≤1 удаление) | 10% | [078](../../iterations/phase-07-linear-models/README.md#078--drill-two-pointers-on-text-), [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
+| 2 | Minimum Remove to Make Valid Parentheses | 10% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
 | 3 | Valid Word Abbreviation | 8% | [078](../../iterations/phase-07-linear-models/README.md#078--drill-two-pointers-on-text-) |
-| 4 | Merge/Insert Intervals | 15% | [138](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) |
-| 5 | Kth Largest Element (heap/quickselect) | 14% | [227](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-) |
-| 6 | Top K Frequent Elements/Words | 15% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-), [227](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-) |
-| 7 | K Closest Points to Origin | 9% | [227](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-) |
+| 4 | Merge/Insert Intervals | 15% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 5 | Kth Largest Element (heap/quickselect) | 14% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
+| 6 | Top K Frequent Elements/Words | 15% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-), [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
+| 7 | K Closest Points to Origin | 9% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 8 | Subarray Sum Equals K (prefix sums) | 12% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
 | 9 | Two Sum / 3Sum варианты | 12% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-), [025](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) |
-| 10 | Longest Substring Without Repeating Characters | 10% | [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) |
-| 11 | Minimum Window Substring | 7% | [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) |
-| 12 | Number of Islands (BFS/DFS) | 13% | [330](../../iterations/phase-28-vision-sequences-embeddings/README.md#330--drill-islands-on-a-grid-) |
-| 13 | Binary Tree Right Side View / level order | 10% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) |
-| 14 | Binary Tree Vertical Order Traversal | 7% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) |
-| 15 | Lowest Common Ancestor (в т.ч. с parent) | 10% | [152](../../iterations/phase-13-trees-and-boosting/README.md#152--drill-ancestors-and-trees-as-text) |
-| 16 | Diameter of Binary Tree | 7% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) |
-| 17 | Serialize/Deserialize Binary Tree | 6% | [152](../../iterations/phase-13-trees-and-boosting/README.md#152--drill-ancestors-and-trees-as-text) |
-| 18 | Course Schedule (topological sort) | 10% | [165](../../iterations/phase-15-orchestration-dbt/README.md#165--a-scheduler-from-scratch), [255](../../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies) |
-| 19 | Word Ladder | 6% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--drill-copies-ladders-and-shortest-paths-) |
-| 20 | Clone Graph / Copy List with Random Pointer | 6% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--drill-copies-ladders-and-shortest-paths-) |
-| 21 | Shortest Path in Binary Matrix | 6% | [330](../../iterations/phase-28-vision-sequences-embeddings/README.md#330--drill-islands-on-a-grid-) |
-| 22 | Dijkstra / Network Delay Time | 7% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--drill-copies-ladders-and-shortest-paths-) |
-| 23 | Merge k Sorted Lists | 9% | [534](../../iterations/phase-43-ranking/README.md#534--drill-merging-streams-and-running-medians) |
-| 24 | LRU Cache (+TTL, +thread-safe) | 18% | [124](../../iterations/phase-11-ship-the-first-model/README.md#124--drill-an-lru-cache-) |
-| 25 | LFU Cache | 4% | [124](../../iterations/phase-11-ship-the-first-model/README.md#124--drill-an-lru-cache-) |
-| 26 | Random Pick with Weight | 9% | [208](../../iterations/phase-18-statistics/README.md#208--drill-fair-random-picks-) |
-| 27 | Basic Calculator II | 8% | [379](../../iterations/phase-32-tokens-and-attention/README.md#379--drill-a-calculator-from-text-) |
-| 28 | Simplify Path | 5% | [288](../../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-) |
-| 29 | Nested List Weight Sum | 5% | [379](../../iterations/phase-32-tokens-and-attention/README.md#379--drill-a-calculator-from-text-) |
+| 10 | Longest Substring Without Repeating Characters | 10% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
+| 11 | Minimum Window Substring | 7% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
+| 12 | Number of Islands (BFS/DFS) | 13% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
+| 13 | Binary Tree Right Side View / level order | 10% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
+| 14 | Binary Tree Vertical Order Traversal | 7% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
+| 15 | Lowest Common Ancestor (в т.ч. с parent) | 10% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) |
+| 16 | Diameter of Binary Tree | 7% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
+| 17 | Serialize/Deserialize Binary Tree | 6% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) |
+| 18 | Course Schedule (topological sort) | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch), [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
+| 19 | Word Ladder | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
+| 20 | Clone Graph / Copy List with Random Pointer | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
+| 21 | Shortest Path in Binary Matrix | 6% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
+| 22 | Dijkstra / Network Delay Time | 7% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
+| 23 | Merge k Sorted Lists | 9% | [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
+| 24 | LRU Cache (+TTL, +thread-safe) | 18% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 25 | LFU Cache | 4% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 26 | Random Pick with Weight | 9% | [209](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) |
+| 27 | Basic Calculator II | 8% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) |
+| 28 | Simplify Path | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
+| 29 | Nested List Weight Sum | 5% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) |
 | 30 | Find Peak Element / binary search по ответу | 8% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
 | 31 | Search in Rotated Sorted Array | 7% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
-| 32 | Find Median from Data Stream | 8% | [534](../../iterations/phase-43-ranking/README.md#534--drill-merging-streams-and-running-medians) |
-| 33 | Sliding Window Maximum/Median | 6% | [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-), [534](../../iterations/phase-43-ranking/README.md#534--drill-merging-streams-and-running-medians) |
-| 34 | Max Consecutive Ones III | 6% | [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) |
+| 32 | Find Median from Data Stream | 8% | [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
+| 33 | Sliding Window Maximum/Median | 6% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-), [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
+| 34 | Max Consecutive Ones III | 6% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
 | 35 | Product of Array Except Self | 6% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
-| 36 | Group Anagrams | 6% | [549](../../iterations/phase-44-living-recommender/README.md#549--drill-group-and-count) |
-| 37 | Trie: insert/search/autocomplete | 10% | [555](../../iterations/phase-45-search-and-ads/README.md#555--drill-a-trie-and-autocomplete) |
-| 38 | Word Search (backtracking) | 6% | [564](../../iterations/phase-45-search-and-ads/README.md#564--drill-every-combination) |
-| 39 | Subsets/Permutations/Combination Sum | 7% | [564](../../iterations/phase-45-search-and-ads/README.md#564--drill-every-combination) |
-| 40 | Longest Palindromic Substring | 5% | [649](../../iterations/phase-54-coding-gym/README.md#649--drill-palindromes-inside-a-text) |
+| 36 | Group Anagrams | 6% | [554](../../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) |
+| 37 | Trie: insert/search/autocomplete | 10% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
+| 38 | Word Search (backtracking) | 6% | [569](../../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) |
+| 39 | Subsets/Permutations/Combination Sum | 7% | [569](../../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) |
+| 40 | Longest Palindromic Substring | 5% | [655](../../iterations/phase-54-coding-gym/README.md#655--drill-palindromes-inside-a-text) |
 | 41 | Edit Distance | 7% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
 | 42 | Longest Increasing Subsequence | 5% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
 | 43 | Coin Change / knapsack | 6% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
-| 44 | Decode String | 5% | [288](../../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-) |
-| 45 | Meeting Rooms II | 8% | [138](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) |
-| 46 | Task Scheduler | 5% | [549](../../iterations/phase-44-living-recommender/README.md#549--drill-group-and-count) |
-| 47 | Rate limiter (token bucket/sliding window) | 10% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-), [486](../../iterations/phase-39-llm-inference/README.md#486--drill-a-rate-limiter) |
-| 48 | In-memory KV store с TTL и snapshot, по уровням | 12% (Labs 35%) | [566](../../iterations/phase-46-backend-systems/README.md#566--drill-a-key-value-store-levels-one-and-two) |
-| 49 | SnapshotArray / Time-Based KV Store | 8% | [567](../../iterations/phase-46-backend-systems/README.md#567--drill-a-key-value-store-levels-three-and-four) |
-| 50 | Банковская система/БД по уровням (OOP, CodeSignal-стиль) | 8% (Anthropic ~70%) | [647](../../iterations/phase-54-coding-gym/README.md#647--drill-a-bank-system-levels-one-and-two) |
-| 51 | Итераторы: flatten nested, peeking, IPv4/CIDR | 6% | [362](../../iterations/phase-30-serving-and-releases/README.md#362--drill-iterators) |
-| 52 | Toy-интерпретатор/токенизатор выражений | 4% | [379](../../iterations/phase-32-tokens-and-attention/README.md#379--drill-a-calculator-from-text-), [573](../../iterations/phase-46-backend-systems/README.md#573--drill-design-for-change) |
-| 53 | Concurrency: producer-consumer, параллельный web crawler | 7% | [307](../../iterations/phase-26-gpus-and-training-runs/README.md#307--drill-producers-and-consumers), [572](../../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler) |
-| 54 | Dot Product of Two Sparse Vectors | 8% | [515](../../iterations/phase-41-candidates/README.md#515--drill-sparse-vectors-and-bits) |
-| 55 | Reservoir sampling | 8% | [208](../../iterations/phase-18-statistics/README.md#208--drill-fair-random-picks-) |
-| 56 | Heavy hitters в потоке (count-min sketch) | 6% | [523](../../iterations/phase-42-database-internals/README.md#523--counting-roughly-but-fast), [582](../../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream) |
-| 57 | Лог 10 ГБ: топ-10 URL при ограниченной памяти | 6% (RU 12%) | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [582](../../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream) |
-| 58 | Скользящие статистики по потоку | 6% | [207](../../iterations/phase-18-statistics/README.md#207--statistics-on-a-stream) |
-| 59 | Interval List Intersections | 6% | [138](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) |
-| 60 | Alien Dictionary | 4% | [255](../../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies) |
-| 61 | Union-Find: Accounts Merge / компоненты | 6% | [182](../../iterations/phase-16-features-and-data/README.md#182--duplicates-at-scale), [621](../../iterations/phase-51-platform-at-scale/README.md#621--identity-resolution) |
+| 44 | Decode String | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
+| 45 | Meeting Rooms II | 8% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 46 | Task Scheduler | 5% | [554](../../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) |
+| 47 | Rate limiter (token bucket/sliding window) | 10% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-), [491](../../iterations/phase-39-llm-inference/README.md#491--drill-a-rate-limiter) |
+| 48 | In-memory KV store с TTL и snapshot, по уровням | 12% (Labs 35%) | [571](../../iterations/phase-46-backend-systems/README.md#571--drill-a-key-value-store-levels-one-and-two) |
+| 49 | SnapshotArray / Time-Based KV Store | 8% | [572](../../iterations/phase-46-backend-systems/README.md#572--drill-a-key-value-store-levels-three-and-four) |
+| 50 | Банковская система/БД по уровням (OOP, CodeSignal-стиль) | 8% (Anthropic ~70%) | [653](../../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) |
+| 51 | Итераторы: flatten nested, peeking, IPv4/CIDR | 6% | [365](../../iterations/phase-30-serving-and-releases/README.md#365--drill-iterators) |
+| 52 | Toy-интерпретатор/токенизатор выражений | 4% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-), [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
+| 53 | Concurrency: producer-consumer, параллельный web crawler | 7% | [308](../../iterations/phase-26-gpus-and-training-runs/README.md#308--drill-producers-and-consumers), [577](../../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler) |
+| 54 | Dot Product of Two Sparse Vectors | 8% | [520](../../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) |
+| 55 | Reservoir sampling | 8% | [209](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) |
+| 56 | Heavy hitters в потоке (count-min sketch) | 6% | [528](../../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
+| 57 | Лог 10 ГБ: топ-10 URL при ограниченной памяти | 6% (RU 12%) | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
+| 58 | Скользящие статистики по потоку | 6% | [208](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) |
+| 59 | Interval List Intersections | 6% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 60 | Alien Dictionary | 4% | [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
+| 61 | Union-Find: Accounts Merge / компоненты | 6% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [627](../../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution) |
 | 62 | Rotate/Spiral Matrix | 5% | [057](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) |
-| 63 | Битовые операции (single number, count bits) | 4% | [515](../../iterations/phase-41-candidates/README.md#515--drill-sparse-vectors-and-bits) |
+| 63 | Битовые операции (single number, count bits) | 4% | [520](../../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) |
 | 64 | Корректный binary search с граничными случаями | 6% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
 | 65 | Оцените time/space сложность решения | 70% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-), [024](../../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code) |
 | 66 | Напишите тесты и edge cases к своему коду | 45% | [025](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-), [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) |
-| 67 | AI-assisted: починить падающие тесты в незнакомом многофайловом репо | 20% (Meta 50%) | [650](../../iterations/phase-54-coding-gym/README.md#650--with-an-assistant-fix-a-repository-you-do-not-know-) |
-| 68 | AI-assisted: добавить фичу в существующий код с ассистентом | 15% | [651](../../iterations/phase-54-coding-gym/README.md#651--with-an-assistant-add-a-feature) |
-| 69 | Code review: найти баги в данном коде | 15% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--code-review-find-the-bugs) |
+| 67 | AI-assisted: починить падающие тесты в незнакомом многофайловом репо | 20% (Meta 50%) | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
+| 68 | AI-assisted: добавить фичу в существующий код с ассистентом | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
+| 69 | Code review: найти баги в данном коде | 15% | [126](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) |
 | 70 | Follow-up: ускорить наивное O(n²) решение | 40% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
 
 ## ML P2: ML coding from scratch (NumPy and PyTorch)
@@ -87,51 +87,51 @@ Questions 71–115. In one interview loop you can expect about 4.3 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 71 | Scaled dot-product attention с маской | 25% | [380](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) |
-| 72 | Multi-head attention (reshape по головам) | 18% | [382](../../iterations/phase-32-tokens-and-attention/README.md#382--many-heads-) |
-| 73 | Корректные causal и padding маски | 15% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--masks-no-looking-ahead) |
-| 74 | Transformer block (pre-LN, residual, MLP) | 12% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--the-transformer-block-) |
-| 75 | KV-cache + шаг декодирования | 12% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) |
-| 76 | BPE: обучение и encode | 8% | [377](../../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand) |
-| 77 | Sampling: temperature, top-k, top-p | 12% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p) |
-| 78 | Beam search | 8% | [409](../../iterations/phase-34-our-own-gpt/README.md#409--beam-search) |
+| 71 | Scaled dot-product attention с маской | 25% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
+| 72 | Multi-head attention (reshape по головам) | 18% | [386](../../iterations/phase-32-tokens-and-attention/README.md#386--many-heads-) |
+| 73 | Корректные causal и padding маски | 15% | [385](../../iterations/phase-32-tokens-and-attention/README.md#385--masks-no-looking-ahead) |
+| 74 | Transformer block (pre-LN, residual, MLP) | 12% | [388](../../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) |
+| 75 | KV-cache + шаг декодирования | 12% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
+| 76 | BPE: обучение и encode | 8% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) |
+| 77 | Sampling: temperature, top-k, top-p | 12% | [412](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) |
+| 78 | Beam search | 8% | [413](../../iterations/phase-34-our-own-gpt/README.md#413--beam-search) |
 | 79 | Стабильный softmax / log-sum-exp | 20% | [077](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) |
-| 80 | Cross-entropy с маской и label smoothing | 10% | [402](../../iterations/phase-34-our-own-gpt/README.md#402--the-loss-of-a-language-model-) |
+| 80 | Cross-entropy с маской и label smoothing | 10% | [406](../../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) |
 | 81 | Логрегрессия градиентным спуском | 22% | [073](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) |
 | 82 | Линейная регрессия (closed form + GD) | 15% | [069](../../iterations/phase-07-linear-models/README.md#069--linear-regression-in-one-formula) |
-| 83 | K-means (+k-means++, пустые кластеры) | 20% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--k-means-) |
-| 84 | KNN с векторизованными расстояниями | 12% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [224](../../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours) |
-| 85 | Split дерева по Gini/entropy | 8% | [140](../../iterations/phase-13-trees-and-boosting/README.md#140--a-decision-tree-the-best-question) |
-| 86 | Naive Bayes | 5% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--naive-bayes-) |
-| 87 | Backprop двухслойного MLP вручную | 12% | [252](../../iterations/phase-22-backprop-and-autograd/README.md#252--a-two-layer-network-by-hand) |
-| 88 | Backprop через matmul и softmax | 8% | [253](../../iterations/phase-22-backprop-and-autograd/README.md#253--gradients-of-matrix-multiply-and-softmax) |
-| 89 | SGD momentum / Adam с bias correction | 8% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--optimisers-by-hand-momentum-and-adam-) |
-| 90 | LayerNorm/BatchNorm forward (+backward) | 8% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-) |
-| 91 | Inverted dropout | 6% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
-| 92 | Наивный Conv2d | 4% | [326](../../iterations/phase-28-vision-sequences-embeddings/README.md#326--convolution-by-hand) |
+| 83 | K-means (+k-means++, пустые кластеры) | 20% | [229](../../iterations/phase-20-classic-toolbox/README.md#229--k-means-) |
+| 84 | KNN с векторизованными расстояниями | 12% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors) |
+| 85 | Split дерева по Gini/entropy | 8% | [141](../../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) |
+| 86 | Naive Bayes | 5% | [226](../../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) |
+| 87 | Backprop двухслойного MLP вручную | 12% | [253](../../iterations/phase-22-backprop-and-autograd/README.md#253--a-two-layer-network-by-hand) |
+| 88 | Backprop через matmul и softmax | 8% | [254](../../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) |
+| 89 | SGD momentum / Adam с bias correction | 8% | [279](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) |
+| 90 | LayerNorm/BatchNorm forward (+backward) | 8% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
+| 91 | Inverted dropout | 6% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
+| 92 | Наивный Conv2d | 4% | [329](../../iterations/phase-28-vision-sequences-embeddings/README.md#329--convolution-by-hand) |
 | 93 | ROC-AUC по скорам | 12% | [096](../../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) |
 | 94 | Precision/recall/F1 и выбор порога | 12% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
-| 95 | NDCG@k / MRR / MAP@k | 10% (RecSys 25%) | [061](../../iterations/phase-06-evals/README.md#061--search-scores), [525](../../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand) |
-| 96 | Matrix factorization / ALS | 6% | [507](../../iterations/phase-41-candidates/README.md#507--matrix-factorisation-by-hand) |
-| 97 | Two-tower c in-batch negatives | 6% | [509](../../iterations/phase-41-candidates/README.md#509--two-towers-) |
-| 98 | Training loop с нуля: dataloader, eval, checkpoint | 15% | [277](../../iterations/phase-24-training-deep-nets/README.md#277--the-training-loop-properly) |
-| 99 | Отладка: «запускается, но не учится» | 12% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--drill-a-network-that-does-not-learn) |
-| 100 | Отладка трансформера с внедрёнными багами | 8% (Labs 25%) | [411](../../iterations/phase-34-our-own-gpt/README.md#411--drill-a-transformer-with-four-bugs) |
-| 101 | RoPE | 5% | [423](../../iterations/phase-36-inside-modern-llms/README.md#423--rotating-positions-rope) |
-| 102 | Char-level mini-GPT: объяснить обучение | 6% | [385](../../iterations/phase-32-tokens-and-attention/README.md#385--a-tiny-gpt-that-writes) |
-| 103 | Alias method / weighted sampling | 4% | [208](../../iterations/phase-18-statistics/README.md#208--drill-fair-random-picks-) |
-| 104 | Векторизовать цикл через broadcasting | 12% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [051](../../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-maths-without-loops) |
+| 95 | NDCG@k / MRR / MAP@k | 10% (RecSys 25%) | [061](../../iterations/phase-06-evals/README.md#061--search-scores), [530](../../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand) |
+| 96 | Matrix factorization / ALS | 6% | [512](../../iterations/phase-41-candidates/README.md#512--matrix-factorization-by-hand) |
+| 97 | Two-tower c in-batch negatives | 6% | [514](../../iterations/phase-41-candidates/README.md#514--two-towers-) |
+| 98 | Training loop с нуля: dataloader, eval, checkpoint | 15% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--the-training-loop-properly) |
+| 99 | Отладка: «запускается, но не учится» | 12% | [286](../../iterations/phase-24-training-deep-nets/README.md#286--drill-a-network-that-does-not-learn) |
+| 100 | Отладка трансформера с внедрёнными багами | 8% (Labs 25%) | [415](../../iterations/phase-34-our-own-gpt/README.md#415--drill-a-transformer-with-four-bugs) |
+| 101 | RoPE | 5% | [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
+| 102 | Char-level mini-GPT: объяснить обучение | 6% | [389](../../iterations/phase-32-tokens-and-attention/README.md#389--a-tiny-gpt-that-writes) |
+| 103 | Alias method / weighted sampling | 4% | [209](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) |
+| 104 | Векторизовать цикл через broadcasting | 12% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [051](../../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-math-without-loops) |
 | 105 | Cosine top-k по эмбеддингам | 10% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-), [049](../../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction) |
-| 106 | Простой ANN: IVF-бакеты или LSH | 4% | [190](../../iterations/phase-17-retrieval/README.md#190--how-vector-indexes-work-), [511](../../iterations/phase-41-candidates/README.md#511--nearest-neighbours-approximately) |
+| 106 | Простой ANN: IVF-бакеты или LSH | 4% | [191](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-), [516](../../iterations/phase-41-candidates/README.md#516--nearest-neighbors-approximately) |
 | 107 | Bootstrap CI для метрики | 6% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
-| 108 | Онлайн mean/variance (Welford), streaming entropy | 5% | [207](../../iterations/phase-18-statistics/README.md#207--statistics-on-a-stream) |
-| 109 | Gradient check конечными разностями | 4% | [254](../../iterations/phase-22-backprop-and-autograd/README.md#254--check-your-gradients) |
-| 110 | InfoNCE / contrastive loss | 5% | [335](../../iterations/phase-28-vision-sequences-embeddings/README.md#335--pull-together-push-apart), [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) |
-| 111 | PCA через SVD | 6% | [230](../../iterations/phase-20-classic-toolbox/README.md#230--pca-by-hand) |
-| 112 | Gradient boosting на пнях | 4% | [144](../../iterations/phase-13-trees-and-boosting/README.md#144--boosting-on-stumps) |
-| 113 | Forward LoRA-слоя | 4% | [454](../../iterations/phase-38-post-training/README.md#454--lora-by-hand-) |
-| 114 | Int8-квантизация тензора (scale/zero-point) | 4% | [347](../../iterations/phase-29-generative-and-small-models/README.md#347--fewer-bits-quantisation-by-hand) |
-| 115 | FLOPs/сложность операций в PyTorch-файле | 5% | [400](../../iterations/phase-34-our-own-gpt/README.md#400--count-the-work-flops-and-the-6nd-rule) |
+| 108 | Онлайн mean/variance (Welford), streaming entropy | 5% | [208](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) |
+| 109 | Gradient check конечными разностями | 4% | [255](../../iterations/phase-22-backprop-and-autograd/README.md#255--check-your-gradients) |
+| 110 | InfoNCE / contrastive loss | 5% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--pull-together-push-apart), [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
+| 111 | PCA через SVD | 6% | [231](../../iterations/phase-20-classic-toolbox/README.md#231--pca-by-hand) |
+| 112 | Gradient boosting на пнях | 4% | [145](../../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) |
+| 113 | Forward LoRA-слоя | 4% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
+| 114 | Int8-квантизация тензора (scale/zero-point) | 4% | [350](../../iterations/phase-29-generative-and-small-models/README.md#350--fewer-bits-quantization-by-hand) |
+| 115 | FLOPs/сложность операций в PyTorch-файле | 5% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--count-the-work-flops-and-the-6nd-rule) |
 
 ## ML P3: Classic machine learning and statistics
 
@@ -141,52 +141,52 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 |---|---|---|---|
 | 116 | Bias-variance: как диагностировать | 40% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
 | 117 | Переобучение: признаки и лечение | 35% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
-| 118 | L1 vs L2 (разреженность, байесовский взгляд) | 30% | [075](../../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) |
+| 118 | L1 vs L2 (разреженность, байесовский взгляд) | 30% | [075](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) |
 | 119 | Дисбаланс классов: метрики, веса, ресэмплинг, порог | 35% | [098](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) |
 | 120 | Precision vs recall: когда что | 30% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
 | 121 | ROC-AUC vs PR-AUC | 25% | [097](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) |
 | 122 | Data leakage: примеры и поиск | 25% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
 | 123 | Кросс-валидация, time/group split | 25% | [100](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) |
-| 124 | Gradient boosting vs random forest | 30% (RU 50%) | [145](../../iterations/phase-13-trees-and-boosting/README.md#145--gradient-boosting-for-any-loss-) |
-| 125 | XGBoost vs LightGBM vs CatBoost | 15% (RU 35%) | [146](../../iterations/phase-13-trees-and-boosting/README.md#146--xgboost-lightgbm-and-catboost) |
-| 126 | Random forest: bagging, OOB | 18% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--a-forest-of-random-trees-) |
-| 127 | Деревья: критерии, прунинг | 12% | [141](../../iterations/phase-13-trees-and-boosting/README.md#141--grow-the-tree-then-stop-it) |
+| 124 | Gradient boosting vs random forest | 30% (RU 50%) | [146](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) |
+| 125 | XGBoost vs LightGBM vs CatBoost | 15% (RU 35%) | [147](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) |
+| 126 | Random forest: bagging, OOB | 18% | [144](../../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) |
+| 127 | Деревья: критерии, прунинг | 12% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) |
 | 128 | Логрегрессия: loss, интерпретация коэффициентов | 25% | [074](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) |
 | 129 | Предпосылки линрегрессии, мультиколлинеарность | 15% | [071](../../iterations/phase-07-linear-models/README.md#071--what-a-straight-line-assumes) |
-| 130 | SVM: margin, kernel trick | 10% (RU 20%) | [226](../../iterations/phase-20-classic-toolbox/README.md#226--margins-the-support-vector-machine) |
-| 131 | KNN и проклятие размерности | 10% | [224](../../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours) |
-| 132 | Предположение Naive Bayes | 6% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--naive-bayes-) |
-| 133 | K-means: ограничения, выбор k; GMM/DBSCAN | 12% | [229](../../iterations/phase-20-classic-toolbox/README.md#229--clusters-of-other-shapes) |
-| 134 | PCA vs t-SNE/UMAP | 15% | [231](../../iterations/phase-20-classic-toolbox/README.md#231--maps-of-data-t-sne-and-umap) |
-| 135 | Кодирование категорий, утечка в target encoding | 18% | [178](../../iterations/phase-16-features-and-data/README.md#178--categories-into-numbers-) |
-| 136 | Пропуски в данных | 15% | [179](../../iterations/phase-16-features-and-data/README.md#179--gaps-and-wild-values-) |
-| 137 | Устойчивость к выбросам | 10% | [179](../../iterations/phase-16-features-and-data/README.md#179--gaps-and-wild-values-) |
-| 138 | Важность признаков: gain vs permutation vs SHAP | 15% | [149](../../iterations/phase-13-trees-and-boosting/README.md#149--which-features-matter) |
+| 130 | SVM: margin, kernel trick | 10% (RU 20%) | [227](../../iterations/phase-20-classic-toolbox/README.md#227--margins-the-support-vector-machine) |
+| 131 | KNN и проклятие размерности | 10% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors) |
+| 132 | Предположение Naive Bayes | 6% | [226](../../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) |
+| 133 | K-means: ограничения, выбор k; GMM/DBSCAN | 12% | [230](../../iterations/phase-20-classic-toolbox/README.md#230--clusters-of-other-shapes) |
+| 134 | PCA vs t-SNE/UMAP | 15% | [232](../../iterations/phase-20-classic-toolbox/README.md#232--maps-of-data-t-sne-and-umap) |
+| 135 | Кодирование категорий, утечка в target encoding | 18% | [179](../../iterations/phase-16-features-and-data/README.md#179--categories-into-numbers-) |
+| 136 | Пропуски в данных | 15% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
+| 137 | Устойчивость к выбросам | 10% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
+| 138 | Важность признаков: gain vs permutation vs SHAP | 15% | [150](../../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) |
 | 139 | Калибровка (Platt, isotonic) и зачем она рекламе | 15% | [099](../../iterations/phase-09-measuring-models/README.md#099--is-70-really-70-calibration) |
 | 140 | MSE vs MAE vs Huber; log loss | 15% | [072](../../iterations/phase-07-linear-models/README.md#072--losses-how-a-model-is-punished-) |
 | 141 | Quantile regression (P90 времени доставки) | 6% | [072](../../iterations/phase-07-linear-models/README.md#072--losses-how-a-model-is-punished-) |
-| 142 | Generative vs discriminative | 8% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--naive-bayes-) |
+| 142 | Generative vs discriminative | 8% | [226](../../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) |
 | 143 | MLE vs MAP | 8% | [076](../../iterations/phase-07-linear-models/README.md#076--likelihood-and-priors) |
-| 144 | p-value, ошибки I/II рода, мощность | 25% | [203](../../iterations/phase-18-statistics/README.md#203--p-values-and-two-kinds-of-error-) |
-| 145 | ЦПТ и доверительные интервалы | 15% | [202](../../iterations/phase-18-statistics/README.md#202--averages-become-bell-shaped) |
-| 146 | Задача на формулу Байеса (тест на болезнь) | 10% | [200](../../iterations/phase-18-statistics/README.md#200--bayes-rule-the-medical-test) |
-| 147 | Вероятностные задачки (кости, монеты, матожидание) | 12% | [199](../../iterations/phase-18-statistics/README.md#199--drill-dice-coins-and-expected-values) |
-| 148 | Binomial/Poisson/exponential: где применять | 8% | [201](../../iterations/phase-18-statistics/README.md#201--the-distributions-you-meet-at-work) |
-| 149 | Корреляция vs причинность, конфаундеры | 10% | [206](../../iterations/phase-18-statistics/README.md#206--moving-together-is-not-causing) |
-| 150 | Поправки на множественное тестирование | 8% | [205](../../iterations/phase-18-statistics/README.md#205--twenty-metrics-one-lucky-winner) |
+| 144 | p-value, ошибки I/II рода, мощность | 25% | [204](../../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) |
+| 145 | ЦПТ и доверительные интервалы | 15% | [203](../../iterations/phase-18-statistics/README.md#203--averages-become-bell-shaped) |
+| 146 | Задача на формулу Байеса (тест на болезнь) | 10% | [201](../../iterations/phase-18-statistics/README.md#201--bayes-rule-the-medical-test) |
+| 147 | Вероятностные задачки (кости, монеты, матожидание) | 12% | [200](../../iterations/phase-18-statistics/README.md#200--drill-dice-coins-and-expected-values) |
+| 148 | Binomial/Poisson/exponential: где применять | 8% | [202](../../iterations/phase-18-statistics/README.md#202--the-distributions-you-meet-at-work) |
+| 149 | Корреляция vs причинность, конфаундеры | 10% | [207](../../iterations/phase-18-statistics/README.md#207--moving-together-is-not-causing) |
+| 150 | Поправки на множественное тестирование | 8% | [206](../../iterations/phase-18-statistics/README.md#206--twenty-metrics-one-lucky-winner) |
 | 151 | Bootstrap | 8% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
-| 152 | AIC/BIC, путь регуляризации | 4% | [075](../../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) |
+| 152 | AIC/BIC, путь регуляризации | 4% | [075](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) |
 | 153 | Варианты градиентного спуска и learning rate | 20% | [054](../../iterations/phase-05-numbers-and-gradients/README.md#054--gradient-descent-by-hand-) |
 | 154 | Выпуклые vs невыпуклые задачи | 6% | [055](../../iterations/phase-05-numbers-and-gradients/README.md#055--batches-noise-and-bumpy-ground) |
-| 155 | Тюнинг: grid/random/Bayesian/successive halving | 10% | [148](../../iterations/phase-13-trees-and-boosting/README.md#148--tuning-without-fooling-yourself) |
-| 156 | Stacking/blending | 8% | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--stacking-and-blending) |
-| 157 | Anomaly detection (isolation forest и др.) | 8% | [232](../../iterations/phase-20-classic-toolbox/README.md#232--unusual-things-anomaly-detection) |
-| 158 | Прогноз временных рядов: сезонность, лаги, утечки | 10% (UAE/RU 20%) | [233](../../iterations/phase-20-classic-toolbox/README.md#233--forecasting-next-weeks-rides) |
-| 159 | Semi-supervised и active learning | 6% | [235](../../iterations/phase-20-classic-toolbox/README.md#235--few-labels-let-the-model-ask) |
-| 160 | Шумные метки | 8% | [184](../../iterations/phase-16-features-and-data/README.md#184--wrong-labels) |
-| 161 | Выбор модели при малых и больших данных | 10% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--review-trees-and-boosting) |
-| 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [150](../../iterations/phase-13-trees-and-boosting/README.md#150--a-model-that-must-explain-itself) |
-| 163 | Survival analysis / отток | 5% | [236](../../iterations/phase-20-classic-toolbox/README.md#236--who-leaves-and-when) |
+| 155 | Тюнинг: grid/random/Bayesian/successive halving | 10% | [149](../../iterations/phase-13-trees-and-boosting/README.md#149--tuning-without-fooling-yourself) |
+| 156 | Stacking/blending | 8% | [152](../../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) |
+| 157 | Anomaly detection (isolation forest и др.) | 8% | [233](../../iterations/phase-20-classic-toolbox/README.md#233--unusual-things-anomaly-detection) |
+| 158 | Прогноз временных рядов: сезонность, лаги, утечки | 10% (UAE/RU 20%) | [234](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) |
+| 159 | Semi-supervised и active learning | 6% | [236](../../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask) |
+| 160 | Шумные метки | 8% | [185](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) |
+| 161 | Выбор модели при малых и больших данных | 10% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
+| 163 | Survival analysis / отток | 5% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
 | 164 | Метрика при асимметричной цене ошибок | 8% | [095](../../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) |
 | 165 | Объясните модель нетехническому стейкхолдеру | 15% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-), [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) |
 
@@ -196,40 +196,40 @@ Questions 166–200. In one interview loop you can expect about 3.7 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 166 | Backprop и chain rule | 20% | [251](../../iterations/phase-22-backprop-and-autograd/README.md#251--backpropagation-with-pen-and-paper-) |
-| 167 | Затухание/взрыв градиентов | 20% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) |
-| 168 | ReLU/GELU/SwiGLU | 12% | [281](../../iterations/phase-24-training-deep-nets/README.md#281--activations) |
-| 169 | Инициализация Xavier/He | 10% | [280](../../iterations/phase-24-training-deep-nets/README.md#280--where-to-start-initialisation) |
-| 170 | BatchNorm vs LayerNorm vs RMSNorm | 20% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-) |
-| 171 | Dropout на обучении и инференсе | 12% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
-| 172 | SGD, momentum, Adam, AdamW | 20% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--optimisers-by-hand-momentum-and-adam-) |
-| 173 | Warmup, cosine schedule | 12% | [279](../../iterations/phase-24-training-deep-nets/README.md#279--learning-rate-schedules) |
-| 174 | Зачем residual connections | 12% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) |
-| 175 | fp16/bf16, loss scaling | 12% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md), [303](../../iterations/phase-26-gpus-and-training-runs/README.md#303--half-precision-on-a-v100) |
-| 176 | Gradient clipping и accumulation | 10% | [304](../../iterations/phase-26-gpus-and-training-runs/README.md#304--bigger-batches-than-fit-) |
-| 177 | CNN: receptive field, pooling | 10% (CV 30%) | [327](../../iterations/phase-28-vision-sequences-embeddings/README.md#327--a-network-that-sees) |
-| 178 | RNN/LSTM vs Transformer | 10% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--lstm-and-why-transformers-won) |
-| 179 | Эмбеддинги и как их обучают (word2vec) | 15% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-), [331](../../iterations/phase-28-vision-sequences-embeddings/README.md#331--words-as-vectors-word2vec) |
-| 180 | Contrastive learning (SimCLR, CLIP) | 10% | [335](../../iterations/phase-28-vision-sequences-embeddings/README.md#335--pull-together-push-apart), [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) |
-| 181 | Transfer learning: что замораживать | 12% | [343](../../iterations/phase-29-generative-and-small-models/README.md#343--stand-on-a-trained-model) |
-| 182 | Регуляризация в DL: аугментации, early stopping, weight decay | 12% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
-| 183 | Loss = NaN или не падает: порядок отладки | 20% | [286](../../iterations/phase-24-training-deep-nets/README.md#286--the-loss-is-nan-) |
-| 184 | Влияние batch size, large-batch training | 10% | [304](../../iterations/phase-26-gpus-and-training-runs/README.md#304--bigger-batches-than-fit-) |
-| 185 | Knowledge distillation | 10% | [346](../../iterations/phase-29-generative-and-small-models/README.md#346--a-small-model-learns-from-a-big-one) |
-| 186 | Квантизация и прунинг | 10% | [347](../../iterations/phase-29-generative-and-small-models/README.md#347--fewer-bits-quantisation-by-hand) |
-| 187 | Multi-task learning и веса лоссов | 8% | [344](../../iterations/phase-29-generative-and-small-models/README.md#344--one-network-two-jobs) |
-| 188 | Focal loss | 6% | [345](../../iterations/phase-29-generative-and-small-models/README.md#345--more-weight-on-the-hard-examples-focal-loss) |
-| 189 | Inductive bias: attention vs свёртка | 5% | [432](../../iterations/phase-36-inside-modern-llms/README.md#432--pictures-for-a-language-model-) |
-| 190 | ViT | 6% | [432](../../iterations/phase-36-inside-modern-llms/README.md#432--pictures-for-a-language-model-) |
-| 191 | Autoencoder/VAE | 5% | [340](../../iterations/phase-29-generative-and-small-models/README.md#340--squeeze-and-rebuild-autoencoders) |
-| 192 | Основы диффузионных моделей | 6% | [342](../../iterations/phase-29-generative-and-small-models/README.md#342--from-noise-to-picture-diffusion) |
-| 193 | Нестабильность GAN | 3% | [341](../../iterations/phase-29-generative-and-small-models/README.md#341--two-networks-that-fight) |
-| 194 | Seq2seq и teacher forcing | 5% | [334](../../iterations/phase-28-vision-sequences-embeddings/README.md#334--sequence-to-sequence) |
-| 195 | Double descent / grokking | 3% | [287](../../iterations/phase-24-training-deep-nets/README.md#287--strange-curves-double-descent-and-grokking) |
-| 196 | Память на обучении: веса, градиенты, состояния оптимизатора, активации | 15% | [302](../../iterations/phase-26-gpus-and-training-runs/README.md#302--where-does-the-memory-go) |
-| 197 | Activation checkpointing | 8% | [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--trade-time-for-memory) |
-| 198 | Label smoothing | 5% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
-| 199 | Градиент через softmax | 5% | [253](../../iterations/phase-22-backprop-and-autograd/README.md#253--gradients-of-matrix-multiply-and-softmax) |
+| 166 | Backprop и chain rule | 20% | [252](../../iterations/phase-22-backprop-and-autograd/README.md#252--backpropagation-with-pen-and-paper-) |
+| 167 | Затухание/взрыв градиентов | 20% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) |
+| 168 | ReLU/GELU/SwiGLU | 12% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--activations) |
+| 169 | Инициализация Xavier/He | 10% | [281](../../iterations/phase-24-training-deep-nets/README.md#281--where-to-start-initialization) |
+| 170 | BatchNorm vs LayerNorm vs RMSNorm | 20% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
+| 171 | Dropout на обучении и инференсе | 12% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
+| 172 | SGD, momentum, Adam, AdamW | 20% | [279](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) |
+| 173 | Warmup, cosine schedule | 12% | [280](../../iterations/phase-24-training-deep-nets/README.md#280--learning-rate-schedules) |
+| 174 | Зачем residual connections | 12% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) |
+| 175 | fp16/bf16, loss scaling | 12% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md), [304](../../iterations/phase-26-gpus-and-training-runs/README.md#304--half-precision-on-a-v100) |
+| 176 | Gradient clipping и accumulation | 10% | [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--bigger-batches-than-fit-) |
+| 177 | CNN: receptive field, pooling | 10% (CV 30%) | [330](../../iterations/phase-28-vision-sequences-embeddings/README.md#330--a-network-that-sees) |
+| 178 | RNN/LSTM vs Transformer | 10% | [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--lstm-and-why-transformers-won) |
+| 179 | Эмбеддинги и как их обучают (word2vec) | 15% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-), [334](../../iterations/phase-28-vision-sequences-embeddings/README.md#334--words-as-vectors-word2vec) |
+| 180 | Contrastive learning (SimCLR, CLIP) | 10% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--pull-together-push-apart), [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
+| 181 | Transfer learning: что замораживать | 12% | [346](../../iterations/phase-29-generative-and-small-models/README.md#346--stand-on-a-trained-model) |
+| 182 | Регуляризация в DL: аугментации, early stopping, weight decay | 12% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
+| 183 | Loss = NaN или не падает: порядок отладки | 20% | [287](../../iterations/phase-24-training-deep-nets/README.md#287--the-loss-is-nan-) |
+| 184 | Влияние batch size, large-batch training | 10% | [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--bigger-batches-than-fit-) |
+| 185 | Knowledge distillation | 10% | [349](../../iterations/phase-29-generative-and-small-models/README.md#349--a-small-model-learns-from-a-big-one) |
+| 186 | Квантизация и прунинг | 10% | [350](../../iterations/phase-29-generative-and-small-models/README.md#350--fewer-bits-quantization-by-hand) |
+| 187 | Multi-task learning и веса лоссов | 8% | [347](../../iterations/phase-29-generative-and-small-models/README.md#347--one-network-two-jobs) |
+| 188 | Focal loss | 6% | [348](../../iterations/phase-29-generative-and-small-models/README.md#348--more-weight-on-the-hard-examples-focal-loss) |
+| 189 | Inductive bias: attention vs свёртка | 5% | [436](../../iterations/phase-36-inside-modern-llms/README.md#436--pictures-for-a-language-model-) |
+| 190 | ViT | 6% | [436](../../iterations/phase-36-inside-modern-llms/README.md#436--pictures-for-a-language-model-) |
+| 191 | Autoencoder/VAE | 5% | [343](../../iterations/phase-29-generative-and-small-models/README.md#343--squeeze-and-rebuild-autoencoders) |
+| 192 | Основы диффузионных моделей | 6% | [345](../../iterations/phase-29-generative-and-small-models/README.md#345--from-noise-to-picture-diffusion) |
+| 193 | Нестабильность GAN | 3% | [344](../../iterations/phase-29-generative-and-small-models/README.md#344--two-networks-that-fight) |
+| 194 | Seq2seq и teacher forcing | 5% | [337](../../iterations/phase-28-vision-sequences-embeddings/README.md#337--sequence-to-sequence) |
+| 195 | Double descent / grokking | 3% | [288](../../iterations/phase-24-training-deep-nets/README.md#288--strange-curves-double-descent-and-grokking) |
+| 196 | Память на обучении: веса, градиенты, состояния оптимизатора, активации | 15% | [303](../../iterations/phase-26-gpus-and-training-runs/README.md#303--where-does-the-memory-go) |
+| 197 | Activation checkpointing | 8% | [306](../../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) |
+| 198 | Label smoothing | 5% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
+| 199 | Градиент через softmax | 5% | [254](../../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) |
 | 200 | Оценка помимо accuracy: робастность, калибровка | 8% | [105](../../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) |
 
 ## ML P5: Language models: architecture and pretraining
@@ -238,51 +238,51 @@ Questions 201–245. In one interview loop you can expect about 5.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 201 | Self-attention по шагам | 30% | [380](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) |
-| 202 | Зачем делить на √d_k | 20% | [380](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) |
-| 203 | Encoder-only vs decoder-only vs enc-dec | 20% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--three-shapes-of-transformer-) |
-| 204 | Позиционные кодирования: sinusoidal, learned, RoPE, ALiBi | 18% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--where-am-i-position-) |
-| 205 | KV-cache: зачем и формула памяти | 25% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) |
-| 206 | MHA vs MQA vs GQA vs MLA | 15% | [425](../../iterations/phase-36-inside-modern-llms/README.md#425--fewer-heads-to-remember-grouped-attention) |
-| 207 | O(n²) attention и методы для длинного контекста | 18% | [426](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) |
-| 208 | Идея FlashAttention | 15% | [426](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) |
-| 209 | BPE/WordPiece/SentencePiece, размер словаря | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [378](../../iterations/phase-32-tokens-and-attention/README.md#378--tokenizers-in-the-wild) |
-| 210 | Next-token vs MLM | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [429](../../iterations/phase-36-inside-modern-llms/README.md#429--three-shapes-of-transformer-) |
-| 211 | Scaling laws (Kaplan, Chinchilla) | 12% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--how-big-should-the-model-be) |
-| 212 | Оценка compute ≈ 6ND | 10% | [400](../../iterations/phase-34-our-own-gpt/README.md#400--count-the-work-flops-and-the-6nd-rule) |
-| 213 | Число параметров по конфигу | 10% | [399](../../iterations/phase-34-our-own-gpt/README.md#399--count-the-parameters) |
-| 214 | MoE: роутинг, балансировка | 12% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--mixture-of-experts) |
-| 215 | Данные для претрейна: дедуп, фильтры, классификаторы качества | 10% | [401](../../iterations/phase-34-our-own-gpt/README.md#401--data-for-pretraining) |
-| 216 | Loss spikes, z-loss, QK-norm | 6% | [427](../../iterations/phase-36-inside-modern-llms/README.md#427--keeping-a-big-run-stable) |
-| 217 | Pre-LN vs post-LN | 8% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--the-transformer-block-) |
-| 218 | Роль FFN/SwiGLU | 6% | [424](../../iterations/phase-36-inside-modern-llms/README.md#424--a-modern-block) |
-| 219 | Weight tying | 4% | [399](../../iterations/phase-34-our-own-gpt/README.md#399--count-the-parameters) |
-| 220 | Perplexity и её ограничения | 12% | [402](../../iterations/phase-34-our-own-gpt/README.md#402--the-loss-of-a-language-model-) |
-| 221 | Расширение контекста (RoPE scaling, YaRN) | 6% | [423](../../iterations/phase-36-inside-modern-llms/README.md#423--rotating-positions-rope) |
-| 222 | Sliding-window/sparse attention | 6% | [426](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) |
-| 223 | SSM (Mamba) vs трансформеры | 5% | [431](../../iterations/phase-36-inside-modern-llms/README.md#431--beyond-attention-and-below-sixteen-bits) |
-| 224 | Галлюцинации: причины и меры | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--why-models-make-things-up) |
-| 225 | In-context learning, few-shot, CoT | 12% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-), [435](../../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt) |
+| 201 | Self-attention по шагам | 30% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
+| 202 | Зачем делить на √d_k | 20% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
+| 203 | Encoder-only vs decoder-only vs enc-dec | 20% | [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
+| 204 | Позиционные кодирования: sinusoidal, learned, RoPE, ALiBi | 18% | [387](../../iterations/phase-32-tokens-and-attention/README.md#387--where-am-i-position-) |
+| 205 | KV-cache: зачем и формула памяти | 25% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
+| 206 | MHA vs MQA vs GQA vs MLA | 15% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) |
+| 207 | O(n²) attention и методы для длинного контекста | 18% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
+| 208 | Идея FlashAttention | 15% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
+| 209 | BPE/WordPiece/SentencePiece, размер словаря | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
+| 210 | Next-token vs MLM | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
+| 211 | Scaling laws (Kaplan, Chinchilla) | 12% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--how-big-should-the-model-be) |
+| 212 | Оценка compute ≈ 6ND | 10% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--count-the-work-flops-and-the-6nd-rule) |
+| 213 | Число параметров по конфигу | 10% | [403](../../iterations/phase-34-our-own-gpt/README.md#403--count-the-parameters) |
+| 214 | MoE: роутинг, балансировка | 12% | [434](../../iterations/phase-36-inside-modern-llms/README.md#434--mixture-of-experts) |
+| 215 | Данные для претрейна: дедуп, фильтры, классификаторы качества | 10% | [405](../../iterations/phase-34-our-own-gpt/README.md#405--data-for-pretraining) |
+| 216 | Loss spikes, z-loss, QK-norm | 6% | [431](../../iterations/phase-36-inside-modern-llms/README.md#431--keeping-a-big-run-stable) |
+| 217 | Pre-LN vs post-LN | 8% | [388](../../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) |
+| 218 | Роль FFN/SwiGLU | 6% | [428](../../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) |
+| 219 | Weight tying | 4% | [403](../../iterations/phase-34-our-own-gpt/README.md#403--count-the-parameters) |
+| 220 | Perplexity и её ограничения | 12% | [406](../../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) |
+| 221 | Расширение контекста (RoPE scaling, YaRN) | 6% | [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
+| 222 | Sliding-window/sparse attention | 6% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
+| 223 | SSM (Mamba) vs трансформеры | 5% | [435](../../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) |
+| 224 | Галлюцинации: причины и меры | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [437](../../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up) |
+| 225 | In-context learning, few-shot, CoT | 12% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-), [439](../../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) |
 | 226 | Reasoning-модели и test-time compute | 12% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
-| 227 | Обучение embedding-моделей, Matryoshka | 10% | [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) |
-| 228 | Мультимодальная LLM: энкодер + проектор | 8% | [432](../../iterations/phase-36-inside-modern-llms/README.md#432--pictures-for-a-language-model-), [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 229 | Как декодинг влияет на качество | 12% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [408](../../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p) |
-| 230 | Контаминация бенчмарков | 6% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-), [437](../../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps) |
-| 231 | Синтетические данные | 8% | [416](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model), [470](../../iterations/phase-38-post-training/README.md#470--made-up-data-that-helps) |
-| 232 | Data mixing/curriculum | 5% | [405](../../iterations/phase-34-our-own-gpt/README.md#405--mixing-data) |
-| 233 | Токенизация для арабского/русского | 6% (UAE/RU 15%) | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [378](../../iterations/phase-32-tokens-and-attention/README.md#378--tokenizers-in-the-wild) |
-| 234 | Арабские LLM (Jais/Falcon): диалекты | 3% (UAE 20%) | [436](../../iterations/phase-36-inside-modern-llms/README.md#436--languages-beyond-english) |
-| 235 | Маленькая vs большая модель: цена/латентность | 15% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-), [482](../../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost) |
-| 236 | Дистилляция LLM | 10% | [470](../../iterations/phase-38-post-training/README.md#470--made-up-data-that-helps) |
-| 237 | Catastrophic forgetting | 8% | [459](../../iterations/phase-38-post-training/README.md#459--forgetting-) |
-| 238 | Почему LLM плохо считают (токенизация) | 5% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [378](../../iterations/phase-32-tokens-and-attention/README.md#378--tokenizers-in-the-wild) |
-| 239 | Lost in the middle | 8% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-), [435](../../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt) |
-| 240 | Пайплайн обучения GPT end-to-end | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [403](../../iterations/phase-34-our-own-gpt/README.md#403--the-training-pipeline-end-to-end) |
-| 241 | Память при обучении LLM, checkpointing | 8% | [406](../../iterations/phase-34-our-own-gpt/README.md#406--start-the-big-run) |
-| 242 | FP8-обучение | 5% | [431](../../iterations/phase-36-inside-modern-llms/README.md#431--beyond-attention-and-below-sixteen-bits) |
-| 243 | Оценка качества base-модели | 8% | [407](../../iterations/phase-34-our-own-gpt/README.md#407--reading-the-loss-curve) |
+| 227 | Обучение embedding-моделей, Matryoshka | 10% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
+| 228 | Мультимодальная LLM: энкодер + проектор | 8% | [436](../../iterations/phase-36-inside-modern-llms/README.md#436--pictures-for-a-language-model-), [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 229 | Как декодинг влияет на качество | 12% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [412](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) |
+| 230 | Контаминация бенчмарков | 6% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-), [441](../../iterations/phase-36-inside-modern-llms/README.md#441--benchmarks-and-their-traps) |
+| 231 | Синтетические данные | 8% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model), [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
+| 232 | Data mixing/curriculum | 5% | [409](../../iterations/phase-34-our-own-gpt/README.md#409--mixing-data) |
+| 233 | Токенизация для арабского/русского | 6% (UAE/RU 15%) | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
+| 234 | Арабские LLM (Jais/Falcon): диалекты | 3% (UAE 20%) | [440](../../iterations/phase-36-inside-modern-llms/README.md#440--languages-beyond-english) |
+| 235 | Маленькая vs большая модель: цена/латентность | 15% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-), [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost) |
+| 236 | Дистилляция LLM | 10% | [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
+| 237 | Catastrophic forgetting | 8% | [464](../../iterations/phase-38-post-training/README.md#464--forgetting-) |
+| 238 | Почему LLM плохо считают (токенизация) | 5% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [382](../../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) |
+| 239 | Lost in the middle | 8% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-), [439](../../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) |
+| 240 | Пайплайн обучения GPT end-to-end | 15% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-), [407](../../iterations/phase-34-our-own-gpt/README.md#407--the-training-pipeline-end-to-end) |
+| 241 | Память при обучении LLM, checkpointing | 8% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--start-the-big-run) |
+| 242 | FP8-обучение | 5% | [435](../../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) |
+| 243 | Оценка качества base-модели | 8% | [411](../../iterations/phase-34-our-own-gpt/README.md#411--reading-the-loss-curve) |
 | 244 | Prompt engineering, system prompts | 12% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
-| 245 | Structured output / function calling (constrained decoding) | 10% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-), [476](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats) |
+| 245 | Structured output / function calling (constrained decoding) | 10% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
 
 ## ML P6: Language models: post-training and fine-tuning
 
@@ -290,26 +290,26 @@ Questions 246–265. In one interview loop you can expect about 2.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 246 | RLHF: SFT → RM → PPO | 20% | [464](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) |
-| 247 | DPO vs PPO | 18% | [465](../../iterations/phase-38-post-training/README.md#465--dpo-preferences-without-a-judge-) |
-| 248 | GRPO / RLVR | 10% | [466](../../iterations/phase-38-post-training/README.md#466--rewards-you-can-check) |
-| 249 | Reward hacking и KL-штраф | 10% | [464](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) |
-| 250 | LoRA/QLoRA: ранг, куда ставить | 22% | [454](../../iterations/phase-38-post-training/README.md#454--lora-by-hand-) |
-| 251 | Full FT vs PEFT vs промпт vs RAG: как выбрать | 25% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-), [457](../../iterations/phase-38-post-training/README.md#457--four-ways-to-adapt-a-model-) |
-| 252 | Качество и объём instruction-данных | 10% | [452](../../iterations/phase-38-post-training/README.md#452--from-text-predictor-to-assistant), [455](../../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-) |
-| 253 | Сбор preference-данных, согласие разметчиков | 6% | [461](../../iterations/phase-38-post-training/README.md#461--which-answer-is-better-preference-data) |
-| 254 | RLAIF / Constitutional AI | 6% (Anthropic 20%) | [468](../../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model) |
-| 255 | Alignment tax | 6% | [467](../../iterations/phase-38-post-training/README.md#467--teaching-refusals-and-the-price) |
-| 256 | Safety-тюнинг, отказы, red-teaming | 10% | [296](../../iterations/phase-25-ai-security/README.md#296--red-teaming), [467](../../iterations/phase-38-post-training/README.md#467--teaching-refusals-and-the-price) |
-| 257 | Классификация: LLM vs BERT | 10% | [460](../../iterations/phase-38-post-training/README.md#460--a-classifier-large-model-or-small-), [497](../../iterations/phase-40-product/README.md#497--sort-draft-escalate) |
-| 258 | Борьба с забыванием при FT | 6% | [459](../../iterations/phase-38-post-training/README.md#459--forgetting-) |
-| 259 | Continued pretraining на домене | 6% | [459](../../iterations/phase-38-post-training/README.md#459--forgetting-) |
-| 260 | Сравнение fine-tuned модели с бейзлайном | 12% | [456](../../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) |
-| 261 | Переобучение в SFT: эпохи, packing | 5% | [453](../../iterations/phase-38-post-training/README.md#453--too-many-passes) |
-| 262 | Reward model (Bradley-Terry) | 8% | [462](../../iterations/phase-38-post-training/README.md#462--a-reward-model) |
-| 263 | Rejection sampling / best-of-n | 6% | [466](../../iterations/phase-38-post-training/README.md#466--rewards-you-can-check) |
-| 264 | Prompt-/prefix-tuning | 4% | [458](../../iterations/phase-38-post-training/README.md#458--soft-prompts) |
-| 265 | Model merging | 3% | [471](../../iterations/phase-38-post-training/README.md#471--review-post-training) |
+| 246 | RLHF: SFT → RM → PPO | 20% | [469](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) |
+| 247 | DPO vs PPO | 18% | [470](../../iterations/phase-38-post-training/README.md#470--dpo-preferences-without-a-judge-) |
+| 248 | GRPO / RLVR | 10% | [471](../../iterations/phase-38-post-training/README.md#471--rewards-you-can-check) |
+| 249 | Reward hacking и KL-штраф | 10% | [469](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) |
+| 250 | LoRA/QLoRA: ранг, куда ставить | 22% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
+| 251 | Full FT vs PEFT vs промпт vs RAG: как выбрать | 25% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-), [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
+| 252 | Качество и объём instruction-данных | 10% | [457](../../iterations/phase-38-post-training/README.md#457--from-text-predictor-to-assistant), [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
+| 253 | Сбор preference-данных, согласие разметчиков | 6% | [466](../../iterations/phase-38-post-training/README.md#466--which-answer-is-better-preference-data) |
+| 254 | RLAIF / Constitutional AI | 6% (Anthropic 20%) | [473](../../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model) |
+| 255 | Alignment tax | 6% | [472](../../iterations/phase-38-post-training/README.md#472--teaching-refusals-and-the-price) |
+| 256 | Safety-тюнинг, отказы, red-teaming | 10% | [297](../../iterations/phase-25-ai-security/README.md#297--red-teaming), [472](../../iterations/phase-38-post-training/README.md#472--teaching-refusals-and-the-price) |
+| 257 | Классификация: LLM vs BERT | 10% | [465](../../iterations/phase-38-post-training/README.md#465--a-classifier-large-model-or-small-), [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
+| 258 | Борьба с забыванием при FT | 6% | [464](../../iterations/phase-38-post-training/README.md#464--forgetting-) |
+| 259 | Continued pretraining на домене | 6% | [464](../../iterations/phase-38-post-training/README.md#464--forgetting-) |
+| 260 | Сравнение fine-tuned модели с бейзлайном | 12% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
+| 261 | Переобучение в SFT: эпохи, packing | 5% | [458](../../iterations/phase-38-post-training/README.md#458--too-many-passes) |
+| 262 | Reward model (Bradley-Terry) | 8% | [467](../../iterations/phase-38-post-training/README.md#467--a-reward-model) |
+| 263 | Rejection sampling / best-of-n | 6% | [471](../../iterations/phase-38-post-training/README.md#471--rewards-you-can-check) |
+| 264 | Prompt-/prefix-tuning | 4% | [463](../../iterations/phase-38-post-training/README.md#463--soft-prompts) |
+| 265 | Model merging | 3% | [476](../../iterations/phase-38-post-training/README.md#476--review-post-training) |
 
 ## ML P7: RAG, agents and evals
 
@@ -319,39 +319,39 @@ Questions 266–300. In one interview loop you can expect about 3.9 of them.
 |---|---|---|---|
 | 266 | RAG-пайплайн end-to-end | 30% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
 | 267 | Стратегии чанкинга | 18% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
-| 268 | Выбор и дообучение эмбеддингов | 12% | [189](../../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) |
-| 269 | Гибридный поиск BM25 + dense | 15% | [187](../../iterations/phase-17-retrieval/README.md#187--hybrid-search) |
-| 270 | Reranking: cross- vs bi-encoder | 15% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-) |
-| 271 | Устройство векторных БД: HNSW, IVF-PQ | 15% | [190](../../iterations/phase-17-retrieval/README.md#190--how-vector-indexes-work-) |
+| 268 | Выбор и дообучение эмбеддингов | 12% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
+| 269 | Гибридный поиск BM25 + dense | 15% | [188](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) |
+| 270 | Reranking: cross- vs bi-encoder | 15% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
+| 271 | Устройство векторных БД: HNSW, IVF-PQ | 15% | [191](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) |
 | 272 | Оценка RAG: retrieval-метрики + faithfulness | 22% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
 | 273 | LLM-as-judge: смещения и калибровка | 15% | [063](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) |
 | 274 | Golden eval set | 12% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) |
-| 275 | Офлайн vs онлайн evals LLM-продукта | 12% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
+| 275 | Офлайн vs онлайн evals LLM-продукта | 12% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
 | 276 | Меньше галлюцинаций в RAG: цитаты, grounding | 15% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
-| 277 | Query rewriting / HyDE / multi-query | 8% | [193](../../iterations/phase-17-retrieval/README.md#193--rewrite-the-question) |
-| 278 | GraphRAG: когда | 5% | [196](../../iterations/phase-17-retrieval/README.md#196--follow-up-questions-and-multi-step-questions-) |
+| 277 | Query rewriting / HyDE / multi-query | 8% | [194](../../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) |
+| 278 | GraphRAG: когда | 5% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 279 | Длинный контекст vs RAG | 12% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
-| 280 | Агенты: ReAct, цикл tool use | 15% | [155](../../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) |
-| 281 | Сбои агентов, guardrails, лимит шагов | 10% | [157](../../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) |
-| 282 | Multi-agent оркестрация | 6% | [247](../../iterations/phase-21-agent-platform/README.md#247--a-team-of-agents) |
-| 283 | MCP и протоколы инструментов | 6% | [239](../../iterations/phase-21-agent-platform/README.md#239--mcp-tools-as-servers) |
-| 284 | Prompt injection и защита | 10% | [290](../../iterations/phase-25-ai-security/README.md#290--prompt-injection-) |
-| 285 | PII во входах/выходах | 8% (банки 20%) | [293](../../iterations/phase-25-ai-security/README.md#293--personal-data-in-prompts-and-logs) |
-| 286 | Модерация/guardrails-слой | 8% | [292](../../iterations/phase-25-ai-security/README.md#292--guardrails-) |
-| 287 | Семантический кэш | 8% | [368](../../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) |
-| 288 | Удешевление: роутинг small/large | 12% | [370](../../iterations/phase-31-llmops/README.md#370--a-small-model-or-a-large-one) |
-| 289 | Бюджет латентности чата (TTFT) | 10% | [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
-| 290 | Чат-бот поддержки для банка/доставки | 12% (RU/UAE 25%) | [496](../../iterations/phase-40-product/README.md#496--the-support-assistant-) |
-| 291 | Enterprise search с RAG и ACL | 10% | [192](../../iterations/phase-17-retrieval/README.md#192--search-that-respects-permissions) |
-| 292 | Code assistant | 6% (Labs 15%) | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 293 | Evals для агента: success, траектории | 8% (Anthropic 20%) | [413](../../iterations/phase-35-online-evals/README.md#413--evaluating-agents-) |
-| 294 | MMLU, HumanEval и их ограничения | 8% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-), [437](../../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps) |
-| 295 | A/B-тест LLM-фичи | 10% | [417](../../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) |
-| 296 | Улучшение по фидбеку 👍/👎 | 8% | [419](../../iterations/phase-35-online-evals/README.md#419--feedback-from-users) |
-| 297 | Извлечение из документов (OCR+LLM) | 6% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 298 | Категоризация товаров с LLM | 8% | [460](../../iterations/phase-38-post-training/README.md#460--a-classifier-large-model-or-small-), [497](../../iterations/phase-40-product/README.md#497--sort-draft-escalate) |
-| 299 | Мультиязычный RAG (ar/en/ru) | 4% (UAE/RU 12%) | [189](../../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) |
-| 300 | Версионирование промптов, регрессионные тесты | 8% | [372](../../iterations/phase-31-llmops/README.md#372--prompts-as-code-) |
+| 280 | Агенты: ReAct, цикл tool use | 15% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
+| 281 | Сбои агентов, guardrails, лимит шагов | 10% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 282 | Multi-agent оркестрация | 6% | [248](../../iterations/phase-21-agent-platform/README.md#248--a-team-of-agents) |
+| 283 | MCP и протоколы инструментов | 6% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
+| 284 | Prompt injection и защита | 10% | [291](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) |
+| 285 | PII во входах/выходах | 8% (банки 20%) | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
+| 286 | Модерация/guardrails-слой | 8% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
+| 287 | Семантический кэш | 8% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
+| 288 | Удешевление: роутинг small/large | 12% | [373](../../iterations/phase-31-llmops/README.md#373--a-small-model-or-a-large-one) |
+| 289 | Бюджет латентности чата (TTFT) | 10% | [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 290 | Чат-бот поддержки для банка/доставки | 12% (RU/UAE 25%) | [501](../../iterations/phase-40-product/README.md#501--the-support-assistant-) |
+| 291 | Enterprise search с RAG и ACL | 10% | [193](../../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions) |
+| 292 | Code assistant | 6% (Labs 15%) | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 293 | Evals для агента: success, траектории | 8% (Anthropic 20%) | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
+| 294 | MMLU, HumanEval и их ограничения | 8% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-), [441](../../iterations/phase-36-inside-modern-llms/README.md#441--benchmarks-and-their-traps) |
+| 295 | A/B-тест LLM-фичи | 10% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
+| 296 | Улучшение по фидбеку 👍/👎 | 8% | [423](../../iterations/phase-35-online-evals/README.md#423--feedback-from-users) |
+| 297 | Извлечение из документов (OCR+LLM) | 6% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 298 | Категоризация товаров с LLM | 8% | [465](../../iterations/phase-38-post-training/README.md#465--a-classifier-large-model-or-small-), [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
+| 299 | Мультиязычный RAG (ar/en/ru) | 4% (UAE/RU 12%) | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
+| 300 | Версионирование промптов, регрессионные тесты | 8% | [375](../../iterations/phase-31-llmops/README.md#375--prompts-as-code-) |
 
 ## ML P8: Language models: inference and serving
 
@@ -359,31 +359,31 @@ Questions 301–325. In one interview loop you can expect about 2.1 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 301 | Сколько GPU-памяти на 70B (веса + KV) | 15% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md), [472](../../iterations/phase-39-llm-inference/README.md#472--memory-for-a-70b-model) |
-| 302 | Continuous batching | 12% | [475](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) |
-| 303 | PagedAttention/vLLM | 12% | [477](../../iterations/phase-39-llm-inference/README.md#477--from-our-loop-to-an-inference-engine) |
-| 304 | Prefill vs decode, compute- vs memory-bound | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
-| 305 | TTFT, TPOT, throughput | 12% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
-| 306 | INT8/INT4/FP8, AWQ/GPTQ | 15% | [478](../../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model) |
-| 307 | Speculative decoding | 12% | [479](../../iterations/phase-39-llm-inference/README.md#479--guess-ahead-speculative-decoding) |
-| 308 | Tensor parallel на инференсе | 8% | [480](../../iterations/phase-39-llm-inference/README.md#480--one-model-on-several-cards) |
-| 309 | KV-cache: квантизация, вытеснение, prefix caching | 8% | [481](../../iterations/phase-39-llm-inference/README.md#481--cache-tricks) |
-| 310 | Автоскейлинг GPU, cold start | 8% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-), [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 311 | Мультитенантная платформа LLM serving | 10% (Labs 25%) | [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 312 | Batching vs латентность | 10% | [475](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) |
-| 313 | Стриминг ответа | 5% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [476](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats) |
-| 314 | Arithmetic intensity / roofline | 6% | [474](../../iterations/phase-39-llm-inference/README.md#474--the-speed-limit-of-a-card) |
-| 315 | Стоимость 1M токенов | 8% | [482](../../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost), [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) |
-| 316 | Multi-LoRA serving | 5% | [484](../../iterations/phase-39-llm-inference/README.md#484--many-adapters-on-one-base) |
-| 317 | Маленькая модель ради латентности | 8% | [482](../../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost) |
-| 318 | CPU vs GPU для классических моделей | 6% | [349](../../iterations/phase-29-generative-and-small-models/README.md#349--small-enough-for-production), [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) |
-| 319 | TensorRT / torch.compile | 6% | [491](../../iterations/phase-39-llm-inference/README.md#491--small-machines-and-compiled-models) |
-| 320 | Ограничения on-device | 4% | [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api), [491](../../iterations/phase-39-llm-inference/README.md#491--small-machines-and-compiled-models) |
-| 321 | Балансировка между репликами | 6% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-), [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 322 | Rate limiting и справедливые токен-бюджеты | 5% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-), [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 323 | Наблюдаемость LLM serving | 6% | [371](../../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-), [487](../../iterations/phase-39-llm-inference/README.md#487--watching-the-service) |
-| 324 | Сервис эмбеддингов в масштабе | 6% | [490](../../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service) |
-| 325 | Fallback при падении провайдера | 5% | [367](../../iterations/phase-31-llmops/README.md#367--fallbacks-and-circuit-breakers), [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
+| 301 | Сколько GPU-памяти на 70B (веса + KV) | 15% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md), [477](../../iterations/phase-39-llm-inference/README.md#477--memory-for-a-70b-model) |
+| 302 | Continuous batching | 12% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
+| 303 | PagedAttention/vLLM | 12% | [482](../../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) |
+| 304 | Prefill vs decode, compute- vs memory-bound | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 305 | TTFT, TPOT, throughput | 12% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 306 | INT8/INT4/FP8, AWQ/GPTQ | 15% | [483](../../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model) |
+| 307 | Speculative decoding | 12% | [484](../../iterations/phase-39-llm-inference/README.md#484--guess-ahead-speculative-decoding) |
+| 308 | Tensor parallel на инференсе | 8% | [485](../../iterations/phase-39-llm-inference/README.md#485--one-model-on-several-cards) |
+| 309 | KV-cache: квантизация, вытеснение, prefix caching | 8% | [486](../../iterations/phase-39-llm-inference/README.md#486--cache-tricks) |
+| 310 | Автоскейлинг GPU, cold start | 8% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-), [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 311 | Мультитенантная платформа LLM serving | 10% (Labs 25%) | [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 312 | Batching vs латентность | 10% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
+| 313 | Стриминг ответа | 5% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
+| 314 | Arithmetic intensity / roofline | 6% | [479](../../iterations/phase-39-llm-inference/README.md#479--the-speed-limit-of-a-card) |
+| 315 | Стоимость 1M токенов | 8% | [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost), [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
+| 316 | Multi-LoRA serving | 5% | [489](../../iterations/phase-39-llm-inference/README.md#489--many-adapters-on-one-base) |
+| 317 | Маленькая модель ради латентности | 8% | [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost) |
+| 318 | CPU vs GPU для классических моделей | 6% | [352](../../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production), [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
+| 319 | TensorRT / torch.compile | 6% | [496](../../iterations/phase-39-llm-inference/README.md#496--small-machines-and-compiled-models) |
+| 320 | Ограничения on-device | 4% | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api), [496](../../iterations/phase-39-llm-inference/README.md#496--small-machines-and-compiled-models) |
+| 321 | Балансировка между репликами | 6% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-), [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 322 | Rate limiting и справедливые токен-бюджеты | 5% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-), [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 323 | Наблюдаемость LLM serving | 6% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-), [492](../../iterations/phase-39-llm-inference/README.md#492--watching-the-service) |
+| 324 | Сервис эмбеддингов в масштабе | 6% | [495](../../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service) |
+| 325 | Fallback при падении провайдера | 5% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers), [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
 
 ## ML P9: Recommendations, search and ads
 
@@ -391,46 +391,46 @@ Questions 326–365. In one interview loop you can expect about 4.2 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 326 | Двухстадийная схема: candidate generation + ranking | 35% | [504](../../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) |
-| 327 | Collaborative vs content-based | 20% | [506](../../iterations/phase-41-candidates/README.md#506--by-behaviour-or-by-description-) |
-| 328 | MF на implicit feedback | 12% | [508](../../iterations/phase-41-candidates/README.md#508--clicks-are-not-ratings) |
-| 329 | Two-tower retrieval, negative sampling | 18% | [509](../../iterations/phase-41-candidates/README.md#509--two-towers-) |
-| 330 | ANN-индекс для retrieval | 12% | [511](../../iterations/phase-41-candidates/README.md#511--nearest-neighbours-approximately) |
-| 331 | Признаки ранжирования: user/item/context/cross | 20% | [526](../../iterations/phase-43-ranking/README.md#526--features-for-ranking-) |
-| 332 | Wide&Deep, DCN, DeepFM | 10% | [529](../../iterations/phase-43-ranking/README.md#529--neural-rankers) |
-| 333 | Sequential recs (SASRec) | 10% | [530](../../iterations/phase-43-ranking/README.md#530--what-you-did-a-minute-ago) |
-| 334 | Multi-task ranking и итоговый скор | 15% | [531](../../iterations/phase-43-ranking/README.md#531--many-goals-one-score) |
-| 335 | Cold start пользователя и айтема | 25% | [538](../../iterations/phase-44-living-recommender/README.md#538--nobody-knows-the-newcomer-cold-start-) |
-| 336 | Explore/exploit, бандиты | 15% | [539](../../iterations/phase-44-living-recommender/README.md#539--try-new-things-bandits) |
-| 337 | Position bias, unbiased LTR | 12% | [532](../../iterations/phase-43-ranking/README.md#532--clicked-because-it-was-first) |
-| 338 | Pointwise/pairwise/listwise | 12% | [528](../../iterations/phase-43-ranking/README.md#528--three-ways-to-learn-an-order) |
-| 339 | NDCG/recall@k офлайн vs онлайн | 18% | [533](../../iterations/phase-43-ranking/README.md#533--better-offline-worse-online-) |
-| 340 | Diversity, freshness, re-ranking | 12% | [541](../../iterations/phase-44-living-recommender/README.md#541--not-ten-of-the-same) |
-| 341 | Feedback loops, popularity bias | 10% | [540](../../iterations/phase-44-living-recommender/README.md#540--the-rich-get-richer-feedback-loops) |
-| 342 | CTR: калибровка, разреженные признаки, hashing | 15% (ads 40%) | [558](../../iterations/phase-45-search-and-ads/README.md#558--predicting-clicks-on-ads) |
-| 343 | Аукцион: eCPM = bid × pCTR | 8% (ads 30%) | [560](../../iterations/phase-45-search-and-ads/README.md#560--the-auction) |
-| 344 | Delayed conversions | 6% | [561](../../iterations/phase-45-search-and-ads/README.md#561--conversions-that-arrive-late) |
-| 345 | Budget pacing | 4% | [562](../../iterations/phase-45-search-and-ads/README.md#562--spending-a-budget-evenly) |
-| 346 | Поисковое ранжирование: query understanding, BM25 + LTR | 12% | [552](../../iterations/phase-45-search-and-ads/README.md#552--understand-the-query) |
-| 347 | Query autocomplete | 6% | [556](../../iterations/phase-45-search-and-ads/README.md#556--typeahead-with-a-model), [576](../../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) |
-| 348 | Embedding-based retrieval в поиске | 8% | [553](../../iterations/phase-45-search-and-ads/README.md#553--search-by-meaning) |
-| 349 | Real-time признаки, online learning | 8% | [545](../../iterations/phase-44-living-recommender/README.md#545--fresh-signals) |
-| 350 | Негативные сигналы (hide, skip) | 6% | [542](../../iterations/phase-44-living-recommender/README.md#542--hide-this-negative-signals) |
-| 351 | Долгосрочная ценность vs клики | 8% | [543](../../iterations/phase-44-living-recommender/README.md#543--clicks-today-or-customers-next-year) |
-| 352 | Long-tail и разреженность | 6% | [510](../../iterations/phase-41-candidates/README.md#510--which-negatives) |
-| 353 | Interleaving | 5% | [612](../../iterations/phase-50-experiments/README.md#612--two-rankers-in-one-list) |
-| 354 | Counterfactual eval / IPS | 6% | [544](../../iterations/phase-44-living-recommender/README.md#544--judging-a-new-recommender-from-old-logs) |
-| 355 | Двусторонний маркетплейс | 8% (RU/UAE 15%) | [563](../../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace) |
-| 356 | Item-to-item / similar items | 10% | [505](../../iterations/phase-41-candidates/README.md#505--people-who-bought-this-also-bought) |
-| 357 | Рекомендации в push | 6% | [548](../../iterations/phase-44-living-recommender/README.md#548--recommendations-by-push) |
-| 358 | Рестораны/продукты с учётом гео | 3% (UAE 15%) | [563](../../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace) |
-| 359 | Generative recs (semantic IDs) | 4% | [547](../../iterations/phase-44-living-recommender/README.md#547--language-models-in-recommendations) |
-| 360 | LLM в recsys: признаки, reranking | 6% | [547](../../iterations/phase-44-living-recommender/README.md#547--language-models-in-recommendations) |
-| 361 | Смешивание источников кандидатов | 6% | [514](../../iterations/phase-41-candidates/README.md#514--many-sources-of-candidates) |
-| 362 | Масштабирование embedding-таблиц | 6% | [513](../../iterations/phase-41-candidates/README.md#513--tables-of-vectors-that-do-not-fit) |
-| 363 | Консистентность признаков train/serve | 8% | [537](../../iterations/phase-44-living-recommender/README.md#537--the-same-features-in-training-and-in-serving) |
-| 364 | Fairness/экспозиция авторов | 4% | [546](../../iterations/phase-44-living-recommender/README.md#546--fair-to-sellers) |
-| 365 | Бюджет латентности ранжирования, кэши | 8% | [504](../../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) |
+| 326 | Двухстадийная схема: candidate generation + ranking | 35% | [509](../../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) |
+| 327 | Collaborative vs content-based | 20% | [511](../../iterations/phase-41-candidates/README.md#511--by-behavior-or-by-description-) |
+| 328 | MF на implicit feedback | 12% | [513](../../iterations/phase-41-candidates/README.md#513--clicks-are-not-ratings) |
+| 329 | Two-tower retrieval, negative sampling | 18% | [514](../../iterations/phase-41-candidates/README.md#514--two-towers-) |
+| 330 | ANN-индекс для retrieval | 12% | [516](../../iterations/phase-41-candidates/README.md#516--nearest-neighbors-approximately) |
+| 331 | Признаки ранжирования: user/item/context/cross | 20% | [531](../../iterations/phase-43-ranking/README.md#531--features-for-ranking-) |
+| 332 | Wide&Deep, DCN, DeepFM | 10% | [534](../../iterations/phase-43-ranking/README.md#534--neural-rankers) |
+| 333 | Sequential recs (SASRec) | 10% | [535](../../iterations/phase-43-ranking/README.md#535--what-you-did-a-minute-ago) |
+| 334 | Multi-task ranking и итоговый скор | 15% | [536](../../iterations/phase-43-ranking/README.md#536--many-goals-one-score) |
+| 335 | Cold start пользователя и айтема | 25% | [543](../../iterations/phase-44-living-recommender/README.md#543--nobody-knows-the-newcomer-cold-start-) |
+| 336 | Explore/exploit, бандиты | 15% | [544](../../iterations/phase-44-living-recommender/README.md#544--try-new-things-bandits) |
+| 337 | Position bias, unbiased LTR | 12% | [537](../../iterations/phase-43-ranking/README.md#537--clicked-because-it-was-first) |
+| 338 | Pointwise/pairwise/listwise | 12% | [533](../../iterations/phase-43-ranking/README.md#533--three-ways-to-learn-an-order) |
+| 339 | NDCG/recall@k офлайн vs онлайн | 18% | [538](../../iterations/phase-43-ranking/README.md#538--better-offline-worse-online-) |
+| 340 | Diversity, freshness, re-ranking | 12% | [546](../../iterations/phase-44-living-recommender/README.md#546--not-ten-of-the-same) |
+| 341 | Feedback loops, popularity bias | 10% | [545](../../iterations/phase-44-living-recommender/README.md#545--the-rich-get-richer-feedback-loops) |
+| 342 | CTR: калибровка, разреженные признаки, hashing | 15% (ads 40%) | [563](../../iterations/phase-45-search-and-ads/README.md#563--predicting-clicks-on-ads) |
+| 343 | Аукцион: eCPM = bid × pCTR | 8% (ads 30%) | [565](../../iterations/phase-45-search-and-ads/README.md#565--the-auction) |
+| 344 | Delayed conversions | 6% | [566](../../iterations/phase-45-search-and-ads/README.md#566--conversions-that-arrive-late) |
+| 345 | Budget pacing | 4% | [567](../../iterations/phase-45-search-and-ads/README.md#567--spending-a-budget-evenly) |
+| 346 | Поисковое ранжирование: query understanding, BM25 + LTR | 12% | [557](../../iterations/phase-45-search-and-ads/README.md#557--understand-the-query) |
+| 347 | Query autocomplete | 6% | [561](../../iterations/phase-45-search-and-ads/README.md#561--typeahead-with-a-model), [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
+| 348 | Embedding-based retrieval в поиске | 8% | [558](../../iterations/phase-45-search-and-ads/README.md#558--search-by-meaning) |
+| 349 | Real-time признаки, online learning | 8% | [550](../../iterations/phase-44-living-recommender/README.md#550--fresh-signals) |
+| 350 | Негативные сигналы (hide, skip) | 6% | [547](../../iterations/phase-44-living-recommender/README.md#547--hide-this-negative-signals) |
+| 351 | Долгосрочная ценность vs клики | 8% | [548](../../iterations/phase-44-living-recommender/README.md#548--clicks-today-or-customers-next-year) |
+| 352 | Long-tail и разреженность | 6% | [515](../../iterations/phase-41-candidates/README.md#515--which-negatives) |
+| 353 | Interleaving | 5% | [617](../../iterations/phase-50-experiments/README.md#617--two-rankers-in-one-list) |
+| 354 | Counterfactual eval / IPS | 6% | [549](../../iterations/phase-44-living-recommender/README.md#549--judging-a-new-recommender-from-old-logs) |
+| 355 | Двусторонний маркетплейс | 8% (RU/UAE 15%) | [568](../../iterations/phase-45-search-and-ads/README.md#568--two-sides-of-a-marketplace) |
+| 356 | Item-to-item / similar items | 10% | [510](../../iterations/phase-41-candidates/README.md#510--people-who-bought-this-also-bought) |
+| 357 | Рекомендации в push | 6% | [553](../../iterations/phase-44-living-recommender/README.md#553--recommendations-by-push) |
+| 358 | Рестораны/продукты с учётом гео | 3% (UAE 15%) | [568](../../iterations/phase-45-search-and-ads/README.md#568--two-sides-of-a-marketplace) |
+| 359 | Generative recs (semantic IDs) | 4% | [552](../../iterations/phase-44-living-recommender/README.md#552--language-models-in-recommendations) |
+| 360 | LLM в recsys: признаки, reranking | 6% | [552](../../iterations/phase-44-living-recommender/README.md#552--language-models-in-recommendations) |
+| 361 | Смешивание источников кандидатов | 6% | [519](../../iterations/phase-41-candidates/README.md#519--many-sources-of-candidates) |
+| 362 | Масштабирование embedding-таблиц | 6% | [518](../../iterations/phase-41-candidates/README.md#518--tables-of-vectors-that-do-not-fit) |
+| 363 | Консистентность признаков train/serve | 8% | [542](../../iterations/phase-44-living-recommender/README.md#542--the-same-features-in-training-and-in-serving) |
+| 364 | Fairness/экспозиция авторов | 4% | [551](../../iterations/phase-44-living-recommender/README.md#551--fair-to-sellers) |
+| 365 | Бюджет латентности ранжирования, кэши | 8% | [509](../../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) |
 
 ## ML P10: ML system design
 
@@ -438,34 +438,34 @@ Questions 366–395. In one interview loop you can expect about 3.5 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 366 | Рекомендации видео/шортсов (YouTube/Reels) | 25% (Meta 45%) | [550](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) |
-| 367 | Ранжирование новостной ленты | 20% (Meta 40%) | [550](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) |
-| 368 | Система CTR-предсказания рекламы | 18% | [565](../../iterations/phase-45-search-and-ads/README.md#565--review-design-an-ad-click-system-) |
-| 369 | Детекция вредного контента/спама | 15% | [350](../../iterations/phase-29-generative-and-small-models/README.md#350--a-filter-for-harmful-text-) |
-| 370 | Поисковое ранжирование (e-com/web) | 15% | [554](../../iterations/phase-45-search-and-ads/README.md#554--learning-to-rank-for-search) |
-| 371 | People You May Know | 10% | [639](../../iterations/phase-53-ml-system-design/README.md#639--design-people-you-may-know) |
-| 372 | Real-time фрод в платежах | 15% (банки/RU 30%) | [586](../../iterations/phase-47-feature-platform/README.md#586--fraud-in-real-time) |
-| 373 | ETA доставки/поездки | 6% (UAE 20%) | [185](../../iterations/phase-16-features-and-data/README.md#185--review-design-the-arrival-time-service) |
-| 374 | Dynamic pricing/surge | 5% | [640](../../iterations/phase-53-ml-system-design/README.md#640--design-prices-that-move) |
-| 375 | Рекомендации на главной e-com | 12% | [550](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) |
-| 376 | Модерация объявлений | 5% (Авито 20%) | [350](../../iterations/phase-29-generative-and-small-models/README.md#350--a-filter-for-harmful-text-) |
-| 377 | Рекомендации событий | 5% | [641](../../iterations/phase-53-ml-system-design/README.md#641--design-events-near-you) |
-| 378 | Visual search | 5% | [337](../../iterations/phase-28-vision-sequences-embeddings/README.md#337--pictures-and-words-in-one-space) |
-| 379 | LLM-ассистент/чат-бот (GenAI design) | 18% | [496](../../iterations/phase-40-product/README.md#496--the-support-assistant-), [557](../../iterations/phase-45-search-and-ads/README.md#557--the-assistant-goes-shopping) |
-| 380 | Eval-платформа для релизов моделей | 8% (Labs 20%) | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
-| 381 | Предсказание оттока и удержание | 6% | [236](../../iterations/phase-20-classic-toolbox/README.md#236--who-leaves-and-when) |
-| 382 | Кредитный скоринг | 4% (банки 20%) | [150](../../iterations/phase-13-trees-and-boosting/README.md#150--a-model-that-must-explain-itself) |
-| 383 | Прогноз спроса | 6% (RU/UAE 15%) | [233](../../iterations/phase-20-classic-toolbox/README.md#233--forecasting-next-weeks-rides) |
-| 384 | Голосовой ассистент/ASR | 3% | [499](../../iterations/phase-40-product/README.md#499--voice-), [642](../../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation) |
-| 385 | ML-typeahead | 6% | [556](../../iterations/phase-45-search-and-ads/README.md#556--typeahead-with-a-model), [576](../../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) |
-| 386 | Оптимизация времени отправки уведомлений | 4% | [548](../../iterations/phase-44-living-recommender/README.md#548--recommendations-by-push) |
-| 387 | Мониторинг/observability ML | 8% | [602](../../iterations/phase-49-monitoring-and-retraining/README.md#602--review-design-monitoring-for-ml) |
-| 388 | Feature store | 8% | [587](../../iterations/phase-47-feature-platform/README.md#587--review-design-a-feature-store) |
-| 389 | Training-платформа для 100 команд | 6% (staff 15%) | [631](../../iterations/phase-52-scale/README.md#631--design-a-training-platform-for-a-hundred-teams) |
-| 390 | Платформа A/B-экспериментов | 6% | [616](../../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) |
-| 391 | Разметка с human-in-the-loop | 6% | [235](../../iterations/phase-20-classic-toolbox/README.md#235--few-labels-let-the-model-ask), [593](../../iterations/phase-48-data-for-ai/README.md#593--labels-and-human-review) |
-| 392 | Сервис перевода | 3% | [642](../../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation) |
-| 393 | Anti-bot / угон аккаунтов | 4% | [587](../../iterations/phase-47-feature-platform/README.md#587--review-design-a-feature-store) |
+| 366 | Рекомендации видео/шортсов (YouTube/Reels) | 25% (Meta 45%) | [555](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) |
+| 367 | Ранжирование новостной ленты | 20% (Meta 40%) | [555](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) |
+| 368 | Система CTR-предсказания рекламы | 18% | [570](../../iterations/phase-45-search-and-ads/README.md#570--review-design-an-ad-click-system-) |
+| 369 | Детекция вредного контента/спама | 15% | [353](../../iterations/phase-29-generative-and-small-models/README.md#353--a-filter-for-harmful-text-) |
+| 370 | Поисковое ранжирование (e-com/web) | 15% | [559](../../iterations/phase-45-search-and-ads/README.md#559--learning-to-rank-for-search) |
+| 371 | People You May Know | 10% | [645](../../iterations/phase-53-ml-system-design/README.md#645--design-people-you-may-know) |
+| 372 | Real-time фрод в платежах | 15% (банки/RU 30%) | [591](../../iterations/phase-47-feature-platform/README.md#591--fraud-in-real-time) |
+| 373 | ETA доставки/поездки | 6% (UAE 20%) | [186](../../iterations/phase-16-features-and-data/README.md#186--review-design-the-arrival-time-service) |
+| 374 | Dynamic pricing/surge | 5% | [646](../../iterations/phase-53-ml-system-design/README.md#646--design-prices-that-move) |
+| 375 | Рекомендации на главной e-com | 12% | [555](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) |
+| 376 | Модерация объявлений | 5% (Авито 20%) | [353](../../iterations/phase-29-generative-and-small-models/README.md#353--a-filter-for-harmful-text-) |
+| 377 | Рекомендации событий | 5% | [647](../../iterations/phase-53-ml-system-design/README.md#647--design-events-near-you) |
+| 378 | Visual search | 5% | [340](../../iterations/phase-28-vision-sequences-embeddings/README.md#340--pictures-and-words-in-one-space) |
+| 379 | LLM-ассистент/чат-бот (GenAI design) | 18% | [501](../../iterations/phase-40-product/README.md#501--the-support-assistant-), [562](../../iterations/phase-45-search-and-ads/README.md#562--the-assistant-goes-shopping) |
+| 380 | Eval-платформа для релизов моделей | 8% (Labs 20%) | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
+| 381 | Предсказание оттока и удержание | 6% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
+| 382 | Кредитный скоринг | 4% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
+| 383 | Прогноз спроса | 6% (RU/UAE 15%) | [234](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) |
+| 384 | Голосовой ассистент/ASR | 3% | [504](../../iterations/phase-40-product/README.md#504--voice-), [648](../../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation) |
+| 385 | ML-typeahead | 6% | [561](../../iterations/phase-45-search-and-ads/README.md#561--typeahead-with-a-model), [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
+| 386 | Оптимизация времени отправки уведомлений | 4% | [553](../../iterations/phase-44-living-recommender/README.md#553--recommendations-by-push) |
+| 387 | Мониторинг/observability ML | 8% | [607](../../iterations/phase-49-monitoring-and-retraining/README.md#607--review-design-monitoring-for-ml) |
+| 388 | Feature store | 8% | [592](../../iterations/phase-47-feature-platform/README.md#592--review-design-a-feature-store) |
+| 389 | Training-платформа для 100 команд | 6% (staff 15%) | [637](../../iterations/phase-52-scale/README.md#637--design-a-training-platform-for-a-hundred-teams) |
+| 390 | Платформа A/B-экспериментов | 6% | [621](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) |
+| 391 | Разметка с human-in-the-loop | 6% | [236](../../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask), [598](../../iterations/phase-48-data-for-ai/README.md#598--labels-and-human-review) |
+| 392 | Сервис перевода | 3% | [648](../../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation) |
+| 393 | Anti-bot / угон аккаунтов | 4% | [592](../../iterations/phase-47-feature-platform/README.md#592--review-design-a-feature-store) |
 | 394 | Фреймворк: требования → метрики → данные → признаки → модель → serving → мониторинг | 60% | [023](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) |
 | 395 | Бизнес-цель → ML-задача и прокси-метрика | 35% | [023](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) |
 
@@ -475,41 +475,41 @@ Questions 396–430. In one interview loop you can expect about 3.4 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 396 | Data vs tensor vs pipeline parallel | 20% | [309](../../iterations/phase-26-gpus-and-training-runs/README.md#309--two-gpus-then-eight-), [627](../../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards) |
-| 397 | ZeRO/FSDP | 12% | [628](../../iterations/phase-52-scale/README.md#628--sharing-the-weights-zero-and-fsdp) |
-| 398 | All-reduce, ring, NCCL | 8% | [309](../../iterations/phase-26-gpus-and-training-runs/README.md#309--two-gpus-then-eight-) |
-| 399 | Модель не влезает в одну GPU | 15% | [312](../../iterations/phase-26-gpus-and-training-runs/README.md#312--review-gpus-and-training-runs) |
-| 400 | Training-serving skew | 18% | [122](../../iterations/phase-11-ship-the-first-model/README.md#122--one-feature-two-codes-training-serving-skew-) |
-| 401 | Data drift vs concept drift, PSI/KS | 20% | [596](../../iterations/phase-49-monitoring-and-retraining/README.md#596--the-world-moved-drift-by-hand-) |
-| 402 | Метрики мониторинга модели в проде | 18% | [595](../../iterations/phase-49-monitoring-and-retraining/README.md#595--what-to-watch-) |
-| 403 | Online vs batch инференс | 15% | [121](../../iterations/phase-11-ship-the-first-model/README.md#121--online-or-batch), [374](../../iterations/phase-31-llmops/README.md#374--slow-work-in-the-background) |
-| 404 | Shadow, canary, blue-green | 15% | [358](../../iterations/phase-30-serving-and-releases/README.md#358--canary-and-blue-green), [418](../../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout) |
+| 396 | Data vs tensor vs pipeline parallel | 20% | [310](../../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-), [633](../../iterations/phase-52-scale/README.md#633--three-ways-to-split-a-model-over-cards) |
+| 397 | ZeRO/FSDP | 12% | [634](../../iterations/phase-52-scale/README.md#634--sharing-the-weights-zero-and-fsdp) |
+| 398 | All-reduce, ring, NCCL | 8% | [310](../../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-) |
+| 399 | Модель не влезает в одну GPU | 15% | [313](../../iterations/phase-26-gpus-and-training-runs/README.md#313--review-gpus-and-training-runs) |
+| 400 | Training-serving skew | 18% | [123](../../iterations/phase-11-ship-the-first-model/README.md#123--one-feature-two-codes-training-serving-skew-) |
+| 401 | Data drift vs concept drift, PSI/KS | 20% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) |
+| 402 | Метрики мониторинга модели в проде | 18% | [600](../../iterations/phase-49-monitoring-and-retraining/README.md#600--what-to-watch-) |
+| 403 | Online vs batch инференс | 15% | [122](../../iterations/phase-11-ship-the-first-model/README.md#122--online-or-batch), [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
+| 404 | Shadow, canary, blue-green | 15% | [361](../../iterations/phase-30-serving-and-releases/README.md#361--canary-and-blue-green), [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
 | 405 | Registry, версионирование, воспроизводимость | 10% | [119](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) |
-| 406 | Feature store: offline/online, point-in-time | 12% | [578](../../iterations/phase-47-feature-platform/README.md#578--features-as-they-were-then) |
-| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [173](../../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data) |
-| 408 | Частота и триггеры переобучения | 12% | [599](../../iterations/phase-49-monitoring-and-retraining/README.md#599--when-to-train-again) |
-| 409 | Оркестрация (Airflow/Kubeflow) | 6% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--airflow-the-first-dag), [583](../../iterations/phase-47-feature-platform/README.md#583--scheduling-the-pipelines) |
-| 410 | Kubernetes и шедулинг GPU | 6% (Ozon 15%) | [361](../../iterations/phase-30-serving-and-releases/README.md#361--kubernetes-in-thirty-minutes) |
-| 411 | Снижение латентности serving | 12% | [352](../../iterations/phase-30-serving-and-releases/README.md#352--where-do-the-milliseconds-go) |
-| 412 | Низкая утилизация GPU, узкое место в dataloader | 8% | [306](../../iterations/phase-26-gpus-and-training-runs/README.md#306--the-card-is-idle-feeding-data) |
-| 413 | Чекпоинты и отказоустойчивость длинного обучения | 8% | [310](../../iterations/phase-26-gpus-and-training-runs/README.md#310--runs-that-survive-a-crash) |
-| 414 | Стоимость GPU-кластера | 6% (staff 12%) | [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api), [629](../../iterations/phase-52-scale/README.md#629--what-a-gpu-cluster-costs) |
-| 415 | Версионирование данных, lineage | 6% | [318](../../iterations/phase-27-data-quality-governance/README.md#318--lineage-and-the-catalog), [579](../../iterations/phase-47-feature-platform/README.md#579--the-offline-store) |
-| 416 | Валидация качества данных | 8% | [183](../../iterations/phase-16-features-and-data/README.md#183--check-the-data-before-the-model-sees-it), [313](../../iterations/phase-27-data-quality-governance/README.md#313--a-data-quality-framework-) |
-| 417 | Откат деградировавшей модели | 10% | [359](../../iterations/phase-30-serving-and-releases/README.md#359--game-day-roll-back), [418](../../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout) |
-| 418 | Real-time признаки (Kafka/Flink) | 8% | [581](../../iterations/phase-47-feature-platform/README.md#581--features-from-a-stream) |
-| 419 | Spark для признаков | 6% | [274](../../iterations/phase-23-spark/README.md#274--do-we-need-spark-at-all), [584](../../iterations/phase-47-feature-platform/README.md#584--features-with-spark) |
-| 420 | Логирование предсказаний для обучения | 6% | [357](../../iterations/phase-30-serving-and-releases/README.md#357--shadow-mode) |
-| 421 | Сжатие модели для прода | 6% | [349](../../iterations/phase-29-generative-and-small-models/README.md#349--small-enough-for-production) |
-| 422 | Multi-region, HA | 4% | [360](../../iterations/phase-30-serving-and-releases/README.md#360--many-copies-of-a-service), [619](../../iterations/phase-51-platform-at-scale/README.md#619--several-regions-and-data-residency) |
-| 423 | Приватность, резидентность данных (PDPL/GDPR) | 4% (UAE 10%) | [619](../../iterations/phase-51-platform-at-scale/README.md#619--several-regions-and-data-residency), [633](../../iterations/phase-52-scale/README.md#633--private-data-and-where-it-may-live) |
-| 424 | Обновление эмбеддингов, backfill | 4% | [513](../../iterations/phase-41-candidates/README.md#513--tables-of-vectors-that-do-not-fit), [590](../../iterations/phase-48-data-for-ai/README.md#590--change-the-embedding-model-without-downtime) |
+| 406 | Feature store: offline/online, point-in-time | 12% | [583](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) |
+| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 408 | Частота и триггеры переобучения | 12% | [604](../../iterations/phase-49-monitoring-and-retraining/README.md#604--when-to-train-again) |
+| 409 | Оркестрация (Airflow/Kubeflow) | 6% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag), [588](../../iterations/phase-47-feature-platform/README.md#588--scheduling-the-pipelines) |
+| 410 | Kubernetes и шедулинг GPU | 6% (Ozon 15%) | [364](../../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) |
+| 411 | Снижение латентности serving | 12% | [355](../../iterations/phase-30-serving-and-releases/README.md#355--where-do-the-milliseconds-go) |
+| 412 | Низкая утилизация GPU, узкое место в dataloader | 8% | [307](../../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) |
+| 413 | Чекпоинты и отказоустойчивость длинного обучения | 8% | [311](../../iterations/phase-26-gpus-and-training-runs/README.md#311--runs-that-survive-a-crash) |
+| 414 | Стоимость GPU-кластера | 6% (staff 12%) | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api), [635](../../iterations/phase-52-scale/README.md#635--what-a-gpu-cluster-costs) |
+| 415 | Версионирование данных, lineage | 6% | [321](../../iterations/phase-27-data-quality-governance/README.md#321--lineage-and-the-catalog), [584](../../iterations/phase-47-feature-platform/README.md#584--the-offline-store) |
+| 416 | Валидация качества данных | 8% | [184](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it), [314](../../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) |
+| 417 | Откат деградировавшей модели | 10% | [362](../../iterations/phase-30-serving-and-releases/README.md#362--game-day-roll-back), [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
+| 418 | Real-time признаки (Kafka/Flink) | 8% | [586](../../iterations/phase-47-feature-platform/README.md#586--features-from-a-stream) |
+| 419 | Spark для признаков | 6% | [275](../../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all), [589](../../iterations/phase-47-feature-platform/README.md#589--features-with-spark) |
+| 420 | Логирование предсказаний для обучения | 6% | [360](../../iterations/phase-30-serving-and-releases/README.md#360--shadow-mode) |
+| 421 | Сжатие модели для прода | 6% | [352](../../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production) |
+| 422 | Multi-region, HA | 4% | [363](../../iterations/phase-30-serving-and-releases/README.md#363--many-copies-of-a-service), [625](../../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency) |
+| 423 | Приватность, резидентность данных (PDPL/GDPR) | 4% (UAE 10%) | [625](../../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency), [639](../../iterations/phase-52-scale/README.md#639--private-data-and-where-it-may-live) |
+| 424 | Обновление эмбеддингов, backfill | 4% | [518](../../iterations/phase-41-candidates/README.md#518--tables-of-vectors-that-do-not-fit), [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
 | 425 | Трекинг экспериментов | 5% | [118](../../iterations/phase-11-ship-the-first-model/README.md#118--track-every-experiment) |
-| 426 | Иерархия памяти GPU, H100 vs A100 | 5% (Labs 15%) | [301](../../iterations/phase-26-gpus-and-training-runs/README.md#301--what-a-gpu-is-good-at) |
-| 427 | Профилирование обучения в PyTorch | 5% | [308](../../iterations/phase-26-gpus-and-training-runs/README.md#308--find-the-slow-line-profiling) |
-| 428 | Build vs buy ML-платформы | 5% (staff 15%) | [632](../../iterations/phase-52-scale/README.md#632--build-or-buy-) |
-| 429 | SLA/SLO ML-сервисов | 6% | [354](../../iterations/phase-30-serving-and-releases/README.md#354--promises-sla-and-slo) |
-| 430 | Общий SD: rate limiter/кэш/шортенер в масштабе | 20% | [575](../../iterations/phase-46-backend-systems/README.md#575--review-classic-system-design-) |
+| 426 | Иерархия памяти GPU, H100 vs A100 | 5% (Labs 15%) | [302](../../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) |
+| 427 | Профилирование обучения в PyTorch | 5% | [309](../../iterations/phase-26-gpus-and-training-runs/README.md#309--find-the-slow-line-profiling) |
+| 428 | Build vs buy ML-платформы | 5% (staff 15%) | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
+| 429 | SLA/SLO ML-сервисов | 6% | [357](../../iterations/phase-30-serving-and-releases/README.md#357--promises-sla-and-slo) |
+| 430 | Общий SD: rate limiter/кэш/шортенер в масштабе | 20% | [580](../../iterations/phase-46-backend-systems/README.md#580--review-classic-system-design-) |
 
 ## ML P12: A/B tests and metrics
 
@@ -517,31 +517,31 @@ Questions 431–455. In one interview loop you can expect about 2.1 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 431 | A/B для новой модели ранжирования | 25% | [603](../../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-) |
-| 432 | Основная и guardrail-метрики | 20% | [210](../../iterations/phase-18-statistics/README.md#210--the-first-ab-test-), [417](../../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) |
-| 433 | Размер выборки, мощность | 15% | [204](../../iterations/phase-18-statistics/README.md#204--how-many-users-do-we-need) |
-| 434 | Novelty/primacy | 8% | [608](../../iterations/phase-50-experiments/README.md#608--new-and-shiny) |
-| 435 | Сетевые эффекты, кластерная рандомизация | 8% | [609](../../iterations/phase-50-experiments/README.md#609--users-who-influence-each-other) |
-| 436 | Peeking, последовательное тестирование | 8% | [605](../../iterations/phase-50-experiments/README.md#605--do-not-peek) |
-| 437 | CUPED | 8% (RU 20%) | [606](../../iterations/phase-50-experiments/README.md#606--less-noise-cuped) |
-| 438 | SRM | 6% | [604](../../iterations/phase-50-experiments/README.md#604--is-the-split-broken) |
-| 439 | Офлайн-метрика выросла, онлайн упала: почему | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-), [533](../../iterations/phase-43-ranking/README.md#533--better-offline-worse-online-) |
-| 440 | Интерпретация незначимого результата | 8% | [610](../../iterations/phase-50-experiments/README.md#610--reading-a-result-) |
-| 441 | Множественные метрики | 6% | [610](../../iterations/phase-50-experiments/README.md#610--reading-a-result-) |
-| 442 | Долгие holdout | 4% | [608](../../iterations/phase-50-experiments/README.md#608--new-and-shiny) |
-| 443 | Switchback в маркетплейсах | 4% (UAE 12%) | [609](../../iterations/phase-50-experiments/README.md#609--users-who-influence-each-other) |
-| 444 | Ratio-метрики, delta method | 5% (RU 12%) | [607](../../iterations/phase-50-experiments/README.md#607--ratios-are-tricky) |
-| 445 | Гетерогенный эффект | 4% | [610](../../iterations/phase-50-experiments/README.md#610--reading-a-result-) |
-| 446 | Бандиты vs A/B | 6% | [613](../../iterations/phase-50-experiments/README.md#613--a-bandit-or-an-ab-test) |
-| 447 | Метрика успеха LLM-продукта | 8% | [417](../../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) |
-| 448 | North-star для ленты/маркетплейса | 8% | [615](../../iterations/phase-50-experiments/README.md#615--the-one-number-to-steer-by) |
-| 449 | Парадокс Симпсона | 5% | [206](../../iterations/phase-18-statistics/README.md#206--moving-together-is-not-causing) |
-| 450 | Bootstrap для метрик | 5% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-), [607](../../iterations/phase-50-experiments/README.md#607--ratios-are-tricky) |
-| 451 | t-test vs Mann-Whitney | 6% | [209](../../iterations/phase-18-statistics/README.md#209--when-the-bell-curve-does-not-fit) |
-| 452 | Определения CTR, dwell, retention | 8% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-), [533](../../iterations/phase-43-ranking/README.md#533--better-offline-worse-online-) |
-| 453 | После запуска метрики упали: отладка | 8% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--game-day-the-silent-feature) |
-| 454 | Causal inference без A/B (diff-in-diff) | 5% | [614](../../iterations/phase-50-experiments/README.md#614--when-you-cannot-run-a-test) |
-| 455 | Заранее зафиксированные правила решения | 3% | [610](../../iterations/phase-50-experiments/README.md#610--reading-a-result-) |
+| 431 | A/B для новой модели ранжирования | 25% | [608](../../iterations/phase-50-experiments/README.md#608--an-ab-test-for-a-ranking-model-) |
+| 432 | Основная и guardrail-метрики | 20% | [211](../../iterations/phase-18-statistics/README.md#211--the-first-ab-test-), [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
+| 433 | Размер выборки, мощность | 15% | [205](../../iterations/phase-18-statistics/README.md#205--how-many-users-do-we-need) |
+| 434 | Novelty/primacy | 8% | [613](../../iterations/phase-50-experiments/README.md#613--new-and-shiny) |
+| 435 | Сетевые эффекты, кластерная рандомизация | 8% | [614](../../iterations/phase-50-experiments/README.md#614--users-who-influence-each-other) |
+| 436 | Peeking, последовательное тестирование | 8% | [610](../../iterations/phase-50-experiments/README.md#610--do-not-peek) |
+| 437 | CUPED | 8% (RU 20%) | [611](../../iterations/phase-50-experiments/README.md#611--less-noise-cuped) |
+| 438 | SRM | 6% | [609](../../iterations/phase-50-experiments/README.md#609--is-the-split-broken) |
+| 439 | Офлайн-метрика выросла, онлайн упала: почему | 20% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-), [538](../../iterations/phase-43-ranking/README.md#538--better-offline-worse-online-) |
+| 440 | Интерпретация незначимого результата | 8% | [615](../../iterations/phase-50-experiments/README.md#615--reading-a-result-) |
+| 441 | Множественные метрики | 6% | [615](../../iterations/phase-50-experiments/README.md#615--reading-a-result-) |
+| 442 | Долгие holdout | 4% | [613](../../iterations/phase-50-experiments/README.md#613--new-and-shiny) |
+| 443 | Switchback в маркетплейсах | 4% (UAE 12%) | [614](../../iterations/phase-50-experiments/README.md#614--users-who-influence-each-other) |
+| 444 | Ratio-метрики, delta method | 5% (RU 12%) | [612](../../iterations/phase-50-experiments/README.md#612--ratios-are-tricky) |
+| 445 | Гетерогенный эффект | 4% | [615](../../iterations/phase-50-experiments/README.md#615--reading-a-result-) |
+| 446 | Бандиты vs A/B | 6% | [618](../../iterations/phase-50-experiments/README.md#618--a-bandit-or-an-ab-test) |
+| 447 | Метрика успеха LLM-продукта | 8% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
+| 448 | North-star для ленты/маркетплейса | 8% | [620](../../iterations/phase-50-experiments/README.md#620--the-one-number-to-steer-by) |
+| 449 | Парадокс Симпсона | 5% | [207](../../iterations/phase-18-statistics/README.md#207--moving-together-is-not-causing) |
+| 450 | Bootstrap для метрик | 5% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-), [612](../../iterations/phase-50-experiments/README.md#612--ratios-are-tricky) |
+| 451 | t-test vs Mann-Whitney | 6% | [210](../../iterations/phase-18-statistics/README.md#210--when-the-bell-curve-does-not-fit) |
+| 452 | Определения CTR, dwell, retention | 8% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-), [538](../../iterations/phase-43-ranking/README.md#538--better-offline-worse-online-) |
+| 453 | После запуска метрики упали: отладка | 8% | [606](../../iterations/phase-49-monitoring-and-retraining/README.md#606--game-day-the-silent-feature) |
+| 454 | Causal inference без A/B (diff-in-diff) | 5% | [619](../../iterations/phase-50-experiments/README.md#619--when-you-cannot-run-a-test) |
+| 455 | Заранее зафиксированные правила решения | 3% | [615](../../iterations/phase-50-experiments/README.md#615--reading-a-result-) |
 
 ## ML P13: SQL, Python and data
 
@@ -549,55 +549,55 @@ Questions 456–470. In one interview loop you can expect about 1.1 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 456 | Оконные функции SQL | 12% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [181](../../iterations/phase-16-features-and-data/README.md#181--sql-for-features) |
+| 456 | Оконные функции SQL | 12% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-), [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
-| 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [181](../../iterations/phase-16-features-and-data/README.md#181--sql-for-features) |
+| 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
-| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-), [123](../../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async) |
+| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |
 | 461 | Мутабельные дефолты, ссылки, copy | 8% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
 | 462 | Декораторы, контекст-менеджеры | 6% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 463 | Производительность pandas groupby/merge | 6% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
 | 464 | Структуры данных для больших объёмов в памяти | 5% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
 | 465 | Данные не влезают в память | 8% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
-| 466 | Дедупликация в масштабе | 5% | [182](../../iterations/phase-16-features-and-data/README.md#182--duplicates-at-scale), [316](../../iterations/phase-27-data-quality-governance/README.md#316--duplicates-and-reconciliation) |
+| 466 | Дедупликация в масштабе | 5% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [317](../../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) |
 | 467 | Чистый, типизированный, протестированный Python | 6% | [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline), [116](../../iterations/phase-11-ship-the-first-model/README.md#116--python-that-other-people-can-read) |
-| 468 | NumPy: broadcasting, views | 6% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [051](../../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-maths-without-loops) |
-| 469 | Spark vs pandas, партиции, перекос | 5% | [267](../../iterations/phase-23-spark/README.md#267--skew-a-few-giant-keys-), [584](../../iterations/phase-47-feature-platform/README.md#584--features-with-spark) |
+| 468 | NumPy: broadcasting, views | 6% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-), [051](../../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-math-without-loops) |
+| 469 | Spark vs pandas, партиции, перекос | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-), [589](../../iterations/phase-47-feature-platform/README.md#589--features-with-spark) |
 | 470 | Идемпотентный пайплайн без дублей | 5% | [085](../../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) |
 
-## ML P14: Behavioural questions, leadership and the project deep dive
+## ML P14: Behavioral questions, leadership and the project deep dive
 
 Questions 471–500. In one interview loop you can expect about 6.8 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 471 | Ваш самый значимый ML-проект (deep dive) | 75% | [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-), [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [669](../../iterations/phase-56-capstone/README.md#669--the-project-deep-dive) |
-| 472 | Самый сложный технический trade-off | 40% | [625](../../iterations/phase-51-platform-at-scale/README.md#625--fast-cheap-or-correct-), [656](../../iterations/phase-55-stories/README.md#656--hard-choices) |
-| 473 | Провал / инцидент в проде | 40% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-), [363](../../iterations/phase-30-serving-and-releases/README.md#363--review-serving-and-releases) |
-| 474 | Конфликт с коллегой/стейкхолдером | 40% | [164](../../iterations/phase-14-agents/README.md#164--review-agents-), [657](../../iterations/phase-55-stories/README.md#657--people) |
-| 475 | Не согласились с решением (disagree & commit) | 30% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-), [657](../../iterations/phase-55-stories/README.md#657--people) |
-| 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [223](../../iterations/phase-19-lakehouse/README.md#223--review-the-lakehouse-), [658](../../iterations/phase-55-stories/README.md#658--leading-without-a-title) |
-| 477 | Как вы сузили неопределённую задачу | 25% | [139](../../iterations/phase-12-data-modeling/README.md#139--review-the-data-modeling-round-), [659](../../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) |
-| 478 | Менторинг | 25% | [325](../../iterations/phase-27-data-quality-governance/README.md#325--review-governance-), [658](../../iterations/phase-55-stories/README.md#658--leading-without-a-title) |
-| 479 | Приоритизация при жёстком дедлайне | 20% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [659](../../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) |
-| 480 | Решение при неполных данных | 15% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-), [656](../../iterations/phase-55-stories/README.md#656--hard-choices) |
-| 481 | Почему наша компания/миссия | 45% (Labs 80%) | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-), [660](../../iterations/phase-55-stories/README.md#660--why-us) |
+| 471 | Ваш самый значимый ML-проект (deep dive) | 75% | [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-), [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
+| 472 | Самый сложный технический trade-off | 40% | [631](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |
+| 473 | Провал / инцидент в проде | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-), [366](../../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) |
+| 474 | Конфликт с коллегой/стейкхолдером | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-), [663](../../iterations/phase-55-stories/README.md#663--people) |
+| 475 | Не согласились с решением (disagree & commit) | 30% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-), [663](../../iterations/phase-55-stories/README.md#663--people) |
+| 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
+| 477 | Как вы сузили неопределённую задачу | 25% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 478 | Менторинг | 25% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
+| 479 | Приоритизация при жёстком дедлайне | 20% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 480 | Решение при неполных данных | 15% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |
+| 481 | Почему наша компания/миссия | 45% (Labs 80%) | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
 | 482 | Как вы используете AI-инструменты | 15% (Meta 35%) | [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) |
-| 483 | Результат с измеримым эффектом | 25% | [275](../../iterations/phase-23-spark/README.md#275--review-spark-), [655](../../iterations/phase-55-stories/README.md#655--the-story-bank) |
-| 484 | Customer obsession (LP Amazon) | 10% (Amazon 50%) | [502](../../iterations/phase-40-product/README.md#502--review-product-design-), [660](../../iterations/phase-55-stories/README.md#660--why-us) |
-| 485 | Задали техническую стратегию для орг | 12% (staff 35%) | [626](../../iterations/phase-51-platform-at-scale/README.md#626--review-the-staff-round-), [636](../../iterations/phase-52-scale/README.md#636--a-platform-that-others-use) |
-| 486 | Остановили выкатку неготовой модели | 10% | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-), [363](../../iterations/phase-30-serving-and-releases/README.md#363--review-serving-and-releases) |
-| 487 | Упростили или закрыли проект | 8% | [659](../../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) |
-| 488 | Сорванный дедлайн, урезание скоупа | 10% | [659](../../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) |
-| 489 | Как приняли жёсткую критику | 12% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-), [657](../../iterations/phase-55-stories/README.md#657--people) |
-| 490 | Трения с PM/DS/infra | 12% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-), [657](../../iterations/phase-55-stories/README.md#657--people) |
+| 483 | Результат с измеримым эффектом | 25% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [661](../../iterations/phase-55-stories/README.md#661--the-story-bank) |
+| 484 | Customer obsession (LP Amazon) | 10% (Amazon 50%) | [507](../../iterations/phase-40-product/README.md#507--review-product-design-), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
+| 485 | Задали техническую стратегию для орг | 12% (staff 35%) | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-), [642](../../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) |
+| 486 | Остановили выкатку неготовой модели | 10% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-), [366](../../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) |
+| 487 | Упростили или закрыли проект | 8% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 488 | Сорванный дедлайн, урезание скоупа | 10% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 489 | Как приняли жёсткую критику | 12% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-), [663](../../iterations/phase-55-stories/README.md#663--people) |
+| 490 | Трения с PM/DS/infra | 12% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 491 | Недавняя статья: о чём и чем понравилась | 10% (Labs/RU research 25%) | [026](../../iterations/phase-02-first-model/README.md#026--how-to-read-a-paper) |
-| 492 | Взгляд на AI safety / responsible AI | 6% (Anthropic 60%) | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-), [469](../../iterations/phase-38-post-training/README.md#469--your-view-on-ai-safety) |
-| 493 | Первые 90 дней | 8% | [624](../../iterations/phase-51-platform-at-scale/README.md#624--a-platform-in-ninety-days), [660](../../iterations/phase-55-stories/README.md#660--why-us) |
-| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-), [153](../../iterations/phase-13-trees-and-boosting/README.md#153--review-trees-and-boosting) |
-| 495 | Deep dive: как измерили эффект, A/B | 35% | [616](../../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) |
-| 496 | Deep dive: что бы сделали иначе, что при 10× масштабе | 30% | [275](../../iterations/phase-23-spark/README.md#275--review-spark-), [634](../../iterations/phase-52-scale/README.md#634--ten-times-bigger), [668](../../iterations/phase-56-capstone/README.md#668--decisions-that-aged-well-and-badly) |
-| 497 | Технический долг / миграция, которую вели | 10% | [623](../../iterations/phase-51-platform-at-scale/README.md#623--a-migration-plan-with-a-way-back-), [635](../../iterations/phase-52-scale/README.md#635--paying-back-a-debt-a-migration) |
-| 498 | Платформа/абстракция, которой пользуются другие команды | 8% (staff 25%) | [636](../../iterations/phase-52-scale/README.md#636--a-platform-that-others-use) |
-| 499 | Найм и интервьюирование | 6% | [658](../../iterations/phase-55-stories/README.md#658--leading-without-a-title) |
-| 500 | Ваши вопросы интервьюеру, карьерные цели | 30% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [660](../../iterations/phase-55-stories/README.md#660--why-us), [661](../../iterations/phase-55-stories/README.md#661--the-recruiter-call) |
+| 492 | Взгляд на AI safety / responsible AI | 6% (Anthropic 60%) | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-), [474](../../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety) |
+| 493 | Первые 90 дней | 8% | [630](../../iterations/phase-51-platform-at-scale/README.md#630--a-platform-in-ninety-days), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
+| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-), [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 495 | Deep dive: как измерили эффект, A/B | 35% | [621](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) |
+| 496 | Deep dive: что бы сделали иначе, что при 10× масштабе | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [640](../../iterations/phase-52-scale/README.md#640--ten-times-bigger), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
+| 497 | Технический долг / миграция, которую вели | 10% | [629](../../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-), [641](../../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration) |
+| 498 | Платформа/абстракция, которой пользуются другие команды | 8% (staff 25%) | [642](../../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) |
+| 499 | Найм и интервьюирование | 6% | [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
+| 500 | Ваши вопросы интервьюеру, карьерные цели | 30% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [666](../../iterations/phase-55-stories/README.md#666--why-us), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |

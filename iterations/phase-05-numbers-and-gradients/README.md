@@ -4,9 +4,9 @@
 
 `ML` · iterations 049–058 · about 5 hours
 
-Almost every model in this course is made of the same few things: lists of numbers, tables of numbers, and one rule for improving them a little at a time. In this phase you build those tools by hand in NumPy, the Python library for fast maths on tables of numbers. Nothing here needs more than school maths, and every formula is run with real numbers.
+Almost every model in this course is made of the same few things: lists of numbers, tables of numbers, and one rule for improving them a little at a time. In this phase you build those tools by hand in NumPy, the Python library for fast math on tables of numbers. Nothing here needs more than school math, and every formula is run with real numbers.
 
-**What works at the end:** You can write maths on whole tables of numbers without loops, and you have written gradient descent, the algorithm that trains the linear models and every neural network in this course.
+**What works at the end:** You can write math on whole tables of numbers without loops, and you have written gradient descent, the algorithm that trains the linear models and every neural network in this course.
 
 **Do this phase after:** [00 · Talk to a model](../phase-00-llm-basics/README.md). Only its first iteration is needed: it sets up the project.
 
@@ -33,11 +33,11 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What are the shapes of the result when you multiply two matrices, and what does the product cost?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
-### 051 · Broadcasting: maths without loops
+### 051 · Broadcasting: math without loops
 
 `Scratch` · Compute the distance between every pair of 5,000 points. The loop takes a minute, the NumPy version a fraction of a second. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory.
 
-- **New words:** vectorisation, broadcasting, axis, view and copy, pairwise distance, memory layout
+- **New words:** vectorization, broadcasting, axis, view and copy, pairwise distance, memory layout
 - **Interview question:** Rewrite this double loop as one NumPy expression.
 - **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 104 (12%), 468 (6%)
@@ -63,6 +63,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Scratch` · Find the lowest point of a bowl-shaped function by taking small steps downhill. Make the step too small and wait for ever, make it too large and fly out of the bowl. This loop is how the linear models and every neural network in the course learn.
 
+- **Milestone:** A model learns with ten lines of math that you wrote yourself.
 - **New words:** loss function, gradient descent, learning rate, step, convergence, divergence
 - **Interview question:** What happens when the learning rate is too high, and when it is too low?
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 153 (20%). The next hand-written piece of this phase may use what it writes.
@@ -96,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 058 · Review: numbers and gradients
 
-`Review` · A quiz on the whole phase and a small mock of the ML coding round: vectorise a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file.
+`Review` · A quiz on the whole phase and a small mock of the ML coding round: vectorize a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file.
 
 - **New words:** ML coding round, blank-file exercise
 - **Interview question:** Implement gradient descent for a simple function and explain each line.

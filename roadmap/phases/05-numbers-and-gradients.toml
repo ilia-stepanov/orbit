@@ -5,9 +5,9 @@ title = "Numbers, vectors and gradients"
 track = "ML"
 stage = 1
 story = """
-Almost every model in this course is made of the same few things: lists of numbers, tables of numbers, and one rule for improving them a little at a time. In this phase you build those tools by hand in NumPy, the Python library for fast maths on tables of numbers. Nothing here needs more than school maths, and every formula is run with real numbers.
+Almost every model in this course is made of the same few things: lists of numbers, tables of numbers, and one rule for improving them a little at a time. In this phase you build those tools by hand in NumPy, the Python library for fast math on tables of numbers. Nothing here needs more than school math, and every formula is run with real numbers.
 """
-outcome = "You can write maths on whole tables of numbers without loops, and you have written gradient descent, the algorithm that trains the linear models and every neural network in this course."
+outcome = "You can write math on whole tables of numbers without loops, and you have written gradient descent, the algorithm that trains the linear models and every neural network in this course."
 needs = ["llm-basics"]
 needs_note = "Only its first iteration is needed: it sets up the project."
 paper = "Charles Harris and others, *Array programming with NumPy* (Nature, 2020). Why arrays, and how the library works inside."
@@ -28,10 +28,10 @@ terms = "matrix, shape, matrix multiplication, transpose, identity matrix, linea
 ask = "What are the shapes of the result when you multiply two matrices, and what does the product cost?"
 
 [[iteration]]
-title = "Broadcasting: maths without loops"
+title = "Broadcasting: math without loops"
 type = "Scratch"
 do = "Compute the distance between every pair of 5,000 points. The loop takes a minute, the NumPy version a fraction of a second. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory."
-terms = "vectorisation, broadcasting, axis, view and copy, pairwise distance, memory layout"
+terms = "vectorization, broadcasting, axis, view and copy, pairwise distance, memory layout"
 ask = "Rewrite this double loop as one NumPy expression."
 bank = "ML 104 468"
 
@@ -84,6 +84,6 @@ bank = "AI 417; ML 62"
 [[iteration]]
 title = "Review: numbers and gradients"
 type = "Review"
-do = "A quiz on the whole phase and a small mock of the ML coding round: vectorise a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file."
+do = "A quiz on the whole phase and a small mock of the ML coding round: vectorize a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file."
 terms = "ML coding round, blank-file exercise"
 ask = "Implement gradient descent for a simple function and explain each line."

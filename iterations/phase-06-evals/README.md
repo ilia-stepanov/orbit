@@ -31,7 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** golden set, ground truth, test case, coverage, unanswerable question, data split
 - **Interview question:** How do you build a golden dataset for a RAG system?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model).
 - **Question bank:** [DE](../../docs/coverage/de.md) 483 (<5%) · [AI](../../docs/coverage/ai.md) 48 (35%), 168 (40%) · [ML](../../docs/coverage/ml.md) 274 (12%)
 
 ### 061 · Search scores
@@ -40,7 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recall@k, precision@k, MRR (mean reciprocal rank), nDCG, relevance, hit rate
 - **Interview question:** Explain recall@k, MRR and nDCG. Which one would you report, and why?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 19 (45%), 202 (10%) · [ML](../../docs/coverage/ml.md) 95 (10%)
 
 ### 062 · Answer scores ★
@@ -58,7 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LLM-as-judge, rubric, binary and Likert scale, reference answer, judge prompt
 - **Interview question:** How do you design an LLM-as-judge evaluator?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 170 (45%), 172 (15%), 211 (15%) · [ML](../../docs/coverage/ml.md) 273 (15%)
 
 ### 064 · Can we trust the grader? ★
@@ -85,7 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** eval harness, regression test, continuous integration (CI), release gate, threshold, baseline, eval cost
 - **Interview question:** How do you know that a prompt change made things better and not worse?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 179 (30%), 180 (25%), 196 (10%), 201 (15%), 206 (30%), 214 (20%), 434 (15%)
 
 ### 067 · Is the difference real? ★
@@ -94,7 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sample size, variance, standard error, confidence interval, bootstrap, paired comparison, statistical significance, pass@k, non-determinism
 - **Interview question:** Your eval set has 60 questions. How sure can you be that version B is better than version A?
-- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../../iterations/phase-18-statistics/README.md#202--averages-become-bell-shaped).
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../../iterations/phase-18-statistics/README.md#203--averages-become-bell-shaped).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 190 (15%), 213 (15%), 306 (10%) · [ML](../../docs/coverage/ml.md) 107 (6%), 151 (8%), 450 (5%)
 
 ### 068 · Review: evaluation

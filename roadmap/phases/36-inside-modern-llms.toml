@@ -7,7 +7,7 @@ stage = 6
 story = """
 The transformer of 2017 and the models of today differ in a dozen details, and interviewers at model companies ask about each one. In the first half of this phase you upgrade your own GPT with the modern parts and measure what each one gives. In the second half you study how large models behave: why they invent facts, how they learn from examples in the prompt, and what the popular benchmarks do not show.
 """
-outcome = "Your GPT has the parts that current models use (positions by rotation, a simpler normalisation, a gated layer, and attention heads that share their memory), and you can explain each architectural choice of a current language model and each of its typical failures."
+outcome = "Your GPT has the parts that current models use (positions by rotation, a simpler normalization, a gated layer, and attention heads that share their memory), and you can explain each architectural choice of a current language model and each of its typical failures."
 needs = ["our-own-gpt"]
 needs_note = "The second half looks back at the assistant: 'Why models make things up' continues 'Hallucinations: measure and reduce', and 'Learning inside the prompt' continues 'Prompting techniques'."
 paper = "Jianlin Su and others, *RoFormer: Enhanced Transformer with Rotary Position Embedding* (2021)."
@@ -23,7 +23,7 @@ bank = "AI 70; ML 101 221"
 [[iteration]]
 title = "A modern block"
 type = "Evolve"
-do = "Replace the parts of our GPT block with the ones current models use: a simpler normalisation, a gated feed-forward layer, rotary positions. Change one part at a time and keep a table of what each did to the loss."
+do = "Replace the parts of our GPT block with the ones current models use: a simpler normalization, a gated feed-forward layer, rotary positions. Change one part at a time and keep a table of what each did to the loss."
 terms = "RMSNorm, SwiGLU, gated feed-forward layer, role of the feed-forward network, ablation"
 ask = "What is the role of the feed-forward layer in a transformer block?"
 bank = "AI 86 87; ML 218"
@@ -64,14 +64,14 @@ ask = "How do you prove that a change to the architecture really helped?"
 title = "Three shapes of transformer"
 type = "Lab"
 do = "A model that reads in both directions and fills in blanks, a model that writes from left to right, and a model with a reader and a writer. Train a tiny blank-filler next to our GPT and decide which shape fits which task."
-terms = "encoder-only model, decoder-only model, encoder-decoder model, masked language modelling (MLM), BERT, bidirectional attention"
+terms = "encoder-only model, decoder-only model, encoder-decoder model, masked language modeling (MLM), BERT, bidirectional attention"
 ask = "Compare encoder-only, decoder-only and encoder-decoder models. When would you use each?"
 bank = "AI 65; ML 203 210"
 
 [[iteration]]
 title = "Mixture of experts"
 type = "Scratch"
-do = "Give a layer eight small networks in place of one large one, and a switch that sends each token to only two of them. The model has more parameters and does no more work per token. Write the switch, and stop it from sending everything to its favourite."
+do = "Give a layer eight small networks in place of one large one, and a switch that sends each token to only two of them. The model has more parameters and does no more work per token. Write the switch, and stop it from sending everything to its favorite."
 terms = "mixture of experts (MoE), router, top-k routing, load balancing loss, sparse activation"
 ask = "How does a mixture-of-experts layer work, and why does routing need balancing?"
 bank = "AI 80; ML 214"
@@ -103,9 +103,9 @@ bank = "ML 224"
 [[iteration]]
 title = "Looking inside: what the layers know"
 type = "Lab"
-do = "Open our GPT while it runs. Draw what each attention head looks at, read the model's best guess after every layer, and switch single heads off to see which behaviour breaks. A first taste of interpretability: the study of what happens inside a model."
+do = "Open our GPT while it runs. Draw what each attention head looks at, read the model's best guess after every layer, and switch single heads off to see which behavior breaks. A first taste of interpretability: the study of what happens inside a model."
 terms = "interpretability, attention pattern, logit lens, probe, ablation, induction head"
-ask = "How would you find out which part of a model is responsible for a behaviour?"
+ask = "How would you find out which part of a model is responsible for a behavior?"
 bank = "AI 112"
 
 [[iteration]]

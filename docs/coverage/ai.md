@@ -14,14 +14,14 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 2 | Design a RAG system over internal company docs | 55% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
 | 3 | Why RAG instead of stuffing a long context window? | 35% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
 | 4 | Chunking strategies and chunk-size trade-offs | 55% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
-| 5 | Process huge PDFs with tables, scans, layout | 35% | [195](../../iterations/phase-17-retrieval/README.md#195--hard-documents-pdfs-with-tables) |
-| 6 | Keyword (BM25) vs vector search: when each | 45% | [186](../../iterations/phase-17-retrieval/README.md#186--keyword-search-from-scratch-bm25-) |
-| 7 | Hybrid search; fusing scores (RRF) | 40% | [187](../../iterations/phase-17-retrieval/README.md#187--hybrid-search) |
-| 8 | What a cross-encoder reranker adds, at what cost | 40% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-) |
-| 9 | Bi-encoder vs cross-encoder | 25% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-) |
-| 10 | How to choose an embedding model | 35% | [189](../../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) |
+| 5 | Process huge PDFs with tables, scans, layout | 35% | [196](../../iterations/phase-17-retrieval/README.md#196--hard-documents-pdfs-with-tables) |
+| 6 | Keyword (BM25) vs vector search: when each | 45% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
+| 7 | Hybrid search; fusing scores (RRF) | 40% | [188](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) |
+| 8 | What a cross-encoder reranker adds, at what cost | 40% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
+| 9 | Bi-encoder vs cross-encoder | 25% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
+| 10 | How to choose an embedding model | 35% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
 | 11 | Cosine vs dot product vs L2; normalization | 25% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
-| 12 | ANN indexes: HNSW, IVF, PQ | 30% | [190](../../iterations/phase-17-retrieval/README.md#190--how-vector-indexes-work-) |
+| 12 | ANN indexes: HNSW, IVF, PQ | 30% | [191](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) |
 | 13 | Dedicated vector DB vs pgvector/Elastic | 30% | [034](../../iterations/phase-03-rag-basics/README.md#034--keep-the-vectors-in-a-database-) |
 | 14 | Metadata filters, multi-tenancy, ACL in retrieval | 35% | [034](../../iterations/phase-03-rag-basics/README.md#034--keep-the-vectors-in-a-database-) |
 | 15 | Citations and source attribution | 35% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
@@ -30,46 +30,46 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 18 | Retriever or generator problem: how to tell | 40% | [035](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) |
 | 19 | Retrieval metrics: recall@k, MRR, nDCG | 45% | [061](../../iterations/phase-06-evals/README.md#061--search-scores) |
 | 20 | Faithfulness vs answer relevance vs context precision | 35% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
-| 21 | Query rewriting, HyDE, multi-query | 25% | [193](../../iterations/phase-17-retrieval/README.md#193--rewrite-the-question) |
-| 22 | Scale RAG to 10M+ documents | 35% | [191](../../iterations/phase-17-retrieval/README.md#191--pgvector-or-a-vector-database) |
-| 23 | Index freshness: updates, deletes, re-embedding | 30% | [589](../../iterations/phase-48-data-for-ai/README.md#589--fresh-knowledge-updates-and-deletes) |
-| 24 | Embedding model migration without downtime | 15% | [590](../../iterations/phase-48-data-for-ai/README.md#590--change-the-embedding-model-without-downtime) |
-| 25 | Lost-in-the-middle and context ordering | 25% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-) |
+| 21 | Query rewriting, HyDE, multi-query | 25% | [194](../../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) |
+| 22 | Scale RAG to 10M+ documents | 35% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
+| 23 | Index freshness: updates, deletes, re-embedding | 30% | [594](../../iterations/phase-48-data-for-ai/README.md#594--fresh-knowledge-updates-and-deletes) |
+| 24 | Embedding model migration without downtime | 15% | [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
+| 25 | Lost-in-the-middle and context ordering | 25% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
 | 26 | How many chunks; token budget for context | 25% | [032](../../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) |
-| 27 | Semantic caching | 30% | [368](../../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) |
-| 28 | Agentic RAG: retrieval as a tool | 30% | [161](../../iterations/phase-14-agents/README.md#161--the-data-agent-version-one) |
-| 29 | GraphRAG / knowledge graphs: when worth it | 20% | [196](../../iterations/phase-17-retrieval/README.md#196--follow-up-questions-and-multi-step-questions-) |
-| 30 | Multi-hop questions across documents | 20% | [196](../../iterations/phase-17-retrieval/README.md#196--follow-up-questions-and-multi-step-questions-) |
-| 31 | Contextual retrieval, parent-child, late chunking | 15% | [194](../../iterations/phase-17-retrieval/README.md#194--smarter-chunks) |
-| 32 | ColBERT / late interaction trade-offs | 8% | [188](../../iterations/phase-17-retrieval/README.md#188--reranking-) |
-| 33 | Fine-tuning the embedder for a domain | 15% | [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) |
+| 27 | Semantic caching | 30% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
+| 28 | Agentic RAG: retrieval as a tool | 30% | [162](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) |
+| 29 | GraphRAG / knowledge graphs: when worth it | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
+| 30 | Multi-hop questions across documents | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
+| 31 | Contextual retrieval, parent-child, late chunking | 15% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
+| 32 | ColBERT / late interaction trade-offs | 8% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
+| 33 | Fine-tuning the embedder for a domain | 15% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
 | 34 | Structured data: text-to-SQL vs RAG | 20% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
-| 35 | RAG over code repositories | 12% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-) |
-| 36 | Conversational RAG: follow-ups, history condensation | 20% | [196](../../iterations/phase-17-retrieval/README.md#196--follow-up-questions-and-multi-step-questions-) |
+| 35 | RAG over code repositories | 12% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
+| 36 | Conversational RAG: follow-ups, history condensation | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 37 | Detecting unanswerable questions; abstention | 25% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
-| 38 | Latency budget of a RAG request | 30% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-) |
-| 39 | Cost per RAG query and how to cut it | 30% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-) |
+| 38 | Latency budget of a RAG request | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
+| 39 | Cost per RAG query and how to cut it | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 40 | Key trade-offs when designing RAG | 40% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
 | 41 | Prompt template for grounded answers | 25% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
-| 42 | Near-duplicate documents in the index | 10% | [194](../../iterations/phase-17-retrieval/README.md#194--smarter-chunks) |
-| 43 | PII/permission leakage via retrieval | 25% | [192](../../iterations/phase-17-retrieval/README.md#192--search-that-respects-permissions) |
-| 44 | Multilingual retrieval | 10% | [189](../../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) |
-| 45 | Embedding dims, Matryoshka, vector quantization | 15% | [189](../../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) |
-| 46 | Storage math: 100M × 1024-d float32 vectors | 15% | [191](../../iterations/phase-17-retrieval/README.md#191--pgvector-or-a-vector-database) |
-| 47 | Sparse embeddings (SPLADE) vs BM25 | 8% | [186](../../iterations/phase-17-retrieval/README.md#186--keyword-search-from-scratch-bm25-) |
+| 42 | Near-duplicate documents in the index | 10% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
+| 43 | PII/permission leakage via retrieval | 25% | [193](../../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions) |
+| 44 | Multilingual retrieval | 10% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
+| 45 | Embedding dims, Matryoshka, vector quantization | 15% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
+| 46 | Storage math: 100M × 1024-d float32 vectors | 15% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
+| 47 | Sparse embeddings (SPLADE) vs BM25 | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
 | 48 | Building a golden Q&A set for RAG | 35% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) |
-| 49 | Synthetic questions for retrieval eval | 20% | [416](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model) |
+| 49 | Synthetic questions for retrieval eval | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) |
 | 50 | RAG confidently wrong in prod: triage plan | 35% | [035](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) |
 | 51 | Live-code a minimal RAG pipeline | 25% | [032](../../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) |
 | 52 | Cosine kNN search in NumPy | 25% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) |
-| 53 | BM25 scoring from scratch | 8% | [186](../../iterations/phase-17-retrieval/README.md#186--keyword-search-from-scratch-bm25-) |
+| 53 | BM25 scoring from scratch | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
 | 54 | Chunker with overlap | 15% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
 | 55 | RAG over spreadsheets/tabular files | 8% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
-| 56 | Image/table retrieval (multimodal RAG) | 12% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 57 | Time-aware retrieval: recency, versioned docs | 12% | [194](../../iterations/phase-17-retrieval/README.md#194--smarter-chunks) |
-| 58 | Syncing document ACLs into the index | 10% | [591](../../iterations/phase-48-data-for-ai/README.md#591--keep-permissions-in-step) |
-| 59 | Measuring business impact of RAG | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
-| 60 | Build vs buy a RAG platform | 20% | [632](../../iterations/phase-52-scale/README.md#632--build-or-buy-) |
+| 56 | Image/table retrieval (multimodal RAG) | 12% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 57 | Time-aware retrieval: recency, versioned docs | 12% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
+| 58 | Syncing document ACLs into the index | 10% | [596](../../iterations/phase-48-data-for-ai/README.md#596--keep-permissions-in-step) |
+| 59 | Measuring business impact of RAG | 20% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
+| 60 | Build vs buy a RAG platform | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 
 ## AI P2: Language model foundations, prompts and context
 
@@ -80,57 +80,57 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 | 61 | How do LLMs work at a high level? | 55% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
 | 62 | Explain the transformer architecture | 50% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
 | 63 | Self-attention: Q, K, V; why scale by √d | 45% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 64 | Why multiple attention heads | 30% | [382](../../iterations/phase-32-tokens-and-attention/README.md#382--many-heads-) |
-| 65 | Causal masking; decoder-only vs encoder-decoder | 30% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--masks-no-looking-ahead), [429](../../iterations/phase-36-inside-modern-llms/README.md#429--three-shapes-of-transformer-) |
+| 64 | Why multiple attention heads | 30% | [386](../../iterations/phase-32-tokens-and-attention/README.md#386--many-heads-) |
+| 65 | Causal masking; decoder-only vs encoder-decoder | 30% | [385](../../iterations/phase-32-tokens-and-attention/README.md#385--masks-no-looking-ahead), [433](../../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) |
 | 66 | Tokenization, BPE, why subwords | 40% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 67 | What does the model actually receive from a prompt? | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
 | 68 | Tokenizer quirks: letter counting, math, multilingual cost | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 69 | What embeddings are and how they're learned | 35% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
-| 70 | Positional encodings: sinusoidal, learned, RoPE | 25% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--where-am-i-position-), [423](../../iterations/phase-36-inside-modern-llms/README.md#423--rotating-positions-rope) |
+| 70 | Positional encodings: sinusoidal, learned, RoPE | 25% | [387](../../iterations/phase-32-tokens-and-attention/README.md#387--where-am-i-position-), [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
 | 71 | Temperature, top-k, top-p | 50% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 72 | Greedy vs beam search vs sampling | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 73 | Why outputs vary even at temperature 0 | 20% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 74 | Context window: exceeding it, long documents | 45% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
-| 75 | KV cache: what it is, why it speeds decoding | 40% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) |
+| 75 | KV cache: what it is, why it speeds decoding | 40% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
 | 76 | Prefill vs decode; why the first token is slow | 30% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
-| 77 | Attention cost vs sequence length; long-context tricks | 25% | [426](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) |
-| 78 | What FlashAttention optimizes | 20% | [426](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) |
-| 79 | MQA / GQA / MLA trade-offs | 15% | [425](../../iterations/phase-36-inside-modern-llms/README.md#425--fewer-heads-to-remember-grouped-attention) |
-| 80 | MoE: routing, active vs total params | 25% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--mixture-of-experts) |
+| 77 | Attention cost vs sequence length; long-context tricks | 25% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
+| 78 | What FlashAttention optimizes | 20% | [430](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) |
+| 79 | MQA / GQA / MLA trade-offs | 15% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) |
+| 80 | MoE: routing, active vs total params | 25% | [434](../../iterations/phase-36-inside-modern-llms/README.md#434--mixture-of-experts) |
 | 81 | Reasoning models and test-time compute; when to use | 35% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
 | 82 | Pretraining → SFT → RLHF pipeline | 35% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
 | 83 | Why LLMs hallucinate | 45% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 84 | Scaling laws, Chinchilla | 15% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--how-big-should-the-model-be) |
-| 85 | Logprobs and their production uses | 20% | [421](../../iterations/phase-35-online-evals/README.md#421--how-sure-is-the-model) |
-| 86 | LayerNorm vs RMSNorm, pre-norm | 10% | [424](../../iterations/phase-36-inside-modern-llms/README.md#424--a-modern-block) |
-| 87 | SwiGLU / gated FFN activations | 8% | [424](../../iterations/phase-36-inside-modern-llms/README.md#424--a-modern-block) |
-| 88 | Why residual connections | 15% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--the-transformer-block-) |
-| 89 | Cross-entropy loss and perplexity | 20% | [402](../../iterations/phase-34-our-own-gpt/README.md#402--the-loss-of-a-language-model-) |
+| 84 | Scaling laws, Chinchilla | 15% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--how-big-should-the-model-be) |
+| 85 | Logprobs and their production uses | 20% | [425](../../iterations/phase-35-online-evals/README.md#425--how-sure-is-the-model) |
+| 86 | LayerNorm vs RMSNorm, pre-norm | 10% | [428](../../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) |
+| 87 | SwiGLU / gated FFN activations | 8% | [428](../../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) |
+| 88 | Why residual connections | 15% | [388](../../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) |
+| 89 | Cross-entropy loss and perplexity | 20% | [406](../../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) |
 | 90 | Open vs closed weights as an engineer | 30% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 91 | Distillation in the LLM ecosystem | 20% | [470](../../iterations/phase-38-post-training/README.md#470--made-up-data-that-helps) |
-| 92 | Context rot / long-context degradation | 20% | [241](../../iterations/phase-21-agent-platform/README.md#241--short-term-memory-) |
+| 91 | Distillation in the LLM ecosystem | 20% | [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
+| 92 | Context rot / long-context degradation | 20% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
 | 93 | Structured outputs: JSON mode vs constrained decoding | 40% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
 | 94 | How grammar-constrained decoding works | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
 | 95 | Prompting techniques: few-shot, CoT, roles | 45% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
 | 96 | Context engineering: what goes into context and why | 35% | [110](../../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) |
 | 97 | Model ignores instructions: how to debug | 35% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
-| 98 | Prompt caching; structuring prompts for hits | 30% | [248](../../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt) |
+| 98 | Prompt caching; structuring prompts for hits | 30% | [249](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) |
 | 99 | System prompt design and versioning | 25% | [003](../../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) |
 | 100 | Dynamic few-shot example selection | 15% | [111](../../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) |
-| 101 | Prompt compression / context compaction | 15% | [241](../../iterations/phase-21-agent-platform/README.md#241--short-term-memory-) |
+| 101 | Prompt compression / context compaction | 15% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
 | 102 | Prompt brittleness across model versions | 25% | [005](../../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) |
-| 103 | Implement scaled dot-product attention (NumPy) | 25% | [380](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) |
-| 104 | Implement batched causal multi-head attention | 20% | [386](../../iterations/phase-32-tokens-and-attention/README.md#386--drill-attention-from-a-blank-file) |
-| 105 | Implement BPE tokenizer training | 12% | [377](../../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand) |
-| 106 | Implement top-k / top-p sampling | 15% | [408](../../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p) |
-| 107 | Implement a KV-cached generation loop | 10% | [410](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) |
-| 108 | Numerically stable softmax; layernorm | 15% | [077](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-), [283](../../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-) |
-| 109 | Find bugs in a transformer training notebook | 15% | [411](../../iterations/phase-34-our-own-gpt/README.md#411--drill-a-transformer-with-four-bugs) |
-| 110 | Implement beam search | 8% | [409](../../iterations/phase-34-our-own-gpt/README.md#409--beam-search) |
-| 111 | Implement grouped-query attention | 5% | [425](../../iterations/phase-36-inside-modern-llms/README.md#425--fewer-heads-to-remember-grouped-attention) |
-| 112 | Induction heads / interpretability basics | 5% | [434](../../iterations/phase-36-inside-modern-llms/README.md#434--looking-inside-what-the-layers-know) |
-| 113 | ViT / CLIP basics | 12% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 114 | How multimodal LLMs ingest images | 15% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
+| 103 | Implement scaled dot-product attention (NumPy) | 25% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
+| 104 | Implement batched causal multi-head attention | 20% | [390](../../iterations/phase-32-tokens-and-attention/README.md#390--drill-attention-from-a-blank-file) |
+| 105 | Implement BPE tokenizer training | 12% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) |
+| 106 | Implement top-k / top-p sampling | 15% | [412](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) |
+| 107 | Implement a KV-cached generation loop | 10% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
+| 108 | Numerically stable softmax; layernorm | 15% | [077](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-), [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
+| 109 | Find bugs in a transformer training notebook | 15% | [415](../../iterations/phase-34-our-own-gpt/README.md#415--drill-a-transformer-with-four-bugs) |
+| 110 | Implement beam search | 8% | [413](../../iterations/phase-34-our-own-gpt/README.md#413--beam-search) |
+| 111 | Implement grouped-query attention | 5% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) |
+| 112 | Induction heads / interpretability basics | 5% | [438](../../iterations/phase-36-inside-modern-llms/README.md#438--looking-inside-what-the-layers-know) |
+| 113 | ViT / CLIP basics | 12% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 114 | How multimodal LLMs ingest images | 15% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 115 | A recent AI paper/development you care about | 35% | [026](../../iterations/phase-02-first-model/README.md#026--how-to-read-a-paper) |
 
 ## AI P3: Agents, tools and MCP
@@ -139,56 +139,56 @@ Questions 116–165. In one interview loop you can expect about 11.7 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 116 | What makes a system agentic? | 55% | [155](../../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) |
-| 117 | Agent components beyond the LLM | 45% | [155](../../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) |
-| 118 | How function/tool calling works | 45% | [154](../../iterations/phase-14-agents/README.md#154--function-calling-) |
-| 119 | How agents choose which tool | 30% | [154](../../iterations/phase-14-agents/README.md#154--function-calling-) |
-| 120 | When an agent is the wrong solution; workflow vs agent | 40% | [156](../../iterations/phase-14-agents/README.md#156--workflow-or-agent-) |
-| 121 | ReAct vs plan-and-execute | 30% | [160](../../iterations/phase-14-agents/README.md#160--think-first-or-act-first) |
-| 122 | Detecting and stopping infinite loops | 30% | [157](../../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) |
-| 123 | Termination: step, time, budget limits | 25% | [157](../../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) |
-| 124 | Tool failures, retries, idempotency | 35% | [158](../../iterations/phase-14-agents/README.md#158--when-tools-fail) |
-| 125 | Designing tool schemas models use correctly | 25% | [159](../../iterations/phase-14-agents/README.md#159--tools-the-model-uses-correctly) |
-| 126 | Too many tools: tool retrieval/selection | 15% | [159](../../iterations/phase-14-agents/README.md#159--tools-the-model-uses-correctly) |
-| 127 | What MCP is: host, client, server | 30% | [239](../../iterations/phase-21-agent-platform/README.md#239--mcp-tools-as-servers) |
-| 128 | MCP vs direct function calling; when not MCP | 20% | [239](../../iterations/phase-21-agent-platform/README.md#239--mcp-tools-as-servers) |
-| 129 | MCP transports and auth (OAuth, token audience) | 10% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-over-the-network) |
-| 130 | Agent memory: short/long-term, episodic | 35% | [241](../../iterations/phase-21-agent-platform/README.md#241--short-term-memory-) |
-| 131 | Design cross-conversation memory (ChatGPT-style) | 20% | [242](../../iterations/phase-21-agent-platform/README.md#242--long-term-memory) |
-| 132 | Multi-agent: when worth it, orchestration patterns | 35% | [247](../../iterations/phase-21-agent-platform/README.md#247--a-team-of-agents) |
-| 133 | Design a multi-agent system | 20% | [247](../../iterations/phase-21-agent-platform/README.md#247--a-team-of-agents) |
-| 134 | State and checkpointing for long-running agents | 20% | [243](../../iterations/phase-21-agent-platform/README.md#243--state-and-checkpoints) |
-| 135 | Human-in-the-loop approvals | 25% | [244](../../iterations/phase-21-agent-platform/README.md#244--ask-a-human-) |
-| 136 | Sandboxing tool/code execution | 25% | [245](../../iterations/phase-21-agent-platform/README.md#245--a-sandbox-for-code) |
-| 137 | Biggest security risks of tool-using agents | 35% | [290](../../iterations/phase-25-ai-security/README.md#290--prompt-injection-) |
-| 138 | Lethal trifecta and data exfiltration | 15% | [295](../../iterations/phase-25-ai-security/README.md#295--how-data-leaks-out) |
-| 139 | Tool poisoning, confused deputy in MCP | 10% | [295](../../iterations/phase-25-ai-security/README.md#295--how-data-leaks-out) |
-| 140 | Least-privilege permissions for agents | 25% | [294](../../iterations/phase-25-ai-security/README.md#294--least-privilege) |
-| 141 | Evaluating agents: success, tool accuracy, trajectories | 35% | [413](../../iterations/phase-35-online-evals/README.md#413--evaluating-agents-) |
-| 142 | Trajectory vs outcome evaluation | 20% | [413](../../iterations/phase-35-online-evals/README.md#413--evaluating-agents-) |
-| 143 | Monitoring and tracing agents in production | 30% | [163](../../iterations/phase-14-agents/README.md#163--see-what-the-agent-did-tracing-) |
-| 144 | Controlling agent cost and latency | 25% | [163](../../iterations/phase-14-agents/README.md#163--see-what-the-agent-did-tracing-) |
-| 145 | Where tool-use and retrieval race; observable failures | 10% | [163](../../iterations/phase-14-agents/README.md#163--see-what-the-agent-did-tracing-) |
-| 146 | Agent that triages tickets, drafts replies, escalates | 35% | [497](../../iterations/phase-40-product/README.md#497--sort-draft-escalate) |
-| 147 | Design a code-review agent | 15% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) |
-| 148 | Multi-step workflow agent (scheduling, email) | 15% | [164](../../iterations/phase-14-agents/README.md#164--review-agents-) |
-| 149 | Design a browser/computer-use agent | 10% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) |
-| 150 | Architecture of a coding agent (Claude Code/Cursor) | 20% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) |
-| 151 | Implement a tool-calling agent loop from scratch | 25% | [155](../../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) |
-| 152 | Tool loop with structured-output validation | 20% | [155](../../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) |
-| 153 | Fix an agent stuck in a loop (debug task) | 10% | [157](../../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) |
-| 154 | LangGraph/frameworks vs plain code | 25% | [246](../../iterations/phase-21-agent-platform/README.md#246--our-own-loop-or-a-framework) |
-| 155 | Explain agents to non-technical stakeholders | 20% | [156](../../iterations/phase-14-agents/README.md#156--workflow-or-agent-) |
-| 156 | Parallel tool calls and dependencies | 10% | [159](../../iterations/phase-14-agents/README.md#159--tools-the-model-uses-correctly) |
-| 157 | Context management in long runs (compaction, subagents) | 20% | [241](../../iterations/phase-21-agent-platform/README.md#241--short-term-memory-) |
-| 158 | Self-correction / reflection | 20% | [158](../../iterations/phase-14-agents/README.md#158--when-tools-fail) |
-| 159 | Compounding error over many steps | 20% | [157](../../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) |
-| 160 | Deterministic replay and testing of agents | 15% | [414](../../iterations/phase-35-online-evals/README.md#414--replay-the-same-run-again) |
-| 161 | A2A / agent interoperability protocols | 8% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-over-the-network) |
-| 162 | Routing planning to reasoning vs small models | 12% | [160](../../iterations/phase-14-agents/README.md#160--think-first-or-act-first) |
-| 163 | Guardrails for irreversible agent actions | 20% | [244](../../iterations/phase-21-agent-platform/README.md#244--ask-a-human-) |
-| 164 | Where to draw the autonomy boundary | 15% | [244](../../iterations/phase-21-agent-platform/README.md#244--ask-a-human-) |
-| 165 | Agent platform shared by many teams | 12% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) |
+| 116 | What makes a system agentic? | 55% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
+| 117 | Agent components beyond the LLM | 45% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
+| 118 | How function/tool calling works | 45% | [155](../../iterations/phase-14-agents/README.md#155--function-calling-) |
+| 119 | How agents choose which tool | 30% | [155](../../iterations/phase-14-agents/README.md#155--function-calling-) |
+| 120 | When an agent is the wrong solution; workflow vs agent | 40% | [157](../../iterations/phase-14-agents/README.md#157--workflow-or-agent-) |
+| 121 | ReAct vs plan-and-execute | 30% | [161](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first) |
+| 122 | Detecting and stopping infinite loops | 30% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 123 | Termination: step, time, budget limits | 25% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 124 | Tool failures, retries, idempotency | 35% | [159](../../iterations/phase-14-agents/README.md#159--when-tools-fail) |
+| 125 | Designing tool schemas models use correctly | 25% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
+| 126 | Too many tools: tool retrieval/selection | 15% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
+| 127 | What MCP is: host, client, server | 30% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
+| 128 | MCP vs direct function calling; when not MCP | 20% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
+| 129 | MCP transports and auth (OAuth, token audience) | 10% | [241](../../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) |
+| 130 | Agent memory: short/long-term, episodic | 35% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
+| 131 | Design cross-conversation memory (ChatGPT-style) | 20% | [243](../../iterations/phase-21-agent-platform/README.md#243--long-term-memory) |
+| 132 | Multi-agent: when worth it, orchestration patterns | 35% | [248](../../iterations/phase-21-agent-platform/README.md#248--a-team-of-agents) |
+| 133 | Design a multi-agent system | 20% | [248](../../iterations/phase-21-agent-platform/README.md#248--a-team-of-agents) |
+| 134 | State and checkpointing for long-running agents | 20% | [244](../../iterations/phase-21-agent-platform/README.md#244--state-and-checkpoints) |
+| 135 | Human-in-the-loop approvals | 25% | [245](../../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) |
+| 136 | Sandboxing tool/code execution | 25% | [246](../../iterations/phase-21-agent-platform/README.md#246--a-sandbox-for-code) |
+| 137 | Biggest security risks of tool-using agents | 35% | [291](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) |
+| 138 | Lethal trifecta and data exfiltration | 15% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
+| 139 | Tool poisoning, confused deputy in MCP | 10% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
+| 140 | Least-privilege permissions for agents | 25% | [295](../../iterations/phase-25-ai-security/README.md#295--least-privilege) |
+| 141 | Evaluating agents: success, tool accuracy, trajectories | 35% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
+| 142 | Trajectory vs outcome evaluation | 20% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
+| 143 | Monitoring and tracing agents in production | 30% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
+| 144 | Controlling agent cost and latency | 25% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
+| 145 | Where tool-use and retrieval race; observable failures | 10% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
+| 146 | Agent that triages tickets, drafts replies, escalates | 35% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
+| 147 | Design a code-review agent | 15% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
+| 148 | Multi-step workflow agent (scheduling, email) | 15% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
+| 149 | Design a browser/computer-use agent | 10% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
+| 150 | Architecture of a coding agent (Claude Code/Cursor) | 20% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
+| 151 | Implement a tool-calling agent loop from scratch | 25% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
+| 152 | Tool loop with structured-output validation | 20% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
+| 153 | Fix an agent stuck in a loop (debug task) | 10% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 154 | LangGraph/frameworks vs plain code | 25% | [247](../../iterations/phase-21-agent-platform/README.md#247--our-own-loop-or-a-framework) |
+| 155 | Explain agents to non-technical stakeholders | 20% | [157](../../iterations/phase-14-agents/README.md#157--workflow-or-agent-) |
+| 156 | Parallel tool calls and dependencies | 10% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
+| 157 | Context management in long runs (compaction, subagents) | 20% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
+| 158 | Self-correction / reflection | 20% | [159](../../iterations/phase-14-agents/README.md#159--when-tools-fail) |
+| 159 | Compounding error over many steps | 20% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 160 | Deterministic replay and testing of agents | 15% | [418](../../iterations/phase-35-online-evals/README.md#418--replay-the-same-run-again) |
+| 161 | A2A / agent interoperability protocols | 8% | [241](../../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) |
+| 162 | Routing planning to reasoning vs small models | 12% | [161](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first) |
+| 163 | Guardrails for irreversible agent actions | 20% | [245](../../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) |
+| 164 | Where to draw the autonomy boundary | 15% | [245](../../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) |
+| 165 | Agent platform shared by many teams | 12% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
 
 ## AI P4: Evaluation
 
@@ -206,43 +206,43 @@ Questions 166–215. In one interview loop you can expect about 11.3 of them.
 | 173 | Pairwise comparison and position bias | 15% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
 | 174 | Detecting and mitigating hallucinations | 60% | [065](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) |
 | 175 | Measuring hallucination rate in production | 30% | [065](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) |
-| 176 | Offline vs online evaluation | 35% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
-| 177 | Testing a new model before full rollout | 35% | [417](../../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) |
-| 178 | A/B testing LLM features: metrics, sample size | 30% | [417](../../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) |
+| 176 | Offline vs online evaluation | 35% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
+| 177 | Testing a new model before full rollout | 35% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
+| 178 | A/B testing LLM features: metrics, sample size | 30% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
 | 179 | Regression suite for prompts in CI | 30% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 180 | Evals as a release gate | 25% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 181 | Benchmark limits and contamination | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) |
-| 182 | Has the model memorized our eval set? | 8% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) |
+| 181 | Benchmark limits and contamination | 20% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
+| 182 | Has the model memorized our eval set? | 8% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 183 | Are BLEU/ROUGE/BERTScore useful? | 20% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
-| 184 | Evaluating summarization; preventing factual errors | 25% | [415](../../iterations/phase-35-online-evals/README.md#415--long-conversations-and-summaries), [500](../../iterations/phase-40-product/README.md#500--summaries-of-long-texts) |
+| 184 | Evaluating summarization; preventing factual errors | 25% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries), [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
 | 185 | Ensuring consistent, accurate outputs | 30% | [113](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) |
-| 186 | Evaluating multi-turn conversations | 20% | [415](../../iterations/phase-35-online-evals/README.md#415--long-conversations-and-summaries) |
-| 187 | Explicit and implicit user feedback signals | 20% | [419](../../iterations/phase-35-online-evals/README.md#419--feedback-from-users), [663](../../iterations/phase-56-capstone/README.md#663--the-feedback-loop) |
+| 186 | Evaluating multi-turn conversations | 20% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries) |
+| 187 | Explicit and implicit user feedback signals | 20% | [423](../../iterations/phase-35-online-evals/README.md#423--feedback-from-users), [669](../../iterations/phase-56-capstone/README.md#669--the-feedback-loop) |
 | 188 | Annotation and inter-annotator agreement | 15% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 189 | Synthetic eval data and its risks | 15% | [416](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model) |
+| 189 | Synthetic eval data and its risks | 15% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) |
 | 190 | Significance with small eval sets | 15% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
-| 191 | Eval scores up but users complain: now what? | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) |
+| 191 | Eval scores up but users complain: now what? | 20% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 192 | Precision/recall for LLM classifiers | 20% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 193 | Calibration and abstention thresholds | 15% | [421](../../iterations/phase-35-online-evals/README.md#421--how-sure-is-the-model) |
-| 194 | Eval drift; when to retire evals | 10% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) |
-| 195 | Operational and business metrics for AI | 35% | [375](../../iterations/phase-31-llmops/README.md#375--review-llmops-) |
+| 193 | Calibration and abstention thresholds | 15% | [425](../../iterations/phase-35-online-evals/README.md#425--how-sure-is-the-model) |
+| 194 | Eval drift; when to retire evals | 10% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
+| 195 | Operational and business metrics for AI | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 196 | Managing eval cost | 10% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 197 | Same model as generator and judge? | 10% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 198 | Design an org-wide eval platform | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
-| 199 | Red-teaming / adversarial testing | 20% | [296](../../iterations/phase-25-ai-security/README.md#296--red-teaming) |
-| 200 | Safety evals: toxicity, bias | 15% | [297](../../iterations/phase-25-ai-security/README.md#297--harmful-and-unfair-output) |
+| 198 | Design an org-wide eval platform | 20% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
+| 199 | Red-teaming / adversarial testing | 20% | [297](../../iterations/phase-25-ai-security/README.md#297--red-teaming) |
+| 200 | Safety evals: toxicity, bias | 15% | [298](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) |
 | 201 | Code a small eval harness with a judge | 15% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 202 | Compute recall@k / nDCG in code | 10% | [061](../../iterations/phase-06-evals/README.md#061--search-scores) |
-| 203 | Evaluating voice/multimodal outputs | 8% | [499](../../iterations/phase-40-product/README.md#499--voice-) |
-| 204 | Online guardrail metrics vs offline evals | 8% | [292](../../iterations/phase-25-ai-security/README.md#292--guardrails-) |
-| 205 | Canary and shadow deployments for LLMs | 20% | [418](../../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout) |
+| 203 | Evaluating voice/multimodal outputs | 8% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
+| 204 | Online guardrail metrics vs offline evals | 8% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
+| 205 | Canary and shadow deployments for LLMs | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
 | 206 | How to know a prompt change helped | 30% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 207 | Slice-based failure analysis | 12% | [112](../../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) |
-| 208 | Agent metrics: tool selection, action advancement | 15% | [413](../../iterations/phase-35-online-evals/README.md#413--evaluating-agents-) |
+| 208 | Agent metrics: tool selection, action advancement | 15% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
 | 209 | Evaluating retrieval and generation separately | 25% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
 | 210 | Human vs automatic evaluation trade-offs | 20% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
 | 211 | Rubric design for judge prompts | 15% | [063](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) |
-| 212 | Goodhart: overfitting to evals | 12% | [420](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) |
+| 212 | Goodhart: overfitting to evals | 12% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 213 | Non-determinism: multiple samples, pass@k | 15% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
 | 214 | Tools: LangSmith, Langfuse, Braintrust, Ragas | 20% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 215 | Defining success metrics before building | 25% | [059](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) |
@@ -253,56 +253,56 @@ Questions 216–265. In one interview loop you can expect about 8.4 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 216 | How do you reduce latency in GenAI apps? | 50% | [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
+| 216 | How do you reduce latency in GenAI apps? | 50% | [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
 | 217 | TTFT vs TPOT vs throughput; percentiles | 30% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) |
 | 218 | Implementing streaming responses | 30% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) |
 | 219 | Why decode is memory-bound | 15% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) |
-| 220 | Static vs continuous batching | 20% | [475](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) |
-| 221 | PagedAttention and vLLM | 20% | [477](../../iterations/phase-39-llm-inference/README.md#477--from-our-loop-to-an-inference-engine) |
-| 222 | Derive KV-cache size; compute for a 70B model | 15% | [472](../../iterations/phase-39-llm-inference/README.md#472--memory-for-a-70b-model) |
+| 220 | Static vs continuous batching | 20% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
+| 221 | PagedAttention and vLLM | 20% | [482](../../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) |
+| 222 | Derive KV-cache size; compute for a 70B model | 15% | [477](../../iterations/phase-39-llm-inference/README.md#477--memory-for-a-70b-model) |
 | 223 | GPU memory to serve 70B in FP16/INT8 | 25% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) |
-| 224 | GPU memory to fine-tune 7B: full vs LoRA | 15% | [456](../../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) |
-| 225 | Quantization: INT8/INT4/FP8, GPTQ vs AWQ | 30% | [478](../../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model) |
-| 226 | Measuring quantization quality loss | 15% | [478](../../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model) |
-| 227 | Speculative decoding and when it fails | 20% | [479](../../iterations/phase-39-llm-inference/README.md#479--guess-ahead-speculative-decoding) |
-| 228 | Tensor vs pipeline vs data parallelism | 15% | [480](../../iterations/phase-39-llm-inference/README.md#480--one-model-on-several-cards) |
-| 229 | Self-host vs API: cost break-even | 35% | [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) |
+| 224 | GPU memory to fine-tune 7B: full vs LoRA | 15% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
+| 225 | Quantization: INT8/INT4/FP8, GPTQ vs AWQ | 30% | [483](../../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model) |
+| 226 | Measuring quantization quality loss | 15% | [483](../../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model) |
+| 227 | Speculative decoding and when it fails | 20% | [484](../../iterations/phase-39-llm-inference/README.md#484--guess-ahead-speculative-decoding) |
+| 228 | Tensor vs pipeline vs data parallelism | 15% | [485](../../iterations/phase-39-llm-inference/README.md#485--one-model-on-several-cards) |
+| 229 | Self-host vs API: cost break-even | 35% | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
 | 230 | Estimating cost per request/token | 30% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
-| 231 | Server-side prefix caching | 15% | [248](../../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt) |
-| 232 | GPU autoscaling, cold starts, capacity | 20% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-) |
-| 233 | vLLM vs TGI vs TensorRT-LLM vs SGLang | 15% | [477](../../iterations/phase-39-llm-inference/README.md#477--from-our-loop-to-an-inference-engine) |
-| 234 | Routing small/large models to cut cost | 35% | [370](../../iterations/phase-31-llmops/README.md#370--a-small-model-or-a-large-one) |
-| 235 | Distillation for latency/cost | 20% | [349](../../iterations/phase-29-generative-and-small-models/README.md#349--small-enough-for-production) |
-| 236 | Disaggregated prefill/decode | 8% | [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
-| 237 | Multi-LoRA serving | 8% | [484](../../iterations/phase-39-llm-inference/README.md#484--many-adapters-on-one-base) |
-| 238 | Design an LLM inference platform | 20% | [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 239 | Multi-region inference with a TTFT SLA | 10% | [489](../../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) |
-| 240 | Image-generation pipeline for millions | 8% | [492](../../iterations/phase-39-llm-inference/README.md#492--review-serving-language-models) |
-| 241 | HBM bandwidth, arithmetic intensity, roofline | 10% | [474](../../iterations/phase-39-llm-inference/README.md#474--the-speed-limit-of-a-card) |
-| 242 | GPU memory hierarchy | 8% | [301](../../iterations/phase-26-gpus-and-training-runs/README.md#301--what-a-gpu-is-good-at) |
+| 231 | Server-side prefix caching | 15% | [249](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) |
+| 232 | GPU autoscaling, cold starts, capacity | 20% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-) |
+| 233 | vLLM vs TGI vs TensorRT-LLM vs SGLang | 15% | [482](../../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) |
+| 234 | Routing small/large models to cut cost | 35% | [373](../../iterations/phase-31-llmops/README.md#373--a-small-model-or-a-large-one) |
+| 235 | Distillation for latency/cost | 20% | [352](../../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production) |
+| 236 | Disaggregated prefill/decode | 8% | [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 237 | Multi-LoRA serving | 8% | [489](../../iterations/phase-39-llm-inference/README.md#489--many-adapters-on-one-base) |
+| 238 | Design an LLM inference platform | 20% | [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 239 | Multi-region inference with a TTFT SLA | 10% | [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
+| 240 | Image-generation pipeline for millions | 8% | [497](../../iterations/phase-39-llm-inference/README.md#497--review-serving-language-models) |
+| 241 | HBM bandwidth, arithmetic intensity, roofline | 10% | [479](../../iterations/phase-39-llm-inference/README.md#479--the-speed-limit-of-a-card) |
+| 242 | GPU memory hierarchy | 8% | [302](../../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) |
 | 243 | Why GPUs rather than CPUs for inference | 10% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) |
-| 244 | Batch vs real-time inference workloads | 15% | [374](../../iterations/phase-31-llmops/README.md#374--slow-work-in-the-background) |
-| 245 | Throughput vs latency; goodput | 15% | [475](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) |
-| 246 | KV-cache quantization/offloading | 8% | [481](../../iterations/phase-39-llm-inference/README.md#481--cache-tricks) |
-| 247 | Cost of long-context serving | 12% | [472](../../iterations/phase-39-llm-inference/README.md#472--memory-for-a-70b-model) |
-| 248 | Edge / on-device inference | 10% | [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) |
-| 249 | Model versioning and rollout | 20% | [418](../../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout) |
-| 250 | KV-aware load balancing | 8% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-) |
-| 251 | Handling a 10x traffic spike | 20% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-) |
-| 252 | Scale an AI chat feature to 1M DAU | 25% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 253 | Profiling slow inference | 15% | [473](../../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) |
-| 254 | Embedding service at scale: batching | 12% | [490](../../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service) |
-| 255 | Timeouts and cancellation in streaming | 8% | [493](../../iterations/phase-40-product/README.md#493--the-api-service) |
-| 256 | Fine-tuned small model vs prompted large model cost | 20% | [457](../../iterations/phase-38-post-training/README.md#457--four-ways-to-adapt-a-model-) |
-| 257 | Estimate GPUs needed for X QPS | 15% | [488](../../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-) |
-| 258 | Deploy a large model: GPUs, versioning, caching | 20% | [492](../../iterations/phase-39-llm-inference/README.md#492--review-serving-language-models) |
-| 259 | Toy continuous-batching scheduler | 5% | [475](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) |
-| 260 | Batch embedding requests in code | 5% | [490](../../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service) |
-| 261 | Inference unit economics dashboard | 15% | [369](../../iterations/phase-31-llmops/README.md#369--budgets-and-who-spent-what) |
+| 244 | Batch vs real-time inference workloads | 15% | [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
+| 245 | Throughput vs latency; goodput | 15% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
+| 246 | KV-cache quantization/offloading | 8% | [486](../../iterations/phase-39-llm-inference/README.md#486--cache-tricks) |
+| 247 | Cost of long-context serving | 12% | [477](../../iterations/phase-39-llm-inference/README.md#477--memory-for-a-70b-model) |
+| 248 | Edge / on-device inference | 10% | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
+| 249 | Model versioning and rollout | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
+| 250 | KV-aware load balancing | 8% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-) |
+| 251 | Handling a 10x traffic spike | 20% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-) |
+| 252 | Scale an AI chat feature to 1M DAU | 25% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 253 | Profiling slow inference | 15% | [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 254 | Embedding service at scale: batching | 12% | [495](../../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service) |
+| 255 | Timeouts and cancellation in streaming | 8% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
+| 256 | Fine-tuned small model vs prompted large model cost | 20% | [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
+| 257 | Estimate GPUs needed for X QPS | 15% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-) |
+| 258 | Deploy a large model: GPUs, versioning, caching | 20% | [497](../../iterations/phase-39-llm-inference/README.md#497--review-serving-language-models) |
+| 259 | Toy continuous-batching scheduler | 5% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
+| 260 | Batch embedding requests in code | 5% | [495](../../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service) |
+| 261 | Inference unit economics dashboard | 15% | [372](../../iterations/phase-31-llmops/README.md#372--budgets-and-who-spent-what) |
 | 262 | Latency/cost impact of reasoning models | 15% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
 | 263 | Latency overhead of structured outputs | 5% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
-| 264 | Choosing GPU types for a workload | 10% | [483](../../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) |
-| 265 | Fast LLM-powered autocomplete | 10% | [576](../../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) |
+| 264 | Choosing GPU types for a workload | 10% | [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
+| 265 | Fast LLM-powered autocomplete | 10% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
 
 ## AI P6: Fine-tuning and machine learning foundations
 
@@ -311,55 +311,55 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 266 | When to fine-tune vs prompt vs RAG | 55% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
-| 267 | A case where you would NOT fine-tune | 25% | [457](../../iterations/phase-38-post-training/README.md#457--four-ways-to-adapt-a-model-) |
+| 267 | A case where you would NOT fine-tune | 25% | [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
 | 268 | Pretraining vs fine-tuning | 30% | [004](../../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) |
-| 269 | SFT data: format, size, quality | 25% | [455](../../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-) |
-| 270 | How LoRA works (math) | 30% | [454](../../iterations/phase-38-post-training/README.md#454--lora-by-hand-) |
-| 271 | QLoRA: why 4-bit, NF4 | 20% | [456](../../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) |
-| 272 | LoRA rank, alpha, target modules | 12% | [454](../../iterations/phase-38-post-training/README.md#454--lora-by-hand-) |
-| 273 | LoRA vs full FT vs other PEFT | 20% | [458](../../iterations/phase-38-post-training/README.md#458--soft-prompts) |
-| 274 | Catastrophic forgetting and mitigation | 20% | [459](../../iterations/phase-38-post-training/README.md#459--forgetting-) |
-| 275 | RLHF: reward model + PPO | 20% | [464](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) |
-| 276 | DPO vs RLHF | 15% | [465](../../iterations/phase-38-post-training/README.md#465--dpo-preferences-without-a-judge-) |
-| 277 | GRPO and RL with verifiable rewards | 10% | [466](../../iterations/phase-38-post-training/README.md#466--rewards-you-can-check) |
-| 278 | Why SFT before DPO | 8% | [465](../../iterations/phase-38-post-training/README.md#465--dpo-preferences-without-a-judge-) |
-| 279 | Turning production logs into FT data | 15% | [455](../../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-), [663](../../iterations/phase-56-capstone/README.md#663--the-feedback-loop) |
-| 280 | Synthetic FT data; model collapse | 12% | [455](../../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-) |
-| 281 | Distilling a large model into a small one | 20% | [470](../../iterations/phase-38-post-training/README.md#470--made-up-data-that-helps) |
-| 282 | Evaluating a fine-tune; general regressions | 20% | [456](../../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) |
-| 283 | Overfitting signs; LR and epochs | 15% | [453](../../iterations/phase-38-post-training/README.md#453--too-many-passes) |
-| 284 | Fine-tuning embedders/rerankers | 10% | [336](../../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) |
-| 285 | Provider FT API vs self-hosted training | 15% | [457](../../iterations/phase-38-post-training/README.md#457--four-ways-to-adapt-a-model-) |
-| 286 | Plan: fine-tune 13B on one A100 | 8% | [456](../../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) |
-| 287 | Fine-tuning for tool use/structured output | 10% | [485](../../iterations/phase-39-llm-inference/README.md#485--serve-the-fine-tuned-model) |
-| 288 | Governance of FT data: PII, licensing | 12% | [455](../../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-) |
-| 289 | Constitutional AI / RLAIF | 8% | [468](../../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model) |
+| 269 | SFT data: format, size, quality | 25% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
+| 270 | How LoRA works (math) | 30% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
+| 271 | QLoRA: why 4-bit, NF4 | 20% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
+| 272 | LoRA rank, alpha, target modules | 12% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
+| 273 | LoRA vs full FT vs other PEFT | 20% | [463](../../iterations/phase-38-post-training/README.md#463--soft-prompts) |
+| 274 | Catastrophic forgetting and mitigation | 20% | [464](../../iterations/phase-38-post-training/README.md#464--forgetting-) |
+| 275 | RLHF: reward model + PPO | 20% | [469](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) |
+| 276 | DPO vs RLHF | 15% | [470](../../iterations/phase-38-post-training/README.md#470--dpo-preferences-without-a-judge-) |
+| 277 | GRPO and RL with verifiable rewards | 10% | [471](../../iterations/phase-38-post-training/README.md#471--rewards-you-can-check) |
+| 278 | Why SFT before DPO | 8% | [470](../../iterations/phase-38-post-training/README.md#470--dpo-preferences-without-a-judge-) |
+| 279 | Turning production logs into FT data | 15% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-), [669](../../iterations/phase-56-capstone/README.md#669--the-feedback-loop) |
+| 280 | Synthetic FT data; model collapse | 12% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
+| 281 | Distilling a large model into a small one | 20% | [475](../../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) |
+| 282 | Evaluating a fine-tune; general regressions | 20% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
+| 283 | Overfitting signs; LR and epochs | 15% | [458](../../iterations/phase-38-post-training/README.md#458--too-many-passes) |
+| 284 | Fine-tuning embedders/rerankers | 10% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
+| 285 | Provider FT API vs self-hosted training | 15% | [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
+| 286 | Plan: fine-tune 13B on one A100 | 8% | [461](../../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) |
+| 287 | Fine-tuning for tool use/structured output | 10% | [490](../../iterations/phase-39-llm-inference/README.md#490--serve-the-fine-tuned-model) |
+| 288 | Governance of FT data: PII, licensing | 12% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
+| 289 | Constitutional AI / RLAIF | 8% | [473](../../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model) |
 | 290 | BF16 vs FP16 mixed precision | 12% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) |
-| 291 | Gradient checkpointing and accumulation | 8% | [304](../../iterations/phase-26-gpus-and-training-runs/README.md#304--bigger-batches-than-fit-), [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--trade-time-for-memory) |
-| 292 | FSDP / DeepSpeed ZeRO basics | 8% | [628](../../iterations/phase-52-scale/README.md#628--sharing-the-weights-zero-and-fsdp) |
-| 293 | Design a fine-tuning pipeline (MLOps) | 15% | [485](../../iterations/phase-39-llm-inference/README.md#485--serve-the-fine-tuned-model) |
+| 291 | Gradient checkpointing and accumulation | 8% | [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--bigger-batches-than-fit-), [306](../../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) |
+| 292 | FSDP / DeepSpeed ZeRO basics | 8% | [634](../../iterations/phase-52-scale/README.md#634--sharing-the-weights-zero-and-fsdp) |
+| 293 | Design a fine-tuning pipeline (MLOps) | 15% | [490](../../iterations/phase-39-llm-inference/README.md#490--serve-the-fine-tuned-model) |
 | 294 | Bias-variance trade-off | 20% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
 | 295 | Precision/recall/F1; when accuracy misleads | 25% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
-| 296 | Overfitting and regularization | 20% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
+| 296 | Overfitting and regularization | 20% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 297 | Data leakage examples | 12% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
-| 298 | Gradient descent, Adam, LR schedules | 15% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--optimisers-by-hand-momentum-and-adam-) |
-| 299 | Vanishing/exploding gradients | 10% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) |
+| 298 | Gradient descent, Adam, LR schedules | 15% | [279](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) |
+| 299 | Vanishing/exploding gradients | 10% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) |
 | 300 | Train/val/test, cross-validation | 12% | [100](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) |
 | 301 | Class imbalance | 12% | [098](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) |
 | 302 | Logistic regression from scratch | 8% | [073](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) |
-| 303 | NN training loop in NumPy/PyTorch | 12% | [277](../../iterations/phase-24-training-deep-nets/README.md#277--the-training-loop-properly) |
-| 304 | Vectorized k-means / kNN | 12% | [224](../../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours), [237](../../iterations/phase-20-classic-toolbox/README.md#237--drill-k-means-from-a-blank-file) |
-| 305 | Hypothesis testing, p-values | 12% | [203](../../iterations/phase-18-statistics/README.md#203--p-values-and-two-kinds-of-error-) |
+| 303 | NN training loop in NumPy/PyTorch | 12% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--the-training-loop-properly) |
+| 304 | Vectorized k-means / kNN | 12% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors), [238](../../iterations/phase-20-classic-toolbox/README.md#238--drill-k-means-from-a-blank-file) |
+| 305 | Hypothesis testing, p-values | 12% | [204](../../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) |
 | 306 | Confidence intervals, bootstrap | 10% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
-| 307 | Activation functions: sigmoid→ReLU→GELU | 10% | [281](../../iterations/phase-24-training-deep-nets/README.md#281--activations) |
-| 308 | Dropout, batch norm | 10% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-), [284](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) |
+| 307 | Activation functions: sigmoid→ReLU→GELU | 10% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--activations) |
+| 308 | Dropout, batch norm | 10% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-), [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 309 | ROC-AUC vs PR-AUC | 10% | [097](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) |
-| 310 | GBDT vs NN on tabular data | 8% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--review-trees-and-boosting) |
-| 311 | Feature engineering vs representation learning | 8% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--review-pictures-sequences-and-embeddings) |
-| 312 | Detecting data/concept drift | 15% | [596](../../iterations/phase-49-monitoring-and-retraining/README.md#596--the-world-moved-drift-by-hand-) |
-| 313 | Classic ML design: fraud detection | 15% | [586](../../iterations/phase-47-feature-platform/README.md#586--fraud-in-real-time) |
-| 314 | Probability puzzle / Bayes | 8% | [200](../../iterations/phase-18-statistics/README.md#200--bayes-rule-the-medical-test) |
-| 315 | Classifier with noisy labels (coding) | 8% | [184](../../iterations/phase-16-features-and-data/README.md#184--wrong-labels) |
+| 310 | GBDT vs NN on tabular data | 8% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 311 | Feature engineering vs representation learning | 8% | [342](../../iterations/phase-28-vision-sequences-embeddings/README.md#342--review-pictures-sequences-and-embeddings) |
+| 312 | Detecting data/concept drift | 15% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) |
+| 313 | Classic ML design: fraud detection | 15% | [591](../../iterations/phase-47-feature-platform/README.md#591--fraud-in-real-time) |
+| 314 | Probability puzzle / Bayes | 8% | [201](../../iterations/phase-18-statistics/README.md#201--bayes-rule-the-medical-test) |
+| 315 | Classifier with noisy labels (coding) | 8% | [185](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) |
 
 ## AI P7: The gateway, LLMOps and safety
 
@@ -367,55 +367,55 @@ Questions 316–365. In one interview loop you can expect about 9.5 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 316 | What is an LLM gateway and why | 25% | [364](../../iterations/phase-31-llmops/README.md#364--the-llm-gateway-) |
-| 317 | Rate limiting/throttling for LLM APIs | 25% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-) |
-| 318 | Fallbacks and graceful degradation on outages | 30% | [367](../../iterations/phase-31-llmops/README.md#367--fallbacks-and-circuit-breakers) |
+| 316 | What is an LLM gateway and why | 25% | [367](../../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) |
+| 317 | Rate limiting/throttling for LLM APIs | 25% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
+| 318 | Fallbacks and graceful degradation on outages | 30% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) |
 | 319 | Retries, backoff, idempotency for LLM calls | 25% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
-| 320 | Semantic cache: design, invalidation, risks | 30% | [368](../../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) |
-| 321 | Exact vs semantic caching | 15% | [368](../../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) |
-| 322 | Logging and tracing LLM apps (OpenTelemetry) | 30% | [371](../../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-) |
-| 323 | Monitoring a model in production | 35% | [371](../../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-) |
-| 324 | Budgeting and capping LLM spend | 25% | [369](../../iterations/phase-31-llmops/README.md#369--budgets-and-who-spent-what) |
-| 325 | Cost attribution per tenant/feature | 12% | [369](../../iterations/phase-31-llmops/README.md#369--budgets-and-who-spent-what), [494](../../iterations/phase-40-product/README.md#494--login-tenants-and-quotas) |
-| 326 | CI/CD for AI vs traditional | 25% | [372](../../iterations/phase-31-llmops/README.md#372--prompts-as-code-) |
-| 327 | Feature flags in AI deployments | 12% | [372](../../iterations/phase-31-llmops/README.md#372--prompts-as-code-) |
-| 328 | Prompt registry and versioning | 20% | [372](../../iterations/phase-31-llmops/README.md#372--prompts-as-code-) |
-| 329 | Managing API keys and secrets | 12% | [298](../../iterations/phase-25-ai-security/README.md#298--poisoned-data-stolen-keys-and-abuse) |
-| 330 | Vendor lock-in; multi-provider abstraction | 20% | [364](../../iterations/phase-31-llmops/README.md#364--the-llm-gateway-) |
-| 331 | Handling provider model deprecations | 12% | [364](../../iterations/phase-31-llmops/README.md#364--the-llm-gateway-) |
-| 332 | Queues and async batch LLM jobs | 15% | [374](../../iterations/phase-31-llmops/README.md#374--slow-work-in-the-background) |
-| 333 | Design a company-wide LLM gateway | 15% | [364](../../iterations/phase-31-llmops/README.md#364--the-llm-gateway-) |
-| 334 | Circuit breakers and timeouts | 15% | [367](../../iterations/phase-31-llmops/README.md#367--fallbacks-and-circuit-breakers) |
-| 335 | SLOs for LLM features | 15% | [373](../../iterations/phase-31-llmops/README.md#373--promises-and-incidents) |
-| 336 | Prompt injection: direct vs indirect | 45% | [290](../../iterations/phase-25-ai-security/README.md#290--prompt-injection-) |
-| 337 | Defending against injection and jailbreaks | 40% | [291](../../iterations/phase-25-ai-security/README.md#291--defending-against-injection-) |
-| 338 | Jailbreak vs prompt injection | 15% | [290](../../iterations/phase-25-ai-security/README.md#290--prompt-injection-) |
-| 339 | Guardrails: when and how (input/output) | 35% | [292](../../iterations/phase-25-ai-security/README.md#292--guardrails-) |
-| 340 | PII in prompts and logs | 30% | [293](../../iterations/phase-25-ai-security/README.md#293--personal-data-in-prompts-and-logs) |
-| 341 | OWASP LLM Top 10 | 15% | [299](../../iterations/phase-25-ai-security/README.md#299--audit-logs-and-the-rules) |
-| 342 | System-prompt leakage; no secrets in prompts | 15% | [295](../../iterations/phase-25-ai-security/README.md#295--how-data-leaks-out) |
-| 343 | Sending regulated data to a closed API | 15% | [293](../../iterations/phase-25-ai-security/README.md#293--personal-data-in-prompts-and-logs) |
-| 344 | Content moderation pipeline | 25% | [292](../../iterations/phase-25-ai-security/README.md#292--guardrails-) |
+| 320 | Semantic cache: design, invalidation, risks | 30% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
+| 321 | Exact vs semantic caching | 15% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
+| 322 | Logging and tracing LLM apps (OpenTelemetry) | 30% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
+| 323 | Monitoring a model in production | 35% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
+| 324 | Budgeting and capping LLM spend | 25% | [372](../../iterations/phase-31-llmops/README.md#372--budgets-and-who-spent-what) |
+| 325 | Cost attribution per tenant/feature | 12% | [372](../../iterations/phase-31-llmops/README.md#372--budgets-and-who-spent-what), [499](../../iterations/phase-40-product/README.md#499--login-tenants-and-quotas) |
+| 326 | CI/CD for AI vs traditional | 25% | [375](../../iterations/phase-31-llmops/README.md#375--prompts-as-code-) |
+| 327 | Feature flags in AI deployments | 12% | [375](../../iterations/phase-31-llmops/README.md#375--prompts-as-code-) |
+| 328 | Prompt registry and versioning | 20% | [375](../../iterations/phase-31-llmops/README.md#375--prompts-as-code-) |
+| 329 | Managing API keys and secrets | 12% | [299](../../iterations/phase-25-ai-security/README.md#299--poisoned-data-stolen-keys-and-abuse) |
+| 330 | Vendor lock-in; multi-provider abstraction | 20% | [367](../../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) |
+| 331 | Handling provider model deprecations | 12% | [367](../../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) |
+| 332 | Queues and async batch LLM jobs | 15% | [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
+| 333 | Design a company-wide LLM gateway | 15% | [367](../../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) |
+| 334 | Circuit breakers and timeouts | 15% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) |
+| 335 | SLOs for LLM features | 15% | [376](../../iterations/phase-31-llmops/README.md#376--promises-and-incidents) |
+| 336 | Prompt injection: direct vs indirect | 45% | [291](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) |
+| 337 | Defending against injection and jailbreaks | 40% | [292](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) |
+| 338 | Jailbreak vs prompt injection | 15% | [291](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) |
+| 339 | Guardrails: when and how (input/output) | 35% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
+| 340 | PII in prompts and logs | 30% | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
+| 341 | OWASP LLM Top 10 | 15% | [300](../../iterations/phase-25-ai-security/README.md#300--audit-logs-and-the-rules) |
+| 342 | System-prompt leakage; no secrets in prompts | 15% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
+| 343 | Sending regulated data to a closed API | 15% | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
+| 344 | Content moderation pipeline | 25% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
 | 345 | Validating outputs before execution (SQL, code) | 20% | [107](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) |
-| 346 | Insecure output handling: markdown/link exfiltration | 10% | [295](../../iterations/phase-25-ai-security/README.md#295--how-data-leaks-out) |
-| 347 | Data poisoning and supply chain | 8% | [298](../../iterations/phase-25-ai-security/README.md#298--poisoned-data-stolen-keys-and-abuse) |
-| 348 | AI governance: audit logs, EU AI Act | 12% | [299](../../iterations/phase-25-ai-security/README.md#299--audit-logs-and-the-rules) |
-| 349 | Bias and fairness | 15% | [297](../../iterations/phase-25-ai-security/README.md#297--harmful-and-unfair-output) |
-| 350 | Velocity vs safety; delaying a launch under pressure | 20% | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-) |
-| 351 | Watermarking / detecting AI content | 5% | [297](../../iterations/phase-25-ai-security/README.md#297--harmful-and-unfair-output) |
-| 352 | Multi-tenant isolation | 12% | [294](../../iterations/phase-25-ai-security/README.md#294--least-privilege), [494](../../iterations/phase-40-product/README.md#494--login-tenants-and-quotas) |
-| 353 | Abuse detection on LLM endpoints | 8% | [298](../../iterations/phase-25-ai-security/README.md#298--poisoned-data-stolen-keys-and-abuse) |
-| 354 | Regression tests for injection defenses | 10% | [291](../../iterations/phase-25-ai-security/README.md#291--defending-against-injection-) |
-| 355 | Designing a red-team program | 8% | [296](../../iterations/phase-25-ai-security/README.md#296--red-teaming) |
-| 356 | Incident response for an AI failure | 20% | [373](../../iterations/phase-31-llmops/README.md#373--promises-and-incidents) |
-| 357 | What to log for RAG observability | 20% | [371](../../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-) |
-| 358 | Input distribution drift in LLM apps | 15% | [371](../../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-) |
-| 359 | Handling 429s and quotas at scale | 15% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-) |
+| 346 | Insecure output handling: markdown/link exfiltration | 10% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
+| 347 | Data poisoning and supply chain | 8% | [299](../../iterations/phase-25-ai-security/README.md#299--poisoned-data-stolen-keys-and-abuse) |
+| 348 | AI governance: audit logs, EU AI Act | 12% | [300](../../iterations/phase-25-ai-security/README.md#300--audit-logs-and-the-rules) |
+| 349 | Bias and fairness | 15% | [298](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) |
+| 350 | Velocity vs safety; delaying a launch under pressure | 20% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
+| 351 | Watermarking / detecting AI content | 5% | [298](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) |
+| 352 | Multi-tenant isolation | 12% | [295](../../iterations/phase-25-ai-security/README.md#295--least-privilege), [499](../../iterations/phase-40-product/README.md#499--login-tenants-and-quotas) |
+| 353 | Abuse detection on LLM endpoints | 8% | [299](../../iterations/phase-25-ai-security/README.md#299--poisoned-data-stolen-keys-and-abuse) |
+| 354 | Regression tests for injection defenses | 10% | [292](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) |
+| 355 | Designing a red-team program | 8% | [297](../../iterations/phase-25-ai-security/README.md#297--red-teaming) |
+| 356 | Incident response for an AI failure | 20% | [376](../../iterations/phase-31-llmops/README.md#376--promises-and-incidents) |
+| 357 | What to log for RAG observability | 20% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
+| 358 | Input distribution drift in LLM apps | 15% | [374](../../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) |
+| 359 | Handling 429s and quotas at scale | 15% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
 | 360 | Criteria for choosing a model | 35% | [008](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) |
-| 361 | Kill-switch and rollback for LLM features | 8% | [367](../../iterations/phase-31-llmops/README.md#367--fallbacks-and-circuit-breakers) |
-| 362 | Docker/K8s for AI services | 20% | [501](../../iterations/phase-40-product/README.md#501--one-command-starts-everything-) |
-| 363 | AI platform roadmap for an org | 10% | [620](../../iterations/phase-51-platform-at-scale/README.md#620--a-platform-for-many-teams) |
-| 364 | Retention/deletion of chat logs (GDPR) | 12% | [293](../../iterations/phase-25-ai-security/README.md#293--personal-data-in-prompts-and-logs) |
+| 361 | Kill-switch and rollback for LLM features | 8% | [370](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) |
+| 362 | Docker/K8s for AI services | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
+| 363 | AI platform roadmap for an org | 10% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
+| 364 | Retention/deletion of chat logs (GDPR) | 12% | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
 | 365 | Code an LLM client with retries, timeouts, fallback | 20% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
 
 ## AI P8: AI system design and backend
@@ -424,51 +424,51 @@ Questions 366–410. In one interview loop you can expect about 8.2 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 366 | Design a customer-support chatbot | 45% | [496](../../iterations/phase-40-product/README.md#496--the-support-assistant-) |
-| 367 | Design ChatGPT / an LLM chat service | 30% | [495](../../iterations/phase-40-product/README.md#495--the-chat-page) |
-| 368 | LLM chat with retrieval and tool use | 25% | [161](../../iterations/phase-14-agents/README.md#161--the-data-agent-version-one) |
-| 369 | Enterprise search assistant with per-stage evals | 30% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-) |
-| 370 | Perplexity-like real-time search | 15% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 371 | Copilot-like coding assistant | 20% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 372 | Document processing (payslips, IDs) | 20% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 373 | Clinical notes → insurance billing | 8% | [500](../../iterations/phase-40-product/README.md#500--summaries-of-long-texts) |
-| 374 | Legal contract generation with compliance | 10% | [500](../../iterations/phase-40-product/README.md#500--summaries-of-long-texts) |
-| 375 | Real-time voice agent: latency budget | 20% | [499](../../iterations/phase-40-product/README.md#499--voice-) |
-| 376 | Voice: turn detection and barge-in | 12% | [499](../../iterations/phase-40-product/README.md#499--voice-) |
-| 377 | Cascade STT→LLM→TTS vs speech-to-speech | 12% | [499](../../iterations/phase-40-product/README.md#499--voice-) |
-| 378 | Hospital voice assistant (noise, privacy) | 8% | [499](../../iterations/phase-40-product/README.md#499--voice-) |
-| 379 | Content/policy violation detection | 20% | [297](../../iterations/phase-25-ai-security/README.md#297--harmful-and-unfair-output) |
-| 380 | AI recommendation system | 15% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 381 | Semantic search over 750M profiles <500ms | 8% | [576](../../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) |
-| 382 | Internal Slack HR bot | 12% | [497](../../iterations/phase-40-product/README.md#497--sort-draft-escalate) |
-| 383 | LLM email assistant (triage, drafts) | 8% | [497](../../iterations/phase-40-product/README.md#497--sort-draft-escalate) |
-| 384 | Meeting summarization | 10% | [500](../../iterations/phase-40-product/README.md#500--summaries-of-long-texts) |
+| 366 | Design a customer-support chatbot | 45% | [501](../../iterations/phase-40-product/README.md#501--the-support-assistant-) |
+| 367 | Design ChatGPT / an LLM chat service | 30% | [500](../../iterations/phase-40-product/README.md#500--the-chat-page) |
+| 368 | LLM chat with retrieval and tool use | 25% | [162](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) |
+| 369 | Enterprise search assistant with per-stage evals | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
+| 370 | Perplexity-like real-time search | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 371 | Copilot-like coding assistant | 20% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 372 | Document processing (payslips, IDs) | 20% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 373 | Clinical notes → insurance billing | 8% | [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
+| 374 | Legal contract generation with compliance | 10% | [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
+| 375 | Real-time voice agent: latency budget | 20% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
+| 376 | Voice: turn detection and barge-in | 12% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
+| 377 | Cascade STT→LLM→TTS vs speech-to-speech | 12% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
+| 378 | Hospital voice assistant (noise, privacy) | 8% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
+| 379 | Content/policy violation detection | 20% | [298](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) |
+| 380 | AI recommendation system | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 381 | Semantic search over 750M profiles <500ms | 8% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
+| 382 | Internal Slack HR bot | 12% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
+| 383 | LLM email assistant (triage, drafts) | 8% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
+| 384 | Meeting summarization | 10% | [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
 | 385 | Text-to-SQL analytics assistant | 15% | [108](../../iterations/phase-10-text-to-sql/README.md#108--text-to-sql-version-one), [109](../../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) |
-| 386 | Image-understanding product | 10% | [498](../../iterations/phase-40-product/README.md#498--documents-with-pictures-) |
-| 387 | AI tutor / mock interviewer | 5% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 388 | Distributed search: 1B docs, 1M QPS | 15% | [576](../../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) |
-| 389 | Classic SD (URL shortener, payments, webhooks) | 40% | [575](../../iterations/phase-46-backend-systems/README.md#575--review-classic-system-design-) |
-| 390 | Design a rate limiter | 20% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-) |
-| 391 | Distributed cache / KV store | 15% | [568](../../iterations/phase-46-backend-systems/README.md#568--from-our-own-store-to-redis) |
-| 392 | Message queues: when, which | 20% | [374](../../iterations/phase-31-llmops/README.md#374--slow-work-in-the-background) |
-| 393 | SQL vs NoSQL for AI workloads | 20% | [569](../../iterations/phase-46-backend-systems/README.md#569--sql-or-nosql-chat-history-three-ways) |
-| 394 | Consistency, CAP, idempotency | 15% | [571](../../iterations/phase-46-backend-systems/README.md#571--cap-consistency-and-idempotency) |
-| 395 | Sharding and replication | 15% | [570](../../iterations/phase-46-backend-systems/README.md#570--copies-and-shards) |
-| 396 | WebSocket vs SSE for streaming | 15% | [493](../../iterations/phase-40-product/README.md#493--the-api-service) |
-| 397 | API design for LLM products (async jobs) | 15% | [493](../../iterations/phase-40-product/README.md#493--the-api-service) |
-| 398 | Ingestion pipelines: batch vs streaming | 15% | [588](../../iterations/phase-48-data-for-ai/README.md#588--the-knowledge-pipeline) |
-| 399 | Data quality and lineage for AI | 10% | [588](../../iterations/phase-48-data-for-ai/README.md#588--the-knowledge-pipeline) |
-| 400 | Web crawler design | 10% | [572](../../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler) |
-| 401 | Your framework for AI system design | 40% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 402 | Cost-latency-quality triangle | 35% | [375](../../iterations/phase-31-llmops/README.md#375--review-llmops-) |
-| 403 | AI app from kickoff to deployment | 20% | [501](../../iterations/phase-40-product/README.md#501--one-command-starts-everything-) |
-| 404 | Back-of-envelope estimates for AI systems | 25% | [492](../../iterations/phase-39-llm-inference/README.md#492--review-serving-language-models) |
+| 386 | Image-understanding product | 10% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
+| 387 | AI tutor / mock interviewer | 5% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 388 | Distributed search: 1B docs, 1M QPS | 15% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
+| 389 | Classic SD (URL shortener, payments, webhooks) | 40% | [580](../../iterations/phase-46-backend-systems/README.md#580--review-classic-system-design-) |
+| 390 | Design a rate limiter | 20% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
+| 391 | Distributed cache / KV store | 15% | [573](../../iterations/phase-46-backend-systems/README.md#573--from-our-own-store-to-redis) |
+| 392 | Message queues: when, which | 20% | [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
+| 393 | SQL vs NoSQL for AI workloads | 20% | [574](../../iterations/phase-46-backend-systems/README.md#574--sql-or-nosql-chat-history-three-ways) |
+| 394 | Consistency, CAP, idempotency | 15% | [576](../../iterations/phase-46-backend-systems/README.md#576--cap-consistency-and-idempotency) |
+| 395 | Sharding and replication | 15% | [575](../../iterations/phase-46-backend-systems/README.md#575--copies-and-shards) |
+| 396 | WebSocket vs SSE for streaming | 15% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
+| 397 | API design for LLM products (async jobs) | 15% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
+| 398 | Ingestion pipelines: batch vs streaming | 15% | [593](../../iterations/phase-48-data-for-ai/README.md#593--the-knowledge-pipeline) |
+| 399 | Data quality and lineage for AI | 10% | [593](../../iterations/phase-48-data-for-ai/README.md#593--the-knowledge-pipeline) |
+| 400 | Web crawler design | 10% | [577](../../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler) |
+| 401 | Your framework for AI system design | 40% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 402 | Cost-latency-quality triangle | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
+| 403 | AI app from kickoff to deployment | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
+| 404 | Back-of-envelope estimates for AI systems | 25% | [497](../../iterations/phase-39-llm-inference/README.md#497--review-serving-language-models) |
 | 405 | What happens when the model is wrong | 35% | [113](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) |
-| 406 | Build vs buy; vendor selection | 20% | [632](../../iterations/phase-52-scale/README.md#632--build-or-buy-) |
-| 407 | Prototype → production migration plan | 20% | [501](../../iterations/phase-40-product/README.md#501--one-command-starts-everything-) |
-| 408 | Untrusted input and tool permissions | 15% | [291](../../iterations/phase-25-ai-security/README.md#291--defending-against-injection-) |
-| 409 | Caching and reuse design round | 15% | [368](../../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) |
-| 410 | Classic: chess game / cloud IDE | 8% | [573](../../iterations/phase-46-backend-systems/README.md#573--drill-design-for-change) |
+| 406 | Build vs buy; vendor selection | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
+| 407 | Prototype → production migration plan | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
+| 408 | Untrusted input and tool permissions | 15% | [292](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) |
+| 409 | Caching and reuse design round | 15% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
+| 410 | Classic: chess game / cloud IDE | 8% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
 
 ## AI P9: Coding
 
@@ -477,18 +477,18 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 411 | LeetCode medium: arrays/hash maps | 60% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
-| 412 | Graphs BFS/DFS (grid simulation) | 35% | [330](../../iterations/phase-28-vision-sequences-embeddings/README.md#330--drill-islands-on-a-grid-) |
-| 413 | Trees and recursion | 30% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) |
+| 412 | Graphs BFS/DFS (grid simulation) | 35% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
+| 413 | Trees and recursion | 30% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
 | 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
-| 415 | Intervals, sorting, merging sorted lists | 20% | [138](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) |
-| 416 | Implement a trie | 12% | [555](../../iterations/phase-45-search-and-ads/README.md#555--drill-a-trie-and-autocomplete) |
+| 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
 | 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) |
-| 418 | Sliding window / two pointers | 25% | [197](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) |
-| 419 | LRU cache | 15% | [124](../../iterations/phase-11-ship-the-first-model/README.md#124--drill-an-lru-cache-) |
-| 420 | In-memory DB with TTL/transactions (progressive) | 15% | [567](../../iterations/phase-46-backend-systems/README.md#567--drill-a-key-value-store-levels-three-and-four) |
-| 421 | Multi-level bank system | 10% | [647](../../iterations/phase-54-coding-gym/README.md#647--drill-a-bank-system-levels-one-and-two) |
-| 422 | Implement a rate limiter | 15% | [366](../../iterations/phase-31-llmops/README.md#366--rate-limiting-) |
-| 423 | Concurrent web crawler | 10% | [572](../../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler) |
+| 418 | Sliding window / two pointers | 25% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
+| 419 | LRU cache | 15% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 420 | In-memory DB with TTL/transactions (progressive) | 15% | [572](../../iterations/phase-46-backend-systems/README.md#572--drill-a-key-value-store-levels-three-and-four) |
+| 421 | Multi-level bank system | 10% | [653](../../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) |
+| 422 | Implement a rate limiter | 15% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
+| 423 | Concurrent web crawler | 10% | [577](../../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler) |
 | 424 | Python asyncio and the event loop | 25% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
 | 425 | Threads vs processes vs asyncio; GIL | 20% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
 | 426 | Concurrent LLM calls with semaphore/backoff | 15% | [007](../../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) |
@@ -496,28 +496,28 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 428 | Type hints and pydantic validation | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
 | 429 | Data manipulation (pandas group-by) | 20% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
 | 430 | Writing SQL queries | 20% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
-| 431 | AI-assisted round: direct, verify, explain | 35% | [650](../../iterations/phase-54-coding-gym/README.md#650--with-an-assistant-fix-a-repository-you-do-not-know-) |
-| 432 | Multi-file codebase: fix, extend, optimize | 25% | [650](../../iterations/phase-54-coding-gym/README.md#650--with-an-assistant-fix-a-repository-you-do-not-know-) |
-| 433 | Reviewing a (possibly AI-written) PR | 15% | [651](../../iterations/phase-54-coding-gym/README.md#651--with-an-assistant-add-a-feature) |
+| 431 | AI-assisted round: direct, verify, explain | 35% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
+| 432 | Multi-file codebase: fix, extend, optimize | 25% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
+| 433 | Reviewing a (possibly AI-written) PR | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 434 | Testing non-deterministic LLM code | 15% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 435 | Matrix prefix products / parallel scan | 5% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
 | 436 | Vectorized 1-NN rewritten as a linear layer | 5% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) |
 | 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
 | 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) |
-| 439 | Streaming SSE token parser | 5% | [493](../../iterations/phase-40-product/README.md#493--the-api-service) |
+| 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
 | 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
 | 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
-| 442 | Linked lists | 12% | [124](../../iterations/phase-11-ship-the-first-model/README.md#124--drill-an-lru-cache-) |
-| 443 | OOP design for an extensible system | 20% | [573](../../iterations/phase-46-backend-systems/README.md#573--drill-design-for-change) |
+| 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 443 | OOP design for an extensible system | 20% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
 | 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
 | 445 | Take-home: build a small RAG/agent | 35% | [036](../../iterations/phase-03-rag-basics/README.md#036--drill-build-a-rag-from-an-empty-file-) |
 | 446 | Defending your take-home | 30% | [036](../../iterations/phase-03-rag-basics/README.md#036--drill-build-a-rag-from-an-empty-file-) |
-| 447 | Git workflows | 8% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data) |
-| 448 | How you use AI coding tools (Cursor, Claude Code) | 25% | [651](../../iterations/phase-54-coding-gym/README.md#651--with-an-assistant-add-a-feature) |
-| 449 | Debugging a flaky production issue live | 10% | [373](../../iterations/phase-31-llmops/README.md#373--promises-and-incidents) |
-| 450 | JS event loop / full-stack basics | 10% | [495](../../iterations/phase-40-product/README.md#495--the-chat-page) |
+| 447 | Git workflows | 8% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 448 | How you use AI coding tools (Cursor, Claude Code) | 25% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
+| 449 | Debugging a flaky production issue live | 10% | [376](../../iterations/phase-31-llmops/README.md#376--promises-and-incidents) |
+| 450 | JS event loop / full-stack basics | 10% | [500](../../iterations/phase-40-product/README.md#500--the-chat-page) |
 
-## AI P10: Behavioural questions, leadership and the project deep dive
+## AI P10: Behavioral questions, leadership and the project deep dive
 
 Questions 451–500. In one interview loop you can expect about 19.0 of them.
 
@@ -526,50 +526,50 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 451 | Tell me about yourself | 95% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |
 | 452 | Why this company / why AI? | 90% | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) |
 | 453 | Walk me through an AI project end-to-end | 85% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
-| 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [669](../../iterations/phase-56-capstone/README.md#669--the-project-deep-dive) |
+| 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 455 | Your actual role; who made decisions | 50% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
 | 456 | Why that approach over alternatives | 55% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
-| 457 | What went wrong; what you'd change | 50% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-), [668](../../iterations/phase-56-capstone/README.md#668--decisions-that-aged-well-and-badly) |
-| 458 | Business problem and impact | 45% | [375](../../iterations/phase-31-llmops/README.md#375--review-llmops-) |
-| 459 | Reducing cost/latency of a production AI system | 35% | [375](../../iterations/phase-31-llmops/README.md#375--review-llmops-) |
-| 460 | Conflict with a colleague/stakeholder | 60% | [164](../../iterations/phase-14-agents/README.md#164--review-agents-) |
-| 461 | A failure and what you learned | 60% | [198](../../iterations/phase-17-retrieval/README.md#198--review-retrieval-) |
-| 462 | Disagree and commit; pushing back | 45% | [249](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) |
-| 463 | Handling an ambiguous problem | 50% | [139](../../iterations/phase-12-data-modeling/README.md#139--review-the-data-modeling-round-) |
+| 457 | What went wrong; what you'd change | 50% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
+| 458 | Business problem and impact | 45% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
+| 459 | Reducing cost/latency of a production AI system | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
+| 460 | Conflict with a colleague/stakeholder | 60% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
+| 461 | A failure and what you learned | 60% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
+| 462 | Disagree and commit; pushing back | 45% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
+| 463 | Handling an ambiguous problem | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
 | 464 | Deadline: quality vs speed trade-off | 40% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) |
-| 465 | Mentoring others | 40% | [325](../../iterations/phase-27-data-quality-governance/README.md#325--review-governance-) |
-| 466 | Influence without authority across teams | 55% | [223](../../iterations/phase-19-lakehouse/README.md#223--review-the-lakehouse-) |
-| 467 | Setting multi-quarter technical direction | 45% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--review-the-staff-round-) |
-| 468 | Driving a cross-team project to completion | 45% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--review-the-staff-round-) |
-| 469 | Saying no / descoping | 25% | [659](../../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) |
-| 470 | Feedback you received and acted on | 35% | [422](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) |
-| 471 | Building something against your values | 15% | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-) |
-| 472 | What AI safety means to you | 20% | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-) |
-| 473 | Defend a view most people you respect reject | 12% | [671](../../iterations/phase-56-capstone/README.md#671--mock-interview-ai-engineering) |
+| 465 | Mentoring others | 40% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) |
+| 466 | Influence without authority across teams | 55% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
+| 467 | Setting multi-quarter technical direction | 45% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |
+| 468 | Driving a cross-team project to completion | 45% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |
+| 469 | Saying no / descoping | 25% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 470 | Feedback you received and acted on | 35% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
+| 471 | Building something against your values | 15% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
+| 472 | What AI safety means to you | 20% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
+| 473 | Defend a view most people you respect reject | 12% | [677](../../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) |
 | 474 | A hard prompt-engineering problem you solved | 20% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
-| 475 | Optimizing a process for scale/efficiency | 25% | [275](../../iterations/phase-23-spark/README.md#275--review-spark-) |
-| 476 | A production incident you owned | 40% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-) |
-| 477 | Prioritizing technical debt | 25% | [524](../../iterations/phase-42-database-internals/README.md#524--review-inside-the-database) |
+| 475 | Optimizing a process for scale/efficiency | 25% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-) |
+| 476 | A production incident you owned | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
+| 477 | Prioritizing technical debt | 25% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |
 | 478 | Raising the bar: standards, design reviews | 25% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
-| 479 | Contribution to hiring | 15% | [658](../../iterations/phase-55-stories/README.md#658--leading-without-a-title) |
-| 480 | Explaining a technical decision to executives | 30% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 481 | Handling a pivot / changed priorities | 25% | [451](../../iterations/phase-37-stream-processing-cdc/README.md#451--review-streaming-design) |
-| 482 | Biggest measurable impact | 40% | [275](../../iterations/phase-23-spark/README.md#275--review-spark-), [666](../../iterations/phase-56-capstone/README.md#666--the-final-benchmark) |
-| 483 | Side projects built with AI | 25% | [671](../../iterations/phase-56-capstone/README.md#671--mock-interview-ai-engineering) |
-| 484 | Where you see yourself in 3–5 years | 35% | [661](../../iterations/phase-55-stories/README.md#661--the-recruiter-call) |
-| 485 | How you evaluate a new AI tool before adopting | 20% | [632](../../iterations/phase-52-scale/README.md#632--build-or-buy-) |
-| 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [661](../../iterations/phase-55-stories/README.md#661--the-recruiter-call) |
-| 487 | Compensation expectations | 80% | [139](../../iterations/phase-12-data-modeling/README.md#139--review-the-data-modeling-round-), [661](../../iterations/phase-55-stories/README.md#661--the-recruiter-call) |
-| 488 | Making the ROI case for an AI investment | 20% | [632](../../iterations/phase-52-scale/README.md#632--build-or-buy-) |
+| 479 | Contribution to hiring | 15% | [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
+| 480 | Explaining a technical decision to executives | 30% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 481 | Handling a pivot / changed priorities | 25% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
+| 482 | Biggest measurable impact | 40% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [672](../../iterations/phase-56-capstone/README.md#672--the-final-benchmark) |
+| 483 | Side projects built with AI | 25% | [677](../../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) |
+| 484 | Where you see yourself in 3–5 years | 35% | [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 485 | How you evaluate a new AI tool before adopting | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
+| 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 487 | Compensation expectations | 80% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 488 | Making the ROI case for an AI investment | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 | 489 | Getting a team to adopt evals/new practice | 30% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
-| 490 | Handling an underperforming teammate | 15% | [657](../../iterations/phase-55-stories/README.md#657--people) |
-| 491 | Working with PM, design, data science | 25% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 492 | Customer-facing technical conversation | 15% | [502](../../iterations/phase-40-product/README.md#502--review-product-design-) |
-| 493 | Raising an ethical concern about a product | 20% | [300](../../iterations/phase-25-ai-security/README.md#300--review-safety-) |
+| 490 | Handling an underperforming teammate | 15% | [663](../../iterations/phase-55-stories/README.md#663--people) |
+| 491 | Working with PM, design, data science | 25% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 492 | Customer-facing technical conversation | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
+| 493 | Raising an ethical concern about a product | 20% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
 | 494 | Deciding with incomplete data | 30% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) |
-| 495 | Scaling AI practices across teams | 20% | [636](../../iterations/phase-52-scale/README.md#636--a-platform-that-others-use) |
-| 496 | Going beyond your scope / ownership | 30% | [398](../../iterations/phase-33-kafka/README.md#398--review-streaming-basics-) |
-| 497 | How you prioritize a roadmap | 20% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--review-the-staff-round-) |
-| 498 | An architecture decision that aged well/badly | 20% | [668](../../iterations/phase-56-capstone/README.md#668--decisions-that-aged-well-and-badly) |
-| 499 | 30–45 min presentation of a past project | 25% | [669](../../iterations/phase-56-capstone/README.md#669--the-project-deep-dive) |
+| 495 | Scaling AI practices across teams | 20% | [642](../../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) |
+| 496 | Going beyond your scope / ownership | 30% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
+| 497 | How you prioritize a roadmap | 20% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |
+| 498 | An architecture decision that aged well/badly | 20% | [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
+| 499 | 30–45 min presentation of a past project | 25% | [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 500 | Explain a complex concept simply | 20% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |

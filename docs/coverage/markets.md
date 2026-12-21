@@ -18,38 +18,38 @@ These 40 iterations carry 34% of the questions you can expect there.
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 1.17 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.58 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
-| 075 | [Regularisation: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.55 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.37 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.32 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.68 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.44 |
-| 138 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.35 |
-| 139 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#139--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 0.28 |
-| 142 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) | Drill | 13 · Trees, forests and boosting | 0.29 |
-| 164 | [Review: agents](../../iterations/phase-14-agents/README.md#164--review-agents-) | Review | 14 · From chat to agent | 0.44 |
-| 177 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.44 |
-| 197 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) | Drill | 17 · Better search | 0.35 |
-| 227 | [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-) | Drill | 20 · The rest of the classic toolbox | 0.28 |
-| 249 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) | Review | 21 · The agent platform | 0.33 |
-| 275 | [Review: Spark](../../iterations/phase-23-spark/README.md#275--review-spark-) | Review | 23 · Big data: Spark | 0.60 |
-| 282 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.32 |
-| 284 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.34 |
-| 309 | [Two GPUs, then eight](../../iterations/phase-26-gpus-and-training-runs/README.md#309--two-gpus-then-eight-) | Build | 26 · GPUs and training runs | 0.28 |
-| 380 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.60 |
-| 410 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.30 |
-| 420 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.32 |
-| 422 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) | Review | 35 · Quality in production | 0.34 |
-| 426 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.31 |
-| 496 | [The support assistant](../../iterations/phase-40-product/README.md#496--the-support-assistant-) | Build | 40 · The product | 0.32 |
-| 502 | [Review: product design](../../iterations/phase-40-product/README.md#502--review-product-design-) | Review | 40 · The product | 0.69 |
-| 504 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.56 |
-| 509 | [Two towers](../../iterations/phase-41-candidates/README.md#509--two-towers-) | Build | 41 · Recommendations I: finding candidates | 0.28 |
-| 538 | [Nobody knows the newcomer: cold start](../../iterations/phase-44-living-recommender/README.md#538--nobody-knows-the-newcomer-cold-start-) | Lab | 44 · Recommendations III: a system that lives | 0.33 |
-| 550 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.99 |
-| 616 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.46 |
-| 625 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#625--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.44 |
-| 650 | [With an assistant: fix a repository you do not know](../../iterations/phase-54-coding-gym/README.md#650--with-an-assistant-fix-a-repository-you-do-not-know-) | Drill | 54 · The coding rounds | 0.50 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.35 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 0.28 |
+| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) | Drill | 13 · Trees, forests and boosting | 0.29 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.44 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.44 |
+| 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) | Drill | 17 · Better search | 0.35 |
+| 228 | [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) | Drill | 20 · The rest of the classic toolbox | 0.28 |
+| 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) | Review | 21 · The agent platform | 0.33 |
+| 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) | Review | 23 · Big data: Spark | 0.60 |
+| 283 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.32 |
+| 285 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.34 |
+| 310 | [Two GPUs, then eight](../../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-) | Build | 26 · GPUs and training runs | 0.28 |
+| 384 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.60 |
+| 414 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.30 |
+| 424 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.32 |
+| 426 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) | Review | 35 · Quality in production | 0.34 |
+| 430 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.31 |
+| 501 | [The support assistant](../../iterations/phase-40-product/README.md#501--the-support-assistant-) | Build | 40 · The product | 0.32 |
+| 507 | [Review: product design](../../iterations/phase-40-product/README.md#507--review-product-design-) | Review | 40 · The product | 0.69 |
+| 509 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.56 |
+| 514 | [Two towers](../../iterations/phase-41-candidates/README.md#514--two-towers-) | Build | 41 · Recommendations I: finding candidates | 0.28 |
+| 543 | [Nobody knows the newcomer: cold start](../../iterations/phase-44-living-recommender/README.md#543--nobody-knows-the-newcomer-cold-start-) | Lab | 44 · Recommendations III: a system that lives | 0.33 |
+| 555 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.99 |
+| 621 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.46 |
+| 631 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.44 |
+| 656 | [With an assistant: fix a repository you do not know](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) | Drill | 54 · The coding rounds | 0.50 |
 
 ## AI labs (Anthropic, OpenAI)
 
@@ -73,30 +73,30 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.39 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
-| 164 | [Review: agents](../../iterations/phase-14-agents/README.md#164--review-agents-) | Review | 14 · From chat to agent | 0.40 |
-| 177 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
-| 228 | [K-means](../../iterations/phase-20-classic-toolbox/README.md#228--k-means-) | Scratch | 20 · The rest of the classic toolbox | 0.40 |
-| 275 | [Review: Spark](../../iterations/phase-23-spark/README.md#275--review-spark-) | Review | 23 · Big data: Spark | 0.55 |
-| 278 | [Optimisers by hand: momentum and Adam](../../iterations/phase-24-training-deep-nets/README.md#278--optimisers-by-hand-momentum-and-adam-) | Scratch | 24 · Making deep networks train | 0.42 |
-| 282 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.42 |
-| 283 | [Normalisation by hand](../../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-) | Scratch | 24 · Making deep networks train | 0.42 |
-| 284 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.50 |
-| 300 | [Review: safety](../../iterations/phase-25-ai-security/README.md#300--review-safety-) | Review | 25 · Safety and security | 0.70 |
-| 309 | [Two GPUs, then eight](../../iterations/phase-26-gpus-and-training-runs/README.md#309--two-gpus-then-eight-) | Build | 26 · GPUs and training runs | 0.39 |
-| 366 | [Rate limiting](../../iterations/phase-31-llmops/README.md#366--rate-limiting-) | Build | 31 · Running it for real | 0.40 |
-| 380 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 1.40 |
-| 384 | [The transformer block](../../iterations/phase-32-tokens-and-attention/README.md#384--the-transformer-block-) | Scratch | 32 · Tokens and attention | 0.38 |
-| 402 | [The loss of a language model](../../iterations/phase-34-our-own-gpt/README.md#402--the-loss-of-a-language-model-) | Scratch | 34 · Our own GPT | 0.42 |
-| 410 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.69 |
-| 422 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) | Review | 35 · Quality in production | 0.46 |
-| 426 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.70 |
-| 454 | [LoRA by hand](../../iterations/phase-38-post-training/README.md#454--lora-by-hand-) | Scratch | 38 · Post-training: from a text predictor to an assistant | 0.52 |
-| 459 | [Forgetting](../../iterations/phase-38-post-training/README.md#459--forgetting-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.38 |
-| 464 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.60 |
-| 475 | [Many users at once: batching](../../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) | Lab | 39 · Fast and cheap: serving language models | 0.44 |
-| 616 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.39 |
-| 625 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#625--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.40 |
-| 647 | [Drill: a bank system, levels one and two](../../iterations/phase-54-coding-gym/README.md#647--drill-a-bank-system-levels-one-and-two) | Drill | 54 · The coding rounds | 0.70 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
+| 229 | [K-means](../../iterations/phase-20-classic-toolbox/README.md#229--k-means-) | Scratch | 20 · The rest of the classic toolbox | 0.40 |
+| 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) | Review | 23 · Big data: Spark | 0.55 |
+| 279 | [Optimizers by hand: momentum and Adam](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) | Scratch | 24 · Making deep networks train | 0.42 |
+| 283 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.42 |
+| 284 | [Normalization by hand](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) | Scratch | 24 · Making deep networks train | 0.42 |
+| 285 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.50 |
+| 301 | [Review: safety](../../iterations/phase-25-ai-security/README.md#301--review-safety-) | Review | 25 · Safety and security | 0.70 |
+| 310 | [Two GPUs, then eight](../../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-) | Build | 26 · GPUs and training runs | 0.39 |
+| 369 | [Rate limiting](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) | Build | 31 · Running it for real | 0.40 |
+| 384 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 1.40 |
+| 388 | [The transformer block](../../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) | Scratch | 32 · Tokens and attention | 0.38 |
+| 406 | [The loss of a language model](../../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) | Scratch | 34 · Our own GPT | 0.42 |
+| 414 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.69 |
+| 426 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) | Review | 35 · Quality in production | 0.46 |
+| 430 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.70 |
+| 459 | [LoRA by hand](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) | Scratch | 38 · Post-training: from a text predictor to an assistant | 0.52 |
+| 464 | [Forgetting](../../iterations/phase-38-post-training/README.md#464--forgetting-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.38 |
+| 469 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.60 |
+| 480 | [Many users at once: batching](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) | Lab | 39 · Fast and cheap: serving language models | 0.44 |
+| 621 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.39 |
+| 631 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.40 |
+| 653 | [Drill: a bank system, levels one and two](../../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) | Drill | 54 · The coding rounds | 0.70 |
 
 ## Companies in the UAE
 
@@ -115,7 +115,7 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) | Build | 04 · Questions in SQL | 0.32 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.46 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.30 |
-| 075 | [Regularisation: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.42 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.45 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.43 |
@@ -125,25 +125,25 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) | Lab | 09 · Is the model any good? | 0.30 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.90 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.36 |
-| 145 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#145--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.36 |
-| 164 | [Review: agents](../../iterations/phase-14-agents/README.md#164--review-agents-) | Review | 14 · From chat to agent | 0.36 |
-| 177 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.36 |
-| 179 | [Gaps and wild values](../../iterations/phase-16-features-and-data/README.md#179--gaps-and-wild-values-) | Lab | 16 · Features and data | 0.30 |
-| 233 | [Forecasting: next week's rides](../../iterations/phase-20-classic-toolbox/README.md#233--forecasting-next-weeks-rides) | Build | 20 · The rest of the classic toolbox | 0.35 |
-| 275 | [Review: Spark](../../iterations/phase-23-spark/README.md#275--review-spark-) | Review | 23 · Big data: Spark | 0.49 |
-| 282 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.32 |
-| 284 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.33 |
-| 380 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.70 |
-| 410 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.35 |
-| 420 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.39 |
-| 422 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) | Review | 35 · Quality in production | 0.32 |
-| 426 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.43 |
-| 464 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.30 |
-| 496 | [The support assistant](../../iterations/phase-40-product/README.md#496--the-support-assistant-) | Build | 40 · The product | 0.38 |
-| 504 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.43 |
-| 550 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.40 |
-| 616 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.36 |
-| 625 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#625--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.36 |
+| 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.36 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.36 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.36 |
+| 180 | [Gaps and wild values](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) | Lab | 16 · Features and data | 0.30 |
+| 234 | [Forecasting: next week's rides](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) | Build | 20 · The rest of the classic toolbox | 0.35 |
+| 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) | Review | 23 · Big data: Spark | 0.49 |
+| 283 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.32 |
+| 285 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.33 |
+| 384 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.70 |
+| 414 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.35 |
+| 424 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.39 |
+| 426 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) | Review | 35 · Quality in production | 0.32 |
+| 430 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.43 |
+| 469 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.30 |
+| 501 | [The support assistant](../../iterations/phase-40-product/README.md#501--the-support-assistant-) | Build | 40 · The product | 0.38 |
+| 509 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.43 |
+| 555 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.40 |
+| 621 | [Review: design an experimentation platform](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) | Review | 50 · Experiments in depth | 0.36 |
+| 631 | [Fast, cheap or correct?](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-) | Lab | 51 · The platform at scale | 0.36 |
 
 ## Russian-speaking market
 
@@ -161,7 +161,7 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.89 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.64 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.35 |
-| 075 | [Regularisation: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.47 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.35 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.53 |
@@ -170,24 +170,24 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) | Lab | 09 · Is the model any good? | 0.35 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) | Lab | 09 · Is the model any good? | 0.35 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 1.05 |
-| 138 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.32 |
-| 145 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#145--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.50 |
-| 146 | [XGBoost, LightGBM and CatBoost](../../iterations/phase-13-trees-and-boosting/README.md#146--xgboost-lightgbm-and-catboost) | Lab | 13 · Trees, forests and boosting | 0.35 |
-| 179 | [Gaps and wild values](../../iterations/phase-16-features-and-data/README.md#179--gaps-and-wild-values-) | Lab | 16 · Features and data | 0.35 |
-| 203 | [p-values and two kinds of error](../../iterations/phase-18-statistics/README.md#203--p-values-and-two-kinds-of-error-) | Scratch | 18 · Chance, statistics and the first experiment | 0.35 |
-| 233 | [Forecasting: next week's rides](../../iterations/phase-20-classic-toolbox/README.md#233--forecasting-next-weeks-rides) | Build | 20 · The rest of the classic toolbox | 0.35 |
-| 275 | [Review: Spark](../../iterations/phase-23-spark/README.md#275--review-spark-) | Review | 23 · Big data: Spark | 0.39 |
-| 282 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.35 |
-| 284 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.37 |
-| 350 | [A filter for harmful text](../../iterations/phase-29-generative-and-small-models/README.md#350--a-filter-for-harmful-text-) | Build | 29 · Generative models, transfer and smaller models | 0.36 |
-| 380 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.82 |
-| 410 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.41 |
-| 420 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.46 |
-| 422 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) | Review | 35 · Quality in production | 0.34 |
-| 426 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.47 |
-| 464 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.36 |
-| 496 | [The support assistant](../../iterations/phase-40-product/README.md#496--the-support-assistant-) | Build | 40 · The product | 0.45 |
-| 504 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.56 |
-| 538 | [Nobody knows the newcomer: cold start](../../iterations/phase-44-living-recommender/README.md#538--nobody-knows-the-newcomer-cold-start-) | Lab | 44 · Recommendations III: a system that lives | 0.33 |
-| 550 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.63 |
-| 603 | [An A/B test for a ranking model](../../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-) | Build | 50 · Experiments in depth | 0.35 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.32 |
+| 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.50 |
+| 147 | [XGBoost, LightGBM and CatBoost](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) | Lab | 13 · Trees, forests and boosting | 0.35 |
+| 180 | [Gaps and wild values](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) | Lab | 16 · Features and data | 0.35 |
+| 204 | [p-values and two kinds of error](../../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) | Scratch | 18 · Chance, statistics and the first experiment | 0.35 |
+| 234 | [Forecasting: next week's rides](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) | Build | 20 · The rest of the classic toolbox | 0.35 |
+| 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) | Review | 23 · Big data: Spark | 0.39 |
+| 283 | [Gradients that vanish or explode](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) | Lab | 24 · Making deep networks train | 0.35 |
+| 285 | [Dropout and other brakes](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) | Scratch | 24 · Making deep networks train | 0.37 |
+| 353 | [A filter for harmful text](../../iterations/phase-29-generative-and-small-models/README.md#353--a-filter-for-harmful-text-) | Build | 29 · Generative models, transfer and smaller models | 0.36 |
+| 384 | [Attention: every piece looks at every piece](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) | Scratch | 32 · Tokens and attention | 0.82 |
+| 414 | [The KV cache](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) | Scratch | 34 · Our own GPT | 0.41 |
+| 424 | [When the scores lie](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) | Lab | 35 · Quality in production | 0.46 |
+| 426 | [Review: quality in production](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) | Review | 35 · Quality in production | 0.34 |
+| 430 | [Attention is quadratic](../../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) | Lab | 36 · Inside modern language models | 0.47 |
+| 469 | [RLHF: the three steps](../../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) | Lab | 38 · Post-training: from a text predictor to an assistant | 0.36 |
+| 501 | [The support assistant](../../iterations/phase-40-product/README.md#501--the-support-assistant-) | Build | 40 · The product | 0.45 |
+| 509 | [Two stages: candidates, then ranking](../../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) | Build | 41 · Recommendations I: finding candidates | 0.56 |
+| 543 | [Nobody knows the newcomer: cold start](../../iterations/phase-44-living-recommender/README.md#543--nobody-knows-the-newcomer-cold-start-) | Lab | 44 · Recommendations III: a system that lives | 0.33 |
+| 555 | [Review: design a video feed](../../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) | Review | 44 · Recommendations III: a system that lives | 0.63 |
+| 608 | [An A/B test for a ranking model](../../iterations/phase-50-experiments/README.md#608--an-ab-test-for-a-ranking-model-) | Build | 50 · Experiments in depth | 0.35 |

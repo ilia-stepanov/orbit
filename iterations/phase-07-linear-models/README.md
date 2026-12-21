@@ -29,7 +29,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Scratch` · Find the same line by improving a guess step by step. It fails until the columns are put on the same scale: see why. Then check your weights against scikit-learn to four decimal places.
 
-- **New words:** feature scaling, standardisation, gradient of the loss, convergence check, reference implementation
+- **New words:** feature scaling, standardization, gradient of the loss, convergence check, reference implementation
 - **Interview question:** Why does gradient descent need the features to be scaled?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
@@ -48,7 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mean squared error, mean absolute error, Huber loss, log loss, quantile loss, quantile regression, P90
 - **Interview question:** Compare MSE, MAE and Huber loss. How would you predict the 90th percentile of delivery time?
-- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [A range, not one number](../../iterations/phase-20-classic-toolbox/README.md#234--a-range-not-one-number).
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [A range, not one number](../../iterations/phase-20-classic-toolbox/README.md#235--a-range-not-one-number).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 140 (15%), 141 (6%)
 
 ### 073 · Logistic regression by hand ★
@@ -69,20 +69,20 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 128 (25%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 128 (25%)
 
-### 075 · Regularisation: L1 and L2 ★
+### 075 · Regularization: L1 and L2 ★
 
 `Scratch` · Stop the model from trusting any single feature too much by adding a price for large weights. Add both kinds to your model, watch one of them switch useless features off completely, and plot how the weights shrink as the price goes up.
 
-- **New words:** regularisation, L1 (lasso), L2 (ridge), sparsity, regularisation path, elastic net, AIC and BIC
-- **Interview question:** What is the difference between L1 and L2 regularisation, and why does L1 give sparse weights?
+- **New words:** regularization, L1 (lasso), L2 (ridge), sparsity, regularization path, elastic net, AIC and BIC
+- **Interview question:** What is the difference between L1 and L2 regularization, and why does L1 give sparse weights?
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 118 (30%), ML 152 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 118 (30%), 152 (4%)
 
 ### 076 · Likelihood and priors
 
-`Scratch` · Two ways to choose the best weights: the ones that make the data most likely, or the ones that also fit what you believed beforehand. Flip a coin three times to feel the difference, then show that L2 regularisation is exactly the second way.
+`Scratch` · Two ways to choose the best weights: the ones that make the data most likely, or the ones that also fit what you believed beforehand. Flip a coin three times to feel the difference, then show that L2 regularization is exactly the second way.
 
-- **New words:** likelihood, maximum likelihood estimate (MLE), prior, posterior, maximum a posteriori (MAP), Bayesian view of regularisation
+- **New words:** likelihood, maximum likelihood estimate (MLE), prior, posterior, maximum a posteriori (MAP), Bayesian view of regularization
 - **Interview question:** What is the difference between MLE and MAP?
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 143 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 143 (8%)
@@ -107,9 +107,9 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 079 · Drill: logistic regression from a blank file
 
-`Drill` · The most common ML coding task of all. Close every page, open an empty file, and write training and prediction in fifteen minutes. Then answer the follow-up questions: regularisation, stopping, and what you would test.
+`Drill` · The most common ML coding task of all. Close every page, open an empty file, and write training and prediction in fifteen minutes. Then answer the follow-up questions: regularization, stopping, and what you would test.
 
-- **New words:** blank-file exercise, vectorised gradient, sanity check, stopping rule
+- **New words:** blank-file exercise, vectorized gradient, sanity check, stopping rule
 - **Interview question:** Write logistic regression from scratch, and tell me how you would test it.
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 

@@ -9,7 +9,7 @@ Training happens once, and serving happens on every request for ever. So most of
 """
 outcome = "The assistant's model runs in an inference engine on our cards, next to our own GPT in the generator we wrote, with measured speed and cost per million tokens, a load test and a written comparison with a paid API. You can plan the hardware for a model of any size."
 needs = ["our-own-gpt", "gpus-and-training-runs", "llmops", "post-training", "serving-and-releases"]
-needs_note = "'Fewer bits for a big model' continues 'Fewer bits: quantisation by hand', and 'Cache tricks' continues 'Reuse the start of the prompt'. Both can be done without them."
+needs_note = "'Fewer bits for a big model' continues 'Fewer bits: quantization by hand', and 'Cache tricks' continues 'Reuse the start of the prompt'. Both can be done without them."
 paper = "Woosuk Kwon and others, *Efficient Memory Management for Large Language Model Serving with PagedAttention* (2023). The paper behind vLLM."
 
 [[iteration]]
@@ -64,9 +64,9 @@ change = "How the assistant's language model is run: the simple server is replac
 [[iteration]]
 title = "Fewer bits for a big model"
 type = "Lab"
-do = "You may have turned weights into single bytes by hand, in 'Fewer bits: quantisation by hand'. You loaded the large model in four bits for training in 'QLoRA on the large model'; here the question is serving. Stored in eight or four bits, it needs a half or a quarter of the memory. Try the methods our V100 cards support, read about the ones that need newer cards (such as FP8), measure speed and memory, and check on a fixed exam how much quality each one gives up."
-terms = "INT8, INT4, FP8, AWQ, GPTQ, calibration set, quality after quantisation"
-ask = "Compare the ways of quantising a language model. How do you check what you lost?"
+do = "You may have turned weights into single bytes by hand, in 'Fewer bits: quantization by hand'. You loaded the large model in four bits for training in 'QLoRA on the large model'; here the question is serving. Stored in eight or four bits, it needs a half or a quarter of the memory. Try the methods our V100 cards support, read about the ones that need newer cards (such as FP8), measure speed and memory, and check on a fixed exam how much quality each one gives up."
+terms = "INT8, INT4, FP8, AWQ, GPTQ, calibration set, quality after quantization"
+ask = "Compare the ways of quantizing a language model. How do you check what you lost?"
 bank = "AI 225 226; ML 306"
 
 [[iteration]]
@@ -81,7 +81,7 @@ bank = "AI 227; ML 307"
 title = "One model on several cards"
 type = "Lab"
 do = "Split the large model over two and four cards, so that each card holds a slice of every layer. Measure the speed and how much the cards talk to each other, and see what the fast links between our cards are for."
-terms = "tensor parallelism, model sharding, communication cost, NVLink, per-layer synchronisation"
+terms = "tensor parallelism, model sharding, communication cost, NVLink, per-layer synchronization"
 ask = "How does tensor parallelism work at inference time, and what limits it?"
 bank = "AI 228; ML 308"
 
@@ -89,7 +89,7 @@ bank = "AI 228; ML 308"
 title = "Cache tricks"
 type = "Lab"
 do = "Every request to an assistant starts with the same long instructions. You may have made the simple server keep its work on them, in 'Reuse the start of the prompt'. The inference engine does the same by itself for every request: measure how often it finds a start that it already knows. Then go further: store the cache in fewer bits, move the cache of a waiting conversation off the card, and decide whose cache to drop when memory is full."
-terms = "shared prompt prefix, KV cache quantisation, cache offloading, cache eviction, cache hit rate"
+terms = "shared prompt prefix, KV cache quantization, cache offloading, cache eviction, cache hit rate"
 ask = "What is prefix caching, and what else can you do with the KV cache?"
 bank = "AI 246; ML 309"
 
@@ -97,7 +97,7 @@ bank = "AI 246; ML 309"
 title = "What does a million tokens cost?"
 type = "Lab"
 do = "Turn measured speed into money: the price of the hardware, the electricity and the share of time the cards are busy. Compute the cost for the large model and for a small one, and decide which requests really need the large one: the routing of 'A small model or a large one?' now gets a price."
-terms = "cost per million tokens, utilisation, amortised hardware cost, small and large model, latency target"
+terms = "cost per million tokens, utilization, amortized hardware cost, small and large model, latency target"
 ask = "How do you estimate the cost of serving a million tokens? When do you choose a smaller model?"
 bank = "ML 235 315 317"
 
@@ -105,7 +105,7 @@ bank = "ML 235 315 317"
 title = "Our own cards or an API?"
 type = "Lab"
 do = "You know what a million tokens cost on your own cards. Compare that with the price of a commercial API and find the amount of traffic at which owning becomes cheaper. Then list what the price does not show: where private data goes, how long users wait, and who is woken at night."
-terms = "total cost of ownership, cost per million tokens, utilisation, break-even point, GPU type, on-device inference"
+terms = "total cost of ownership, cost per million tokens, utilization, break-even point, GPU type, on-device inference"
 ask = "Self-hosting or an API: how do you decide?"
 bank = "AI 229 248 264; ML 315 318 320 414"
 
@@ -169,8 +169,8 @@ bank = "AI 254 260; ML 324"
 [[iteration]]
 title = "Small machines and compiled models"
 type = "Lab"
-do = "Run a tiny quantised model on a processor alone, as a phone would, and meet the limits: memory and speed (a real phone adds heat and a battery). Then go the other way on the server: let a compiler rewrite the model for the card, and measure what it gains."
-terms = "on-device inference, memory limit, quantised small model, GGUF, torch.compile, ONNX, TensorRT, graph optimisation"
+do = "Run a tiny quantized model on a processor alone, as a phone would, and meet the limits: memory and speed (a real phone adds heat and a battery). Then go the other way on the server: let a compiler rewrite the model for the card, and measure what it gains."
+terms = "on-device inference, memory limit, quantized small model, GGUF, torch.compile, ONNX, TensorRT, graph optimization"
 ask = "What limits a model that runs on a device? What do tools such as torch.compile and TensorRT do?"
 bank = "ML 319 320"
 

@@ -63,7 +63,7 @@ bank = "DE 342 350 364"
 title = "The shape of messages"
 type = "Build"
 do = "A sender adds a field and every reader crashes. Register the shape of each message in a central place and enforce rules about which changes are allowed, so that old readers and new senders keep working together."
-terms = "schema registry, Avro, backward and forward compatibility, schema evolution, serialisation"
+terms = "schema registry, Avro, backward and forward compatibility, schema evolution, serialization"
 ask = "How do you change the schema of a stream without downtime?"
 bank = "DE 349 372"
 

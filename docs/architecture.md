@@ -15,12 +15,12 @@ Many words on this page will be new. Each one is explained in a few words where 
    - **Predictions.** "Which of today's orders will probably arrive late?" The assistant asks one of Orbit's own models.
    - **Customer support.** "Where is my order?" The assistant looks the order up, reads the rules and answers within them. Anything risky, such as a refund, needs a person's approval first.
    - **Shopping.** "Find me a quiet kettle under fifty dollars." The assistant uses the shop's search and its recommender, and answers with a short list of real products and a reason for each.
-3. **`scratch`: a library in which everything is written by hand.** This is the part for understanding. It holds every important model and idea in its smallest honest form: the models of machine learning, and small versions of the tools under a data platform, such as a scheduler (a program that starts jobs at the right time and in the right order). It is built only on NumPy (a Python library for fast maths on tables of numbers). The later parts, which need a graphics card, use the tensors of PyTorch (the standard library for neural networks; a tensor is a table of numbers with any number of dimensions) and nothing else from it. Each piece has a test that compares it with the well-known library or tool that does the same job. With a few exceptions (the keyword search, the auction and the budget pacer of the ads, the drift measures, and the tokenizer and the generator of our own GPT), the product does not run on `scratch`: its purpose is that you understand what the libraries do.
+3. **`scratch`: a library in which everything is written by hand.** This is the part for understanding. It holds every important model and idea in its smallest honest form: the models of machine learning, and small versions of the tools under a data platform, such as a scheduler (a program that starts jobs at the right time and in the right order). It is built only on NumPy (a Python library for fast math on tables of numbers). The later parts, which need a graphics card, use the tensors of PyTorch (the standard library for neural networks; a tensor is a table of numbers with any number of dimensions) and nothing else from it. Each piece has a test that compares it with the well-known library or tool that does the same job. With a few exceptions (the keyword search, the auction and the budget pacer of the ads, the drift measures, and the tokenizer and the generator of our own GPT), the product does not run on `scratch`: its purpose is that you understand what the libraries do.
 4. **A machine learning platform.** This is the machine learning engineering part. For each part of Orbit we build the models a real company would run, and one shared platform that trains, releases and watches all of them.
 
 | Part of Orbit | What the models do |
 |---|---|
-| **Shop** | Predict which orders will arrive late. Recommend products. Search the catalogue, with suggestions while you type. Filter abusive reviews. Find a product from a photo |
+| **Shop** | Predict which orders will arrive late. Recommend products. Search the catalog, with suggestions while you type. Filter abusive reviews. Find a product from a photo |
 | **Rides** | Predict the arrival time of a ride. Forecast how many rides each part of the city needs next week |
 | **Pay** | Stop a fraudulent payment while it happens, inside a tenth of a second |
 | **Ads** | Predict the chance of a click, run the auction that picks the ad, spend a budget evenly over the day |
@@ -245,19 +245,19 @@ Each row is a module of the library. It is finished when its tests agree with th
 
 | Module | What you write by hand | Checked against |
 |---|---|---|
-| `scratch.linear` | Linear regression (by formula and by gradient descent), logistic regression, softmax regression, L1 and L2 regularisation | scikit-learn |
+| `scratch.linear` | Linear regression (by formula and by gradient descent), logistic regression, softmax regression, L1 and L2 regularization | scikit-learn |
 | `scratch.metrics` | Precision, recall, ROC-AUC, calibration, ranking metrics such as NDCG, the bootstrap, prediction intervals | scikit-learn |
 | `scratch.tree` | A decision tree, a random forest, boosting on stumps, gradient boosting | scikit-learn, LightGBM |
-| `scratch.classic` | Nearest neighbours, Naive Bayes, a support vector machine, k-means, PCA | scikit-learn |
+| `scratch.classic` | Nearest neighbors, Naive Bayes, a support vector machine, k-means, PCA | scikit-learn |
 | `scratch.stats` | Tests of significance, sample size, statistics on a stream, CUPED, checks for a broken split | SciPy and simulation |
 | `scratch.features` | Ways to turn categories into numbers, near-copies found with hashes, the join that takes every value as it was known at the time, two measures of drift | pandas, SciPy and data with a known answer |
 | `scratch.autograd` | Our own engine that works out gradients: first for single numbers, then for whole tensors | PyTorch, to six decimal places |
-| `scratch.nn` | Layers, losses, optimisers (momentum, Adam), normalisation, dropout, convolution, a recurrent network, the two helpers of object detection (the overlap of two boxes, and the removal of duplicate boxes) | PyTorch |
+| `scratch.nn` | Layers, losses, optimizers (momentum, Adam), normalization, dropout, convolution, a recurrent network, the two helpers of object detection (the overlap of two boxes, and the removal of duplicate boxes) | PyTorch |
 | `scratch.text` | A table of letter pairs, a BPE tokenizer, word vectors, keyword search (BM25) | Reference tokenizers and libraries |
 | `scratch.transformer` | Attention, masks, positions (fixed waves, learned and rotary), the transformer block, a GPT, sampling, beam search, a KV cache | PyTorch and our own slow versions |
-| `scratch.tuning` | LoRA, soft prompts, a reward model, the DPO loss, quantisation to eight bits | PEFT and PyTorch |
-| `scratch.search` | Search by meaning, exact and approximate: groups of vectors, hashes and a network of neighbours | The exact search, and FAISS |
-| `scratch.recsys` | Matrix factorisation, bandits, an auction, judging a recommender from old logs | Simulation with a known truth |
+| `scratch.tuning` | LoRA, soft prompts, a reward model, the DPO loss, quantization to eight bits | PEFT and PyTorch |
+| `scratch.search` | Search by meaning, exact and approximate: groups of vectors, hashes and a network of neighbors | The exact search, and FAISS |
+| `scratch.recsys` | Matrix factorization, bandits, an auction, judging a recommender from old logs | Simulation with a known truth |
 | `scratch.systems` | A scheduler that works out a valid order of tasks, a log that is only ever added to, MapReduce over several processes, a scheduler that shares graphics cards between teams | The same job done the plain, slow way, and the real tools on small inputs |
 | `scratch.db` | A B-tree on pages, an LSM tree, a write-ahead log, three ways to join two tables, rough counting of distinct values | DuckDB and exact counts |
 
@@ -364,7 +364,7 @@ flowchart LR
 
 ## The data
 
-Real, public data plays each part of Orbit. The names below are the plan's first choice. Every dataset is confirmed (its size, its licence, where to download it) in the iteration that first uses it, and may be swapped there for a similar one.
+Real, public data plays each part of Orbit. The names below are the plan's first choice. Every dataset is confirmed (its size, its license, where to download it) in the iteration that first uses it, and may be swapped there for a similar one.
 
 | Part | Data | What it gives us |
 |---|---|---|
@@ -377,7 +377,7 @@ Real, public data plays each part of Orbit. The names below are the plan's first
 | Pay | A public set of card payments with very few frauds. It holds no card numbers, so the simulator adds made-up ones | A rare class, late labels, streaming features |
 | Pay: loans | A public set of loans that were paid back or not | The credit model that has to explain itself |
 | Shop: who bought what, and what they wrote | Amazon product reviews, in English, with MovieLens (film ratings) for the first small experiments | Candidates for recommendations, and review texts for word vectors and text models. Olist's own reviews are in Portuguese, so most of the texts we read come from here |
-| Shop: harmful text | A public set of comments that people labelled as abusive or not | The text filter |
+| Shop: harmful text | A public set of comments that people labeled as abusive or not | The text filter |
 | Feed | KuaiRand: the logs of a short-video app, including items that were shown at random | Ranking, position bias, judging a new recommender from old logs |
 | Search | The Amazon shopping queries dataset (ESCI): real queries with relevance labels given by people | Search and its ranker |
 | Ads | The Criteo click logs: tens of millions of shown ads, clicked or not | Click prediction, calibration, and late conversions (with a delay that we add ourselves) |
@@ -532,7 +532,7 @@ Each of the three [question banks](../questions/) recommends practice projects: 
 | P8. Data quality, governance and cost | *Trusted data* |
 | P9. System design | The Review iterations of the data phases, and *The platform at scale* |
 | P10. Machine learning and AI | *Ask the documents*, *Better search*, *The feature platform* and *Data for AI* |
-| P11. Behavioural questions and the staff level | *The platform at scale* and *Stories and leadership* |
+| P11. Behavioral questions and the staff level | *The platform at scale* and *Stories and leadership* |
 
 ### AI engineering
 
@@ -547,7 +547,7 @@ Each of the three [question banks](../questions/) recommends practice projects: 
 | P7. A gateway, LLMOps and safety | *Running it for real* and *Safety and security* |
 | P8. A portfolio of AI system designs, and backend | *The product* and *Backend and distributed systems* |
 | P9. Coding gym | The Drill iterations, which are spread over the whole course, and *The coding rounds* |
-| P10. The staff story: deep dive, behaviour, leadership | *Stories and leadership* and *The capstone* |
+| P10. The staff story: deep dive, behavior, leadership | *Stories and leadership* and *The capstone* |
 
 ### Machine learning engineering
 

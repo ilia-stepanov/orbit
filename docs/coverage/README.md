@@ -31,13 +31,13 @@ The banks are ranked one by one because they do not count in the same way: the c
 
 | Track | Iterations | With a ★ |
 |---|---|---|
-| DE | 148 | 56 |
-| AI | 118 | 65 |
+| DE | 152 | 56 |
+| AI | 119 | 65 |
 | ML | 106 | 32 |
 | DL | 52 | 10 |
 | LLM | 83 | 21 |
 | RecSys | 55 | 8 |
-| Platform | 76 | 8 |
+| Platform | 77 | 8 |
 | Craft | 37 | 2 |
 
 ## Value by phase
@@ -57,7 +57,7 @@ The banks are ranked one by one because they do not count in the same way: the c
 | [08 · The first pipeline](../../iterations/phase-08-python-pipelines/README.md) | DE | 13 | 32 / 4 / 11 | 36% / 32% / 23% |
 | [09 · Is the model any good?](../../iterations/phase-09-measuring-models/README.md) | ML | 12 | 2 / 7 / 15 | 36% / 33% / 28% |
 | [10 · Ask the data](../../iterations/phase-10-text-to-sql/README.md) | AI | 10 | 1 / 13 / 4 | 36% / 36% / 29% |
-| [11 · Ship the first model](../../iterations/phase-11-ship-the-first-model/README.md) | Platform | 11 | 2 / 2 / 8 | 36% / 36% / 30% |
+| [11 · Ship the first model](../../iterations/phase-11-ship-the-first-model/README.md) | Platform | 12 | 2 / 2 / 8 | 36% / 36% / 30% |
 | [12 · Tables built for questions](../../iterations/phase-12-data-modeling/README.md) | DE | 13 | 53 / 3 / 4 | 49% / 37% / 31% |
 | [13 · Trees, forests and boosting](../../iterations/phase-13-trees-and-boosting/README.md) | ML | 14 | 1 / 2 / 17 | 49% / 38% / 35% |
 | [14 · From chat to agent](../../iterations/phase-14-agents/README.md) | AI | 11 | 1 / 26 / 3 | 50% / 44% / 36% |
@@ -73,17 +73,17 @@ The banks are ranked one by one because they do not count in the same way: the c
 | [24 · Making deep networks train](../../iterations/phase-24-training-deep-nets/README.md) | DL | 14 | 0 / 6 / 20 | 76% / 58% / 53% |
 | [25 · Safety and security](../../iterations/phase-25-ai-security/README.md) | AI | 11 | 1 / 33 / 6 | 76% / 63% / 54% |
 | [26 · GPUs and training runs](../../iterations/phase-26-gpus-and-training-runs/README.md) | Platform | 12 | 1 / 2 / 12 | 76% / 63% / 56% |
-| [27 · Trusted data](../../iterations/phase-27-data-quality-governance/README.md) | DE | 13 | 46 / 1 / 2 | 83% / 63% / 57% |
+| [27 · Trusted data](../../iterations/phase-27-data-quality-governance/README.md) | DE | 15 | 46 / 1 / 2 | 83% / 63% / 57% |
 | [28 · Pictures, sequences and embeddings](../../iterations/phase-28-vision-sequences-embeddings/README.md) | DL | 14 | 0 / 4 / 13 | 83% / 64% / 59% |
 | [29 · Generative models, transfer and smaller models](../../iterations/phase-29-generative-and-small-models/README.md) | DL | 12 | 0 / 1 / 13 | 83% / 64% / 60% |
 | [30 · Serving and safe releases](../../iterations/phase-30-serving-and-releases/README.md) | Platform | 12 | 1 / 0 / 8 | 83% / 64% / 61% |
-| [31 · Running it for real](../../iterations/phase-31-llmops/README.md) | AI | 12 | 3 / 36 / 7 | 83% / 71% / 62% |
+| [31 · Running it for real](../../iterations/phase-31-llmops/README.md) | AI | 13 | 3 / 36 / 7 | 83% / 71% / 62% |
 | [32 · Tokens and attention](../../iterations/phase-32-tokens-and-attention/README.md) | LLM | 12 | 0 / 7 / 13 | 83% / 72% / 66% |
 | [33 · Streams I: Kafka](../../iterations/phase-33-kafka/README.md) | DE | 11 | 27 / 1 / 0 | 87% / 73% / 66% |
 | [34 · Our own GPT](../../iterations/phase-34-our-own-gpt/README.md) | LLM | 14 | 0 / 7 / 16 | 87% / 74% / 68% |
 | [35 · Quality in production](../../iterations/phase-35-online-evals/README.md) | AI | 10 | 1 / 24 / 11 | 87% / 78% / 70% |
 | [36 · Inside modern language models](../../iterations/phase-36-inside-modern-llms/README.md) | LLM | 16 | 0 / 8 / 16 | 87% / 79% / 73% |
-| [37 · Streams II: processing and change capture](../../iterations/phase-37-stream-processing-cdc/README.md) | DE | 13 | 38 / 1 / 0 | 92% / 79% / 73% |
+| [37 · Streams II: processing and change capture](../../iterations/phase-37-stream-processing-cdc/README.md) | DE | 14 | 38 / 1 / 0 | 92% / 79% / 73% |
 | [38 · Post-training: from a text predictor to an assistant](../../iterations/phase-38-post-training/README.md) | LLM | 20 | 1 / 23 / 22 | 92% / 83% / 76% |
 | [39 · Fast and cheap: serving language models](../../iterations/phase-39-llm-inference/README.md) | LLM | 21 | 0 / 33 / 19 | 92% / 87% / 79% |
 | [40 · The product](../../iterations/phase-40-product/README.md) | AI | 10 | 1 / 35 / 7 | 93% / 92% / 80% |
@@ -97,7 +97,7 @@ The banks are ranked one by one because they do not count in the same way: the c
 | [48 · Data for AI](../../iterations/phase-48-data-for-ai/README.md) | DE | 7 | 8 / 5 / 0 | 96% / 95% / 92% |
 | [49 · Monitoring, drift and retraining](../../iterations/phase-49-monitoring-and-retraining/README.md) | Platform | 8 | 2 / 1 / 5 | 96% / 96% / 94% |
 | [50 · Experiments in depth](../../iterations/phase-50-experiments/README.md) | ML | 14 | 0 / 0 / 19 | 96% / 96% / 96% |
-| [51 · The platform at scale](../../iterations/phase-51-platform-at-scale/README.md) | DE | 10 | 20 / 4 / 5 | 99% / 97% / 98% |
+| [51 · The platform at scale](../../iterations/phase-51-platform-at-scale/README.md) | DE | 11 | 20 / 4 / 5 | 99% / 97% / 98% |
 | [52 · Scale: clusters, cost and big training](../../iterations/phase-52-scale/README.md) | Platform | 11 | 1 / 6 / 4 | 100% / 98% / 98% |
 | [53 · The ML design round](../../iterations/phase-53-ml-system-design/README.md) | Craft | 9 | 0 / 0 / 4 | 100% / 98% / 99% |
 | [54 · The coding rounds](../../iterations/phase-54-coding-gym/README.md) | Craft | 8 | 2 / 5 / 4 | 100% / 98% / 100% |

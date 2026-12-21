@@ -5,7 +5,7 @@ title = "Scale: clusters, cost and big training"
 track = "Platform"
 stage = 8
 story = """
-A senior engineer makes one model work. A staff engineer makes it possible for a hundred teams to do so, knows what it costs, and can say what breaks when everything grows tenfold. This phase is about that view from above: models too large for one card, the price of a cluster, who gets the cards, private data, and the decision to build a platform or to buy one. Much of it is practised as design and as stories, because that is how it is asked.
+A senior engineer makes one model work. A staff engineer makes it possible for a hundred teams to do so, knows what it costs, and can say what breaks when everything grows tenfold. This phase is about that view from above: models too large for one card, the price of a cluster, who gets the cards, private data, and the decision to build a platform or to buy one. Much of it is practiced as design and as stories, because that is how it is asked.
 """
 outcome = "You can split a model over cards in three ways, put a price on a training run and on a cluster, and discuss platform decisions at the level of a staff interview, with Orbit's platform as your example."
 needs = ["gpus-and-training-runs", "serving-and-releases", "data-quality-governance", "platform-at-scale", "feature-platform"]
@@ -23,8 +23,8 @@ bank = "ML 396"
 [[iteration]]
 title = "Sharing the weights: ZeRO and FSDP"
 type = "Lab"
-do = "With eight cards, eight full copies of the weights, the gradients and the optimiser's numbers are a waste. Cut them into eight parts, give each card one, and let the cards pass around what is needed. Train a model that does not fit on one card."
-terms = "ZeRO, sharded optimiser state, fully sharded data parallel (FSDP), gather and scatter, memory per GPU"
+do = "With eight cards, eight full copies of the weights, the gradients and the optimizer's numbers are a waste. Cut them into eight parts, give each card one, and let the cards pass around what is needed. Train a model that does not fit on one card."
+terms = "ZeRO, sharded optimizer state, fully sharded data parallel (FSDP), gather and scatter, memory per GPU"
 ask = "What do ZeRO and FSDP do?"
 bank = "AI 292; ML 397"
 
@@ -32,7 +32,7 @@ bank = "AI 292; ML 397"
 title = "What a GPU cluster costs"
 type = "Lab"
 do = "You may have priced a million tokens of serving, in 'What does a million tokens cost?'. Now price the whole cluster: our big training run and a month of serving, for our own cards and for rented ones. The largest term is almost always the same: cards that stand idle. Find the three changes that would save the most."
-terms = "GPU-hour, on-demand, reserved and spot price, utilisation, total cost of ownership, cost per run"
+terms = "GPU-hour, on-demand, reserved and spot price, utilization, total cost of ownership, cost per run"
 ask = "How do you estimate and reduce the cost of a GPU cluster?"
 bank = "ML 414"
 
@@ -63,7 +63,7 @@ bank = "DE 468; AI 60 406 485 488; ML 428"
 title = "Private data, and where it may live"
 type = "Lab"
 do = "The data platform already finds personal data, hides it and deletes it on request, and it has a plan for keeping each country's data at home. A trained model adds new problems: it can repeat a phone number it saw in training, and deleting a customer from a table does not delete them from the weights. Plant a made-up phone number in the training text of a small model and test whether the model gives it away. Plan what a request to be forgotten means for a model. Then meet, on paper, two ways to learn from data that you may not collect: training on the user's own device, and adding noise so that no single person can be recovered."
-terms = "personal data, GDPR, PDPL, data residency, memorised training data, right to erasure for a model, federated learning, differential privacy"
+terms = "personal data, GDPR, PDPL, data residency, memorized training data, right to erasure for a model, federated learning, differential privacy"
 ask = "How do privacy and data-residency rules change the design of an ML system?"
 bank = "ML 423"
 

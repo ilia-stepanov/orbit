@@ -80,7 +80,7 @@ change = "The heavy reporting queries of the pipeline move from PostgreSQL to Du
 title = "pandas, Polars and DuckDB"
 type = "Lab"
 do = "Solve the same task with three popular tools for tables in Python, and compare the time and the memory each one needs. Make a slow pandas version fast: drop the loop over rows and choose better column types. Then write a join of two small tables by hand, to see what the tools do for you."
-terms = "DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorised operation, column type (dtype)"
+terms = "DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorized operation, column type (dtype)"
 ask = "Join two lists of dictionaries without pandas. What is the complexity?"
 bank = "DE 154 174 175 178; AI 429; ML 463"
 
@@ -111,7 +111,7 @@ bank = "DE 185 263"
 [[iteration]]
 title = "Review: a daily batch pipeline"
 type = "Review"
-do = "A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practise the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer."
+do = "A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practice the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer."
 terms = "batch processing, SLA, freshness, data volume, requirements, clarifying question"
 ask = "Design a daily batch pipeline from an API and a database into files in cheap storage."
 bank = "DE 132 143 251 286; AI 464 486; ML 479 500"

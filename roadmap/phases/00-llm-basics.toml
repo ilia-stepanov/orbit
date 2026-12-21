@@ -79,7 +79,7 @@ bank = "DE 163; AI 319 365 424 425 426; ML 460"
 title = "Thinking models and choosing a model"
 type = "Lab"
 do = "Some models can reason step by step before answering. Switch that on and off, measure what it costs in time and what it buys in quality, and write down how to choose a model for a task."
-terms = "reasoning model, test-time compute, thinking tokens, benchmark, model licence, latency, cost per token"
+terms = "reasoning model, test-time compute, thinking tokens, benchmark, model license, latency, cost per token"
 ask = "How do you choose a model for a product?"
 bank = "AI 81 262 360; ML 226 235"
 

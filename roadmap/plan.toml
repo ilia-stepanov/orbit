@@ -18,16 +18,16 @@ This is the plan for the whole course: every iteration, in order. Each iteration
 
 1. **A data platform** (the data engineering part): the pipelines and tables that collect Orbit's orders, rides and events, clean them, and make them ready for questions and for models.
 2. **An AI assistant** (the AI engineering part) that sits on top of that platform. It answers questions from the company handbook, answers questions about the numbers by writing SQL (the language for asking a database questions), and asks Orbit's own models for predictions. Later it also helps customers with their orders and searches the shop.
-3. **`scratch`: a library in which everything is written by hand** (the part for understanding). It holds the classic models of machine learning, an engine that works out by itself how every number inside a neural network must change (the method is called backpropagation), a tokenizer (the tool that cuts text into pieces for a model), a transformer (the kind of network inside every modern language model) and a GPT (a transformer that writes text one piece at a time). It also holds small versions of the tools under a data platform, such as a scheduler (a program that starts jobs at the right time and in the right order). No machine learning library does the work for us: we use only NumPy (a Python library for fast maths on tables of numbers), and, in the later parts that need a graphics card, the tensors of PyTorch (the standard library for neural networks). Every piece is tested against the well-known library or tool that does the same job, so you know that your version is right.
+3. **`scratch`: a library in which everything is written by hand** (the part for understanding). It holds the classic models of machine learning, an engine that works out by itself how every number inside a neural network must change (the method is called backpropagation), a tokenizer (the tool that cuts text into pieces for a model), a transformer (the kind of network inside every modern language model) and a GPT (a transformer that writes text one piece at a time). It also holds small versions of the tools under a data platform, such as a scheduler (a program that starts jobs at the right time and in the right order). No machine learning library does the work for us: we use only NumPy (a Python library for fast math on tables of numbers), and, in the later parts that need a graphics card, the tensors of PyTorch (the standard library for neural networks). Every piece is tested against the well-known library or tool that does the same job, so you know that your version is right.
 4. **A machine learning platform** (the machine learning engineering part): the models that such a company runs (late deliveries, arrival times, fraud, recommendations, search, clicks on ads, and a language model of our own), and everything that turns a model into a product: features (the numbers a model reads), training runs on eight graphics cards, safe releases, monitoring and experiments.
 
 The four are one system, not four projects. The models are trained on tables that the data platform builds. The assistant uses the models as tools. The language model you train yourself is served next to the one the assistant runs on. Each tool (a scheduler, a stream of events, a fast store) is set up once, in the part of the course where it belongs, and every later part uses it.
 
 **Three jobs, one course.** The course prepares you for three kinds of interview: data engineer, AI engineer and machine learning engineer. The phases take turns between them, so that all three grow together and each idea is learned where it is first needed. If you are preparing for one of the jobs only, [docs/coverage/roles.md](docs/coverage/roles.md) lists the phases and the iterations that matter most for it.
 
-The data is real and public: orders from a Brazilian marketplace (the Olist dataset), a catalogue of products with photos and texts, taxi trips from New York, card payments, clicks on ads, a feed of short videos, shopping queries and web text. The company and its handbook are invented, and what the public data lacks is made up by a script, in the iteration that needs it. The picture of the finished system is in [docs/architecture.md](docs/architecture.md).
+The data is real and public: orders from a Brazilian marketplace (the Olist dataset), a catalog of products with photos and texts, taxi trips from New York, card payments, clicks on ads, a feed of short videos, shopping queries and web text. The company and its handbook are invented, and what the public data lacks is made up by a script, in the iteration that needs it. The picture of the finished system is in [docs/architecture.md](docs/architecture.md).
 
-**Who this is for.** Everything is written so that a complete beginner can follow it: every new word is explained where it first appears, and nothing needs more than school maths. An experienced engineer can move faster and use the quizzes to find gaps.
+**Who this is for.** Everything is written so that a complete beginner can follow it: every new word is explained where it first appears, and nothing needs more than school math. An experienced engineer can move faster and use the quizzes to find gaps.
 
 **Not every iteration improves the product.** Many are there to learn: you write a model by hand that the product will never use, try an alternative that loses, or solve an interview task. The product at the end is still the best version we can build, because every replacement is decided by a measurement.
 
@@ -45,7 +45,7 @@ how_to_read = """
 """
 
 evolution_intro = """
-The product is not built in a straight line. Almost every part starts as the simplest thing that works, often as something we wrote by hand, and is replaced later, when a measurement shows why something better is needed. Some iterations are trials: you try an alternative, compare honestly, and keep whichever wins, even if that means going back to what you had. Each change ends with a short written decision (an ADR, which stands for 'architecture decision record') in [docs/decisions/](docs/decisions/). Real systems grow this way, and 'why did you change it?' is a favourite interview question.
+The product is not built in a straight line. Almost every part starts as the simplest thing that works, often as something we wrote by hand, and is replaced later, when a measurement shows why something better is needed. Some iterations are trials: you try an alternative, compare honestly, and keep whichever wins, even if that means going back to what you had. Each change ends with a short written decision (an ADR, which stands for 'architecture decision record') in [docs/decisions/](docs/decisions/). Real systems grow this way, and 'why did you change it?' is a favorite interview question.
 
 The number in brackets is the iteration in which each step happens. The column *Tracks* shows which areas of the job a part passes through: many parts start in one area and are finished in another.
 """
@@ -69,8 +69,8 @@ summary = "The basics of all three jobs. You talk to a language model, query the
 [[stage]]
 id = 2
 title = "First products"
-short = "A nightly pipeline, honest metrics, an assistant that writes SQL, a model served as an API, tables built for questions, boosted trees, an agent that chooses its own steps"
-summary = "Each part becomes something that other people could use. The data gets a nightly pipeline and tables designed for questions. The assistant learns to answer questions about the numbers by writing SQL, and then becomes an agent that chooses its own steps. The first model is measured honestly, goes live as a web service, and is replaced by boosted trees that you first write by hand. At the end the agent asks that model for a prediction: the first place where the three jobs meet."
+short = "A nightly pipeline, honest metrics, an assistant that writes SQL, a model served as an API, the Orbit console, tables built for questions, boosted trees, an agent that chooses its own steps"
+summary = "Each part becomes something that other people could use. The data gets a nightly pipeline and tables designed for questions. The assistant learns to answer questions about the numbers by writing SQL, and then becomes an agent that chooses its own steps. The first model is measured honestly, goes live as a web service, and is replaced by boosted trees that you first write by hand. Orbit also gets its console: a web page where you can see everything you have built, which grows a tab in every stage. At the end the agent asks that model for a prediction: the first place where the three jobs meet."
 
 [[stage]]
 id = 3
@@ -82,7 +82,7 @@ summary = "The daily work of each job. Pipelines run on a schedule, tables are b
 id = 4
 title = "Deep learning and big data"
 short = "Backpropagation and our own autograd engine, the tricks that make deep networks train, eight graphics cards, pictures, sequences and embeddings, generators and smaller models; Spark; trusted data; security for the assistant"
-summary = "You work out backpropagation with pen and paper, and then write your own engine that does it automatically. With PyTorch you learn what makes deep networks train, how to use one graphics card well and then all eight, and the classic networks for pictures and for sequences. Then networks that make pictures, models that stand on a trained one, and small, fast models such as a filter for harmful text. Next to this, the data platform learns to spread a large job over many machines with Spark, and to be trusted: every table gets checks, an owner and protection for personal data. The assistant gets its defences against attacks."
+summary = "You work out backpropagation with pen and paper, and then write your own engine that does it automatically. With PyTorch you learn what makes deep networks train, how to use one graphics card well and then all eight, and the classic networks for pictures and for sequences. Then networks that make pictures, models that stand on a trained one, and small, fast models such as a filter for harmful text. Next to this, the data platform learns to spread a large job over many machines with Spark, and to be trusted: every table gets checks, an owner and protection for personal data. To test those checks, you write the gremlin, a script that breaks things in secret, and solve the first mystery. The assistant gets its defenses against attacks."
 
 [[stage]]
 id = 5
@@ -234,11 +234,11 @@ steps = [
 
 [[chain]]
 part = "How the nearest vectors are found"
-why = "Comparing with every vector is exact and too slow for millions of products. Building the shortcuts by hand shows what a library does for you, and what it costs in missed neighbours."
+why = "Comparing with every vector is exact and too slow for millions of products. Building the shortcuts by hand shows what a library does for you, and what it costs in missed neighbors."
 steps = [
   ["every vector compared with the question", "Search by meaning in NumPy"],
-  ["two shortcuts built by hand: groups of vectors, and a network of neighbours", "How vector indexes work"],
-  ["groups of vectors for millions of products, plus hashes", "Nearest neighbours, approximately"],
+  ["two shortcuts built by hand: groups of vectors, and a network of neighbors", "How vector indexes work"],
+  ["groups of vectors for millions of products, plus hashes", "Nearest neighbors, approximately"],
   ["FAISS, the standard library for vector search", "From our index to a library"],
 ]
 
@@ -439,7 +439,7 @@ part = "Recommendations"
 why = "Best-sellers are a strong baseline, and every step for the shop must beat them on the same exam. The ranker is first learned on the feed, where the logs say what was shown. The full system replaces them only when the numbers justify it."
 steps = [
   ["best-sellers for everybody", "Most popular, and how to keep score"],
-  ["matrix factorisation", "Matrix factorisation by hand"],
+  ["matrix factorization", "Matrix factorization by hand"],
   ["two towers and a search for the nearest vectors", "Two towers"],
   ["a ranker on top, learned on the feed of videos: boosted trees", "A ranker from boosted trees"],
   ["a neural ranker with several goals", "Many goals, one score"],
@@ -488,7 +488,7 @@ steps = [
   ["a container, and automatic checks on every change", "A pipeline that guards the door"],
   ["shadow mode", "Shadow mode"],
   ["a small share of the requests first (a canary)", "Canary and blue-green"],
-  ["a way back that takes one command, practised on a planted failure", "Game day: roll back"],
+  ["a way back that takes one command, practiced on a planted failure", "Game day: roll back"],
 ]
 
 [[chain]]
@@ -522,5 +522,145 @@ steps = [
   ["the speed and the queues of the inference engine", "Watching the service"],
   ["four layers of numbers on one screen", "What to watch"],
   ["drift measures we wrote ourselves", "The world moved: drift by hand"],
-  ["practised on a planted failure", "Game day: the silent feature"],
+  ["practiced on a planted failure", "Game day: the silent feature"],
 ]
+
+# ------------------------------------------------------------ the console
+[[chain]]
+part = "The Orbit console"
+why = "A web page where Orbit's employees see everything that has been built. It appears early and grows a tab in every stage, so that you can always open it and see how far the project has come."
+steps = [
+  ["three tabs: the handbook, the data, late deliveries", "The Orbit console"],
+  ["*Numbers*, from the semantic layer", "Define a number once: the semantic layer"],
+  ["*Training*, the loss curves of the runs", "Two GPUs, then eight"],
+  ["*Our GPT*, with its three controls", "Sampling: temperature, top-k and top-p"],
+  ["*Live*, from the serving store", "Answers in under a second: a serving store"],
+  ["*For you*, the shop's recommendations", "The recommender goes live"],
+  ["*Health*, four layers of numbers", "What to watch"],
+  ["a guest mode and a tour for visitors", "The demo page"],
+]
+
+# ------------------------------------------------------------------------------- milestones
+# The moments worth waiting for: three or four in each stage. The roadmap lists them, and the
+# bottom of each iteration page and the README say how many iterations are left until the next
+# one. A milestone names its iteration by title, and the milestones go in the order of the course.
+
+[[milestone]]
+title = "Setup and first LLM call"
+wow = "A language model answers you from your own server."
+
+[[milestone]]
+title = "The first model, end to end"
+wow = "Your first model predicts which orders will arrive late."
+
+[[milestone]]
+title = "The whole RAG pipeline"
+wow = "The assistant answers from the handbook and shows where it found the answer."
+
+[[milestone]]
+title = "Gradient descent by hand"
+wow = "A model learns with ten lines of math that you wrote yourself."
+
+[[milestone]]
+title = "Run it every night: cron"
+wow = "Your pipeline runs by itself every night."
+
+[[milestone]]
+title = "Text-to-SQL, version one"
+wow = "You ask a question in plain English and get back a table."
+
+[[milestone]]
+title = "The Orbit console"
+wow = "Orbit has a console, with three tabs to click."
+
+[[milestone]]
+title = "The agent asks a model"
+wow = "The assistant asks your own model about a delivery."
+
+[[milestone]]
+title = "The first A/B test"
+wow = "Your first A/B test decides which model is better."
+
+[[milestone]]
+title = "Time travel and undo"
+wow = "You bring back a broken table by going back in time."
+
+[[milestone]]
+title = "MCP: tools as servers"
+wow = "Any AI app can now use the assistant's tools."
+
+[[milestone]]
+title = "Our own autograd: whole tensors"
+wow = "Your own engine trains a neural network, with no PyTorch inside."
+
+[[milestone]]
+title = "Spark basics: lazy tables"
+wow = "A cluster works through the whole history of rides."
+
+[[milestone]]
+title = "Two GPUs, then eight"
+wow = "Eight graphics cards train one network together."
+
+[[milestone]]
+title = "Mystery: the numbers are wrong"
+wow = "You track down your first hidden incident."
+
+[[milestone]]
+title = "Canary and blue-green"
+wow = "A new model goes live for a few users first, and one step takes it back."
+
+[[milestone]]
+title = "A tiny GPT that writes"
+wow = "A transformer that you wrote yourself writes its first words."
+
+[[milestone]]
+title = "Start the big run"
+wow = "Eight cards train your own GPT through the night."
+
+[[milestone]]
+title = "QLoRA on the large model"
+wow = "The large model learns to write in Orbit's house style."
+
+[[milestone]]
+title = "From our loop to an inference engine"
+wow = "The assistant serves many users at once, several times faster."
+
+[[milestone]]
+title = "The chat page"
+wow = "Customers open a page and talk to Orbit's assistant."
+
+[[milestone]]
+title = "Two towers"
+wow = "Your recommender finds the right products among thousands."
+
+[[milestone]]
+title = "The recommender goes live"
+wow = "Orbit's shop recommends products with your model."
+
+[[milestone]]
+title = "The assistant goes shopping"
+wow = "The assistant searches the shop for a customer."
+
+[[milestone]]
+title = "Fraud in real time"
+wow = "A payment is checked for fraud while it happens."
+
+[[milestone]]
+title = "Retraining without hands"
+wow = "A model notices that it is out of date and trains itself again."
+
+[[milestone]]
+title = "Mystery: the night of three incidents"
+wow = "You get through a night of three incidents, like an engineer on call."
+
+[[milestone]]
+title = "A clean start on an empty machine"
+wow = "All of Orbit starts on an empty machine with one command."
+
+[[milestone]]
+title = "The demo page"
+wow = "Anyone can click through everything you have built."
+
+[[milestone]]
+title = "Review: what next"
+wow = "The course is done: one system, three jobs, and the numbers to prove it."

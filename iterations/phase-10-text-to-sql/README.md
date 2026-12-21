@@ -38,6 +38,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Give the model the names of the tables and of their columns, and connect the parts: a question goes in, a query comes out, the safe tool runs it, and you see the table. Add one repair step: when the database returns an error, show the error to the model and let it try again.
 
+- **Milestone:** You ask a question in plain English and get back a table.
 - **New words:** text-to-SQL, SQL dialect, execution error, self-correction, repair loop
 - **Interview question:** Design an assistant that answers analytics questions by writing SQL.
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
@@ -92,14 +93,14 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Drill` · The user typed 'reveneu'. Find the closest column name by counting how many single-letter changes turn one word into another. This is the standard first task for a method called dynamic programming. Then see how the same method solves two relatives: the longest rising run in a list, and paying a sum with the fewest coins.
 
-- **New words:** edit distance, dynamic programming, memoisation, recursion, subproblem, table of results
+- **New words:** edit distance, dynamic programming, memoization, recursion, subproblem, table of results
 - **Interview question:** Compute the edit distance between two strings. Explain the table you fill in.
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 440 (15%), ML 41 (7%), ML 43 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 440 (15%) · [ML](../../docs/coverage/ml.md) 41 (7%), 42 (5%), 43 (6%)
 
 ### 115 · Review: text-to-SQL ★
 
-`Review` · A quiz on the whole phase, then a design exercise: an analytics assistant for a whole company. Then practise the follow-up questions interviewers ask about any project: what exactly did you do, why this way and not another, and which prompt problem was the hardest.
+`Review` · A quiz on the whole phase, then a design exercise: an analytics assistant for a whole company. Then practice the follow-up questions interviewers ask about any project: what exactly did you do, why this way and not another, and which prompt problem was the hardest.
 
 - **New words:** trade-off, alternative, ablation, ownership
 - **Interview question:** Why did you choose this approach over the alternatives?

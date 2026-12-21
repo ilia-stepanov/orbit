@@ -95,7 +95,7 @@ bank = "DE 440 454 459 462"
 [[iteration]]
 title = "Bronze, silver, gold"
 type = "Evolve"
-do = "Organise the lakehouse into three layers: raw data exactly as it arrived, cleaned data, and tables ready for reports. Load the shop's nightly files into the bronze layer as well, let dbt build the star schema in the gold layer through Trino, and point the assistant's SQL tool at the gold tables, with one run of its exam. Write down what each layer promises."
+do = "Organize the lakehouse into three layers: raw data exactly as it arrived, cleaned data, and tables ready for reports. Load the shop's nightly files into the bronze layer as well, let dbt build the star schema in the gold layer through Trino, and point the assistant's SQL tool at the gold tables, with one run of its exam. Write down what each layer promises."
 terms = "medallion architecture, bronze, silver and gold layers, raw layer, layer contract, reprocessing"
 ask = "What is the medallion architecture, and what does each layer guarantee?"
 bank = "DE 87 442"

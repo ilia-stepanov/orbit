@@ -5,7 +5,7 @@ title = "Inside the database"
 track = "DE"
 stage = 7
 story = """
-You have used databases as boxes with a query language. In this phase you look inside the box: how rows are kept on disk, how an index finds one of them among a billion, how a database survives a power cut, and how it decides in which way to run your query. Senior interviews go to this depth, and it explains much of the behaviour you measured in earlier phases.
+You have used databases as boxes with a query language. In this phase you look inside the box: how rows are kept on disk, how an index finds one of them among a billion, how a database survives a power cut, and how it decides in which way to run your query. Senior interviews go to this depth, and it explains much of the behavior you measured in earlier phases.
 """
 outcome = "Small working versions, written by you, of the main parts of a database: a B-tree, an LSM tree, a write-ahead log and three join algorithms."
 needs = ["sql-basics", "python-pipelines"]
@@ -56,7 +56,7 @@ bank = "DE 36 401"
 title = "Why columnar engines are fast"
 type = "Scratch"
 do = "Add up a column in two ways: one value at a time, and a thousand values at a time. The second is many times faster for reasons that have to do with how a processor works. Then see how the large cloud warehouses use the same ideas."
-terms = "vectorised execution, batch of values, CPU cache, SIMD, compression, massively parallel processing (MPP), micro-partition, distribution key, slot"
+terms = "vectorized execution, batch of values, CPU cache, SIMD, compression, massively parallel processing (MPP), micro-partition, distribution key, slot"
 ask = "Why are columnar databases fast for analytics?"
 bank = "DE 68 443 444 445 446 452"
 

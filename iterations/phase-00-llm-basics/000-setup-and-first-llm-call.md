@@ -132,12 +132,12 @@ What you need to know about graphics cards, memory and number formats to run a l
 
 ### 1. Why GPUs
 
-Running an LLM is mostly one kind of maths: **matrix multiplication**. A **matrix** is a table of numbers. Multiplying two big matrices means doing millions of small "multiply two numbers, add to a total" steps. The important part: those steps do not depend on each other, so they can all be done at the same time.
+Running an LLM is mostly one kind of math: **matrix multiplication**. A **matrix** is a table of numbers. Multiplying two big matrices means doing millions of small "multiply two numbers, add to a total" steps. The important part: those steps do not depend on each other, so they can all be done at the same time.
 
 - A **CPU** (the computer's main processor) has a few dozen powerful **cores** (a core is one calculating unit). Like a few professors: very clever, but there are only a few of them.
 - A **GPU** (graphics card) has thousands of simple cores that all do the same operation on different numbers at once. Like a stadium full of students each doing one multiplication. For matrix multiplication, the stadium wins by far.
 
-**CUDA** is NVIDIA's software that lets programs run their own code on NVIDIA GPUs. A **kernel** is one small program that runs on the GPU, for example "multiply these two matrices". **PyTorch** (the main Python package for AI maths) comes with thousands of ready-made kernels.
+**CUDA** is NVIDIA's software that lets programs run their own code on NVIDIA GPUs. A **kernel** is one small program that runs on the GPU, for example "multiply these two matrices". **PyTorch** (the main Python package for AI math) comes with thousands of ready-made kernels.
 
 **Compute capability** is the version number of a GPU's set of features. Code for the GPU is **compiled** (translated into the GPU's own machine language) for a list of compute capabilities. If your GPU's number is not on that list, the code will not run on it. Like an app that only supports iPhones from a certain year on.
 
@@ -168,9 +168,9 @@ In PyTorch, compute capability 7.0 is written **`sm_70`** (sm = streaming multip
 | **Memory bandwidth** | How many bytes per second the GPU can read from its memory | 900 GB/s |
 | **Memory size** | How much fits in the GPU's own memory (called **VRAM**) | 32 GB |
 
-A job is **compute-bound** when the calculating is the slow part: it does a lot of maths for each number it reads. Example: training, or reading a long prompt all at once.
+A job is **compute-bound** when the calculating is the slow part: it does a lot of math for each number it reads. Example: training, or reading a long prompt all at once.
 
-A job is **memory-bound** when reading the data is the slow part: it reads a lot and does only a little maths with each number. Example: writing tokens one at a time, where every token needs all 16 GB of weights read but only a little maths on each.
+A job is **memory-bound** when reading the data is the slow part: it reads a lot and does only a little math with each number. Example: writing tokens one at a time, where every token needs all 16 GB of weights read but only a little math on each.
 
 Analogy: a cook who is very fast at chopping but whose ingredients are in a basement. If each dish needs one onion but ten trips downstairs, a faster knife does not help: the stairs are the limit. Knowing which one is your limit tells you what to improve.
 
@@ -336,7 +336,7 @@ You need the Qwen3-8B model files in the folder `~/models/Qwen3-8B` (`~` means y
 
 ### 1. Install the environment (2 min)
 
-A Python project needs Python itself plus many **packages** (also called libraries: ready-made code written by other people, such as PyTorch for GPU maths). The set of exactly these things, installed for this project only, is called the **environment**.
+A Python project needs Python itself plus many **packages** (also called libraries: ready-made code written by other people, such as PyTorch for GPU math). The set of exactly these things, installed for this project only, is called the **environment**.
 
 ```bash
 cd ~/orbit
@@ -353,7 +353,7 @@ What `uv sync` does:
 2. It installs Python 3.12 and every package into a hidden folder called **`.venv`** (virtual environment: a private box of packages for this project only, so it cannot clash with other projects).
 3. It writes the exact version it chose for every package into **`uv.lock`** (the lock file). Next time, on any computer, `uv sync` installs exactly those versions, so everyone gets the same result.
 
-Now open `pyproject.toml` and find the section `[tool.uv.sources]`. It tells uv where to download **PyTorch** from. (PyTorch is the main package for doing AI maths on GPUs.) PyTorch comes in different builds for different versions of **CUDA**, NVIDIA's software that lets programs use the GPU. We force the build for **CUDA 12.6** (called `cu126`). Why: our V100 is an older GPU generation called **Volta** (released 2017), and the newer CUDA 13 builds no longer include code for it. With the wrong build, PyTorch would simply not work on our GPUs.
+Now open `pyproject.toml` and find the section `[tool.uv.sources]`. It tells uv where to download **PyTorch** from. (PyTorch is the main package for doing AI math on GPUs.) PyTorch comes in different builds for different versions of **CUDA**, NVIDIA's software that lets programs use the GPU. We force the build for **CUDA 12.6** (called `cu126`). Why: our V100 is an older GPU generation called **Volta** (released 2017), and the newer CUDA 13 builds no longer include code for it. With the wrong build, PyTorch would simply not work on our GPUs.
 
 ### 2. Check the GPUs (3 min)
 
@@ -380,7 +380,7 @@ torch.float16   matmul:  93.1 TFLOPS
 - `matmul` = matrix multiplication.
 - **TFLOPS** = trillions of calculations per second. (FLOPS = floating-point operations per second; T = tera = trillion.) So 93.1 TFLOPS is 93 trillion multiplications and additions every second.
 
-**Why is fp16 about 7× faster?** The V100 has special circuits called **Tensor Cores** that only multiply fp16 matrices, and they are very fast at it. fp32 maths runs on the ordinary circuits (**CUDA cores**). Half-size numbers alone would make it about 2× faster; the Tensor Cores give the rest. Since AI models are mostly matrix multiplication, this matters a lot: we will always use fp16 on this server.
+**Why is fp16 about 7× faster?** The V100 has special circuits called **Tensor Cores** that only multiply fp16 matrices, and they are very fast at it. fp32 math runs on the ordinary circuits (**CUDA cores**). Half-size numbers alone would make it about 2× faster; the Tensor Cores give the rest. Since AI models are mostly matrix multiplication, this matters a lot: we will always use fp16 on this server.
 
 ### 3. Ask the LLM a question (5 min)
 
@@ -393,7 +393,7 @@ CUDA_VISIBLE_DEVICES=0 uv run python scripts/hello_llm.py
 Read [`scripts/hello_llm.py`](../../scripts/hello_llm.py). It:
 
 1. **Loads the tokenizer and the model.** The **tokenizer** cuts text into **tokens** (small pieces of text, often parts of words) and turns each piece into a number, because the model only understands numbers. The model's weights are loaded onto the GPU in **fp16**. The files store them in **bf16**, another 2-byte number format, but the V100 has no circuits for bf16, so we convert to fp16 while loading.
-2. **Wraps the question in the chat template.** The model was trained on conversations written in one exact format, with special markers like `<|im_start|>user` (a user's message starts here) and `<|im_end|>` (the message ends here). The **chat template** is the recipe that puts your question into that format. Without it, the model does not realise it should answer.
+2. **Wraps the question in the chat template.** The model was trained on conversations written in one exact format, with special markers like `<|im_start|>user` (a user's message starts here) and `<|im_end|>` (the message ends here). The **chat template** is the recipe that puts your question into that format. Without it, the model does not realize it should answer.
 3. **Generates the answer**: turns the text into tokens, lets the model write up to 200 new tokens (one at a time), and turns them back into text.
 
 Expected result:
@@ -415,7 +415,7 @@ Where does 15.3 GiB come from? Check it yourself:
 
 - A **parameter** (= weight) is one number the model learned. Qwen3-8B has 8.2 billion of them.
 - In fp16, each number takes 2 bytes. So the weights take 8.2 billion × 2 = 16.4 billion bytes.
-- **GB vs GiB:** 1 GB = 1,000,000,000 bytes, but 1 GiB = 1024 × 1024 × 1024 = 1,073,741,824 bytes (computers like powers of 2). PyTorch reports GiB. 16.4 GB ÷ 1.074 = 15.3 GiB. Same amount, different unit, like miles and kilometres.
+- **GB vs GiB:** 1 GB = 1,000,000,000 bytes, but 1 GiB = 1024 × 1024 × 1024 = 1,073,741,824 bytes (computers like powers of 2). PyTorch reports GiB. 16.4 GB ÷ 1.074 = 15.3 GiB. Same amount, different unit, like miles and kilometers.
 
 Other formats store each number in more or fewer bytes. **int8** and **int4** are whole-number formats used to shrink models (this is called **quantization**):
 
@@ -452,7 +452,7 @@ The key idea of this iteration: **writing tokens is limited by how fast the GPU 
 
 These questions are about what you just built and measured. Write your answer on the **Your answer** line under each question. Answer all 10 first, and only then check them in [Answers: quiz after](#answers-quiz-after) at the end of this page.
 
-**1.** `pyproject.toml` (the project's settings file) tells uv (the tool that installs our packages) to download PyTorch (the main package for AI maths on GPUs) from the `cu126` index, the build made with CUDA 12.6. Why?
+**1.** `pyproject.toml` (the project's settings file) tells uv (the tool that installs our packages) to download PyTorch (the main package for AI math on GPUs) from the `cu126` index, the build made with CUDA 12.6. Why?
 
 - A. CUDA 13 builds no longer include code for the V100 (compute capability 7.0)
 - B. CUDA 12.6 is the newest version
@@ -634,7 +634,7 @@ Open each part only after you have answered its questions.
 **6. D.** `pyproject.toml` (the project's settings file) says which versions are allowed, for example `torch>=2.6` ("2.6 or newer"). That is a range: today you might get 2.14, next year 3.0. The lock file records exactly which version was chosen for every package, including **dependencies of dependencies** (packages that your packages need). Like a recipe that says "Brand X flour, 500 g" instead of "some flour". Then everyone who installs the project gets exactly the same thing, and "it works on my machine" problems disappear. Commit it to git.
 *Why not the others:* A: "lock" here means fixing versions, not locking people out. B: nothing is encrypted; the lock file is plain text you can read. C: it does not skip downloads (although knowing exact versions can make installing a bit quicker).
 
-**7. A.** To write each new token, the GPU must read **all** the model's weights (16 GB for our model) from its memory, but does only a little maths with each number. So the slow part is reading, not calculating. Our V100 reads about 900 GB per second: 900 ÷ 16 ≈ 56 tokens per second at most. Like a librarian who has to walk through the whole library for every word they write: walking speed decides the writing speed.
+**7. A.** To write each new token, the GPU must read **all** the model's weights (16 GB for our model) from its memory, but does only a little math with each number. So the slow part is reading, not calculating. Our V100 reads about 900 GB per second: 900 ÷ 16 ≈ 56 tokens per second at most. Like a librarian who has to walk through the whole library for every word they write: walking speed decides the writing speed.
 *Why not the others:* B: our model runs on the same machine, so there is no network in between. C: the disk is used once, to load the model; after that everything is in GPU memory. D: the CPU only prepares the work; the model runs on the GPU.
 
 **8. C.** A chat model was trained on conversations written in one exact format, with **special tokens** (markers that are not real text) showing who speaks: `<|im_start|>user` ... `<|im_end|>`. The roles are **system** (background instructions from the developer), **user** (the person) and **assistant** (the model). The chat template is the recipe that writes a list of messages in that format. If you use a different format, answers get worse. The tokenizer stores the template, so you do not have to write it by hand.
@@ -667,7 +667,7 @@ Now go back up and read the [theory](#theory).
 **5. C.** bf16 circuits arrived with the Ampere generation (A100, compute capability 8.0). Our V100 is older and cannot calculate in bf16. So we convert the weights to fp16 while loading (`dtype=torch.float16`). Both formats use 2 bytes per number, so the memory is the same. The conversion is usually safe for running a model, but because fp16's biggest number is only 65,504, a very large value can, in rare cases, overflow (become "infinity").
 *Why not the others:* A: transformers reads bf16 files fine. B: fp16 keeps slightly more digits, but that is not why; we would use bf16 if the GPU supported it. D: both use 2 bytes per number.
 
-**6. A.** Each parameter (learned number) takes 2 bytes in fp16: 8.2 × 10⁹ × 2 = 16.4 × 10⁹ bytes = 16.4 GB. PyTorch reports in **GiB**, where 1 GiB = 1024³ = 1,073,741,824 bytes instead of 1,000,000,000: 16.4 ÷ 1.074 = 15.3 GiB. Same amount, different unit, like miles and kilometres. At this point the weights are almost all the memory used; the **KV cache** (the model's saved notes about tokens it has already read) adds more as conversations get longer.
+**6. A.** Each parameter (learned number) takes 2 bytes in fp16: 8.2 × 10⁹ × 2 = 16.4 × 10⁹ bytes = 16.4 GB. PyTorch reports in **GiB**, where 1 GiB = 1024³ = 1,073,741,824 bytes instead of 1,000,000,000: 16.4 ÷ 1.074 = 15.3 GiB. Same amount, different unit, like miles and kilometers. At this point the weights are almost all the memory used; the **KV cache** (the model's saved notes about tokens it has already read) adds more as conversations get longer.
 *Why not the others:* B: 4 bytes would be fp32: about 33 GB. C: that is the size of a much smaller piece of the model, a few hundred thousand bytes. D: the model runs on one GPU, and the 32 GiB is the GPU's size, not the model's.
 
 **7. B.** The chat template writes the conversation as text with markers: `<|im_start|>user ... <|im_end|>`. `add_generation_prompt=True` adds one more line at the end: `<|im_start|>assistant`. That is like writing "Assistant:" and leaving the rest blank, so the obvious next thing is the assistant's answer. Without it, the model may keep writing as if it were still the user. Try it: change it to `False` and see what happens.
@@ -715,7 +715,7 @@ Add 10–20% for activations and framework overhead. Then pick GPUs: for example
 
 *Plain explanation:*
 
-- **Activations** are the in-between results the model computes while working, like scrap paper during a maths test. **Framework overhead** is memory that the software itself (for example **PyTorch**, the main Python package for AI maths) uses for its own bookkeeping.
+- **Activations** are the in-between results the model computes while working, like scrap paper during a math test. **Framework overhead** is memory that the software itself (for example **PyTorch**, the main Python package for AI math) uses for its own bookkeeping.
 - Example: 140 GB of weights + 15% ≈ 161 GB, before the KV cache.
 - One 80 GB GPU is too small for 140 GB, so you need at least two (160 GB). With our 32 GB V100s, 140 GB needs at least 5; in practice you use 8 to leave room for the KV cache and because splitting works best in powers of 2.
 - **Tensor parallelism** is how you split one model across several GPUs: each layer's tables of numbers are cut into pieces, one piece per GPU, and the GPUs swap results after every layer. Like eight people each solving one part of the same big sum, then adding their parts together.
@@ -741,14 +741,14 @@ On older GPUs like the V100 you use fp16, because there is no bf16 hardware.
 
 #### 3. Why is LLM inference usually memory-bound rather than compute-bound?
 
-First, the words. A job is **compute-bound** when calculating is the slow part: it does a lot of maths for each number it reads. A job is **memory-bound** when reading data from memory is the slow part: it reads a lot and does only a little maths with each number. Analogy: a cook with a very fast knife whose ingredients are in the basement. If every dish needs ten trips downstairs, a faster knife does not help: the stairs are the limit.
+First, the words. A job is **compute-bound** when calculating is the slow part: it does a lot of math for each number it reads. A job is **memory-bound** when reading data from memory is the slow part: it reads a lot and does only a little math with each number. Analogy: a cook with a very fast knife whose ingredients are in the basement. If every dish needs ten trips downstairs, a faster knife does not help: the stairs are the limit.
 
 Generation has two phases. **Prefill** processes the whole prompt in parallel: lots of math per weight, so it is compute-bound. **Decode** makes one token at a time, and for each token the GPU reads every weight but does only a little math with it. So decode speed ≈ memory bandwidth ÷ model size.
 
 *Plain explanation:*
 
-- The **prompt** is everything you send to the model (in our run, 29 tokens). **Prefill** is the model reading the prompt. It can handle all 29 tokens at once ("in parallel"), so each weight it reads is used 29 times. Lots of maths per read, so the calculating is the limit.
-- **Decode** is the model writing its answer. It can only write one token at a time, because each new token depends on the one before. For each token it must read all the weights (16 GB for Qwen3-8B), but uses each one only once. Little maths per read, so reading memory is the limit.
+- The **prompt** is everything you send to the model (in our run, 29 tokens). **Prefill** is the model reading the prompt. It can handle all 29 tokens at once ("in parallel"), so each weight it reads is used 29 times. Lots of math per read, so the calculating is the limit.
+- **Decode** is the model writing its answer. It can only write one token at a time, because each new token depends on the one before. For each token it must read all the weights (16 GB for Qwen3-8B), but uses each one only once. Little math per read, so reading memory is the limit.
 - **Memory bandwidth** is how many bytes per second the GPU can read from its memory. The V100 reads about 900 GB per second.
 - How to read the formula: if the GPU can read 900 GB per second and each token needs 16 GB read, it can write at most 900 ÷ 16 ≈ 56 tokens per second, however fast it calculates. Like a librarian who must walk through the whole library for every word they write: their writing speed depends on how fast they walk, not how fast they think.
 - (We measured only 8.9 tokens/s, because the simple `generate()` function from the **`transformers`** package, the standard Python package for running models, is not built for speed. 56 is the upper limit.)
@@ -799,7 +799,7 @@ A **data warehouse** stores cleaned, structured data in a fixed schema, designed
 - A **schema** is the fixed plan of a table: which columns it has and what type each one is (for example "date", "number", "text"). Like the printed form you must fill in at a doctor's office.
 - **SQL** (structured query language) is the standard language for asking questions of tables, for example "total sales per month". **Analytics** = answering business questions with data.
 - **Snowflake**, **BigQuery** (Google) and **Redshift** (Amazon) are popular data warehouse products.
-- **Schema-on-write:** data is checked and cleaned against the schema *before* it is saved. Bad rows are rejected at the door. Like a library that only accepts books once they are labelled and shelved correctly: slower to add, very fast to find.
+- **Schema-on-write:** data is checked and cleaned against the schema *before* it is saved. Bad rows are rejected at the door. Like a library that only accepts books once they are labeled and shelved correctly: slower to add, very fast to find.
 
 A **data lake** stores raw data of any kind (files like Parquet, JSON, images) cheaply in object storage such as S3. The schema is applied when data is read: *schema-on-read*.
 
@@ -825,4 +825,6 @@ A **lakehouse** (Delta Lake, Apache Iceberg) adds warehouse features, such as tr
 
 <!-- nav:start (written by scripts/build_roadmap.py, do not edit by hand) -->
 **Next:** [001 · Tokens and generation](001-tokens-and-generation.md) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 22 iterations)
 <!-- nav:end -->

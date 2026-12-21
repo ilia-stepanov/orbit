@@ -76,7 +76,7 @@ SECTIONS = {
         "P8": "Data quality, governance, security and cost",
         "P9": "Data system design",
         "P10": "Machine learning, AI and language models",
-        "P11": "Behavioural questions and the staff level",
+        "P11": "Behavioral questions and the staff level",
     },
     "AI": {
         "P1": "RAG over company documents",
@@ -88,7 +88,7 @@ SECTIONS = {
         "P7": "The gateway, LLMOps and safety",
         "P8": "AI system design and backend",
         "P9": "Coding",
-        "P10": "Behavioural questions, leadership and the project deep dive",
+        "P10": "Behavioral questions, leadership and the project deep dive",
     },
     "ML": {
         "P1": "Coding: algorithms and practical coding",
@@ -104,7 +104,7 @@ SECTIONS = {
         "P11": "MLOps, infrastructure and distributed training",
         "P12": "A/B tests and metrics",
         "P13": "SQL, Python and data",
-        "P14": "Behavioural questions, leadership and the project deep dive",
+        "P14": "Behavioral questions, leadership and the project deep dive",
     },
 }
 
@@ -129,7 +129,7 @@ TYPES = {
     "Lab": "Run an experiment or a study: measure or weigh the options, compare them, write down what you found",
     "Evolve": "Replace a part of the product with a better one, or undo an earlier choice",
     "Drill": "Work against the clock: a coding task, a model from a blank file, or an incident",
-    "Review": "Practise for the interview: a design round, a mock interview, a story",
+    "Review": "Practice for the interview: a design round, a mock interview, a story",
 }
 
 # A track says which area of the job a phase belongs to.
@@ -243,6 +243,7 @@ class Iteration:
     worth: str = ""  # that value in words: "high", "medium", "low" or "none"
     in_chain: bool = False  # True if it is a step of the evolution log in plan.toml
     needed_by: list = field(default_factory=list)  # later iterations that name it
+    milestone: str = ""  # if the iteration is a milestone: what happens, in one sentence
     lost: list = field(default_factory=list)  # questions that no other iteration teaches
 
     @property
@@ -569,6 +570,61 @@ def link_questions(phases: list, banks: dict, errors: list) -> None:
             it.star = True
 
 
+def attach_milestones(plan: dict, phases: list, errors: list) -> None:
+    """Write the sentence of each milestone in plan.toml onto its iteration.
+
+    A milestone names its iteration by title. The milestones must go in the order of the
+    course, so that "the next milestone" is always the next one in the list.
+    """
+    by_title = {it.title: it for phase in phases for it in phase.iterations}
+    order = [it for phase in phases for it in phase.iterations]
+    last = -1  # the place in the course of the milestone before
+    for item in plan.get("milestone", []):
+        it = by_title.get(item["title"])
+        if it is None:
+            errors.append(f"plan.toml / milestone: no iteration called '{item['title']}'")
+            continue
+        if it.milestone:
+            errors.append(f"plan.toml / milestone: '{it.title}' is a milestone twice")
+        if order.index(it) < last:
+            errors.append(f"plan.toml / milestone: '{it.title}' is not in the order of the course")
+        last = order.index(it)
+        it.milestone = item["wow"].strip()
+
+
+def read_progress() -> set:
+    """Read which iterations you have finished, from the progress table in iterations/README.md.
+
+    You add a row to that table when you finish an iteration. A row counts as finished when its
+    "After" cell holds a score, such as "8/10". Returns the numbers of those iterations: {"000"}.
+    """
+    text = (ROOT / "iterations" / "README.md").read_text()
+    table = text.split("## Progress", 1)[-1].split("\n## ", 1)[0]  # only the progress section
+    done = set()
+    for line in table.splitlines():
+        cells = [part.strip() for part in line.strip().strip("|").split("|")]
+        # The columns are: number, iteration, type, before, after, date.
+        finished = len(cells) >= 5 and re.fullmatch(r"\d+\s*/\s*10", cells[4])
+        if finished and re.fullmatch(r"\d{3}", cells[0]):
+            done.add(cells[0])
+    return done
+
+
+def next_milestone(after: int, everything: list) -> str:
+    """The next milestone that comes after place `after` in the course, as one short text.
+
+    Example: "*Your pipeline runs by itself every night.* (Run it every night: cron, in 7
+    iterations)". An empty text if no milestone is left.
+    """
+    for position in range(after + 1, len(everything)):
+        it = everything[position]
+        if it.milestone:
+            steps = position - after
+            when = "the next iteration" if steps == 1 else f"in {steps} iterations"
+            return f"*{it.milestone}* ({it.title}, {when})"
+    return ""
+
+
 def rate_iterations(plan: dict, phases: list, banks: dict) -> None:
     """Decide for every iteration whether it can be skipped, and what skipping it costs.
 
@@ -843,6 +899,11 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
                 f"| {p.span} | {cell(p.outcome)} |"
             )
         out.append("")
+        moments = [it for p in mine for it in p.iterations if it.milestone]
+        if moments:
+            out += ["**Milestones of this stage:**", ""]
+            out += [f"- {it.id} · *{it.title}*: {it.milestone}" for it in moments]
+            out.append("")
     out += ["## How the product evolves", "", plan["evolution_intro"].strip(), ""]
     by_title = {it.title: it for it in everything}
     out += ["| What changes | Tracks | The path | Why |", "|---|---|---|---|"]
@@ -899,7 +960,8 @@ def render_roadmap(plan: dict, phases: list, banks: dict) -> str:
             title = f"**{cell(it.title)}**"
             if it.built:  # the page exists, so the title becomes a link to it
                 title = f"[{title}](iterations/{p.folder}/{it.file})"
-            out.append(f"| {it.id} | {title}{star} | {it.type} | {cell(it.do)} |")
+            mark = " · milestone" if it.milestone else ""
+            out.append(f"| {it.id} | {title}{star}{mark} | {it.type} | {cell(it.do)} |")
         out.append("")
     return "\n".join(out)
 
@@ -943,6 +1005,8 @@ def render_phase(phase: Phase, phases: list, banks: dict) -> str:
         out += [f"### {heading}", "", f"`{it.type}` · {it.do}", ""]
         if it.change:
             out.append(f"- **What changes in the product:** {it.change}")
+        if it.milestone:
+            out.append(f"- **Milestone:** {it.milestone}")
         out += [f"- **New words:** {it.terms}", f"- **Interview question:** {it.ask}"]
         out.append(
             f"- **In interviews:** {it.worth}. **Can you skip it?** {skip_answer(it, '../../')}"
@@ -1331,15 +1395,47 @@ def fill_block(text: str, name: str, body: str, where: str, errors: list) -> str
     return pattern.sub(lambda found: found[1] + body.strip() + "\n" + found[2], text)
 
 
-def render_status(phases: list) -> str:
-    """One line for README.md: how much of the course is written so far."""
+def render_status(phases: list, banks: dict) -> str:
+    """The status block of README.md: what is written, how far you are, what comes next.
+
+    "How far you are" is counted from the progress table (see read_progress). A bank question
+    counts as studied when one of the iterations that cover it is finished. Its chance of being
+    asked then counts too, so the share says how much of a typical interview loop you are ready
+    for. Example: you studied questions with chances 50% and 30%, and all the questions of the
+    bank add up to 400%: that is 80 of 400, or 20%.
+    """
     everything = [it for p in phases for it in p.iterations]
     written = [it for it in everything if it.built]
-    return (
-        f"> **Status:** the plan is complete, and {len(written)} of its {len(everything)} "
-        "iterations are written so far. See the [roadmap](ROADMAP.md) and the "
-        "[progress table](iterations/README.md#progress)."
-    )
+    done = read_progress()
+    studied = 0
+    shares = []
+    for code in BANKS:
+        questions = banks[code].values()
+        ready = [q for q in questions if any(it.id in done for it in q.where)]
+        studied += len(ready)
+        total = sum(q.percent for q in questions) or 1
+        shares.append(round(100 * sum(q.percent for q in ready) / total))
+    all_questions = sum(len(banks[code]) for code in BANKS)
+    # The next milestone counts from the first iteration that is not finished yet.
+    first_open = next((i for i, it in enumerate(everything) if it.id not in done), len(everything))
+    upcoming = next_milestone(first_open - 1, everything)
+    lines = [
+        (
+            f"> **Status:** the plan is complete, and {len(written)} of its {len(everything)} "
+            "iterations are written so far. See the [roadmap](ROADMAP.md) and the "
+            "[progress table](iterations/README.md#progress)."
+        ),
+        ">",
+        (
+            f"> **Your progress:** {len(done)} iterations finished. You have studied {studied} "
+            f"of the {all_questions:,} bank questions. In a typical interview loop, that is "
+            f"about {shares[0]}% of the questions you can expect as a data engineer, "
+            f"{shares[1]}% as an AI engineer and {shares[2]}% as a machine learning engineer."
+        ),
+    ]
+    if upcoming:
+        lines += [">", f"> **Next milestone:** {upcoming}"]
+    return "\n".join(lines)
 
 
 def render_plan_summary(plan: dict, phases: list) -> str:
@@ -1369,7 +1465,7 @@ def render_plan_summary(plan: dict, phases: list) -> str:
 def render_nav(it: Iteration, everything: list) -> str:
     """The line of links at the bottom of an iteration page: previous, next, phase, roadmap.
 
-    `everything` is the list of all iterations in the order of the course. A neighbour whose
+    `everything` is the list of all iterations in the order of the course. A neighbor whose
     page is written becomes a link. One that is only planned is named without a link.
     """
 
@@ -1389,7 +1485,11 @@ def render_nav(it: Iteration, everything: list) -> str:
         parts.append(f"**Next:** {name(everything[position + 1])}")
     parts.append(f"[{phase_heading(it.phase)}](README.md)")
     parts.append("[Roadmap](../../ROADMAP.md)")
-    return " · ".join(parts)
+    line = " · ".join(parts)
+    upcoming = next_milestone(position, everything)
+    if upcoming:
+        line += f"\n\n**Next milestone:** {upcoming}"
+    return line
 
 
 def skip_answer(it: Iteration, base: str) -> str:
@@ -1454,7 +1554,7 @@ def render_index(plan: dict, phases: list) -> str:
             "iteration is worth the questions it is the first to teach. The three banks count the "
             "same, so that no job wins only because its bank uses bigger numbers. *High*, "
             "*medium* and *low* split the iterations that teach a question into three equal "
-            "groups. *None* means that the iteration teaches no question first: it practises, "
+            "groups. *None* means that the iteration teaches no question first: it practices, "
             "repeats or goes deeper. A ★ marks the iterations that cover the questions asked "
             "most often (the same ★ as on the roadmap)."
         ),
@@ -1554,6 +1654,7 @@ def main() -> int:
     for code in BANKS:
         banks[code], sections[code] = read_bank(code, errors)
     plan, phases = read_plan(errors)
+    attach_milestones(plan, phases, errors)
     link_questions(phases, banks, errors)
     check_plan(plan, phases, errors)
     check_files(phases, errors)
@@ -1604,7 +1705,9 @@ def main() -> int:
     pages[ROOT / "docs" / "index.md"] = render_index(plan, phases)
     # Two pages are written by hand. Only their marked blocks are filled in.
     readme = ROOT / "README.md"
-    text = fill_block(readme.read_text(), "status", render_status(phases), "README.md", errors)
+    text = fill_block(
+        readme.read_text(), "status", render_status(phases, banks), "README.md", errors
+    )
     text = fill_block(text, "plan", render_plan_summary(plan, phases), "README.md", errors)
     pages[readme] = text
     index = ROOT / "iterations" / "README.md"

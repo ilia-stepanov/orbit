@@ -9,7 +9,7 @@ What the script does:
 
 Words used below:
     GPU      graphics card: a chip with thousands of small calculators that work at the same time
-    PyTorch  the main Python package for AI maths; in code its name is `torch`
+    PyTorch  the main Python package for AI math; in code its name is `torch`
     CUDA     NVIDIA's software that lets programs run on NVIDIA GPUs
     matrix   a table of numbers
     fp32     a way to store a number with a decimal point in 4 bytes

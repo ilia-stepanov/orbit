@@ -4,16 +4,16 @@
 
 The course is long. This page helps you decide, as you go, which iterations you can leave out. For every iteration it answers two questions.
 
-**What is it worth in interviews?** Every question in the three question banks in [questions/](../questions/) comes with an estimate of how often it is asked. An iteration is worth the questions it is the first to teach. The three banks count the same, so that no job wins only because its bank uses bigger numbers. *High*, *medium* and *low* split the iterations that teach a question into three equal groups. *None* means that the iteration teaches no question first: it practises, repeats or goes deeper. A ★ marks the iterations that cover the questions asked most often (the same ★ as on the roadmap).
+**What is it worth in interviews?** Every question in the three question banks in [questions/](../questions/) comes with an estimate of how often it is asked. An iteration is worth the questions it is the first to teach. The three banks count the same, so that no job wins only because its bank uses bigger numbers. *High*, *medium* and *low* split the iterations that teach a question into three equal groups. *None* means that the iteration teaches no question first: it practices, repeats or goes deeper. A ★ marks the iterations that cover the questions asked most often (the same ★ as on the roadmap).
 
 **Can you skip it?** *No* if something later needs it: an iteration that builds or changes a part of the product (types Build and Evolve), a step of the evolution log (the list of how each part of the product changes, in [ROADMAP.md](../ROADMAP.md)), or an iteration that a later one names. *Yes* for the others: then the answer says which bank questions you lose, that is, the questions no other iteration teaches. The rule is careful but not perfect: before you skip, read the next iteration's line on its phase page.
 
 | | Iterations | Hours |
 |---|---|---|
-| All | 675 | 337.5 |
-| Needed later: do not skip | 288 | 144 |
-| Can be skipped | 387 | 193.5 |
-| Can be skipped, and worth little or nothing in interviews | 201 | 100.5 |
+| All | 681 | 340.5 |
+| Needed later: do not skip | 290 | 145 |
+| Can be skipped | 391 | 195.5 |
+| Can be skipped, and worth little or nothing in interviews | 205 | 102.5 |
 
 ## Skip these first
 
@@ -26,7 +26,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 024 | [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code) | Scratch | none | nothing |
 | 049 | [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction) | Scratch | none | nothing |
 | 050 | [Matrices: tables that transform](../iterations/phase-05-numbers-and-gradients/README.md#050--matrices-tables-that-transform) | Scratch | none | nothing |
-| 051 | [Broadcasting: maths without loops](../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-maths-without-loops) | Scratch | none | nothing |
+| 051 | [Broadcasting: math without loops](../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-math-without-loops) | Scratch | none | nothing |
 | 053 | [Slopes: the derivative](../iterations/phase-05-numbers-and-gradients/README.md#053--slopes-the-derivative) | Scratch | none | nothing |
 | 055 | [Batches, noise and bumpy ground](../iterations/phase-05-numbers-and-gradients/README.md#055--batches-noise-and-bumpy-ground) | Lab | low | ML 154 (6%) |
 | 056 | [Randomness you can repeat](../iterations/phase-05-numbers-and-gradients/README.md#056--randomness-you-can-repeat) | Scratch | none | nothing |
@@ -41,187 +41,191 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/README.md#104--drill-metrics-from-a-blank-file) | Drill | none | nothing |
 | 105 | [Review: measuring models](../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) | Review | low | ML 200 (8%) |
 | 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | low | AI 207 (12%) |
-| 123 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async) | Lab | none | nothing |
-| 126 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#126--review-ship-the-first-model) | Review | none | nothing |
-| 140 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#140--a-decision-tree-the-best-question) | Scratch | low | ML 85 (8%) |
-| 141 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#141--grow-the-tree-then-stop-it) | Scratch | low | ML 127 (12%) |
-| 144 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#144--boosting-on-stumps) | Scratch | low | ML 112 (4%) |
-| 150 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#150--a-model-that-must-explain-itself) | Lab | low | ML 162 (8%), ML 382 (4%) |
-| 151 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#151--stacking-and-blending) | Lab | low | ML 156 (8%) |
-| 184 | [Wrong labels](../iterations/phase-16-features-and-data/README.md#184--wrong-labels) | Lab | low | AI 315 (8%), ML 160 (8%) |
-| 185 | [Review: design the arrival-time service](../iterations/phase-16-features-and-data/README.md#185--review-design-the-arrival-time-service) | Review | low | ML 373 (6%) |
-| 199 | [Drill: dice, coins and expected values](../iterations/phase-18-statistics/README.md#199--drill-dice-coins-and-expected-values) | Drill | low | ML 147 (12%) |
-| 201 | [The distributions you meet at work](../iterations/phase-18-statistics/README.md#201--the-distributions-you-meet-at-work) | Lab | low | ML 148 (8%) |
-| 205 | [Twenty metrics, one lucky winner](../iterations/phase-18-statistics/README.md#205--twenty-metrics-one-lucky-winner) | Lab | low | ML 150 (8%) |
-| 207 | [Statistics on a stream](../iterations/phase-18-statistics/README.md#207--statistics-on-a-stream) | Scratch | low | ML 58 (6%), ML 108 (5%) |
-| 209 | [When the bell curve does not fit](../iterations/phase-18-statistics/README.md#209--when-the-bell-curve-does-not-fit) | Lab | low | ML 451 (6%) |
-| 211 | [Review: the statistics round](../iterations/phase-18-statistics/README.md#211--review-the-statistics-round) | Review | none | nothing |
-| 220 | [Updates and deletes: two strategies](../iterations/phase-19-lakehouse/README.md#220--updates-and-deletes-two-strategies) | Lab | low | DE 433 (5%), DE 439 (<5%) |
-| 226 | [Margins: the support vector machine](../iterations/phase-20-classic-toolbox/README.md#226--margins-the-support-vector-machine) | Scratch | low | ML 130 (10%) |
-| 229 | [Clusters of other shapes](../iterations/phase-20-classic-toolbox/README.md#229--clusters-of-other-shapes) | Lab | low | ML 133 (12%) |
-| 230 | [PCA by hand](../iterations/phase-20-classic-toolbox/README.md#230--pca-by-hand) | Scratch | low | ML 111 (6%) |
-| 232 | [Unusual things: anomaly detection](../iterations/phase-20-classic-toolbox/README.md#232--unusual-things-anomaly-detection) | Lab | low | ML 157 (8%) |
-| 234 | [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#234--a-range-not-one-number) | Scratch | none | nothing |
-| 235 | [Few labels: let the model ask](../iterations/phase-20-classic-toolbox/README.md#235--few-labels-let-the-model-ask) | Lab | low | ML 159 (6%) |
-| 236 | [Who leaves, and when](../iterations/phase-20-classic-toolbox/README.md#236--who-leaves-and-when) | Lab | low | ML 381 (6%), ML 163 (5%) |
-| 237 | [Drill: k-means from a blank file](../iterations/phase-20-classic-toolbox/README.md#237--drill-k-means-from-a-blank-file) | Drill | none | nothing |
-| 238 | [Review: the classic toolbox](../iterations/phase-20-classic-toolbox/README.md#238--review-the-classic-toolbox) | Review | none | nothing |
-| 250 | [A neuron and a network](../iterations/phase-22-backprop-and-autograd/README.md#250--a-neuron-and-a-network) | Scratch | none | nothing |
-| 253 | [Gradients of matrix multiply and softmax](../iterations/phase-22-backprop-and-autograd/README.md#253--gradients-of-matrix-multiply-and-softmax) | Scratch | low | ML 88 (8%), ML 199 (5%) |
-| 254 | [Check your gradients](../iterations/phase-22-backprop-and-autograd/README.md#254--check-your-gradients) | Scratch | low | ML 109 (4%) |
-| 255 | [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies) | Drill | low | ML 60 (4%) |
-| 256 | [Our own autograd: one number at a time](../iterations/phase-22-backprop-and-autograd/README.md#256--our-own-autograd-one-number-at-a-time) | Scratch | none | nothing |
-| 258 | [Layers, losses and a loop on our engine](../iterations/phase-22-backprop-and-autograd/README.md#258--layers-losses-and-a-loop-on-our-engine) | Scratch | none | nothing |
-| 259 | [Our engine against PyTorch](../iterations/phase-22-backprop-and-autograd/README.md#259--our-engine-against-pytorch) | Lab | none | nothing |
-| 260 | [Drill: backpropagation from a blank file](../iterations/phase-22-backprop-and-autograd/README.md#260--drill-backpropagation-from-a-blank-file) | Drill | none | nothing |
-| 261 | [Review: backpropagation](../iterations/phase-22-backprop-and-autograd/README.md#261--review-backpropagation) | Review | none | nothing |
-| 262 | [MapReduce from scratch](../iterations/phase-23-spark/README.md#262--mapreduce-from-scratch) | Scratch | low | DE 218 (5%), DE 236 (<5%) |
-| 279 | [Learning-rate schedules](../iterations/phase-24-training-deep-nets/README.md#279--learning-rate-schedules) | Lab | low | ML 173 (12%) |
-| 280 | [Where to start: initialisation](../iterations/phase-24-training-deep-nets/README.md#280--where-to-start-initialisation) | Lab | low | ML 169 (10%) |
-| 285 | [Drill: a network that does not learn](../iterations/phase-24-training-deep-nets/README.md#285--drill-a-network-that-does-not-learn) | Drill | low | ML 99 (12%) |
-| 287 | [Strange curves: double descent and grokking](../iterations/phase-24-training-deep-nets/README.md#287--strange-curves-double-descent-and-grokking) | Lab | low | ML 195 (3%) |
-| 289 | [Review: making networks train](../iterations/phase-24-training-deep-nets/README.md#289--review-making-networks-train) | Review | none | nothing |
-| 301 | [What a GPU is good at](../iterations/phase-26-gpus-and-training-runs/README.md#301--what-a-gpu-is-good-at) | Lab | low | AI 242 (8%), ML 426 (5%) |
-| 305 | [Trade time for memory](../iterations/phase-26-gpus-and-training-runs/README.md#305--trade-time-for-memory) | Lab | low | ML 197 (8%) |
-| 306 | [The card is idle: feeding data](../iterations/phase-26-gpus-and-training-runs/README.md#306--the-card-is-idle-feeding-data) | Lab | low | ML 412 (8%), DE 493 (<5%) |
-| 308 | [Find the slow line: profiling](../iterations/phase-26-gpus-and-training-runs/README.md#308--find-the-slow-line-profiling) | Lab | low | ML 427 (5%) |
-| 324 | [Two dashboards disagree](../iterations/phase-27-data-quality-governance/README.md#324--two-dashboards-disagree) | Lab | low | DE 417 (10%) |
-| 326 | [Convolution by hand](../iterations/phase-28-vision-sequences-embeddings/README.md#326--convolution-by-hand) | Scratch | low | ML 92 (4%) |
-| 328 | [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts) | Lab | none | nothing |
-| 331 | [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#331--words-as-vectors-word2vec) | Scratch | none | nothing |
-| 332 | [A network with a memory](../iterations/phase-28-vision-sequences-embeddings/README.md#332--a-network-with-a-memory) | Scratch | none | nothing |
-| 333 | [LSTM, and why transformers won](../iterations/phase-28-vision-sequences-embeddings/README.md#333--lstm-and-why-transformers-won) | Lab | low | ML 178 (10%) |
-| 334 | [Sequence to sequence](../iterations/phase-28-vision-sequences-embeddings/README.md#334--sequence-to-sequence) | Lab | low | ML 194 (5%) |
-| 339 | [Review: pictures, sequences and embeddings](../iterations/phase-28-vision-sequences-embeddings/README.md#339--review-pictures-sequences-and-embeddings) | Review | low | AI 311 (8%) |
-| 340 | [Squeeze and rebuild: autoencoders](../iterations/phase-29-generative-and-small-models/README.md#340--squeeze-and-rebuild-autoencoders) | Scratch | low | ML 191 (5%) |
-| 341 | [Two networks that fight](../iterations/phase-29-generative-and-small-models/README.md#341--two-networks-that-fight) | Lab | low | ML 193 (3%) |
-| 342 | [From noise to picture: diffusion](../iterations/phase-29-generative-and-small-models/README.md#342--from-noise-to-picture-diffusion) | Scratch | low | ML 192 (6%) |
-| 343 | [Stand on a trained model](../iterations/phase-29-generative-and-small-models/README.md#343--stand-on-a-trained-model) | Lab | low | ML 181 (12%) |
-| 344 | [One network, two jobs](../iterations/phase-29-generative-and-small-models/README.md#344--one-network-two-jobs) | Lab | low | ML 187 (8%) |
-| 345 | [More weight on the hard examples: focal loss](../iterations/phase-29-generative-and-small-models/README.md#345--more-weight-on-the-hard-examples-focal-loss) | Scratch | low | ML 188 (6%) |
-| 346 | [A small model learns from a big one](../iterations/phase-29-generative-and-small-models/README.md#346--a-small-model-learns-from-a-big-one) | Lab | low | ML 185 (10%) |
-| 348 | [Cut the weights: pruning](../iterations/phase-29-generative-and-small-models/README.md#348--cut-the-weights-pruning) | Lab | none | nothing |
-| 351 | [Review: deep learning](../iterations/phase-29-generative-and-small-models/README.md#351--review-deep-learning) | Review | none | nothing |
-| 352 | [Where do the milliseconds go?](../iterations/phase-30-serving-and-releases/README.md#352--where-do-the-milliseconds-go) | Lab | low | ML 411 (12%) |
-| 354 | [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#354--promises-sla-and-slo) | Lab | low | ML 429 (6%) |
-| 360 | [Many copies of a service](../iterations/phase-30-serving-and-releases/README.md#360--many-copies-of-a-service) | Lab | low | nothing |
-| 362 | [Drill: iterators](../iterations/phase-30-serving-and-releases/README.md#362--drill-iterators) | Drill | low | ML 51 (6%) |
-| 363 | [Review: serving and releases](../iterations/phase-30-serving-and-releases/README.md#363--review-serving-and-releases) | Review | none | nothing |
-| 386 | [Drill: attention from a blank file](../iterations/phase-32-tokens-and-attention/README.md#386--drill-attention-from-a-blank-file) | Drill | low | AI 104 (20%) |
-| 387 | [Review: tokens and attention](../iterations/phase-32-tokens-and-attention/README.md#387--review-tokens-and-attention) | Review | none | nothing |
-| 396 | [Keeping, cleaning and replaying](../iterations/phase-33-kafka/README.md#396--keeping-cleaning-and-replaying) | Lab | low | DE 353 (5%), DE 357 (5%) |
-| 397 | [A log or a queue?](../iterations/phase-33-kafka/README.md#397--a-log-or-a-queue) | Lab | low | DE 359 (5%), DE 366 (5%), DE 377 (<5%) |
-| 405 | [Mixing data](../iterations/phase-34-our-own-gpt/README.md#405--mixing-data) | Lab | low | ML 232 (5%) |
-| 407 | [Reading the loss curve](../iterations/phase-34-our-own-gpt/README.md#407--reading-the-loss-curve) | Lab | low | ML 243 (8%) |
-| 409 | [Beam search](../iterations/phase-34-our-own-gpt/README.md#409--beam-search) | Scratch | low | AI 110 (8%), ML 78 (8%) |
-| 412 | [Review: our own GPT](../iterations/phase-34-our-own-gpt/README.md#412--review-our-own-gpt) | Review | none | nothing |
-| 423 | [Rotating positions: RoPE](../iterations/phase-36-inside-modern-llms/README.md#423--rotating-positions-rope) | Scratch | low | ML 221 (6%), ML 101 (5%) |
-| 427 | [Keeping a big run stable](../iterations/phase-36-inside-modern-llms/README.md#427--keeping-a-big-run-stable) | Lab | low | ML 216 (6%) |
-| 431 | [Beyond attention, and below sixteen bits](../iterations/phase-36-inside-modern-llms/README.md#431--beyond-attention-and-below-sixteen-bits) | Lab | low | ML 223 (5%), ML 242 (5%) |
-| 433 | [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#433--why-models-make-things-up) | Lab | none | nothing |
-| 434 | [Looking inside: what the layers know](../iterations/phase-36-inside-modern-llms/README.md#434--looking-inside-what-the-layers-know) | Lab | low | AI 112 (5%) |
-| 435 | [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt) | Lab | none | nothing |
-| 436 | [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#436--languages-beyond-english) | Lab | low | ML 234 (3%) |
-| 437 | [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps) | Lab | none | nothing |
-| 438 | [Review: inside modern language models](../iterations/phase-36-inside-modern-llms/README.md#438--review-inside-modern-language-models) | Review | none | nothing |
-| 453 | [Too many passes](../iterations/phase-38-post-training/README.md#453--too-many-passes) | Lab | low | AI 283 (15%), ML 261 (5%) |
-| 462 | [A reward model](../iterations/phase-38-post-training/README.md#462--a-reward-model) | Scratch | low | ML 262 (8%) |
-| 463 | [A little reinforcement learning](../iterations/phase-38-post-training/README.md#463--a-little-reinforcement-learning) | Scratch | none | nothing |
-| 467 | [Teaching refusals, and the price](../iterations/phase-38-post-training/README.md#467--teaching-refusals-and-the-price) | Lab | low | ML 255 (6%) |
-| 468 | [A model that grades a model](../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model) | Lab | low | AI 289 (8%), ML 254 (6%) |
-| 469 | [Your view on AI safety](../iterations/phase-38-post-training/README.md#469--your-view-on-ai-safety) | Review | none | nothing |
-| 471 | [Review: post-training](../iterations/phase-38-post-training/README.md#471--review-post-training) | Review | low | ML 265 (3%) |
-| 472 | [Memory for a 70B model](../iterations/phase-39-llm-inference/README.md#472--memory-for-a-70b-model) | Scratch | low | AI 222 (15%), AI 247 (12%) |
-| 474 | [The speed limit of a card](../iterations/phase-39-llm-inference/README.md#474--the-speed-limit-of-a-card) | Lab | low | AI 241 (10%), ML 314 (6%) |
-| 481 | [Cache tricks](../iterations/phase-39-llm-inference/README.md#481--cache-tricks) | Lab | low | AI 246 (8%), ML 309 (8%) |
-| 486 | [Drill: a rate limiter](../iterations/phase-39-llm-inference/README.md#486--drill-a-rate-limiter) | Drill | none | nothing |
-| 491 | [Small machines and compiled models](../iterations/phase-39-llm-inference/README.md#491--small-machines-and-compiled-models) | Lab | low | ML 319 (6%) |
-| 505 | [People who bought this also bought](../iterations/phase-41-candidates/README.md#505--people-who-bought-this-also-bought) | Scratch | low | ML 356 (10%) |
-| 508 | [Clicks are not ratings](../iterations/phase-41-candidates/README.md#508--clicks-are-not-ratings) | Scratch | low | ML 328 (12%) |
-| 510 | [Which negatives?](../iterations/phase-41-candidates/README.md#510--which-negatives) | Lab | low | ML 352 (6%) |
-| 513 | [Tables of vectors that do not fit](../iterations/phase-41-candidates/README.md#513--tables-of-vectors-that-do-not-fit) | Lab | low | ML 362 (6%) |
-| 515 | [Drill: sparse vectors and bits](../iterations/phase-41-candidates/README.md#515--drill-sparse-vectors-and-bits) | Drill | low | ML 54 (8%), ML 63 (4%) |
-| 516 | [Review: finding candidates](../iterations/phase-41-candidates/README.md#516--review-finding-candidates) | Review | none | nothing |
-| 517 | [Pages and B-trees](../iterations/phase-42-database-internals/README.md#517--pages-and-b-trees) | Scratch | none | nothing |
-| 518 | [LSM trees: built for writing](../iterations/phase-42-database-internals/README.md#518--lsm-trees-built-for-writing) | Scratch | none | nothing |
-| 519 | [The write-ahead log](../iterations/phase-42-database-internals/README.md#519--the-write-ahead-log) | Scratch | none | nothing |
-| 520 | [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#520--join-algorithms-by-hand) | Scratch | none | nothing |
-| 521 | [The query optimizer](../iterations/phase-42-database-internals/README.md#521--the-query-optimizer) | Lab | none | nothing |
-| 525 | [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand) | Scratch | none | nothing |
-| 528 | [Three ways to learn an order](../iterations/phase-43-ranking/README.md#528--three-ways-to-learn-an-order) | Scratch | low | ML 338 (12%) |
-| 532 | [Clicked because it was first](../iterations/phase-43-ranking/README.md#532--clicked-because-it-was-first) | Lab | low | ML 337 (12%) |
-| 535 | [Review: ranking](../iterations/phase-43-ranking/README.md#535--review-ranking) | Review | none | nothing |
-| 540 | [The rich get richer: feedback loops](../iterations/phase-44-living-recommender/README.md#540--the-rich-get-richer-feedback-loops) | Lab | low | ML 341 (10%) |
-| 542 | [Hide this: negative signals](../iterations/phase-44-living-recommender/README.md#542--hide-this-negative-signals) | Lab | low | ML 350 (6%) |
-| 543 | [Clicks today or customers next year?](../iterations/phase-44-living-recommender/README.md#543--clicks-today-or-customers-next-year) | Lab | low | ML 351 (8%) |
-| 544 | [Judging a new recommender from old logs](../iterations/phase-44-living-recommender/README.md#544--judging-a-new-recommender-from-old-logs) | Scratch | low | ML 354 (6%) |
-| 545 | [Fresh signals](../iterations/phase-44-living-recommender/README.md#545--fresh-signals) | Lab | low | ML 349 (8%), DE 494 (<5%) |
-| 547 | [Language models in recommendations](../iterations/phase-44-living-recommender/README.md#547--language-models-in-recommendations) | Lab | low | ML 360 (6%), ML 359 (4%) |
-| 548 | [Recommendations by push](../iterations/phase-44-living-recommender/README.md#548--recommendations-by-push) | Lab | low | ML 357 (6%), ML 386 (4%) |
-| 549 | [Drill: group and count](../iterations/phase-44-living-recommender/README.md#549--drill-group-and-count) | Drill | low | ML 36 (6%), ML 46 (5%) |
-| 560 | [The auction](../iterations/phase-45-search-and-ads/README.md#560--the-auction) | Scratch | low | ML 343 (8%) |
-| 561 | [Conversions that arrive late](../iterations/phase-45-search-and-ads/README.md#561--conversions-that-arrive-late) | Lab | low | ML 344 (6%) |
-| 562 | [Spending a budget evenly](../iterations/phase-45-search-and-ads/README.md#562--spending-a-budget-evenly) | Scratch | low | ML 345 (4%) |
-| 563 | [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace) | Lab | low | ML 355 (8%), ML 358 (3%) |
-| 564 | [Drill: every combination](../iterations/phase-45-search-and-ads/README.md#564--drill-every-combination) | Drill | low | ML 39 (7%), ML 38 (6%) |
-| 566 | [Drill: a key-value store, levels one and two](../iterations/phase-46-backend-systems/README.md#566--drill-a-key-value-store-levels-one-and-two) | Drill | low | ML 48 (12%) |
-| 570 | [Copies and shards](../iterations/phase-46-backend-systems/README.md#570--copies-and-shards) | Lab | low | AI 395 (15%) |
-| 577 | [The same feature, five times](../iterations/phase-47-feature-platform/README.md#577--the-same-feature-five-times) | Lab | none | nothing |
-| 582 | [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream) | Drill | none | nothing |
-| 584 | [Features with Spark](../iterations/phase-47-feature-platform/README.md#584--features-with-spark) | Lab | none | nothing |
-| 587 | [Review: design a feature store](../iterations/phase-47-feature-platform/README.md#587--review-design-a-feature-store) | Review | low | ML 388 (8%), ML 393 (4%) |
-| 592 | [A language model inside a pipeline](../iterations/phase-48-data-for-ai/README.md#592--a-language-model-inside-a-pipeline) | Lab | low | DE 489 (5%) |
-| 597 | [A real drift: the rides of 2020](../iterations/phase-49-monitoring-and-retraining/README.md#597--a-real-drift-the-rides-of-2020) | Lab | none | nothing |
-| 598 | [Labels that arrive late](../iterations/phase-49-monitoring-and-retraining/README.md#598--labels-that-arrive-late) | Lab | none | nothing |
-| 599 | [When to train again](../iterations/phase-49-monitoring-and-retraining/README.md#599--when-to-train-again) | Lab | low | ML 408 (12%) |
-| 602 | [Review: design monitoring for ML](../iterations/phase-49-monitoring-and-retraining/README.md#602--review-design-monitoring-for-ml) | Review | low | ML 387 (8%) |
-| 604 | [Is the split broken?](../iterations/phase-50-experiments/README.md#604--is-the-split-broken) | Scratch | low | ML 438 (6%) |
-| 605 | [Do not peek](../iterations/phase-50-experiments/README.md#605--do-not-peek) | Lab | low | ML 436 (8%) |
-| 607 | [Ratios are tricky](../iterations/phase-50-experiments/README.md#607--ratios-are-tricky) | Scratch | low | ML 444 (5%) |
-| 608 | [New and shiny](../iterations/phase-50-experiments/README.md#608--new-and-shiny) | Lab | low | ML 434 (8%), ML 442 (4%) |
-| 609 | [Users who influence each other](../iterations/phase-50-experiments/README.md#609--users-who-influence-each-other) | Lab | low | ML 435 (8%), ML 443 (4%) |
-| 611 | [Who should get the discount? Uplift](../iterations/phase-50-experiments/README.md#611--who-should-get-the-discount-uplift) | Lab | none | nothing |
-| 612 | [Two rankers in one list](../iterations/phase-50-experiments/README.md#612--two-rankers-in-one-list) | Scratch | low | ML 353 (5%) |
-| 613 | [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#613--a-bandit-or-an-ab-test) | Lab | low | ML 446 (6%) |
-| 614 | [When you cannot run a test](../iterations/phase-50-experiments/README.md#614--when-you-cannot-run-a-test) | Scratch | low | ML 454 (5%) |
-| 615 | [The one number to steer by](../iterations/phase-50-experiments/README.md#615--the-one-number-to-steer-by) | Review | low | ML 448 (8%) |
-| 617 | [Drill: estimates on paper](../iterations/phase-51-platform-at-scale/README.md#617--drill-estimates-on-paper) | Drill | low | DE 266 (10%) |
-| 619 | [Several regions and data residency](../iterations/phase-51-platform-at-scale/README.md#619--several-regions-and-data-residency) | Lab | low | DE 270 (5%) |
-| 627 | [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards) | Lab | none | nothing |
-| 629 | [What a GPU cluster costs](../iterations/phase-52-scale/README.md#629--what-a-gpu-cluster-costs) | Lab | none | nothing |
-| 630 | [Who gets the cards?](../iterations/phase-52-scale/README.md#630--who-gets-the-cards) | Scratch | none | nothing |
-| 631 | [Design: a training platform for a hundred teams](../iterations/phase-52-scale/README.md#631--design-a-training-platform-for-a-hundred-teams) | Review | low | ML 389 (6%) |
-| 633 | [Private data, and where it may live](../iterations/phase-52-scale/README.md#633--private-data-and-where-it-may-live) | Lab | none | nothing |
-| 634 | [Ten times bigger](../iterations/phase-52-scale/README.md#634--ten-times-bigger) | Review | none | nothing |
-| 637 | [Review: scale](../iterations/phase-52-scale/README.md#637--review-scale) | Review | none | nothing |
-| 638 | [The design round, minute by minute](../iterations/phase-53-ml-system-design/README.md#638--the-design-round-minute-by-minute) | Review | none | nothing |
-| 639 | [Design: people you may know](../iterations/phase-53-ml-system-design/README.md#639--design-people-you-may-know) | Review | low | ML 371 (10%) |
-| 640 | [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#640--design-prices-that-move) | Review | low | ML 374 (5%) |
-| 641 | [Design: events near you](../iterations/phase-53-ml-system-design/README.md#641--design-events-near-you) | Review | low | ML 377 (5%) |
-| 642 | [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation) | Review | low | ML 392 (3%) |
-| 643 | [Mock: a design round on recommendations](../iterations/phase-53-ml-system-design/README.md#643--mock-a-design-round-on-recommendations) | Review | none | nothing |
-| 644 | [Mock: a design round on generative AI](../iterations/phase-53-ml-system-design/README.md#644--mock-a-design-round-on-generative-ai) | Review | none | nothing |
-| 645 | [Mock: a design round with a twist](../iterations/phase-53-ml-system-design/README.md#645--mock-a-design-round-with-a-twist) | Review | none | nothing |
-| 646 | [Review: the design portfolio](../iterations/phase-53-ml-system-design/README.md#646--review-the-design-portfolio) | Review | none | nothing |
-| 647 | [Drill: a bank system, levels one and two](../iterations/phase-54-coding-gym/README.md#647--drill-a-bank-system-levels-one-and-two) | Drill | low | AI 421 (10%), ML 50 (8%) |
-| 648 | [Drill: a bank system, levels three and four](../iterations/phase-54-coding-gym/README.md#648--drill-a-bank-system-levels-three-and-four) | Drill | none | nothing |
-| 649 | [Drill: palindromes inside a text](../iterations/phase-54-coding-gym/README.md#649--drill-palindromes-inside-a-text) | Drill | low | ML 40 (5%) |
-| 652 | [Mock: two tasks against the clock](../iterations/phase-54-coding-gym/README.md#652--mock-two-tasks-against-the-clock) | Drill | none | nothing |
-| 653 | [Mock: ML coding at an AI lab](../iterations/phase-54-coding-gym/README.md#653--mock-ml-coding-at-an-ai-lab) | Drill | none | nothing |
-| 654 | [Review: the pattern sheet](../iterations/phase-54-coding-gym/README.md#654--review-the-pattern-sheet) | Review | none | nothing |
-| 655 | [The story bank](../iterations/phase-55-stories/README.md#655--the-story-bank) | Review | none | nothing |
-| 656 | [Hard choices](../iterations/phase-55-stories/README.md#656--hard-choices) | Review | none | nothing |
-| 657 | [People](../iterations/phase-55-stories/README.md#657--people) | Review | low | AI 490 (15%) |
-| 658 | [Leading without a title](../iterations/phase-55-stories/README.md#658--leading-without-a-title) | Review | low | AI 479 (15%), ML 499 (6%) |
-| 660 | [Why us?](../iterations/phase-55-stories/README.md#660--why-us) | Review | none | nothing |
-| 662 | [Mock: the behavioural round](../iterations/phase-55-stories/README.md#662--mock-the-behavioural-round) | Review | none | nothing |
-| 666 | [The final benchmark](../iterations/phase-56-capstone/README.md#666--the-final-benchmark) | Lab | none | nothing |
-| 668 | [Decisions that aged well, and badly](../iterations/phase-56-capstone/README.md#668--decisions-that-aged-well-and-badly) | Review | low | AI 498 (20%) |
-| 669 | [The project deep dive](../iterations/phase-56-capstone/README.md#669--the-project-deep-dive) | Review | low | AI 499 (25%) |
-| 670 | [Mock interview: data engineering](../iterations/phase-56-capstone/README.md#670--mock-interview-data-engineering) | Review | none | nothing |
-| 672 | [Mock interview: ML engineering, part one](../iterations/phase-56-capstone/README.md#672--mock-interview-ml-engineering-part-one) | Review | none | nothing |
-| 673 | [Mock interview: ML engineering, part two](../iterations/phase-56-capstone/README.md#673--mock-interview-ml-engineering-part-two) | Review | none | nothing |
-| 674 | [Review: what next](../iterations/phase-56-capstone/README.md#674--review-what-next) | Review | none | nothing |
+| 124 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) | Lab | none | nothing |
+| 127 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#127--review-ship-the-first-model) | Review | none | nothing |
+| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | low | ML 85 (8%) |
+| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | low | ML 127 (12%) |
+| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | low | ML 112 (4%) |
+| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | low | ML 162 (8%), ML 382 (4%) |
+| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) | Lab | low | ML 156 (8%) |
+| 185 | [Wrong labels](../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | low | AI 315 (8%), ML 160 (8%) |
+| 186 | [Review: design the arrival-time service](../iterations/phase-16-features-and-data/README.md#186--review-design-the-arrival-time-service) | Review | low | ML 373 (6%) |
+| 200 | [Drill: dice, coins and expected values](../iterations/phase-18-statistics/README.md#200--drill-dice-coins-and-expected-values) | Drill | low | ML 147 (12%) |
+| 202 | [The distributions you meet at work](../iterations/phase-18-statistics/README.md#202--the-distributions-you-meet-at-work) | Lab | low | ML 148 (8%) |
+| 206 | [Twenty metrics, one lucky winner](../iterations/phase-18-statistics/README.md#206--twenty-metrics-one-lucky-winner) | Lab | low | ML 150 (8%) |
+| 208 | [Statistics on a stream](../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) | Scratch | low | ML 58 (6%), ML 108 (5%) |
+| 210 | [When the bell curve does not fit](../iterations/phase-18-statistics/README.md#210--when-the-bell-curve-does-not-fit) | Lab | low | ML 451 (6%) |
+| 212 | [Review: the statistics round](../iterations/phase-18-statistics/README.md#212--review-the-statistics-round) | Review | none | nothing |
+| 221 | [Updates and deletes: two strategies](../iterations/phase-19-lakehouse/README.md#221--updates-and-deletes-two-strategies) | Lab | low | DE 433 (5%), DE 439 (<5%) |
+| 227 | [Margins: the support vector machine](../iterations/phase-20-classic-toolbox/README.md#227--margins-the-support-vector-machine) | Scratch | low | ML 130 (10%) |
+| 230 | [Clusters of other shapes](../iterations/phase-20-classic-toolbox/README.md#230--clusters-of-other-shapes) | Lab | low | ML 133 (12%) |
+| 231 | [PCA by hand](../iterations/phase-20-classic-toolbox/README.md#231--pca-by-hand) | Scratch | low | ML 111 (6%) |
+| 233 | [Unusual things: anomaly detection](../iterations/phase-20-classic-toolbox/README.md#233--unusual-things-anomaly-detection) | Lab | low | ML 157 (8%) |
+| 235 | [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#235--a-range-not-one-number) | Scratch | none | nothing |
+| 236 | [Few labels: let the model ask](../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask) | Lab | low | ML 159 (6%) |
+| 237 | [Who leaves, and when](../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) | Lab | low | ML 381 (6%), ML 163 (5%) |
+| 238 | [Drill: k-means from a blank file](../iterations/phase-20-classic-toolbox/README.md#238--drill-k-means-from-a-blank-file) | Drill | none | nothing |
+| 239 | [Review: the classic toolbox](../iterations/phase-20-classic-toolbox/README.md#239--review-the-classic-toolbox) | Review | none | nothing |
+| 251 | [A neuron and a network](../iterations/phase-22-backprop-and-autograd/README.md#251--a-neuron-and-a-network) | Scratch | none | nothing |
+| 254 | [Gradients of matrix multiply and softmax](../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) | Scratch | low | ML 88 (8%), ML 199 (5%) |
+| 255 | [Check your gradients](../iterations/phase-22-backprop-and-autograd/README.md#255--check-your-gradients) | Scratch | low | ML 109 (4%) |
+| 256 | [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) | Drill | low | ML 60 (4%) |
+| 257 | [Our own autograd: one number at a time](../iterations/phase-22-backprop-and-autograd/README.md#257--our-own-autograd-one-number-at-a-time) | Scratch | none | nothing |
+| 259 | [Layers, losses and a loop on our engine](../iterations/phase-22-backprop-and-autograd/README.md#259--layers-losses-and-a-loop-on-our-engine) | Scratch | none | nothing |
+| 260 | [Our engine against PyTorch](../iterations/phase-22-backprop-and-autograd/README.md#260--our-engine-against-pytorch) | Lab | none | nothing |
+| 261 | [Drill: backpropagation from a blank file](../iterations/phase-22-backprop-and-autograd/README.md#261--drill-backpropagation-from-a-blank-file) | Drill | none | nothing |
+| 262 | [Review: backpropagation](../iterations/phase-22-backprop-and-autograd/README.md#262--review-backpropagation) | Review | none | nothing |
+| 263 | [MapReduce from scratch](../iterations/phase-23-spark/README.md#263--mapreduce-from-scratch) | Scratch | low | DE 218 (5%), DE 236 (<5%) |
+| 280 | [Learning-rate schedules](../iterations/phase-24-training-deep-nets/README.md#280--learning-rate-schedules) | Lab | low | ML 173 (12%) |
+| 281 | [Where to start: initialization](../iterations/phase-24-training-deep-nets/README.md#281--where-to-start-initialization) | Lab | low | ML 169 (10%) |
+| 286 | [Drill: a network that does not learn](../iterations/phase-24-training-deep-nets/README.md#286--drill-a-network-that-does-not-learn) | Drill | low | ML 99 (12%) |
+| 288 | [Strange curves: double descent and grokking](../iterations/phase-24-training-deep-nets/README.md#288--strange-curves-double-descent-and-grokking) | Lab | low | ML 195 (3%) |
+| 290 | [Review: making networks train](../iterations/phase-24-training-deep-nets/README.md#290--review-making-networks-train) | Review | none | nothing |
+| 302 | [What a GPU is good at](../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) | Lab | low | AI 242 (8%), ML 426 (5%) |
+| 306 | [Trade time for memory](../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) | Lab | low | ML 197 (8%) |
+| 307 | [The card is idle: feeding data](../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) | Lab | low | ML 412 (8%), DE 493 (<5%) |
+| 309 | [Find the slow line: profiling](../iterations/phase-26-gpus-and-training-runs/README.md#309--find-the-slow-line-profiling) | Lab | low | ML 427 (5%) |
+| 320 | [Mystery: the numbers are wrong](../iterations/phase-27-data-quality-governance/README.md#320--mystery-the-numbers-are-wrong) | Drill | none | nothing |
+| 327 | [Two dashboards disagree](../iterations/phase-27-data-quality-governance/README.md#327--two-dashboards-disagree) | Lab | low | DE 417 (10%) |
+| 329 | [Convolution by hand](../iterations/phase-28-vision-sequences-embeddings/README.md#329--convolution-by-hand) | Scratch | low | ML 92 (4%) |
+| 331 | [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#331--deeper-with-shortcuts) | Lab | none | nothing |
+| 334 | [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#334--words-as-vectors-word2vec) | Scratch | none | nothing |
+| 335 | [A network with a memory](../iterations/phase-28-vision-sequences-embeddings/README.md#335--a-network-with-a-memory) | Scratch | none | nothing |
+| 336 | [LSTM, and why transformers won](../iterations/phase-28-vision-sequences-embeddings/README.md#336--lstm-and-why-transformers-won) | Lab | low | ML 178 (10%) |
+| 337 | [Sequence to sequence](../iterations/phase-28-vision-sequences-embeddings/README.md#337--sequence-to-sequence) | Lab | low | ML 194 (5%) |
+| 342 | [Review: pictures, sequences and embeddings](../iterations/phase-28-vision-sequences-embeddings/README.md#342--review-pictures-sequences-and-embeddings) | Review | low | AI 311 (8%) |
+| 343 | [Squeeze and rebuild: autoencoders](../iterations/phase-29-generative-and-small-models/README.md#343--squeeze-and-rebuild-autoencoders) | Scratch | low | ML 191 (5%) |
+| 344 | [Two networks that fight](../iterations/phase-29-generative-and-small-models/README.md#344--two-networks-that-fight) | Lab | low | ML 193 (3%) |
+| 345 | [From noise to picture: diffusion](../iterations/phase-29-generative-and-small-models/README.md#345--from-noise-to-picture-diffusion) | Scratch | low | ML 192 (6%) |
+| 346 | [Stand on a trained model](../iterations/phase-29-generative-and-small-models/README.md#346--stand-on-a-trained-model) | Lab | low | ML 181 (12%) |
+| 347 | [One network, two jobs](../iterations/phase-29-generative-and-small-models/README.md#347--one-network-two-jobs) | Lab | low | ML 187 (8%) |
+| 348 | [More weight on the hard examples: focal loss](../iterations/phase-29-generative-and-small-models/README.md#348--more-weight-on-the-hard-examples-focal-loss) | Scratch | low | ML 188 (6%) |
+| 349 | [A small model learns from a big one](../iterations/phase-29-generative-and-small-models/README.md#349--a-small-model-learns-from-a-big-one) | Lab | low | ML 185 (10%) |
+| 351 | [Cut the weights: pruning](../iterations/phase-29-generative-and-small-models/README.md#351--cut-the-weights-pruning) | Lab | none | nothing |
+| 354 | [Review: deep learning](../iterations/phase-29-generative-and-small-models/README.md#354--review-deep-learning) | Review | none | nothing |
+| 355 | [Where do the milliseconds go?](../iterations/phase-30-serving-and-releases/README.md#355--where-do-the-milliseconds-go) | Lab | low | ML 411 (12%) |
+| 357 | [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#357--promises-sla-and-slo) | Lab | low | ML 429 (6%) |
+| 363 | [Many copies of a service](../iterations/phase-30-serving-and-releases/README.md#363--many-copies-of-a-service) | Lab | low | nothing |
+| 365 | [Drill: iterators](../iterations/phase-30-serving-and-releases/README.md#365--drill-iterators) | Drill | low | ML 51 (6%) |
+| 366 | [Review: serving and releases](../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) | Review | none | nothing |
+| 377 | [Mystery: the assistant got worse](../iterations/phase-31-llmops/README.md#377--mystery-the-assistant-got-worse) | Drill | none | nothing |
+| 390 | [Drill: attention from a blank file](../iterations/phase-32-tokens-and-attention/README.md#390--drill-attention-from-a-blank-file) | Drill | low | AI 104 (20%) |
+| 391 | [Review: tokens and attention](../iterations/phase-32-tokens-and-attention/README.md#391--review-tokens-and-attention) | Review | none | nothing |
+| 400 | [Keeping, cleaning and replaying](../iterations/phase-33-kafka/README.md#400--keeping-cleaning-and-replaying) | Lab | low | DE 353 (5%), DE 357 (5%) |
+| 401 | [A log or a queue?](../iterations/phase-33-kafka/README.md#401--a-log-or-a-queue) | Lab | low | DE 359 (5%), DE 366 (5%), DE 377 (<5%) |
+| 409 | [Mixing data](../iterations/phase-34-our-own-gpt/README.md#409--mixing-data) | Lab | low | ML 232 (5%) |
+| 411 | [Reading the loss curve](../iterations/phase-34-our-own-gpt/README.md#411--reading-the-loss-curve) | Lab | low | ML 243 (8%) |
+| 413 | [Beam search](../iterations/phase-34-our-own-gpt/README.md#413--beam-search) | Scratch | low | AI 110 (8%), ML 78 (8%) |
+| 416 | [Review: our own GPT](../iterations/phase-34-our-own-gpt/README.md#416--review-our-own-gpt) | Review | none | nothing |
+| 427 | [Rotating positions: RoPE](../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) | Scratch | low | ML 221 (6%), ML 101 (5%) |
+| 431 | [Keeping a big run stable](../iterations/phase-36-inside-modern-llms/README.md#431--keeping-a-big-run-stable) | Lab | low | ML 216 (6%) |
+| 435 | [Beyond attention, and below sixteen bits](../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) | Lab | low | ML 223 (5%), ML 242 (5%) |
+| 437 | [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up) | Lab | none | nothing |
+| 438 | [Looking inside: what the layers know](../iterations/phase-36-inside-modern-llms/README.md#438--looking-inside-what-the-layers-know) | Lab | low | AI 112 (5%) |
+| 439 | [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) | Lab | none | nothing |
+| 440 | [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#440--languages-beyond-english) | Lab | low | ML 234 (3%) |
+| 441 | [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#441--benchmarks-and-their-traps) | Lab | none | nothing |
+| 442 | [Review: inside modern language models](../iterations/phase-36-inside-modern-llms/README.md#442--review-inside-modern-language-models) | Review | none | nothing |
+| 453 | [Mystery: events go missing](../iterations/phase-37-stream-processing-cdc/README.md#453--mystery-events-go-missing) | Drill | none | nothing |
+| 458 | [Too many passes](../iterations/phase-38-post-training/README.md#458--too-many-passes) | Lab | low | AI 283 (15%), ML 261 (5%) |
+| 467 | [A reward model](../iterations/phase-38-post-training/README.md#467--a-reward-model) | Scratch | low | ML 262 (8%) |
+| 468 | [A little reinforcement learning](../iterations/phase-38-post-training/README.md#468--a-little-reinforcement-learning) | Scratch | none | nothing |
+| 472 | [Teaching refusals, and the price](../iterations/phase-38-post-training/README.md#472--teaching-refusals-and-the-price) | Lab | low | ML 255 (6%) |
+| 473 | [A model that grades a model](../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model) | Lab | low | AI 289 (8%), ML 254 (6%) |
+| 474 | [Your view on AI safety](../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety) | Review | none | nothing |
+| 476 | [Review: post-training](../iterations/phase-38-post-training/README.md#476--review-post-training) | Review | low | ML 265 (3%) |
+| 477 | [Memory for a 70B model](../iterations/phase-39-llm-inference/README.md#477--memory-for-a-70b-model) | Scratch | low | AI 222 (15%), AI 247 (12%) |
+| 479 | [The speed limit of a card](../iterations/phase-39-llm-inference/README.md#479--the-speed-limit-of-a-card) | Lab | low | AI 241 (10%), ML 314 (6%) |
+| 486 | [Cache tricks](../iterations/phase-39-llm-inference/README.md#486--cache-tricks) | Lab | low | AI 246 (8%), ML 309 (8%) |
+| 491 | [Drill: a rate limiter](../iterations/phase-39-llm-inference/README.md#491--drill-a-rate-limiter) | Drill | none | nothing |
+| 496 | [Small machines and compiled models](../iterations/phase-39-llm-inference/README.md#496--small-machines-and-compiled-models) | Lab | low | ML 319 (6%) |
+| 510 | [People who bought this also bought](../iterations/phase-41-candidates/README.md#510--people-who-bought-this-also-bought) | Scratch | low | ML 356 (10%) |
+| 513 | [Clicks are not ratings](../iterations/phase-41-candidates/README.md#513--clicks-are-not-ratings) | Scratch | low | ML 328 (12%) |
+| 515 | [Which negatives?](../iterations/phase-41-candidates/README.md#515--which-negatives) | Lab | low | ML 352 (6%) |
+| 518 | [Tables of vectors that do not fit](../iterations/phase-41-candidates/README.md#518--tables-of-vectors-that-do-not-fit) | Lab | low | ML 362 (6%) |
+| 520 | [Drill: sparse vectors and bits](../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) | Drill | low | ML 54 (8%), ML 63 (4%) |
+| 521 | [Review: finding candidates](../iterations/phase-41-candidates/README.md#521--review-finding-candidates) | Review | none | nothing |
+| 522 | [Pages and B-trees](../iterations/phase-42-database-internals/README.md#522--pages-and-b-trees) | Scratch | none | nothing |
+| 523 | [LSM trees: built for writing](../iterations/phase-42-database-internals/README.md#523--lsm-trees-built-for-writing) | Scratch | none | nothing |
+| 524 | [The write-ahead log](../iterations/phase-42-database-internals/README.md#524--the-write-ahead-log) | Scratch | none | nothing |
+| 525 | [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) | Scratch | none | nothing |
+| 526 | [The query optimizer](../iterations/phase-42-database-internals/README.md#526--the-query-optimizer) | Lab | none | nothing |
+| 530 | [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand) | Scratch | none | nothing |
+| 533 | [Three ways to learn an order](../iterations/phase-43-ranking/README.md#533--three-ways-to-learn-an-order) | Scratch | low | ML 338 (12%) |
+| 537 | [Clicked because it was first](../iterations/phase-43-ranking/README.md#537--clicked-because-it-was-first) | Lab | low | ML 337 (12%) |
+| 540 | [Review: ranking](../iterations/phase-43-ranking/README.md#540--review-ranking) | Review | none | nothing |
+| 545 | [The rich get richer: feedback loops](../iterations/phase-44-living-recommender/README.md#545--the-rich-get-richer-feedback-loops) | Lab | low | ML 341 (10%) |
+| 547 | [Hide this: negative signals](../iterations/phase-44-living-recommender/README.md#547--hide-this-negative-signals) | Lab | low | ML 350 (6%) |
+| 548 | [Clicks today or customers next year?](../iterations/phase-44-living-recommender/README.md#548--clicks-today-or-customers-next-year) | Lab | low | ML 351 (8%) |
+| 549 | [Judging a new recommender from old logs](../iterations/phase-44-living-recommender/README.md#549--judging-a-new-recommender-from-old-logs) | Scratch | low | ML 354 (6%) |
+| 550 | [Fresh signals](../iterations/phase-44-living-recommender/README.md#550--fresh-signals) | Lab | low | ML 349 (8%), DE 494 (<5%) |
+| 552 | [Language models in recommendations](../iterations/phase-44-living-recommender/README.md#552--language-models-in-recommendations) | Lab | low | ML 360 (6%), ML 359 (4%) |
+| 553 | [Recommendations by push](../iterations/phase-44-living-recommender/README.md#553--recommendations-by-push) | Lab | low | ML 357 (6%), ML 386 (4%) |
+| 554 | [Drill: group and count](../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) | Drill | low | ML 36 (6%), ML 46 (5%) |
+| 565 | [The auction](../iterations/phase-45-search-and-ads/README.md#565--the-auction) | Scratch | low | ML 343 (8%) |
+| 566 | [Conversions that arrive late](../iterations/phase-45-search-and-ads/README.md#566--conversions-that-arrive-late) | Lab | low | ML 344 (6%) |
+| 567 | [Spending a budget evenly](../iterations/phase-45-search-and-ads/README.md#567--spending-a-budget-evenly) | Scratch | low | ML 345 (4%) |
+| 568 | [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#568--two-sides-of-a-marketplace) | Lab | low | ML 355 (8%), ML 358 (3%) |
+| 569 | [Drill: every combination](../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) | Drill | low | ML 39 (7%), ML 38 (6%) |
+| 571 | [Drill: a key-value store, levels one and two](../iterations/phase-46-backend-systems/README.md#571--drill-a-key-value-store-levels-one-and-two) | Drill | low | ML 48 (12%) |
+| 575 | [Copies and shards](../iterations/phase-46-backend-systems/README.md#575--copies-and-shards) | Lab | low | AI 395 (15%) |
+| 582 | [The same feature, five times](../iterations/phase-47-feature-platform/README.md#582--the-same-feature-five-times) | Lab | none | nothing |
+| 587 | [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) | Drill | none | nothing |
+| 589 | [Features with Spark](../iterations/phase-47-feature-platform/README.md#589--features-with-spark) | Lab | none | nothing |
+| 592 | [Review: design a feature store](../iterations/phase-47-feature-platform/README.md#592--review-design-a-feature-store) | Review | low | ML 388 (8%), ML 393 (4%) |
+| 597 | [A language model inside a pipeline](../iterations/phase-48-data-for-ai/README.md#597--a-language-model-inside-a-pipeline) | Lab | low | DE 489 (5%) |
+| 602 | [A real drift: the rides of 2020](../iterations/phase-49-monitoring-and-retraining/README.md#602--a-real-drift-the-rides-of-2020) | Lab | none | nothing |
+| 603 | [Labels that arrive late](../iterations/phase-49-monitoring-and-retraining/README.md#603--labels-that-arrive-late) | Lab | none | nothing |
+| 604 | [When to train again](../iterations/phase-49-monitoring-and-retraining/README.md#604--when-to-train-again) | Lab | low | ML 408 (12%) |
+| 607 | [Review: design monitoring for ML](../iterations/phase-49-monitoring-and-retraining/README.md#607--review-design-monitoring-for-ml) | Review | low | ML 387 (8%) |
+| 609 | [Is the split broken?](../iterations/phase-50-experiments/README.md#609--is-the-split-broken) | Scratch | low | ML 438 (6%) |
+| 610 | [Do not peek](../iterations/phase-50-experiments/README.md#610--do-not-peek) | Lab | low | ML 436 (8%) |
+| 612 | [Ratios are tricky](../iterations/phase-50-experiments/README.md#612--ratios-are-tricky) | Scratch | low | ML 444 (5%) |
+| 613 | [New and shiny](../iterations/phase-50-experiments/README.md#613--new-and-shiny) | Lab | low | ML 434 (8%), ML 442 (4%) |
+| 614 | [Users who influence each other](../iterations/phase-50-experiments/README.md#614--users-who-influence-each-other) | Lab | low | ML 435 (8%), ML 443 (4%) |
+| 616 | [Who should get the discount? Uplift](../iterations/phase-50-experiments/README.md#616--who-should-get-the-discount-uplift) | Lab | none | nothing |
+| 617 | [Two rankers in one list](../iterations/phase-50-experiments/README.md#617--two-rankers-in-one-list) | Scratch | low | ML 353 (5%) |
+| 618 | [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#618--a-bandit-or-an-ab-test) | Lab | low | ML 446 (6%) |
+| 619 | [When you cannot run a test](../iterations/phase-50-experiments/README.md#619--when-you-cannot-run-a-test) | Scratch | low | ML 454 (5%) |
+| 620 | [The one number to steer by](../iterations/phase-50-experiments/README.md#620--the-one-number-to-steer-by) | Review | low | ML 448 (8%) |
+| 622 | [Drill: estimates on paper](../iterations/phase-51-platform-at-scale/README.md#622--drill-estimates-on-paper) | Drill | low | DE 266 (10%) |
+| 624 | [Mystery: the night of three incidents](../iterations/phase-51-platform-at-scale/README.md#624--mystery-the-night-of-three-incidents) | Drill | none | nothing |
+| 625 | [Several regions and data residency](../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency) | Lab | low | DE 270 (5%) |
+| 633 | [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#633--three-ways-to-split-a-model-over-cards) | Lab | none | nothing |
+| 635 | [What a GPU cluster costs](../iterations/phase-52-scale/README.md#635--what-a-gpu-cluster-costs) | Lab | none | nothing |
+| 636 | [Who gets the cards?](../iterations/phase-52-scale/README.md#636--who-gets-the-cards) | Scratch | none | nothing |
+| 637 | [Design: a training platform for a hundred teams](../iterations/phase-52-scale/README.md#637--design-a-training-platform-for-a-hundred-teams) | Review | low | ML 389 (6%) |
+| 639 | [Private data, and where it may live](../iterations/phase-52-scale/README.md#639--private-data-and-where-it-may-live) | Lab | none | nothing |
+| 640 | [Ten times bigger](../iterations/phase-52-scale/README.md#640--ten-times-bigger) | Review | none | nothing |
+| 643 | [Review: scale](../iterations/phase-52-scale/README.md#643--review-scale) | Review | none | nothing |
+| 644 | [The design round, minute by minute](../iterations/phase-53-ml-system-design/README.md#644--the-design-round-minute-by-minute) | Review | none | nothing |
+| 645 | [Design: people you may know](../iterations/phase-53-ml-system-design/README.md#645--design-people-you-may-know) | Review | low | ML 371 (10%) |
+| 646 | [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#646--design-prices-that-move) | Review | low | ML 374 (5%) |
+| 647 | [Design: events near you](../iterations/phase-53-ml-system-design/README.md#647--design-events-near-you) | Review | low | ML 377 (5%) |
+| 648 | [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation) | Review | low | ML 392 (3%) |
+| 649 | [Mock: a design round on recommendations](../iterations/phase-53-ml-system-design/README.md#649--mock-a-design-round-on-recommendations) | Review | none | nothing |
+| 650 | [Mock: a design round on generative AI](../iterations/phase-53-ml-system-design/README.md#650--mock-a-design-round-on-generative-ai) | Review | none | nothing |
+| 651 | [Mock: a design round with a twist](../iterations/phase-53-ml-system-design/README.md#651--mock-a-design-round-with-a-twist) | Review | none | nothing |
+| 652 | [Review: the design portfolio](../iterations/phase-53-ml-system-design/README.md#652--review-the-design-portfolio) | Review | none | nothing |
+| 653 | [Drill: a bank system, levels one and two](../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) | Drill | low | AI 421 (10%), ML 50 (8%) |
+| 654 | [Drill: a bank system, levels three and four](../iterations/phase-54-coding-gym/README.md#654--drill-a-bank-system-levels-three-and-four) | Drill | none | nothing |
+| 655 | [Drill: palindromes inside a text](../iterations/phase-54-coding-gym/README.md#655--drill-palindromes-inside-a-text) | Drill | low | ML 40 (5%) |
+| 658 | [Mock: two tasks against the clock](../iterations/phase-54-coding-gym/README.md#658--mock-two-tasks-against-the-clock) | Drill | none | nothing |
+| 659 | [Mock: ML coding at an AI lab](../iterations/phase-54-coding-gym/README.md#659--mock-ml-coding-at-an-ai-lab) | Drill | none | nothing |
+| 660 | [Review: the pattern sheet](../iterations/phase-54-coding-gym/README.md#660--review-the-pattern-sheet) | Review | none | nothing |
+| 661 | [The story bank](../iterations/phase-55-stories/README.md#661--the-story-bank) | Review | none | nothing |
+| 662 | [Hard choices](../iterations/phase-55-stories/README.md#662--hard-choices) | Review | none | nothing |
+| 663 | [People](../iterations/phase-55-stories/README.md#663--people) | Review | low | AI 490 (15%) |
+| 664 | [Leading without a title](../iterations/phase-55-stories/README.md#664--leading-without-a-title) | Review | low | AI 479 (15%), ML 499 (6%) |
+| 666 | [Why us?](../iterations/phase-55-stories/README.md#666--why-us) | Review | none | nothing |
+| 668 | [Mock: the behavioral round](../iterations/phase-55-stories/README.md#668--mock-the-behavioral-round) | Review | none | nothing |
+| 672 | [The final benchmark](../iterations/phase-56-capstone/README.md#672--the-final-benchmark) | Lab | none | nothing |
+| 674 | [Decisions that aged well, and badly](../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) | Review | low | AI 498 (20%) |
+| 675 | [The project deep dive](../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) | Review | low | AI 499 (25%) |
+| 676 | [Mock interview: data engineering](../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) | Review | none | nothing |
+| 678 | [Mock interview: ML engineering, part one](../iterations/phase-56-capstone/README.md#678--mock-interview-ml-engineering-part-one) | Review | none | nothing |
+| 679 | [Mock interview: ML engineering, part two](../iterations/phase-56-capstone/README.md#679--mock-interview-ml-engineering-part-two) | Review | none | nothing |
+| 680 | [Review: what next](../iterations/phase-56-capstone/README.md#680--review-what-next) | Review | none | nothing |
 
 ## Every iteration
 
@@ -232,14 +236,14 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
 | 000 | [Setup and first LLM call](../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the model as an API](../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-). |
-| 001 | [Tokens and generation](../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p). |
-| 002 | [Serve the model as an API](../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt), [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats). |
+| 001 | [Tokens and generation](../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p). |
+| 002 | [Serve the model as an API](../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt), [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats). |
 | 003 | [Messages, roles and the context window](../iterations/phase-00-llm-basics/README.md#003--messages-roles-and-the-context-window-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 004 | [How a language model works](../iterations/phase-00-llm-basics/README.md#004--how-a-language-model-works-) | Lab | AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 62 (50%), AI 63 (45%), AI 82 (35%) and 2 more. |
 | 005 | [Prompting techniques](../iterations/phase-00-llm-basics/README.md#005--prompting-techniques-) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 95 (45%), AI 97 (35%), AI 102 (25%). |
-| 006 | [Structured output](../iterations/phase-00-llm-basics/README.md#006--structured-output-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats). |
-| 007 | [A client that survives errors](../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async). |
-| 008 | [Thinking models and choosing a model](../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Think first or act first?](../iterations/phase-14-agents/README.md#160--think-first-or-act-first). |
+| 006 | [Structured output](../iterations/phase-00-llm-basics/README.md#006--structured-output-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats). |
+| 007 | [A client that survives errors](../iterations/phase-00-llm-basics/README.md#007--a-client-that-survives-errors-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async). |
+| 008 | [Thinking models and choosing a model](../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Think first or act first?](../iterations/phase-14-agents/README.md#161--think-first-or-act-first). |
 | 009 | [Review: talking to a model](../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 451 (95%), DE 126 (90%), AI 500 (20%) and 1 more. |
 
 #### [Phase 01: The shop's database](../iterations/phase-01-sql-basics/README.md)
@@ -253,8 +257,8 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) | Scratch | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%). |
 | 015 | [Transactions and isolation](../iterations/phase-01-sql-basics/README.md#015--transactions-and-isolation) | Lab | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
 | 016 | [Indexes and query plans](../iterations/phase-01-sql-basics/README.md#016--indexes-and-query-plans-) | Lab | DE | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
-| 017 | [CTEs, subqueries and views](../iterations/phase-01-sql-basics/README.md#017--ctes-subqueries-and-views-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#134--many-to-many-and-hierarchies). |
-| 018 | [Drill: count things with Python](../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-). |
+| 017 | [CTEs, subqueries and views](../iterations/phase-01-sql-basics/README.md#017--ctes-subqueries-and-views-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies). |
+| 018 | [Drill: count things with Python](../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-). |
 | 019 | [Review: SQL basics](../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 452 (90%), DE 130 (50%). |
 
 #### [Phase 02: One model, end to end](../iterations/phase-02-first-model/README.md)
@@ -276,7 +280,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 |---|---|---|---|---|---|
 | 028 | [What RAG is, and the simplest one](../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 029 | [Embeddings: meaning as numbers](../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) | Scratch | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction). |
-| 030 | [Search by meaning in NumPy](../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbours](../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours). |
+| 030 | [Search by meaning in NumPy](../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbors](../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors). |
 | 031 | [Chunking](../iterations/phase-03-rag-basics/README.md#031--chunking-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 032 | [The whole RAG pipeline](../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
 | 033 | [Grounded answers and citations](../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-). |
@@ -293,7 +297,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 039 | [Window functions: running totals](../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 040 | [Window functions: comparing rows in time](../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 041 | [Duplicates and upserts](../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 042 | [Product metrics: active users, retention, churn](../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#503--most-popular-and-how-to-keep-score). |
+| 042 | [Product metrics: active users, retention, churn](../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score). |
 | 043 | [Funnels and pivots](../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 044 | [Sessions, streaks and overlaps](../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 045 | [Time, dates and missing days](../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
@@ -307,7 +311,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 |---|---|---|---|---|---|
 | 049 | [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
 | 050 | [Matrices: tables that transform](../iterations/phase-05-numbers-and-gradients/README.md#050--matrices-tables-that-transform) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
-| 051 | [Broadcasting: maths without loops](../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-maths-without-loops) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 051 | [Broadcasting: math without loops](../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-math-without-loops) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
 | 052 | [Drill: running totals](../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: ML 70 (40%), ML 8 (12%), ML 35 (6%) and 1 more. |
 | 053 | [Slopes: the derivative](../iterations/phase-05-numbers-and-gradients/README.md#053--slopes-the-derivative) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
 | 054 | [Gradient descent by hand](../iterations/phase-05-numbers-and-gradients/README.md#054--gradient-descent-by-hand-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 153 (20%). The next hand-written piece of this phase may use what it writes. |
@@ -321,14 +325,14 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
 | 059 | [Look at the answers first](../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) | Lab | AI | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 166 (65%), AI 169 (25%), AI 215 (25%). |
-| 060 | [Build a golden set](../iterations/phase-06-evals/README.md#060--build-a-golden-set-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model). |
-| 061 | [Search scores](../iterations/phase-06-evals/README.md#061--search-scores) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand). |
+| 060 | [Build a golden set](../iterations/phase-06-evals/README.md#060--build-a-golden-set-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model). |
+| 061 | [Search scores](../iterations/phase-06-evals/README.md#061--search-scores) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand). |
 | 062 | [Answer scores](../iterations/phase-06-evals/README.md#062--answer-scores-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 063 | [A model as the grader](../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model). |
+| 063 | [A model as the grader](../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model). |
 | 064 | [Can we trust the grader?](../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) | Lab | AI | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 171 (20%), AI 192 (20%), AI 210 (20%) and 3 more. |
 | 065 | [Hallucinations: measure and reduce](../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) | Lab | AI | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 174 (60%), AI 175 (30%). |
-| 066 | [The eval harness and the gate](../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data). |
-| 067 | [Is the difference real?](../iterations/phase-06-evals/README.md#067--is-the-difference-real-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../iterations/phase-18-statistics/README.md#202--averages-become-bell-shaped). |
+| 066 | [The eval harness and the gate](../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data). |
+| 067 | [Is the difference real?](../iterations/phase-06-evals/README.md#067--is-the-difference-real-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../iterations/phase-18-statistics/README.md#203--averages-become-bell-shaped). |
 | 068 | [Review: evaluation](../iterations/phase-06-evals/README.md#068--review-evaluation) | Review | DE, AI | high | **Yes**. You lose 4 questions that no other iteration teaches: AI 489 (30%), AI 478 (25%), DE 140 (15%) and 1 more. |
 
 #### [Phase 07: Lines and curves: linear models by hand](../iterations/phase-07-linear-models/README.md)
@@ -338,10 +342,10 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 069 | [Linear regression in one formula](../iterations/phase-07-linear-models/README.md#069--linear-regression-in-one-formula) | Scratch | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 82 (15%). The next hand-written piece of this phase may use what it writes. |
 | 070 | [Linear regression by gradient descent](../iterations/phase-07-linear-models/README.md#070--linear-regression-by-gradient-descent) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
 | 071 | [What a straight line assumes](../iterations/phase-07-linear-models/README.md#071--what-a-straight-line-assumes) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 129 (15%). |
-| 072 | [Losses: how a model is punished](../iterations/phase-07-linear-models/README.md#072--losses-how-a-model-is-punished-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#234--a-range-not-one-number). |
+| 072 | [Losses: how a model is punished](../iterations/phase-07-linear-models/README.md#072--losses-how-a-model-is-punished-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#235--a-range-not-one-number). |
 | 073 | [Logistic regression by hand](../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) | Scratch | AI, ML | medium ★ | **No**. It is a step in the evolution log: the product goes through it. |
 | 074 | [What the weights mean](../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 128 (25%). |
-| 075 | [Regularisation: L1 and L2](../iterations/phase-07-linear-models/README.md#075--regularisation-l1-and-l2-) | Scratch | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 118 (30%), ML 152 (4%). The next hand-written piece of this phase may use what it writes. |
+| 075 | [Regularization: L1 and L2](../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 118 (30%), ML 152 (4%). The next hand-written piece of this phase may use what it writes. |
 | 076 | [Likelihood and priors](../iterations/phase-07-linear-models/README.md#076--likelihood-and-priors) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 143 (8%). The next hand-written piece of this phase may use what it writes. |
 | 077 | [Many classes: softmax](../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) | Scratch | AI, ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 79 (20%). |
 | 078 | [Drill: two pointers on text](../iterations/phase-07-linear-models/README.md#078--drill-two-pointers-on-text-) | Drill | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 3 (8%). |
@@ -357,12 +361,12 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 081 | [A small pipeline: read, check, write](../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
 | 082 | [Get data from an API](../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 083 | [Files bigger than memory](../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Generators, decorators and context managers](../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers). |
-| 084 | [Test the pipeline](../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | DE, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../iterations/phase-16-features-and-data/README.md#183--check-the-data-before-the-model-sees-it). |
+| 084 | [Test the pipeline](../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | DE, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it). |
 | 085 | [Idempotency: safe to run twice](../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) | Build | DE, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
 | 086 | [File formats](../iterations/phase-08-python-pipelines/README.md#086--file-formats) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 232 (20%), DE 233 (5%). |
 | 087 | [Inside a Parquet file](../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) | Scratch | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 202 (10%), DE 436 (10%), DE 176 (5%). The next hand-written piece of this phase may use what it writes. |
 | 088 | [Row store or column store?](../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store) | Evolve | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 089 | [pandas, Polars and DuckDB](../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | DE, AI, ML | high | **No**. A later iteration builds on it. Named in [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#520--join-algorithms-by-hand). |
+| 089 | [pandas, Polars and DuckDB](../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | DE, AI, ML | high | **No**. A later iteration builds on it. Named in [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand). |
 | 090 | [Python traps that interviewers love](../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) | Scratch | DE, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 159 (10%), ML 461 (8%), DE 162 (5%). The next hand-written piece of this phase may use what it writes. |
 | 091 | [Generators, decorators and context managers](../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) | Scratch | DE, AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 427 (15%), DE 161 (10%), ML 462 (6%). |
 | 092 | [Run it every night: cron](../iterations/phase-08-python-pipelines/README.md#092--run-it-every-night-cron) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
@@ -409,65 +413,66 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 118 | [Track every experiment](../iterations/phase-11-ship-the-first-model/README.md#118--track-every-experiment) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
 | 119 | [Which model is the real one? A registry](../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | DE, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
 | 120 | [A prediction service](../iterations/phase-11-ship-the-first-model/README.md#120--a-prediction-service) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 121 | [Online or batch?](../iterations/phase-11-ship-the-first-model/README.md#121--online-or-batch) | Lab | ML | medium | **Yes**. No question is lost: other iterations teach its questions too. |
-| 122 | [One feature, two codes: training-serving skew](../iterations/phase-11-ship-the-first-model/README.md#122--one-feature-two-codes-training-serving-skew-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [The same features in training and in serving](../iterations/phase-44-living-recommender/README.md#537--the-same-features-in-training-and-in-serving). |
-| 123 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 124 | [Drill: an LRU cache](../iterations/phase-11-ship-the-first-model/README.md#124--drill-an-lru-cache-) | Drill | DE, AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
-| 125 | [Code review: find the bugs](../iterations/phase-11-ship-the-first-model/README.md#125--code-review-find-the-bugs) | Drill | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 69 (15%). |
-| 126 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#126--review-ship-the-first-model) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 121 | [The Orbit console](../iterations/phase-11-ship-the-first-model/README.md#121--the-orbit-console) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 122 | [Online or batch?](../iterations/phase-11-ship-the-first-model/README.md#122--online-or-batch) | Lab | ML | medium | **Yes**. No question is lost: other iterations teach its questions too. |
+| 123 | [One feature, two codes: training-serving skew](../iterations/phase-11-ship-the-first-model/README.md#123--one-feature-two-codes-training-serving-skew-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [The same features in training and in serving](../iterations/phase-44-living-recommender/README.md#542--the-same-features-in-training-and-in-serving). |
+| 124 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 125 | [Drill: an LRU cache](../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) | Drill | DE, AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
+| 126 | [Code review: find the bugs](../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) | Drill | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 69 (15%). |
+| 127 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#127--review-ship-the-first-model) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 12: Tables built for questions](../iterations/phase-12-data-modeling/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 127 | [Grain, facts and dimensions](../iterations/phase-12-data-modeling/README.md#127--grain-facts-and-dimensions-) | Scratch | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 72 (40%), DE 74 (30%), DE 89 (10%). The next hand-written piece of this phase may use what it writes. |
-| 128 | [A star schema for the shop](../iterations/phase-12-data-modeling/README.md#128--a-star-schema-for-the-shop-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 129 | [Keys](../iterations/phase-12-data-modeling/README.md#129--keys) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 130 | [One big table or a star?](../iterations/phase-12-data-modeling/README.md#130--one-big-table-or-a-star-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 79 (20%), DE 96 (10%), DE 115 (5%) and 2 more. |
-| 131 | [History: slowly changing dimensions](../iterations/phase-12-data-modeling/README.md#131--history-slowly-changing-dimensions-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 132 | [The right version at the right time](../iterations/phase-12-data-modeling/README.md#132--the-right-version-at-the-right-time) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. Named in [Features as they were then](../iterations/phase-47-feature-platform/README.md#578--features-as-they-were-then). |
-| 133 | [Kinds of fact table](../iterations/phase-12-data-modeling/README.md#133--kinds-of-fact-table-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 134 | [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#134--many-to-many-and-hierarchies) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 135 | [From a business question to a schema](../iterations/phase-12-data-modeling/README.md#135--from-a-business-question-to-a-schema-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 136 | [Drill: model five businesses](../iterations/phase-12-data-modeling/README.md#136--drill-model-five-businesses-) | Drill | DE | high ★ | **Yes**. You lose 7 questions that no other iteration teaches: DE 80 (20%), DE 88 (15%), DE 92 (10%) and 4 more. |
-| 137 | [Kimball, Inmon and Data Vault](../iterations/phase-12-data-modeling/README.md#137--kimball-inmon-and-data-vault-) | Scratch | DE | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: DE 84 (15%), DE 85 (15%), DE 86 (15%) and 3 more. |
-| 138 | [Drill: intervals and stacks in Python](../iterations/phase-12-data-modeling/README.md#138--drill-intervals-and-stacks-in-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Drill: brackets and stacks](../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-). |
-| 139 | [Review: the data modeling round](../iterations/phase-12-data-modeling/README.md#139--review-the-data-modeling-round-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 463 (50%), DE 133 (30%). |
+| 128 | [Grain, facts and dimensions](../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) | Scratch | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 72 (40%), DE 74 (30%), DE 89 (10%). The next hand-written piece of this phase may use what it writes. |
+| 129 | [A star schema for the shop](../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 130 | [Keys](../iterations/phase-12-data-modeling/README.md#130--keys) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 131 | [One big table or a star?](../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 79 (20%), DE 96 (10%), DE 115 (5%) and 2 more. |
+| 132 | [History: slowly changing dimensions](../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 133 | [The right version at the right time](../iterations/phase-12-data-modeling/README.md#133--the-right-version-at-the-right-time) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. Named in [Features as they were then](../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then). |
+| 134 | [Kinds of fact table](../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 135 | [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 136 | [From a business question to a schema](../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 137 | [Drill: model five businesses](../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) | Drill | DE | high ★ | **Yes**. You lose 7 questions that no other iteration teaches: DE 80 (20%), DE 88 (15%), DE 92 (10%) and 4 more. |
+| 138 | [Kimball, Inmon and Data Vault](../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) | Scratch | DE | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: DE 84 (15%), DE 85 (15%), DE 86 (15%) and 3 more. |
+| 139 | [Drill: intervals and stacks in Python](../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Drill: brackets and stacks](../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-). |
+| 140 | [Review: the data modeling round](../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 463 (50%), DE 133 (30%). |
 
 #### [Phase 13: Trees, forests and boosting](../iterations/phase-13-trees-and-boosting/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 140 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#140--a-decision-tree-the-best-question) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes. |
-| 141 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#141--grow-the-tree-then-stop-it) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes. |
-| 142 | [Drill: trees level by level](../iterations/phase-13-trees-and-boosting/README.md#142--drill-trees-level-by-level-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more. |
-| 143 | [A forest of random trees](../iterations/phase-13-trees-and-boosting/README.md#143--a-forest-of-random-trees-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes. |
-| 144 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#144--boosting-on-stumps) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes. |
-| 145 | [Gradient boosting for any loss](../iterations/phase-13-trees-and-boosting/README.md#145--gradient-boosting-for-any-loss-) | Scratch | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%). |
-| 146 | [XGBoost, LightGBM and CatBoost](../iterations/phase-13-trees-and-boosting/README.md#146--xgboost-lightgbm-and-catboost) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%). |
-| 147 | [A stronger model takes over](../iterations/phase-13-trees-and-boosting/README.md#147--a-stronger-model-takes-over) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 148 | [Tuning without fooling yourself](../iterations/phase-13-trees-and-boosting/README.md#148--tuning-without-fooling-yourself) | Lab | ML | low | **No**. A later iteration builds on it. Named in [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#311--a-search-on-eight-gpus). |
-| 149 | [Which features matter](../iterations/phase-13-trees-and-boosting/README.md#149--which-features-matter) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%). |
-| 150 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#150--a-model-that-must-explain-itself) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%). |
-| 151 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#151--stacking-and-blending) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%). |
-| 152 | [Drill: ancestors and trees as text](../iterations/phase-13-trees-and-boosting/README.md#152--drill-ancestors-and-trees-as-text) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%). |
-| 153 | [Review: trees and boosting](../iterations/phase-13-trees-and-boosting/README.md#153--review-trees-and-boosting) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 161 (10%), AI 310 (8%). |
+| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes. |
+| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes. |
+| 143 | [Drill: trees level by level](../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more. |
+| 144 | [A forest of random trees](../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes. |
+| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes. |
+| 146 | [Gradient boosting for any loss](../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%). |
+| 147 | [XGBoost, LightGBM and CatBoost](../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%). |
+| 148 | [A stronger model takes over](../iterations/phase-13-trees-and-boosting/README.md#148--a-stronger-model-takes-over) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 149 | [Tuning without fooling yourself](../iterations/phase-13-trees-and-boosting/README.md#149--tuning-without-fooling-yourself) | Lab | ML | low | **No**. A later iteration builds on it. Named in [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#312--a-search-on-eight-gpus). |
+| 150 | [Which features matter](../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%). |
+| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%). |
+| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%). |
+| 153 | [Drill: ancestors and trees as text](../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%). |
+| 154 | [Review: trees and boosting](../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 161 (10%), AI 310 (8%). |
 
 #### [Phase 14: From chat to agent](../iterations/phase-14-agents/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 154 | [Function calling](../iterations/phase-14-agents/README.md#154--function-calling-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 155 | [The agent loop from scratch](../iterations/phase-14-agents/README.md#155--the-agent-loop-from-scratch-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 156 | [Workflow or agent?](../iterations/phase-14-agents/README.md#156--workflow-or-agent-) | Lab | AI | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 120 (40%), AI 155 (20%). |
-| 157 | [Knowing when to stop](../iterations/phase-14-agents/README.md#157--knowing-when-to-stop-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 158 | [When tools fail](../iterations/phase-14-agents/README.md#158--when-tools-fail) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 159 | [Tools the model uses correctly](../iterations/phase-14-agents/README.md#159--tools-the-model-uses-correctly) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 125 (25%), AI 126 (15%), AI 156 (10%). |
-| 160 | [Think first or act first?](../iterations/phase-14-agents/README.md#160--think-first-or-act-first) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 121 (30%), AI 162 (12%). |
-| 161 | [The data agent, version one](../iterations/phase-14-agents/README.md#161--the-data-agent-version-one) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 162 | [The agent asks a model](../iterations/phase-14-agents/README.md#162--the-agent-asks-a-model) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 163 | [See what the agent did: tracing](../iterations/phase-14-agents/README.md#163--see-what-the-agent-did-tracing-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 164 | [Review: agents](../iterations/phase-14-agents/README.md#164--review-agents-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 460 (60%), DE 129 (40%), AI 148 (15%). |
+| 155 | [Function calling](../iterations/phase-14-agents/README.md#155--function-calling-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 156 | [The agent loop from scratch](../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 157 | [Workflow or agent?](../iterations/phase-14-agents/README.md#157--workflow-or-agent-) | Lab | AI | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 120 (40%), AI 155 (20%). |
+| 158 | [Knowing when to stop](../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 159 | [When tools fail](../iterations/phase-14-agents/README.md#159--when-tools-fail) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 160 | [Tools the model uses correctly](../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 125 (25%), AI 126 (15%), AI 156 (10%). |
+| 161 | [Think first or act first?](../iterations/phase-14-agents/README.md#161--think-first-or-act-first) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 121 (30%), AI 162 (12%). |
+| 162 | [The data agent, version one](../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 163 | [The agent asks a model](../iterations/phase-14-agents/README.md#163--the-agent-asks-a-model) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 164 | [See what the agent did: tracing](../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 165 | [Review: agents](../iterations/phase-14-agents/README.md#165--review-agents-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 460 (60%), DE 129 (40%), AI 148 (15%). |
 
 ### Stage 3: The core of each job
 
@@ -475,121 +480,121 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 165 | [A scheduler from scratch](../iterations/phase-15-orchestration-dbt/README.md#165--a-scheduler-from-scratch) | Scratch | DE, ML | medium | **No**. It is a step in the evolution log: the product goes through it. Named in [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies). |
-| 166 | [Airflow: the first DAG](../iterations/phase-15-orchestration-dbt/README.md#166--airflow-the-first-dag) | Evolve | DE, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 167 | [Run for a date: backfill and catchup](../iterations/phase-15-orchestration-dbt/README.md#167--run-for-a-date-backfill-and-catchup-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 168 | [Retries, alerts and limits](../iterations/phase-15-orchestration-dbt/README.md#168--retries-alerts-and-limits-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 169 | [Passing data and waiting for events](../iterations/phase-15-orchestration-dbt/README.md#169--passing-data-and-waiting-for-events-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 170 | [dbt: SQL as code](../iterations/phase-15-orchestration-dbt/README.md#170--dbt-sql-as-code) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 171 | [Rebuild everything or only what is new?](../iterations/phase-15-orchestration-dbt/README.md#171--rebuild-everything-or-only-what-is-new-) | Lab | DE | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 256 (20%), DE 307 (15%), DE 308 (10%) and 1 more. |
-| 172 | [Tests, contracts and snapshots in dbt](../iterations/phase-15-orchestration-dbt/README.md#172--tests-contracts-and-snapshots-in-dbt) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 173 | [CI/CD for data](../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 174 | [A bad deploy: undo wrong data](../iterations/phase-15-orchestration-dbt/README.md#174--a-bad-deploy-undo-wrong-data) | Drill | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 330 (10%), DE 396 (10%), DE 320 (5%) and 1 more. |
-| 175 | [Define a number once: the semantic layer](../iterations/phase-15-orchestration-dbt/README.md#175--define-a-number-once-the-semantic-layer) | Build | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 176 | [A second opinion: Dagster and Prefect](../iterations/phase-15-orchestration-dbt/README.md#176--a-second-opinion-dagster-and-prefect) | Lab | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 177 | [Review: orchestration](../iterations/phase-15-orchestration-dbt/README.md#177--review-orchestration-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: DE 128 (50%), AI 476 (40%). |
+| 166 | [A scheduler from scratch](../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | DE, ML | medium | **No**. It is a step in the evolution log: the product goes through it. Named in [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies). |
+| 167 | [Airflow: the first DAG](../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | DE, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 168 | [Run for a date: backfill and catchup](../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 169 | [Retries, alerts and limits](../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 170 | [Passing data and waiting for events](../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 171 | [dbt: SQL as code](../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 172 | [Rebuild everything or only what is new?](../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) | Lab | DE | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 256 (20%), DE 307 (15%), DE 308 (10%) and 1 more. |
+| 173 | [Tests, contracts and snapshots in dbt](../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 174 | [CI/CD for data](../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 175 | [A bad deploy: undo wrong data](../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) | Drill | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 330 (10%), DE 396 (10%), DE 320 (5%) and 1 more. |
+| 176 | [Define a number once: the semantic layer](../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 177 | [A second opinion: Dagster and Prefect](../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) | Lab | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 178 | [Review: orchestration](../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: DE 128 (50%), AI 476 (40%). |
 
 #### [Phase 16: Features and data](../iterations/phase-16-features-and-data/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 178 | [Categories into numbers](../iterations/phase-16-features-and-data/README.md#178--categories-into-numbers-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 135 (18%). The next hand-written piece of this phase may use what it writes. |
-| 179 | [Gaps and wild values](../iterations/phase-16-features-and-data/README.md#179--gaps-and-wild-values-) | Lab | ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 136 (15%), ML 137 (10%). |
-| 180 | [Features from time and place](../iterations/phase-16-features-and-data/README.md#180--features-from-time-and-place) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 181 | [SQL for features](../iterations/phase-16-features-and-data/README.md#181--sql-for-features) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 182 | [Duplicates at scale](../iterations/phase-16-features-and-data/README.md#182--duplicates-at-scale) | Scratch | ML | low | **No**. A later iteration builds on it. Named in [Identity resolution](../iterations/phase-51-platform-at-scale/README.md#621--identity-resolution). |
-| 183 | [Check the data before the model sees it](../iterations/phase-16-features-and-data/README.md#183--check-the-data-before-the-model-sees-it) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 184 | [Wrong labels](../iterations/phase-16-features-and-data/README.md#184--wrong-labels) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 315 (8%), ML 160 (8%). |
-| 185 | [Review: design the arrival-time service](../iterations/phase-16-features-and-data/README.md#185--review-design-the-arrival-time-service) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 373 (6%). |
+| 179 | [Categories into numbers](../iterations/phase-16-features-and-data/README.md#179--categories-into-numbers-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 135 (18%). The next hand-written piece of this phase may use what it writes. |
+| 180 | [Gaps and wild values](../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) | Lab | ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 136 (15%), ML 137 (10%). |
+| 181 | [Features from time and place](../iterations/phase-16-features-and-data/README.md#181--features-from-time-and-place) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 182 | [SQL for features](../iterations/phase-16-features-and-data/README.md#182--sql-for-features) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 183 | [Duplicates at scale](../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale) | Scratch | ML | low | **No**. A later iteration builds on it. Named in [Identity resolution](../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution). |
+| 184 | [Check the data before the model sees it](../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 185 | [Wrong labels](../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 315 (8%), ML 160 (8%). |
+| 186 | [Review: design the arrival-time service](../iterations/phase-16-features-and-data/README.md#186--review-design-the-arrival-time-service) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 373 (6%). |
 
 #### [Phase 17: Better search](../iterations/phase-17-retrieval/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 186 | [Keyword search from scratch: BM25](../iterations/phase-17-retrieval/README.md#186--keyword-search-from-scratch-bm25-) | Scratch | AI | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 6 (45%), AI 47 (8%), AI 53 (8%). The next hand-written piece of this phase may use what it writes. |
-| 187 | [Hybrid search](../iterations/phase-17-retrieval/README.md#187--hybrid-search) | Build | DE, AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 188 | [Reranking](../iterations/phase-17-retrieval/README.md#188--reranking-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt). |
-| 189 | [Choosing an embedding model](../iterations/phase-17-retrieval/README.md#189--choosing-an-embedding-model-) | Lab | AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 10 (35%), AI 45 (15%), ML 268 (12%) and 2 more. |
-| 190 | [How vector indexes work](../iterations/phase-17-retrieval/README.md#190--how-vector-indexes-work-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [K-means](../iterations/phase-20-classic-toolbox/README.md#228--k-means-). |
-| 191 | [pgvector or a vector database?](../iterations/phase-17-retrieval/README.md#191--pgvector-or-a-vector-database) | Lab | DE, AI | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 192 | [Search that respects permissions](../iterations/phase-17-retrieval/README.md#192--search-that-respects-permissions) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 193 | [Rewrite the question](../iterations/phase-17-retrieval/README.md#193--rewrite-the-question) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 21 (25%), ML 277 (8%). |
-| 194 | [Smarter chunks](../iterations/phase-17-retrieval/README.md#194--smarter-chunks) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 31 (15%), AI 57 (12%), AI 42 (10%). |
-| 195 | [Hard documents: PDFs with tables](../iterations/phase-17-retrieval/README.md#195--hard-documents-pdfs-with-tables) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 196 | [Follow-up questions and multi-step questions](../iterations/phase-17-retrieval/README.md#196--follow-up-questions-and-multi-step-questions-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 197 | [Drill: the best snippet (sliding window)](../iterations/phase-17-retrieval/README.md#197--drill-the-best-snippet-sliding-window-) | Drill | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 418 (25%), ML 10 (10%), ML 11 (7%) and 1 more. |
-| 198 | [Review: retrieval](../iterations/phase-17-retrieval/README.md#198--review-retrieval-) | Review | DE, AI | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 461 (60%), DE 131 (35%), AI 38 (30%) and 3 more. |
+| 187 | [Keyword search from scratch: BM25](../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) | Scratch | AI | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 6 (45%), AI 47 (8%), AI 53 (8%). The next hand-written piece of this phase may use what it writes. |
+| 188 | [Hybrid search](../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | DE, AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 189 | [Reranking](../iterations/phase-17-retrieval/README.md#189--reranking-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt). |
+| 190 | [Choosing an embedding model](../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) | Lab | AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 10 (35%), AI 45 (15%), ML 268 (12%) and 2 more. |
+| 191 | [How vector indexes work](../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [K-means](../iterations/phase-20-classic-toolbox/README.md#229--k-means-). |
+| 192 | [pgvector or a vector database?](../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) | Lab | DE, AI | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 193 | [Search that respects permissions](../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 194 | [Rewrite the question](../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 21 (25%), ML 277 (8%). |
+| 195 | [Smarter chunks](../iterations/phase-17-retrieval/README.md#195--smarter-chunks) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 31 (15%), AI 57 (12%), AI 42 (10%). |
+| 196 | [Hard documents: PDFs with tables](../iterations/phase-17-retrieval/README.md#196--hard-documents-pdfs-with-tables) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 197 | [Follow-up questions and multi-step questions](../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 198 | [Drill: the best snippet (sliding window)](../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) | Drill | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 418 (25%), ML 10 (10%), ML 11 (7%) and 1 more. |
+| 199 | [Review: retrieval](../iterations/phase-17-retrieval/README.md#199--review-retrieval-) | Review | DE, AI | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 461 (60%), DE 131 (35%), AI 38 (30%) and 3 more. |
 
 #### [Phase 18: Chance, statistics and the first experiment](../iterations/phase-18-statistics/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 199 | [Drill: dice, coins and expected values](../iterations/phase-18-statistics/README.md#199--drill-dice-coins-and-expected-values) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 147 (12%). |
-| 200 | [Bayes' rule: the medical test](../iterations/phase-18-statistics/README.md#200--bayes-rule-the-medical-test) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 146 (10%), AI 314 (8%). The next hand-written piece of this phase may use what it writes. |
-| 201 | [The distributions you meet at work](../iterations/phase-18-statistics/README.md#201--the-distributions-you-meet-at-work) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 148 (8%). |
-| 202 | [Averages become bell-shaped](../iterations/phase-18-statistics/README.md#202--averages-become-bell-shaped) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 145 (15%). |
-| 203 | [p-values and two kinds of error](../iterations/phase-18-statistics/README.md#203--p-values-and-two-kinds-of-error-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 144 (25%), AI 305 (12%). The next hand-written piece of this phase may use what it writes. |
-| 204 | [How many users do we need?](../iterations/phase-18-statistics/README.md#204--how-many-users-do-we-need) | Scratch | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 433 (15%). The next hand-written piece of this phase may use what it writes. |
-| 205 | [Twenty metrics, one lucky winner](../iterations/phase-18-statistics/README.md#205--twenty-metrics-one-lucky-winner) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 150 (8%). |
-| 206 | [Moving together is not causing](../iterations/phase-18-statistics/README.md#206--moving-together-is-not-causing) | Lab | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 149 (10%), ML 449 (5%). |
-| 207 | [Statistics on a stream](../iterations/phase-18-statistics/README.md#207--statistics-on-a-stream) | Scratch | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 58 (6%), ML 108 (5%). |
-| 208 | [Drill: fair random picks](../iterations/phase-18-statistics/README.md#208--drill-fair-random-picks-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 26 (9%), ML 55 (8%), ML 103 (4%). |
-| 209 | [When the bell curve does not fit](../iterations/phase-18-statistics/README.md#209--when-the-bell-curve-does-not-fit) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 451 (6%). |
-| 210 | [The first A/B test](../iterations/phase-18-statistics/README.md#210--the-first-ab-test-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-). |
-| 211 | [Review: the statistics round](../iterations/phase-18-statistics/README.md#211--review-the-statistics-round) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 200 | [Drill: dice, coins and expected values](../iterations/phase-18-statistics/README.md#200--drill-dice-coins-and-expected-values) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 147 (12%). |
+| 201 | [Bayes' rule: the medical test](../iterations/phase-18-statistics/README.md#201--bayes-rule-the-medical-test) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 146 (10%), AI 314 (8%). The next hand-written piece of this phase may use what it writes. |
+| 202 | [The distributions you meet at work](../iterations/phase-18-statistics/README.md#202--the-distributions-you-meet-at-work) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 148 (8%). |
+| 203 | [Averages become bell-shaped](../iterations/phase-18-statistics/README.md#203--averages-become-bell-shaped) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 145 (15%). |
+| 204 | [p-values and two kinds of error](../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 144 (25%), AI 305 (12%). The next hand-written piece of this phase may use what it writes. |
+| 205 | [How many users do we need?](../iterations/phase-18-statistics/README.md#205--how-many-users-do-we-need) | Scratch | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 433 (15%). The next hand-written piece of this phase may use what it writes. |
+| 206 | [Twenty metrics, one lucky winner](../iterations/phase-18-statistics/README.md#206--twenty-metrics-one-lucky-winner) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 150 (8%). |
+| 207 | [Moving together is not causing](../iterations/phase-18-statistics/README.md#207--moving-together-is-not-causing) | Lab | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 149 (10%), ML 449 (5%). |
+| 208 | [Statistics on a stream](../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) | Scratch | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 58 (6%), ML 108 (5%). |
+| 209 | [Drill: fair random picks](../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 26 (9%), ML 55 (8%), ML 103 (4%). |
+| 210 | [When the bell curve does not fit](../iterations/phase-18-statistics/README.md#210--when-the-bell-curve-does-not-fit) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 451 (6%). |
+| 211 | [The first A/B test](../iterations/phase-18-statistics/README.md#211--the-first-ab-test-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#608--an-ab-test-for-a-ranking-model-). |
+| 212 | [Review: the statistics round](../iterations/phase-18-statistics/README.md#212--review-the-statistics-round) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 19: The lakehouse](../iterations/phase-19-lakehouse/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 212 | [Rides arrive: a data lake](../iterations/phase-19-lakehouse/README.md#212--rides-arrive-a-data-lake-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 213 | [Why a folder of files is not a table](../iterations/phase-19-lakehouse/README.md#213--why-a-folder-of-files-is-not-a-table) | Lab | DE | medium | **Yes**. You lose 1 question that no other iteration teaches: DE 448 (5%). |
-| 214 | [Iceberg tables: safe changes on plain files](../iterations/phase-19-lakehouse/README.md#214--iceberg-tables-safe-changes-on-plain-files) | Evolve | DE | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 215 | [Inside Iceberg](../iterations/phase-19-lakehouse/README.md#215--inside-iceberg) | Scratch | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 428 (10%), DE 456 (<5%). |
-| 216 | [Time travel and undo](../iterations/phase-19-lakehouse/README.md#216--time-travel-and-undo) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 217 | [Change the shape of a table](../iterations/phase-19-lakehouse/README.md#217--change-the-shape-of-a-table) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 218 | [Partitioning and clustering](../iterations/phase-19-lakehouse/README.md#218--partitioning-and-clustering-) | Lab | DE | high ★ | **Yes**. You lose 7 questions that no other iteration teaches: DE 47 (10%), DE 95 (10%), DE 289 (10%) and 4 more. |
-| 219 | [Housekeeping: small files and old versions](../iterations/phase-19-lakehouse/README.md#219--housekeeping-small-files-and-old-versions) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 220 | [Updates and deletes: two strategies](../iterations/phase-19-lakehouse/README.md#220--updates-and-deletes-two-strategies) | Lab | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 433 (5%), DE 439 (<5%). |
-| 221 | [Many engines, one table](../iterations/phase-19-lakehouse/README.md#221--many-engines-one-table) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 222 | [Bronze, silver, gold](../iterations/phase-19-lakehouse/README.md#222--bronze-silver-gold) | Evolve | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 223 | [Review: the lakehouse](../iterations/phase-19-lakehouse/README.md#223--review-the-lakehouse-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 466 (55%), DE 135 (25%), DE 438 (5%) and 2 more. |
+| 213 | [Rides arrive: a data lake](../iterations/phase-19-lakehouse/README.md#213--rides-arrive-a-data-lake-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 214 | [Why a folder of files is not a table](../iterations/phase-19-lakehouse/README.md#214--why-a-folder-of-files-is-not-a-table) | Lab | DE | medium | **Yes**. You lose 1 question that no other iteration teaches: DE 448 (5%). |
+| 215 | [Iceberg tables: safe changes on plain files](../iterations/phase-19-lakehouse/README.md#215--iceberg-tables-safe-changes-on-plain-files) | Evolve | DE | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 216 | [Inside Iceberg](../iterations/phase-19-lakehouse/README.md#216--inside-iceberg) | Scratch | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 428 (10%), DE 456 (<5%). |
+| 217 | [Time travel and undo](../iterations/phase-19-lakehouse/README.md#217--time-travel-and-undo) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 218 | [Change the shape of a table](../iterations/phase-19-lakehouse/README.md#218--change-the-shape-of-a-table) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 219 | [Partitioning and clustering](../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) | Lab | DE | high ★ | **Yes**. You lose 7 questions that no other iteration teaches: DE 47 (10%), DE 95 (10%), DE 289 (10%) and 4 more. |
+| 220 | [Housekeeping: small files and old versions](../iterations/phase-19-lakehouse/README.md#220--housekeeping-small-files-and-old-versions) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 221 | [Updates and deletes: two strategies](../iterations/phase-19-lakehouse/README.md#221--updates-and-deletes-two-strategies) | Lab | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 433 (5%), DE 439 (<5%). |
+| 222 | [Many engines, one table](../iterations/phase-19-lakehouse/README.md#222--many-engines-one-table) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 223 | [Bronze, silver, gold](../iterations/phase-19-lakehouse/README.md#223--bronze-silver-gold) | Evolve | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 224 | [Review: the lakehouse](../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 466 (55%), DE 135 (25%), DE 438 (5%) and 2 more. |
 
 #### [Phase 20: The rest of the classic toolbox](../iterations/phase-20-classic-toolbox/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 224 | [Nearest neighbours](../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours) | Scratch | AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 131 (10%). The next hand-written piece of this phase may use what it writes. |
-| 225 | [Naive Bayes](../iterations/phase-20-classic-toolbox/README.md#225--naive-bayes-) | Scratch | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 142 (8%), ML 132 (6%), ML 86 (5%). The next hand-written piece of this phase may use what it writes. |
-| 226 | [Margins: the support vector machine](../iterations/phase-20-classic-toolbox/README.md#226--margins-the-support-vector-machine) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 130 (10%). The next hand-written piece of this phase may use what it writes. |
-| 227 | [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-) | Drill | DE, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 5 (14%), ML 7 (9%), DE 172 (5%). |
-| 228 | [K-means](../iterations/phase-20-classic-toolbox/README.md#228--k-means-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 83 (20%). The next hand-written piece of this phase may use what it writes. |
-| 229 | [Clusters of other shapes](../iterations/phase-20-classic-toolbox/README.md#229--clusters-of-other-shapes) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 133 (12%). |
-| 230 | [PCA by hand](../iterations/phase-20-classic-toolbox/README.md#230--pca-by-hand) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 111 (6%). The next hand-written piece of this phase may use what it writes. |
-| 231 | [Maps of data: t-SNE and UMAP](../iterations/phase-20-classic-toolbox/README.md#231--maps-of-data-t-sne-and-umap) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 134 (15%). |
-| 232 | [Unusual things: anomaly detection](../iterations/phase-20-classic-toolbox/README.md#232--unusual-things-anomaly-detection) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 157 (8%). |
-| 233 | [Forecasting: next week's rides](../iterations/phase-20-classic-toolbox/README.md#233--forecasting-next-weeks-rides) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 234 | [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#234--a-range-not-one-number) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 235 | [Few labels: let the model ask](../iterations/phase-20-classic-toolbox/README.md#235--few-labels-let-the-model-ask) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 159 (6%). |
-| 236 | [Who leaves, and when](../iterations/phase-20-classic-toolbox/README.md#236--who-leaves-and-when) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 381 (6%), ML 163 (5%). |
-| 237 | [Drill: k-means from a blank file](../iterations/phase-20-classic-toolbox/README.md#237--drill-k-means-from-a-blank-file) | Drill | AI | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 238 | [Review: the classic toolbox](../iterations/phase-20-classic-toolbox/README.md#238--review-the-classic-toolbox) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 225 | [Nearest neighbors](../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors) | Scratch | AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 131 (10%). The next hand-written piece of this phase may use what it writes. |
+| 226 | [Naive Bayes](../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) | Scratch | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 142 (8%), ML 132 (6%), ML 86 (5%). The next hand-written piece of this phase may use what it writes. |
+| 227 | [Margins: the support vector machine](../iterations/phase-20-classic-toolbox/README.md#227--margins-the-support-vector-machine) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 130 (10%). The next hand-written piece of this phase may use what it writes. |
+| 228 | [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) | Drill | DE, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 5 (14%), ML 7 (9%), DE 172 (5%). |
+| 229 | [K-means](../iterations/phase-20-classic-toolbox/README.md#229--k-means-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 83 (20%). The next hand-written piece of this phase may use what it writes. |
+| 230 | [Clusters of other shapes](../iterations/phase-20-classic-toolbox/README.md#230--clusters-of-other-shapes) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 133 (12%). |
+| 231 | [PCA by hand](../iterations/phase-20-classic-toolbox/README.md#231--pca-by-hand) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 111 (6%). The next hand-written piece of this phase may use what it writes. |
+| 232 | [Maps of data: t-SNE and UMAP](../iterations/phase-20-classic-toolbox/README.md#232--maps-of-data-t-sne-and-umap) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 134 (15%). |
+| 233 | [Unusual things: anomaly detection](../iterations/phase-20-classic-toolbox/README.md#233--unusual-things-anomaly-detection) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 157 (8%). |
+| 234 | [Forecasting: next week's rides](../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 235 | [A range, not one number](../iterations/phase-20-classic-toolbox/README.md#235--a-range-not-one-number) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 236 | [Few labels: let the model ask](../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 159 (6%). |
+| 237 | [Who leaves, and when](../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 381 (6%), ML 163 (5%). |
+| 238 | [Drill: k-means from a blank file](../iterations/phase-20-classic-toolbox/README.md#238--drill-k-means-from-a-blank-file) | Drill | AI | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 239 | [Review: the classic toolbox](../iterations/phase-20-classic-toolbox/README.md#239--review-the-classic-toolbox) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 21: The agent platform](../iterations/phase-21-agent-platform/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 239 | [MCP: tools as servers](../iterations/phase-21-agent-platform/README.md#239--mcp-tools-as-servers) | Evolve | AI, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 240 | [MCP over the network](../iterations/phase-21-agent-platform/README.md#240--mcp-over-the-network) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 241 | [Short-term memory](../iterations/phase-21-agent-platform/README.md#241--short-term-memory-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 242 | [Long-term memory](../iterations/phase-21-agent-platform/README.md#242--long-term-memory) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 243 | [State and checkpoints](../iterations/phase-21-agent-platform/README.md#243--state-and-checkpoints) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 244 | [Ask a human](../iterations/phase-21-agent-platform/README.md#244--ask-a-human-) | Build | AI | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 245 | [A sandbox for code](../iterations/phase-21-agent-platform/README.md#245--a-sandbox-for-code) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 246 | [Our own loop or a framework?](../iterations/phase-21-agent-platform/README.md#246--our-own-loop-or-a-framework) | Lab | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 247 | [A team of agents?](../iterations/phase-21-agent-platform/README.md#247--a-team-of-agents) | Lab | AI, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 248 | [Reuse the start of the prompt](../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt) | Lab | AI | medium | **No**. A later iteration builds on it. Named in [Cache tricks](../iterations/phase-39-llm-inference/README.md#481--cache-tricks). |
-| 249 | [Review: the agent platform](../iterations/phase-21-agent-platform/README.md#249--review-the-agent-platform-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 462 (45%), AI 150 (20%), DE 139 (15%) and 3 more. |
+| 240 | [MCP: tools as servers](../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) | Evolve | AI, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 241 | [MCP over the network](../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 242 | [Short-term memory](../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 243 | [Long-term memory](../iterations/phase-21-agent-platform/README.md#243--long-term-memory) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 244 | [State and checkpoints](../iterations/phase-21-agent-platform/README.md#244--state-and-checkpoints) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 245 | [Ask a human](../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) | Build | AI | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 246 | [A sandbox for code](../iterations/phase-21-agent-platform/README.md#246--a-sandbox-for-code) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 247 | [Our own loop or a framework?](../iterations/phase-21-agent-platform/README.md#247--our-own-loop-or-a-framework) | Lab | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 248 | [A team of agents?](../iterations/phase-21-agent-platform/README.md#248--a-team-of-agents) | Lab | AI, ML | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 249 | [Reuse the start of the prompt](../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) | Lab | AI | medium | **No**. A later iteration builds on it. Named in [Cache tricks](../iterations/phase-39-llm-inference/README.md#486--cache-tricks). |
+| 250 | [Review: the agent platform](../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 462 (45%), AI 150 (20%), DE 139 (15%) and 3 more. |
 
 ### Stage 4: Deep learning and big data
 
@@ -597,143 +602,145 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 250 | [A neuron and a network](../iterations/phase-22-backprop-and-autograd/README.md#250--a-neuron-and-a-network) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
-| 251 | [Backpropagation with pen and paper](../iterations/phase-22-backprop-and-autograd/README.md#251--backpropagation-with-pen-and-paper-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 166 (20%). The next hand-written piece of this phase may use what it writes. |
-| 252 | [A two-layer network by hand](../iterations/phase-22-backprop-and-autograd/README.md#252--a-two-layer-network-by-hand) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
-| 253 | [Gradients of matrix multiply and softmax](../iterations/phase-22-backprop-and-autograd/README.md#253--gradients-of-matrix-multiply-and-softmax) | Scratch | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 88 (8%), ML 199 (5%). The next hand-written piece of this phase may use what it writes. |
-| 254 | [Check your gradients](../iterations/phase-22-backprop-and-autograd/README.md#254--check-your-gradients) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 109 (4%). The next hand-written piece of this phase may use what it writes. |
-| 255 | [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 60 (4%). |
-| 256 | [Our own autograd: one number at a time](../iterations/phase-22-backprop-and-autograd/README.md#256--our-own-autograd-one-number-at-a-time) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
-| 257 | [Our own autograd: whole tensors](../iterations/phase-22-backprop-and-autograd/README.md#257--our-own-autograd-whole-tensors) | Scratch | — | none | **No**. It is a step in the evolution log: the product goes through it. |
-| 258 | [Layers, losses and a loop on our engine](../iterations/phase-22-backprop-and-autograd/README.md#258--layers-losses-and-a-loop-on-our-engine) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 259 | [Our engine against PyTorch](../iterations/phase-22-backprop-and-autograd/README.md#259--our-engine-against-pytorch) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 260 | [Drill: backpropagation from a blank file](../iterations/phase-22-backprop-and-autograd/README.md#260--drill-backpropagation-from-a-blank-file) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 261 | [Review: backpropagation](../iterations/phase-22-backprop-and-autograd/README.md#261--review-backpropagation) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 251 | [A neuron and a network](../iterations/phase-22-backprop-and-autograd/README.md#251--a-neuron-and-a-network) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
+| 252 | [Backpropagation with pen and paper](../iterations/phase-22-backprop-and-autograd/README.md#252--backpropagation-with-pen-and-paper-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 166 (20%). The next hand-written piece of this phase may use what it writes. |
+| 253 | [A two-layer network by hand](../iterations/phase-22-backprop-and-autograd/README.md#253--a-two-layer-network-by-hand) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
+| 254 | [Gradients of matrix multiply and softmax](../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) | Scratch | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 88 (8%), ML 199 (5%). The next hand-written piece of this phase may use what it writes. |
+| 255 | [Check your gradients](../iterations/phase-22-backprop-and-autograd/README.md#255--check-your-gradients) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 109 (4%). The next hand-written piece of this phase may use what it writes. |
+| 256 | [Drill: the order of dependencies](../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 60 (4%). |
+| 257 | [Our own autograd: one number at a time](../iterations/phase-22-backprop-and-autograd/README.md#257--our-own-autograd-one-number-at-a-time) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
+| 258 | [Our own autograd: whole tensors](../iterations/phase-22-backprop-and-autograd/README.md#258--our-own-autograd-whole-tensors) | Scratch | — | none | **No**. It is a step in the evolution log: the product goes through it. |
+| 259 | [Layers, losses and a loop on our engine](../iterations/phase-22-backprop-and-autograd/README.md#259--layers-losses-and-a-loop-on-our-engine) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 260 | [Our engine against PyTorch](../iterations/phase-22-backprop-and-autograd/README.md#260--our-engine-against-pytorch) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 261 | [Drill: backpropagation from a blank file](../iterations/phase-22-backprop-and-autograd/README.md#261--drill-backpropagation-from-a-blank-file) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 262 | [Review: backpropagation](../iterations/phase-22-backprop-and-autograd/README.md#262--review-backpropagation) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 23: Big data: Spark](../iterations/phase-23-spark/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 262 | [MapReduce from scratch](../iterations/phase-23-spark/README.md#262--mapreduce-from-scratch) | Scratch | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 218 (5%), DE 236 (<5%). |
-| 263 | [Spark basics: lazy tables](../iterations/phase-23-spark/README.md#263--spark-basics-lazy-tables-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 264 | [Jobs, stages and tasks: the Spark UI](../iterations/phase-23-spark/README.md#264--jobs-stages-and-tasks-the-spark-ui-) | Lab | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 186 (35%), DE 191 (20%), DE 209 (10%). |
-| 265 | [The shuffle](../iterations/phase-23-spark/README.md#265--the-shuffle-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 188 (25%), DE 192 (20%), DE 200 (10%) and 2 more. |
-| 266 | [Joins in Spark](../iterations/phase-23-spark/README.md#266--joins-in-spark-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 193 (20%), DE 203 (10%), DE 216 (10%) and 2 more. |
-| 267 | [Skew: a few giant keys](../iterations/phase-23-spark/README.md#267--skew-a-few-giant-keys-) | Lab | DE, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 187 (35%), DE 197 (15%), DE 58 (5%) and 1 more. |
-| 268 | [The optimizer, and why your own functions are slow](../iterations/phase-23-spark/README.md#268--the-optimizer-and-why-your-own-functions-are-slow-) | Lab | DE | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: DE 196 (15%), DE 204 (10%), DE 205 (10%) and 3 more. |
-| 269 | [Memory, spills and crashes](../iterations/phase-23-spark/README.md#269--memory-spills-and-crashes-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 199 (15%), DE 210 (10%), DE 212 (5%) and 2 more. |
-| 270 | [Caching and recovering from failure](../iterations/phase-23-spark/README.md#270--caching-and-recovering-from-failure) | Lab | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 194 (15%), DE 211 (5%), DE 220 (5%) and 1 more. |
-| 271 | [Writing tables with Spark](../iterations/phase-23-spark/README.md#271--writing-tables-with-spark) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 272 | [Iceberg, Delta Lake and Hudi](../iterations/phase-23-spark/README.md#272--iceberg-delta-lake-and-hudi) | Lab | DE | medium | **Yes**. You lose 5 questions that no other iteration teaches: DE 427 (10%), DE 223 (5%), DE 460 (5%) and 2 more. |
-| 273 | [Testing and paying for Spark jobs](../iterations/phase-23-spark/README.md#273--testing-and-paying-for-spark-jobs) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 274 | [Do we need Spark at all?](../iterations/phase-23-spark/README.md#274--do-we-need-spark-at-all) | Evolve | DE, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 275 | [Review: Spark](../iterations/phase-23-spark/README.md#275--review-spark-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: AI 475 (25%). |
+| 263 | [MapReduce from scratch](../iterations/phase-23-spark/README.md#263--mapreduce-from-scratch) | Scratch | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 218 (5%), DE 236 (<5%). |
+| 264 | [Spark basics: lazy tables](../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 265 | [Jobs, stages and tasks: the Spark UI](../iterations/phase-23-spark/README.md#265--jobs-stages-and-tasks-the-spark-ui-) | Lab | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 186 (35%), DE 191 (20%), DE 209 (10%). |
+| 266 | [The shuffle](../iterations/phase-23-spark/README.md#266--the-shuffle-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 188 (25%), DE 192 (20%), DE 200 (10%) and 2 more. |
+| 267 | [Joins in Spark](../iterations/phase-23-spark/README.md#267--joins-in-spark-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 193 (20%), DE 203 (10%), DE 216 (10%) and 2 more. |
+| 268 | [Skew: a few giant keys](../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) | Lab | DE, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 187 (35%), DE 197 (15%), DE 58 (5%) and 1 more. |
+| 269 | [The optimizer, and why your own functions are slow](../iterations/phase-23-spark/README.md#269--the-optimizer-and-why-your-own-functions-are-slow-) | Lab | DE | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: DE 196 (15%), DE 204 (10%), DE 205 (10%) and 3 more. |
+| 270 | [Memory, spills and crashes](../iterations/phase-23-spark/README.md#270--memory-spills-and-crashes-) | Lab | DE | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: DE 199 (15%), DE 210 (10%), DE 212 (5%) and 2 more. |
+| 271 | [Caching and recovering from failure](../iterations/phase-23-spark/README.md#271--caching-and-recovering-from-failure) | Lab | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 194 (15%), DE 211 (5%), DE 220 (5%) and 1 more. |
+| 272 | [Writing tables with Spark](../iterations/phase-23-spark/README.md#272--writing-tables-with-spark) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 273 | [Iceberg, Delta Lake and Hudi](../iterations/phase-23-spark/README.md#273--iceberg-delta-lake-and-hudi) | Lab | DE | medium | **Yes**. You lose 5 questions that no other iteration teaches: DE 427 (10%), DE 223 (5%), DE 460 (5%) and 2 more. |
+| 274 | [Testing and paying for Spark jobs](../iterations/phase-23-spark/README.md#274--testing-and-paying-for-spark-jobs) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 275 | [Do we need Spark at all?](../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all) | Evolve | DE, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 276 | [Review: Spark](../iterations/phase-23-spark/README.md#276--review-spark-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: AI 475 (25%). |
 
 #### [Phase 24: Making deep networks train](../iterations/phase-24-training-deep-nets/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 276 | [From our engine to PyTorch](../iterations/phase-24-training-deep-nets/README.md#276--from-our-engine-to-pytorch) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 277 | [The training loop, properly](../iterations/phase-24-training-deep-nets/README.md#277--the-training-loop-properly) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 278 | [Optimisers by hand: momentum and Adam](../iterations/phase-24-training-deep-nets/README.md#278--optimisers-by-hand-momentum-and-adam-) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 172 (20%), AI 298 (15%), ML 89 (8%). The next hand-written piece of this phase may use what it writes. |
-| 279 | [Learning-rate schedules](../iterations/phase-24-training-deep-nets/README.md#279--learning-rate-schedules) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 173 (12%). |
-| 280 | [Where to start: initialisation](../iterations/phase-24-training-deep-nets/README.md#280--where-to-start-initialisation) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 169 (10%). |
-| 281 | [Activations](../iterations/phase-24-training-deep-nets/README.md#281--activations) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 168 (12%), AI 307 (10%). |
-| 282 | [Gradients that vanish or explode](../iterations/phase-24-training-deep-nets/README.md#282--gradients-that-vanish-or-explode-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts). |
-| 283 | [Normalisation by hand](../iterations/phase-24-training-deep-nets/README.md#283--normalisation-by-hand-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 170 (20%), ML 90 (8%). The next hand-written piece of this phase may use what it writes. |
-| 284 | [Dropout and other brakes](../iterations/phase-24-training-deep-nets/README.md#284--dropout-and-other-brakes-) | Scratch | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts). |
-| 285 | [Drill: a network that does not learn](../iterations/phase-24-training-deep-nets/README.md#285--drill-a-network-that-does-not-learn) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 99 (12%). |
-| 286 | [The loss is NaN](../iterations/phase-24-training-deep-nets/README.md#286--the-loss-is-nan-) | Drill | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 183 (20%). |
-| 287 | [Strange curves: double descent and grokking](../iterations/phase-24-training-deep-nets/README.md#287--strange-curves-double-descent-and-grokking) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 195 (3%). |
-| 288 | [Drill: brackets and stacks](../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 2 (10%), ML 28 (5%), ML 44 (5%). |
-| 289 | [Review: making networks train](../iterations/phase-24-training-deep-nets/README.md#289--review-making-networks-train) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 277 | [From our engine to PyTorch](../iterations/phase-24-training-deep-nets/README.md#277--from-our-engine-to-pytorch) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 278 | [The training loop, properly](../iterations/phase-24-training-deep-nets/README.md#278--the-training-loop-properly) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 279 | [Optimizers by hand: momentum and Adam](../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 172 (20%), AI 298 (15%), ML 89 (8%). The next hand-written piece of this phase may use what it writes. |
+| 280 | [Learning-rate schedules](../iterations/phase-24-training-deep-nets/README.md#280--learning-rate-schedules) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 173 (12%). |
+| 281 | [Where to start: initialization](../iterations/phase-24-training-deep-nets/README.md#281--where-to-start-initialization) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 169 (10%). |
+| 282 | [Activations](../iterations/phase-24-training-deep-nets/README.md#282--activations) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 168 (12%), AI 307 (10%). |
+| 283 | [Gradients that vanish or explode](../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#331--deeper-with-shortcuts). |
+| 284 | [Normalization by hand](../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 170 (20%), ML 90 (8%). The next hand-written piece of this phase may use what it writes. |
+| 285 | [Dropout and other brakes](../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) | Scratch | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#331--deeper-with-shortcuts). |
+| 286 | [Drill: a network that does not learn](../iterations/phase-24-training-deep-nets/README.md#286--drill-a-network-that-does-not-learn) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 99 (12%). |
+| 287 | [The loss is NaN](../iterations/phase-24-training-deep-nets/README.md#287--the-loss-is-nan-) | Drill | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 183 (20%). |
+| 288 | [Strange curves: double descent and grokking](../iterations/phase-24-training-deep-nets/README.md#288--strange-curves-double-descent-and-grokking) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 195 (3%). |
+| 289 | [Drill: brackets and stacks](../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 2 (10%), ML 28 (5%), ML 44 (5%). |
+| 290 | [Review: making networks train](../iterations/phase-24-training-deep-nets/README.md#290--review-making-networks-train) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 25: Safety and security](../iterations/phase-25-ai-security/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 290 | [Prompt injection](../iterations/phase-25-ai-security/README.md#290--prompt-injection-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 336 (45%), AI 137 (35%), AI 338 (15%) and 1 more. |
-| 291 | [Defending against injection](../iterations/phase-25-ai-security/README.md#291--defending-against-injection-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 292 | [Guardrails](../iterations/phase-25-ai-security/README.md#292--guardrails-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 293 | [Personal data in prompts and logs](../iterations/phase-25-ai-security/README.md#293--personal-data-in-prompts-and-logs) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Personal data: find it and hide it](../iterations/phase-27-data-quality-governance/README.md#319--personal-data-find-it-and-hide-it). |
-| 294 | [Least privilege](../iterations/phase-25-ai-security/README.md#294--least-privilege) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 295 | [How data leaks out](../iterations/phase-25-ai-security/README.md#295--how-data-leaks-out) | Lab | AI | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 138 (15%), AI 342 (15%), AI 139 (10%) and 1 more. |
-| 296 | [Red teaming](../iterations/phase-25-ai-security/README.md#296--red-teaming) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 297 | [Harmful and unfair output](../iterations/phase-25-ai-security/README.md#297--harmful-and-unfair-output) | Lab | AI | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 379 (20%), AI 200 (15%), AI 349 (15%) and 1 more. |
-| 298 | [Poisoned data, stolen keys and abuse](../iterations/phase-25-ai-security/README.md#298--poisoned-data-stolen-keys-and-abuse) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 329 (12%), AI 347 (8%), AI 353 (8%). |
-| 299 | [Audit logs and the rules](../iterations/phase-25-ai-security/README.md#299--audit-logs-and-the-rules) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 300 | [Review: safety](../iterations/phase-25-ai-security/README.md#300--review-safety-) | Review | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Your view on AI safety](../iterations/phase-38-post-training/README.md#469--your-view-on-ai-safety). |
+| 291 | [Prompt injection](../iterations/phase-25-ai-security/README.md#291--prompt-injection-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 336 (45%), AI 137 (35%), AI 338 (15%) and 1 more. |
+| 292 | [Defending against injection](../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 293 | [Guardrails](../iterations/phase-25-ai-security/README.md#293--guardrails-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 294 | [Personal data in prompts and logs](../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. Named in [Personal data: find it and hide it](../iterations/phase-27-data-quality-governance/README.md#322--personal-data-find-it-and-hide-it). |
+| 295 | [Least privilege](../iterations/phase-25-ai-security/README.md#295--least-privilege) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 296 | [How data leaks out](../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) | Lab | AI | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 138 (15%), AI 342 (15%), AI 139 (10%) and 1 more. |
+| 297 | [Red teaming](../iterations/phase-25-ai-security/README.md#297--red-teaming) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 298 | [Harmful and unfair output](../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) | Lab | AI | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 379 (20%), AI 200 (15%), AI 349 (15%) and 1 more. |
+| 299 | [Poisoned data, stolen keys and abuse](../iterations/phase-25-ai-security/README.md#299--poisoned-data-stolen-keys-and-abuse) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 329 (12%), AI 347 (8%), AI 353 (8%). |
+| 300 | [Audit logs and the rules](../iterations/phase-25-ai-security/README.md#300--audit-logs-and-the-rules) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 301 | [Review: safety](../iterations/phase-25-ai-security/README.md#301--review-safety-) | Review | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Your view on AI safety](../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety). |
 
 #### [Phase 26: GPUs and training runs](../iterations/phase-26-gpus-and-training-runs/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 301 | [What a GPU is good at](../iterations/phase-26-gpus-and-training-runs/README.md#301--what-a-gpu-is-good-at) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 242 (8%), ML 426 (5%). |
-| 302 | [Where does the memory go?](../iterations/phase-26-gpus-and-training-runs/README.md#302--where-does-the-memory-go) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 196 (15%). |
-| 303 | [Half precision on a V100](../iterations/phase-26-gpus-and-training-runs/README.md#303--half-precision-on-a-v100) | Lab | ML | none | **No**. It is a step in the evolution log: the product goes through it. |
-| 304 | [Bigger batches than fit](../iterations/phase-26-gpus-and-training-runs/README.md#304--bigger-batches-than-fit-) | Lab | AI, ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 176 (10%), ML 184 (10%). |
-| 305 | [Trade time for memory](../iterations/phase-26-gpus-and-training-runs/README.md#305--trade-time-for-memory) | Lab | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 197 (8%). |
-| 306 | [The card is idle: feeding data](../iterations/phase-26-gpus-and-training-runs/README.md#306--the-card-is-idle-feeding-data) | Lab | DE, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 412 (8%), DE 493 (<5%). |
-| 307 | [Drill: producers and consumers](../iterations/phase-26-gpus-and-training-runs/README.md#307--drill-producers-and-consumers) | Drill | ML | low | **No**. A later iteration builds on it. Named in [A concurrent web crawler](../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler). |
-| 308 | [Find the slow line: profiling](../iterations/phase-26-gpus-and-training-runs/README.md#308--find-the-slow-line-profiling) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 427 (5%). |
-| 309 | [Two GPUs, then eight](../iterations/phase-26-gpus-and-training-runs/README.md#309--two-gpus-then-eight-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards). |
-| 310 | [Runs that survive a crash](../iterations/phase-26-gpus-and-training-runs/README.md#310--runs-that-survive-a-crash) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 311 | [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#311--a-search-on-eight-gpus) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 312 | [Review: GPUs and training runs](../iterations/phase-26-gpus-and-training-runs/README.md#312--review-gpus-and-training-runs) | Review | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 399 (15%). |
+| 302 | [What a GPU is good at](../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 242 (8%), ML 426 (5%). |
+| 303 | [Where does the memory go?](../iterations/phase-26-gpus-and-training-runs/README.md#303--where-does-the-memory-go) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 196 (15%). |
+| 304 | [Half precision on a V100](../iterations/phase-26-gpus-and-training-runs/README.md#304--half-precision-on-a-v100) | Lab | ML | none | **No**. It is a step in the evolution log: the product goes through it. |
+| 305 | [Bigger batches than fit](../iterations/phase-26-gpus-and-training-runs/README.md#305--bigger-batches-than-fit-) | Lab | AI, ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 176 (10%), ML 184 (10%). |
+| 306 | [Trade time for memory](../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) | Lab | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 197 (8%). |
+| 307 | [The card is idle: feeding data](../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) | Lab | DE, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 412 (8%), DE 493 (<5%). |
+| 308 | [Drill: producers and consumers](../iterations/phase-26-gpus-and-training-runs/README.md#308--drill-producers-and-consumers) | Drill | ML | low | **No**. A later iteration builds on it. Named in [A concurrent web crawler](../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler). |
+| 309 | [Find the slow line: profiling](../iterations/phase-26-gpus-and-training-runs/README.md#309--find-the-slow-line-profiling) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 427 (5%). |
+| 310 | [Two GPUs, then eight](../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#633--three-ways-to-split-a-model-over-cards). |
+| 311 | [Runs that survive a crash](../iterations/phase-26-gpus-and-training-runs/README.md#311--runs-that-survive-a-crash) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 312 | [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#312--a-search-on-eight-gpus) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 313 | [Review: GPUs and training runs](../iterations/phase-26-gpus-and-training-runs/README.md#313--review-gpus-and-training-runs) | Review | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 399 (15%). |
 
 #### [Phase 27: Trusted data](../iterations/phase-27-data-quality-governance/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 313 | [A data quality framework](../iterations/phase-27-data-quality-governance/README.md#313--a-data-quality-framework-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 314 | [Data contracts](../iterations/phase-27-data-quality-governance/README.md#314--data-contracts-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 315 | [Quarantine: set bad rows aside](../iterations/phase-27-data-quality-governance/README.md#315--quarantine-set-bad-rows-aside) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 316 | [Duplicates and reconciliation](../iterations/phase-27-data-quality-governance/README.md#316--duplicates-and-reconciliation) | Lab | DE, ML | high | **Yes**. You lose 3 questions that no other iteration teaches: DE 382 (15%), DE 394 (10%), DE 284 (5%). |
-| 317 | [Freshness promises and unusual numbers](../iterations/phase-27-data-quality-governance/README.md#317--freshness-promises-and-unusual-numbers-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#354--promises-sla-and-slo). |
-| 318 | [Lineage and the catalog](../iterations/phase-27-data-quality-governance/README.md#318--lineage-and-the-catalog) | Build | DE, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 319 | [Personal data: find it and hide it](../iterations/phase-27-data-quality-governance/README.md#319--personal-data-find-it-and-hide-it) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 320 | [Who may see what](../iterations/phase-27-data-quality-governance/README.md#320--who-may-see-what) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 321 | [The right to be forgotten](../iterations/phase-27-data-quality-governance/README.md#321--the-right-to-be-forgotten) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 322 | [Why is this query so expensive?](../iterations/phase-27-data-quality-governance/README.md#322--why-is-this-query-so-expensive) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 405 (5%), DE 421 (5%). |
-| 323 | [The bill went up by 60 percent](../iterations/phase-27-data-quality-governance/README.md#323--the-bill-went-up-by-60-percent) | Lab | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 389 (10%), DE 390 (10%), DE 404 (<5%) and 1 more. |
-| 324 | [Two dashboards disagree](../iterations/phase-27-data-quality-governance/README.md#324--two-dashboards-disagree) | Lab | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 417 (10%). |
-| 325 | [Review: governance](../iterations/phase-27-data-quality-governance/README.md#325--review-governance-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 465 (40%), DE 136 (20%), DE 410 (5%). |
+| 314 | [A data quality framework](../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 315 | [Data contracts](../iterations/phase-27-data-quality-governance/README.md#315--data-contracts-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 316 | [Quarantine: set bad rows aside](../iterations/phase-27-data-quality-governance/README.md#316--quarantine-set-bad-rows-aside) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 317 | [Duplicates and reconciliation](../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) | Lab | DE, ML | high | **Yes**. You lose 3 questions that no other iteration teaches: DE 382 (15%), DE 394 (10%), DE 284 (5%). |
+| 318 | [Freshness promises and unusual numbers](../iterations/phase-27-data-quality-governance/README.md#318--freshness-promises-and-unusual-numbers-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#357--promises-sla-and-slo). |
+| 319 | [The gremlin: a script that breaks things on purpose](../iterations/phase-27-data-quality-governance/README.md#319--the-gremlin-a-script-that-breaks-things-on-purpose) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 320 | [Mystery: the numbers are wrong](../iterations/phase-27-data-quality-governance/README.md#320--mystery-the-numbers-are-wrong) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 321 | [Lineage and the catalog](../iterations/phase-27-data-quality-governance/README.md#321--lineage-and-the-catalog) | Build | DE, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 322 | [Personal data: find it and hide it](../iterations/phase-27-data-quality-governance/README.md#322--personal-data-find-it-and-hide-it) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 323 | [Who may see what](../iterations/phase-27-data-quality-governance/README.md#323--who-may-see-what) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 324 | [The right to be forgotten](../iterations/phase-27-data-quality-governance/README.md#324--the-right-to-be-forgotten) | Build | DE | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 325 | [Why is this query so expensive?](../iterations/phase-27-data-quality-governance/README.md#325--why-is-this-query-so-expensive) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 405 (5%), DE 421 (5%). |
+| 326 | [The bill went up by 60 percent](../iterations/phase-27-data-quality-governance/README.md#326--the-bill-went-up-by-60-percent) | Lab | DE | medium | **Yes**. You lose 4 questions that no other iteration teaches: DE 389 (10%), DE 390 (10%), DE 404 (<5%) and 1 more. |
+| 327 | [Two dashboards disagree](../iterations/phase-27-data-quality-governance/README.md#327--two-dashboards-disagree) | Lab | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 417 (10%). |
+| 328 | [Review: governance](../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 465 (40%), DE 136 (20%), DE 410 (5%). |
 
 #### [Phase 28: Pictures, sequences and embeddings](../iterations/phase-28-vision-sequences-embeddings/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 326 | [Convolution by hand](../iterations/phase-28-vision-sequences-embeddings/README.md#326--convolution-by-hand) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 92 (4%). The next hand-written piece of this phase may use what it writes. |
-| 327 | [A network that sees](../iterations/phase-28-vision-sequences-embeddings/README.md#327--a-network-that-sees) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 328 | [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 329 | [Finding things in a picture](../iterations/phase-28-vision-sequences-embeddings/README.md#329--finding-things-in-a-picture) | Scratch | — | none | **No**. A later iteration builds on it. Named in [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#331--words-as-vectors-word2vec), [By behaviour or by description?](../iterations/phase-41-candidates/README.md#506--by-behaviour-or-by-description-). |
-| 330 | [Drill: islands on a grid](../iterations/phase-28-vision-sequences-embeddings/README.md#330--drill-islands-on-a-grid-) | Drill | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 412 (35%), ML 12 (13%), ML 21 (6%). |
-| 331 | [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#331--words-as-vectors-word2vec) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 332 | [A network with a memory](../iterations/phase-28-vision-sequences-embeddings/README.md#332--a-network-with-a-memory) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
-| 333 | [LSTM, and why transformers won](../iterations/phase-28-vision-sequences-embeddings/README.md#333--lstm-and-why-transformers-won) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 178 (10%). |
-| 334 | [Sequence to sequence](../iterations/phase-28-vision-sequences-embeddings/README.md#334--sequence-to-sequence) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 194 (5%). |
-| 335 | [Pull together, push apart](../iterations/phase-28-vision-sequences-embeddings/README.md#335--pull-together-push-apart) | Scratch | ML | medium | **Yes**. No question is lost: other iterations teach its questions too. |
-| 336 | [Fine-tune the search model](../iterations/phase-28-vision-sequences-embeddings/README.md#336--fine-tune-the-search-model) | Build | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. Named in [Test questions written by a model](../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model). |
-| 337 | [Pictures and words in one space](../iterations/phase-28-vision-sequences-embeddings/README.md#337--pictures-and-words-in-one-space) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Documents with pictures](../iterations/phase-40-product/README.md#498--documents-with-pictures-). |
-| 338 | [Drill: copies, ladders and shortest paths](../iterations/phase-28-vision-sequences-embeddings/README.md#338--drill-copies-ladders-and-shortest-paths-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 22 (7%), ML 19 (6%), ML 20 (6%). |
-| 339 | [Review: pictures, sequences and embeddings](../iterations/phase-28-vision-sequences-embeddings/README.md#339--review-pictures-sequences-and-embeddings) | Review | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 311 (8%). |
+| 329 | [Convolution by hand](../iterations/phase-28-vision-sequences-embeddings/README.md#329--convolution-by-hand) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 92 (4%). The next hand-written piece of this phase may use what it writes. |
+| 330 | [A network that sees](../iterations/phase-28-vision-sequences-embeddings/README.md#330--a-network-that-sees) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 331 | [Deeper with shortcuts](../iterations/phase-28-vision-sequences-embeddings/README.md#331--deeper-with-shortcuts) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 332 | [Finding things in a picture](../iterations/phase-28-vision-sequences-embeddings/README.md#332--finding-things-in-a-picture) | Scratch | — | none | **No**. A later iteration builds on it. Named in [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#334--words-as-vectors-word2vec), [By behavior or by description?](../iterations/phase-41-candidates/README.md#511--by-behavior-or-by-description-). |
+| 333 | [Drill: islands on a grid](../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) | Drill | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 412 (35%), ML 12 (13%), ML 21 (6%). |
+| 334 | [Words as vectors: word2vec](../iterations/phase-28-vision-sequences-embeddings/README.md#334--words-as-vectors-word2vec) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 335 | [A network with a memory](../iterations/phase-28-vision-sequences-embeddings/README.md#335--a-network-with-a-memory) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
+| 336 | [LSTM, and why transformers won](../iterations/phase-28-vision-sequences-embeddings/README.md#336--lstm-and-why-transformers-won) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 178 (10%). |
+| 337 | [Sequence to sequence](../iterations/phase-28-vision-sequences-embeddings/README.md#337--sequence-to-sequence) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 194 (5%). |
+| 338 | [Pull together, push apart](../iterations/phase-28-vision-sequences-embeddings/README.md#338--pull-together-push-apart) | Scratch | ML | medium | **Yes**. No question is lost: other iterations teach its questions too. |
+| 339 | [Fine-tune the search model](../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) | Build | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. Named in [Test questions written by a model](../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model). |
+| 340 | [Pictures and words in one space](../iterations/phase-28-vision-sequences-embeddings/README.md#340--pictures-and-words-in-one-space) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Documents with pictures](../iterations/phase-40-product/README.md#503--documents-with-pictures-). |
+| 341 | [Drill: copies, ladders and shortest paths](../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) | Drill | ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 22 (7%), ML 19 (6%), ML 20 (6%). |
+| 342 | [Review: pictures, sequences and embeddings](../iterations/phase-28-vision-sequences-embeddings/README.md#342--review-pictures-sequences-and-embeddings) | Review | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 311 (8%). |
 
 #### [Phase 29: Generative models, transfer and smaller models](../iterations/phase-29-generative-and-small-models/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 340 | [Squeeze and rebuild: autoencoders](../iterations/phase-29-generative-and-small-models/README.md#340--squeeze-and-rebuild-autoencoders) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 191 (5%). The next hand-written piece of this phase may use what it writes. |
-| 341 | [Two networks that fight](../iterations/phase-29-generative-and-small-models/README.md#341--two-networks-that-fight) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 193 (3%). |
-| 342 | [From noise to picture: diffusion](../iterations/phase-29-generative-and-small-models/README.md#342--from-noise-to-picture-diffusion) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 192 (6%). The next hand-written piece of this phase may use what it writes. |
-| 343 | [Stand on a trained model](../iterations/phase-29-generative-and-small-models/README.md#343--stand-on-a-trained-model) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 181 (12%). |
-| 344 | [One network, two jobs](../iterations/phase-29-generative-and-small-models/README.md#344--one-network-two-jobs) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 187 (8%). |
-| 345 | [More weight on the hard examples: focal loss](../iterations/phase-29-generative-and-small-models/README.md#345--more-weight-on-the-hard-examples-focal-loss) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 188 (6%). The next hand-written piece of this phase may use what it writes. |
-| 346 | [A small model learns from a big one](../iterations/phase-29-generative-and-small-models/README.md#346--a-small-model-learns-from-a-big-one) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 185 (10%). |
-| 347 | [Fewer bits: quantisation by hand](../iterations/phase-29-generative-and-small-models/README.md#347--fewer-bits-quantisation-by-hand) | Scratch | ML | medium | **No**. A later iteration builds on it. Named in [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model). |
-| 348 | [Cut the weights: pruning](../iterations/phase-29-generative-and-small-models/README.md#348--cut-the-weights-pruning) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 349 | [Small enough for production](../iterations/phase-29-generative-and-small-models/README.md#349--small-enough-for-production) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 235 (20%), ML 421 (6%). |
-| 350 | [A filter for harmful text](../iterations/phase-29-generative-and-small-models/README.md#350--a-filter-for-harmful-text-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Batching requests on the fly](../iterations/phase-30-serving-and-releases/README.md#353--batching-requests-on-the-fly). |
-| 351 | [Review: deep learning](../iterations/phase-29-generative-and-small-models/README.md#351--review-deep-learning) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 343 | [Squeeze and rebuild: autoencoders](../iterations/phase-29-generative-and-small-models/README.md#343--squeeze-and-rebuild-autoencoders) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 191 (5%). The next hand-written piece of this phase may use what it writes. |
+| 344 | [Two networks that fight](../iterations/phase-29-generative-and-small-models/README.md#344--two-networks-that-fight) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 193 (3%). |
+| 345 | [From noise to picture: diffusion](../iterations/phase-29-generative-and-small-models/README.md#345--from-noise-to-picture-diffusion) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 192 (6%). The next hand-written piece of this phase may use what it writes. |
+| 346 | [Stand on a trained model](../iterations/phase-29-generative-and-small-models/README.md#346--stand-on-a-trained-model) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 181 (12%). |
+| 347 | [One network, two jobs](../iterations/phase-29-generative-and-small-models/README.md#347--one-network-two-jobs) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 187 (8%). |
+| 348 | [More weight on the hard examples: focal loss](../iterations/phase-29-generative-and-small-models/README.md#348--more-weight-on-the-hard-examples-focal-loss) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 188 (6%). The next hand-written piece of this phase may use what it writes. |
+| 349 | [A small model learns from a big one](../iterations/phase-29-generative-and-small-models/README.md#349--a-small-model-learns-from-a-big-one) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 185 (10%). |
+| 350 | [Fewer bits: quantization by hand](../iterations/phase-29-generative-and-small-models/README.md#350--fewer-bits-quantization-by-hand) | Scratch | ML | medium | **No**. A later iteration builds on it. Named in [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model). |
+| 351 | [Cut the weights: pruning](../iterations/phase-29-generative-and-small-models/README.md#351--cut-the-weights-pruning) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 352 | [Small enough for production](../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 235 (20%), ML 421 (6%). |
+| 353 | [A filter for harmful text](../iterations/phase-29-generative-and-small-models/README.md#353--a-filter-for-harmful-text-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Batching requests on the fly](../iterations/phase-30-serving-and-releases/README.md#356--batching-requests-on-the-fly). |
+| 354 | [Review: deep learning](../iterations/phase-29-generative-and-small-models/README.md#354--review-deep-learning) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 ### Stage 5: Our own language model, and systems that run all day
 
@@ -741,102 +748,103 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 352 | [Where do the milliseconds go?](../iterations/phase-30-serving-and-releases/README.md#352--where-do-the-milliseconds-go) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 411 (12%). |
-| 353 | [Batching requests on the fly](../iterations/phase-30-serving-and-releases/README.md#353--batching-requests-on-the-fly) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [Embeddings as a service](../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service). |
-| 354 | [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#354--promises-sla-and-slo) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 429 (6%). |
-| 355 | [In a box: containers](../iterations/phase-30-serving-and-releases/README.md#355--in-a-box-containers) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [One command starts everything](../iterations/phase-40-product/README.md#501--one-command-starts-everything-). |
-| 356 | [A pipeline that guards the door](../iterations/phase-30-serving-and-releases/README.md#356--a-pipeline-that-guards-the-door) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 357 | [Shadow mode](../iterations/phase-30-serving-and-releases/README.md#357--shadow-mode) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Change data capture](../iterations/phase-37-stream-processing-cdc/README.md#445--change-data-capture). |
-| 358 | [Canary and blue-green](../iterations/phase-30-serving-and-releases/README.md#358--canary-and-blue-green) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 359 | [Game day: roll back](../iterations/phase-30-serving-and-releases/README.md#359--game-day-roll-back) | Drill | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
-| 360 | [Many copies of a service](../iterations/phase-30-serving-and-releases/README.md#360--many-copies-of-a-service) | Lab | ML | low | **Yes**. No question is lost: other iterations teach its questions too. |
-| 361 | [Kubernetes in thirty minutes](../iterations/phase-30-serving-and-releases/README.md#361--kubernetes-in-thirty-minutes) | Lab | DE, ML | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 362 | [Drill: iterators](../iterations/phase-30-serving-and-releases/README.md#362--drill-iterators) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 51 (6%). |
-| 363 | [Review: serving and releases](../iterations/phase-30-serving-and-releases/README.md#363--review-serving-and-releases) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 355 | [Where do the milliseconds go?](../iterations/phase-30-serving-and-releases/README.md#355--where-do-the-milliseconds-go) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 411 (12%). |
+| 356 | [Batching requests on the fly](../iterations/phase-30-serving-and-releases/README.md#356--batching-requests-on-the-fly) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [Embeddings as a service](../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service). |
+| 357 | [Promises: SLA and SLO](../iterations/phase-30-serving-and-releases/README.md#357--promises-sla-and-slo) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 429 (6%). |
+| 358 | [In a box: containers](../iterations/phase-30-serving-and-releases/README.md#358--in-a-box-containers) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [One command starts everything](../iterations/phase-40-product/README.md#506--one-command-starts-everything-). |
+| 359 | [A pipeline that guards the door](../iterations/phase-30-serving-and-releases/README.md#359--a-pipeline-that-guards-the-door) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 360 | [Shadow mode](../iterations/phase-30-serving-and-releases/README.md#360--shadow-mode) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Change data capture](../iterations/phase-37-stream-processing-cdc/README.md#449--change-data-capture). |
+| 361 | [Canary and blue-green](../iterations/phase-30-serving-and-releases/README.md#361--canary-and-blue-green) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 362 | [Game day: roll back](../iterations/phase-30-serving-and-releases/README.md#362--game-day-roll-back) | Drill | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
+| 363 | [Many copies of a service](../iterations/phase-30-serving-and-releases/README.md#363--many-copies-of-a-service) | Lab | ML | low | **Yes**. No question is lost: other iterations teach its questions too. |
+| 364 | [Kubernetes in thirty minutes](../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) | Lab | DE, ML | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 365 | [Drill: iterators](../iterations/phase-30-serving-and-releases/README.md#365--drill-iterators) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 51 (6%). |
+| 366 | [Review: serving and releases](../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
 
 #### [Phase 31: Running it for real](../iterations/phase-31-llmops/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 364 | [The LLM gateway](../iterations/phase-31-llmops/README.md#364--the-llm-gateway-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 365 | [A crowd of made-up users](../iterations/phase-31-llmops/README.md#365--a-crowd-of-made-up-users) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the fine-tuned model](../iterations/phase-39-llm-inference/README.md#485--serve-the-fine-tuned-model). |
-| 366 | [Rate limiting](../iterations/phase-31-llmops/README.md#366--rate-limiting-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 367 | [Fallbacks and circuit breakers](../iterations/phase-31-llmops/README.md#367--fallbacks-and-circuit-breakers) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
-| 368 | [Caching: exact, then by meaning](../iterations/phase-31-llmops/README.md#368--caching-exact-then-by-meaning-) | Lab | AI, ML | high ★ | **No**. It changes the product, and the iterations after it use the new version. |
-| 369 | [Budgets and who spent what](../iterations/phase-31-llmops/README.md#369--budgets-and-who-spent-what) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 370 | [A small model or a large one?](../iterations/phase-31-llmops/README.md#370--a-small-model-or-a-large-one) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. Named in [What does a million tokens cost?](../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost). |
-| 371 | [Watching a live AI system](../iterations/phase-31-llmops/README.md#371--watching-a-live-ai-system-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 372 | [Prompts as code](../iterations/phase-31-llmops/README.md#372--prompts-as-code-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Shadow, canary and safe rollout](../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout). |
-| 373 | [Promises and incidents](../iterations/phase-31-llmops/README.md#373--promises-and-incidents) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 374 | [Slow work in the background](../iterations/phase-31-llmops/README.md#374--slow-work-in-the-background) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 375 | [Review: LLMOps](../iterations/phase-31-llmops/README.md#375--review-llmops-) | Review | DE, AI | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 458 (45%), AI 195 (35%), AI 402 (35%) and 2 more. |
+| 367 | [The LLM gateway](../iterations/phase-31-llmops/README.md#367--the-llm-gateway-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 368 | [A crowd of made-up users](../iterations/phase-31-llmops/README.md#368--a-crowd-of-made-up-users) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the fine-tuned model](../iterations/phase-39-llm-inference/README.md#490--serve-the-fine-tuned-model). |
+| 369 | [Rate limiting](../iterations/phase-31-llmops/README.md#369--rate-limiting-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 370 | [Fallbacks and circuit breakers](../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) | Build | AI, ML | high | **No**. It builds a part of the product, and later iterations use that part. |
+| 371 | [Caching: exact, then by meaning](../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) | Lab | AI, ML | high ★ | **No**. It changes the product, and the iterations after it use the new version. |
+| 372 | [Budgets and who spent what](../iterations/phase-31-llmops/README.md#372--budgets-and-who-spent-what) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 373 | [A small model or a large one?](../iterations/phase-31-llmops/README.md#373--a-small-model-or-a-large-one) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. Named in [What does a million tokens cost?](../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost). |
+| 374 | [Watching a live AI system](../iterations/phase-31-llmops/README.md#374--watching-a-live-ai-system-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 375 | [Prompts as code](../iterations/phase-31-llmops/README.md#375--prompts-as-code-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Shadow, canary and safe rollout](../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout). |
+| 376 | [Promises and incidents](../iterations/phase-31-llmops/README.md#376--promises-and-incidents) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 377 | [Mystery: the assistant got worse](../iterations/phase-31-llmops/README.md#377--mystery-the-assistant-got-worse) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 378 | [Slow work in the background](../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) | Build | DE, AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 379 | [Review: LLMOps](../iterations/phase-31-llmops/README.md#379--review-llmops-) | Review | DE, AI | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 458 (45%), AI 195 (35%), AI 402 (35%) and 2 more. |
 
 #### [Phase 32: Tokens and attention](../iterations/phase-32-tokens-and-attention/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 376 | [The simplest language model: counting pairs](../iterations/phase-32-tokens-and-attention/README.md#376--the-simplest-language-model-counting-pairs) | Scratch | — | none | **No**. It is a step in the evolution log: the product goes through it. |
-| 377 | [Text into pieces: BPE by hand](../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 105 (12%), ML 76 (8%). The next hand-written piece of this phase may use what it writes. |
-| 378 | [Tokenizers in the wild](../iterations/phase-32-tokens-and-attention/README.md#378--tokenizers-in-the-wild) | Lab | ML | none | **No**. A later iteration builds on it. Named in [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#436--languages-beyond-english). |
-| 379 | [Drill: a calculator from text](../iterations/phase-32-tokens-and-attention/README.md#379--drill-a-calculator-from-text-) | Drill | ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 27 (8%), ML 29 (5%). |
-| 380 | [Attention: every piece looks at every piece](../iterations/phase-32-tokens-and-attention/README.md#380--attention-every-piece-looks-at-every-piece-) | Scratch | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: ML 201 (30%), AI 103 (25%), ML 71 (25%) and 1 more. The next hand-written piece of this phase may use what it writes. |
-| 381 | [Masks: no looking ahead](../iterations/phase-32-tokens-and-attention/README.md#381--masks-no-looking-ahead) | Scratch | AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 73 (15%). The next hand-written piece of this phase may use what it writes. |
-| 382 | [Many heads](../iterations/phase-32-tokens-and-attention/README.md#382--many-heads-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 64 (30%), ML 72 (18%). The next hand-written piece of this phase may use what it writes. |
-| 383 | [Where am I? Position](../iterations/phase-32-tokens-and-attention/README.md#383--where-am-i-position-) | Scratch | AI, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 204 (18%). The next hand-written piece of this phase may use what it writes. |
-| 384 | [The transformer block](../iterations/phase-32-tokens-and-attention/README.md#384--the-transformer-block-) | Scratch | AI, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 88 (15%), ML 74 (12%), ML 217 (8%). |
-| 385 | [A tiny GPT that writes](../iterations/phase-32-tokens-and-attention/README.md#385--a-tiny-gpt-that-writes) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 386 | [Drill: attention from a blank file](../iterations/phase-32-tokens-and-attention/README.md#386--drill-attention-from-a-blank-file) | Drill | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 104 (20%). |
-| 387 | [Review: tokens and attention](../iterations/phase-32-tokens-and-attention/README.md#387--review-tokens-and-attention) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 380 | [The simplest language model: counting pairs](../iterations/phase-32-tokens-and-attention/README.md#380--the-simplest-language-model-counting-pairs) | Scratch | — | none | **No**. It is a step in the evolution log: the product goes through it. |
+| 381 | [Text into pieces: BPE by hand](../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 105 (12%), ML 76 (8%). The next hand-written piece of this phase may use what it writes. |
+| 382 | [Tokenizers in the wild](../iterations/phase-32-tokens-and-attention/README.md#382--tokenizers-in-the-wild) | Lab | ML | none | **No**. A later iteration builds on it. Named in [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#440--languages-beyond-english). |
+| 383 | [Drill: a calculator from text](../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) | Drill | ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 27 (8%), ML 29 (5%). |
+| 384 | [Attention: every piece looks at every piece](../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) | Scratch | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: ML 201 (30%), AI 103 (25%), ML 71 (25%) and 1 more. The next hand-written piece of this phase may use what it writes. |
+| 385 | [Masks: no looking ahead](../iterations/phase-32-tokens-and-attention/README.md#385--masks-no-looking-ahead) | Scratch | AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 73 (15%). The next hand-written piece of this phase may use what it writes. |
+| 386 | [Many heads](../iterations/phase-32-tokens-and-attention/README.md#386--many-heads-) | Scratch | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 64 (30%), ML 72 (18%). The next hand-written piece of this phase may use what it writes. |
+| 387 | [Where am I? Position](../iterations/phase-32-tokens-and-attention/README.md#387--where-am-i-position-) | Scratch | AI, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 204 (18%). The next hand-written piece of this phase may use what it writes. |
+| 388 | [The transformer block](../iterations/phase-32-tokens-and-attention/README.md#388--the-transformer-block-) | Scratch | AI, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 88 (15%), ML 74 (12%), ML 217 (8%). |
+| 389 | [A tiny GPT that writes](../iterations/phase-32-tokens-and-attention/README.md#389--a-tiny-gpt-that-writes) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 390 | [Drill: attention from a blank file](../iterations/phase-32-tokens-and-attention/README.md#390--drill-attention-from-a-blank-file) | Drill | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 104 (20%). |
+| 391 | [Review: tokens and attention](../iterations/phase-32-tokens-and-attention/README.md#391--review-tokens-and-attention) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 33: Streams I: Kafka](../iterations/phase-33-kafka/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 388 | [A log from scratch](../iterations/phase-33-kafka/README.md#388--a-log-from-scratch) | Scratch | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
-| 389 | [Kafka basics](../iterations/phase-33-kafka/README.md#389--kafka-basics) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 390 | [Order and keys](../iterations/phase-33-kafka/README.md#390--order-and-keys) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 340 (10%), DE 378 (<5%). |
-| 391 | [Delivered once, twice or never](../iterations/phase-33-kafka/README.md#391--delivered-once-twice-or-never-) | Lab | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 287 (15%), DE 338 (15%), DE 362 (5%). |
-| 392 | [Safe writing: acknowledgements and transactions](../iterations/phase-33-kafka/README.md#392--safe-writing-acknowledgements-and-transactions) | Lab | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 343 (10%), DE 344 (5%), DE 367 (<5%). |
-| 393 | [Falling behind: lag and backpressure](../iterations/phase-33-kafka/README.md#393--falling-behind-lag-and-backpressure) | Lab | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 342 (10%), DE 350 (5%), DE 364 (5%). |
-| 394 | [The shape of messages](../iterations/phase-33-kafka/README.md#394--the-shape-of-messages) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 395 | [Broken messages](../iterations/phase-33-kafka/README.md#395--broken-messages) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 396 | [Keeping, cleaning and replaying](../iterations/phase-33-kafka/README.md#396--keeping-cleaning-and-replaying) | Lab | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 353 (5%), DE 357 (5%). |
-| 397 | [A log or a queue?](../iterations/phase-33-kafka/README.md#397--a-log-or-a-queue) | Lab | DE | low | **Yes**. You lose 3 questions that no other iteration teaches: DE 359 (5%), DE 366 (5%), DE 377 (<5%). |
-| 398 | [Review: streaming basics](../iterations/phase-33-kafka/README.md#398--review-streaming-basics-) | Review | DE, AI | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 496 (30%), DE 252 (25%), DE 245 (15%) and 2 more. |
+| 392 | [A log from scratch](../iterations/phase-33-kafka/README.md#392--a-log-from-scratch) | Scratch | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
+| 393 | [Kafka basics](../iterations/phase-33-kafka/README.md#393--kafka-basics) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 394 | [Order and keys](../iterations/phase-33-kafka/README.md#394--order-and-keys) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 340 (10%), DE 378 (<5%). |
+| 395 | [Delivered once, twice or never](../iterations/phase-33-kafka/README.md#395--delivered-once-twice-or-never-) | Lab | DE | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: DE 287 (15%), DE 338 (15%), DE 362 (5%). |
+| 396 | [Safe writing: acknowledgements and transactions](../iterations/phase-33-kafka/README.md#396--safe-writing-acknowledgements-and-transactions) | Lab | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 343 (10%), DE 344 (5%), DE 367 (<5%). |
+| 397 | [Falling behind: lag and backpressure](../iterations/phase-33-kafka/README.md#397--falling-behind-lag-and-backpressure) | Lab | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 342 (10%), DE 350 (5%), DE 364 (5%). |
+| 398 | [The shape of messages](../iterations/phase-33-kafka/README.md#398--the-shape-of-messages) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 399 | [Broken messages](../iterations/phase-33-kafka/README.md#399--broken-messages) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 400 | [Keeping, cleaning and replaying](../iterations/phase-33-kafka/README.md#400--keeping-cleaning-and-replaying) | Lab | DE | low | **Yes**. You lose 2 questions that no other iteration teaches: DE 353 (5%), DE 357 (5%). |
+| 401 | [A log or a queue?](../iterations/phase-33-kafka/README.md#401--a-log-or-a-queue) | Lab | DE | low | **Yes**. You lose 3 questions that no other iteration teaches: DE 359 (5%), DE 366 (5%), DE 377 (<5%). |
+| 402 | [Review: streaming basics](../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) | Review | DE, AI | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 496 (30%), DE 252 (25%), DE 245 (15%) and 2 more. |
 
 #### [Phase 34: Our own GPT](../iterations/phase-34-our-own-gpt/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 399 | [Count the parameters](../iterations/phase-34-our-own-gpt/README.md#399--count-the-parameters) | Scratch | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 213 (10%), ML 219 (4%). The next hand-written piece of this phase may use what it writes. |
-| 400 | [Count the work: FLOPs and the 6ND rule](../iterations/phase-34-our-own-gpt/README.md#400--count-the-work-flops-and-the-6nd-rule) | Scratch | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 212 (10%), ML 115 (5%). The next hand-written piece of this phase may use what it writes. |
-| 401 | [Data for pretraining](../iterations/phase-34-our-own-gpt/README.md#401--data-for-pretraining) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 402 | [The loss of a language model](../iterations/phase-34-our-own-gpt/README.md#402--the-loss-of-a-language-model-) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 89 (20%), ML 220 (12%), ML 80 (10%). The next hand-written piece of this phase may use what it writes. |
-| 403 | [The training pipeline, end to end](../iterations/phase-34-our-own-gpt/README.md#403--the-training-pipeline-end-to-end) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 404 | [How big should the model be?](../iterations/phase-34-our-own-gpt/README.md#404--how-big-should-the-model-be) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 84 (15%), ML 211 (12%). |
-| 405 | [Mixing data](../iterations/phase-34-our-own-gpt/README.md#405--mixing-data) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 232 (5%). |
-| 406 | [Start the big run](../iterations/phase-34-our-own-gpt/README.md#406--start-the-big-run) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 407 | [Reading the loss curve](../iterations/phase-34-our-own-gpt/README.md#407--reading-the-loss-curve) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 243 (8%). |
-| 408 | [Sampling: temperature, top-k and top-p](../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p) | Scratch | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
-| 409 | [Beam search](../iterations/phase-34-our-own-gpt/README.md#409--beam-search) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 110 (8%), ML 78 (8%). The next hand-written piece of this phase may use what it writes. |
-| 410 | [The KV cache](../iterations/phase-34-our-own-gpt/README.md#410--the-kv-cache-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
-| 411 | [Drill: a transformer with four bugs](../iterations/phase-34-our-own-gpt/README.md#411--drill-a-transformer-with-four-bugs) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 109 (15%), ML 100 (8%). |
-| 412 | [Review: our own GPT](../iterations/phase-34-our-own-gpt/README.md#412--review-our-own-gpt) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 403 | [Count the parameters](../iterations/phase-34-our-own-gpt/README.md#403--count-the-parameters) | Scratch | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 213 (10%), ML 219 (4%). The next hand-written piece of this phase may use what it writes. |
+| 404 | [Count the work: FLOPs and the 6ND rule](../iterations/phase-34-our-own-gpt/README.md#404--count-the-work-flops-and-the-6nd-rule) | Scratch | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 212 (10%), ML 115 (5%). The next hand-written piece of this phase may use what it writes. |
+| 405 | [Data for pretraining](../iterations/phase-34-our-own-gpt/README.md#405--data-for-pretraining) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 406 | [The loss of a language model](../iterations/phase-34-our-own-gpt/README.md#406--the-loss-of-a-language-model-) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 89 (20%), ML 220 (12%), ML 80 (10%). The next hand-written piece of this phase may use what it writes. |
+| 407 | [The training pipeline, end to end](../iterations/phase-34-our-own-gpt/README.md#407--the-training-pipeline-end-to-end) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 408 | [How big should the model be?](../iterations/phase-34-our-own-gpt/README.md#408--how-big-should-the-model-be) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 84 (15%), ML 211 (12%). |
+| 409 | [Mixing data](../iterations/phase-34-our-own-gpt/README.md#409--mixing-data) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 232 (5%). |
+| 410 | [Start the big run](../iterations/phase-34-our-own-gpt/README.md#410--start-the-big-run) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 411 | [Reading the loss curve](../iterations/phase-34-our-own-gpt/README.md#411--reading-the-loss-curve) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 243 (8%). |
+| 412 | [Sampling: temperature, top-k and top-p](../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) | Scratch | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
+| 413 | [Beam search](../iterations/phase-34-our-own-gpt/README.md#413--beam-search) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 110 (8%), ML 78 (8%). The next hand-written piece of this phase may use what it writes. |
+| 414 | [The KV cache](../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) | Scratch | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
+| 415 | [Drill: a transformer with four bugs](../iterations/phase-34-our-own-gpt/README.md#415--drill-a-transformer-with-four-bugs) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 109 (15%), ML 100 (8%). |
+| 416 | [Review: our own GPT](../iterations/phase-34-our-own-gpt/README.md#416--review-our-own-gpt) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 35: Quality in production](../iterations/phase-35-online-evals/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 413 | [Evaluating agents](../iterations/phase-35-online-evals/README.md#413--evaluating-agents-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 414 | [Replay: the same run again](../iterations/phase-35-online-evals/README.md#414--replay-the-same-run-again) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 415 | [Long conversations and summaries](../iterations/phase-35-online-evals/README.md#415--long-conversations-and-summaries) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 416 | [Test questions written by a model](../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 49 (20%), AI 189 (15%). |
-| 417 | [A/B testing an AI feature](../iterations/phase-35-online-evals/README.md#417--ab-testing-an-ai-feature-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-). |
-| 418 | [Shadow, canary and safe rollout](../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 419 | [Feedback from users](../iterations/phase-35-online-evals/README.md#419--feedback-from-users) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../iterations/phase-56-capstone/README.md#663--the-feedback-loop). |
-| 420 | [When the scores lie](../iterations/phase-35-online-evals/README.md#420--when-the-scores-lie-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps). |
-| 421 | [How sure is the model?](../iterations/phase-35-online-evals/README.md#421--how-sure-is-the-model) | Lab | AI | medium | **No**. A later iteration builds on it. Named in [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#433--why-models-make-things-up). |
-| 422 | [Review: quality in production](../iterations/phase-35-online-evals/README.md#422--review-quality-in-production-) | Review | AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 176 (35%), AI 470 (35%), AI 59 (20%) and 3 more. |
+| 417 | [Evaluating agents](../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 418 | [Replay: the same run again](../iterations/phase-35-online-evals/README.md#418--replay-the-same-run-again) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 419 | [Long conversations and summaries](../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 420 | [Test questions written by a model](../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 49 (20%), AI 189 (15%). |
+| 421 | [A/B testing an AI feature](../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#608--an-ab-test-for-a-ranking-model-). |
+| 422 | [Shadow, canary and safe rollout](../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 423 | [Feedback from users](../iterations/phase-35-online-evals/README.md#423--feedback-from-users) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../iterations/phase-56-capstone/README.md#669--the-feedback-loop). |
+| 424 | [When the scores lie](../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#441--benchmarks-and-their-traps). |
+| 425 | [How sure is the model?](../iterations/phase-35-online-evals/README.md#425--how-sure-is-the-model) | Lab | AI | medium | **No**. A later iteration builds on it. Named in [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up). |
+| 426 | [Review: quality in production](../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) | Review | AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 176 (35%), AI 470 (35%), AI 59 (20%) and 3 more. |
 
 ### Stage 6: From a language model to a finished assistant
 
@@ -844,106 +852,107 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 423 | [Rotating positions: RoPE](../iterations/phase-36-inside-modern-llms/README.md#423--rotating-positions-rope) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 221 (6%), ML 101 (5%). The next hand-written piece of this phase may use what it writes. |
-| 424 | [A modern block](../iterations/phase-36-inside-modern-llms/README.md#424--a-modern-block) | Evolve | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 425 | [Fewer heads to remember: grouped attention](../iterations/phase-36-inside-modern-llms/README.md#425--fewer-heads-to-remember-grouped-attention) | Scratch | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 79 (15%), ML 206 (15%), AI 111 (5%). The next hand-written piece of this phase may use what it writes. |
-| 426 | [Attention is quadratic](../iterations/phase-36-inside-modern-llms/README.md#426--attention-is-quadratic-) | Lab | AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 77 (25%), AI 78 (20%), ML 207 (18%) and 2 more. |
-| 427 | [Keeping a big run stable](../iterations/phase-36-inside-modern-llms/README.md#427--keeping-a-big-run-stable) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 216 (6%). |
-| 428 | [The second big run](../iterations/phase-36-inside-modern-llms/README.md#428--the-second-big-run) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 429 | [Three shapes of transformer](../iterations/phase-36-inside-modern-llms/README.md#429--three-shapes-of-transformer-) | Lab | AI, ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 203 (20%). |
-| 430 | [Mixture of experts](../iterations/phase-36-inside-modern-llms/README.md#430--mixture-of-experts) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 80 (25%), ML 214 (12%). |
-| 431 | [Beyond attention, and below sixteen bits](../iterations/phase-36-inside-modern-llms/README.md#431--beyond-attention-and-below-sixteen-bits) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 223 (5%), ML 242 (5%). |
-| 432 | [Pictures for a language model](../iterations/phase-36-inside-modern-llms/README.md#432--pictures-for-a-language-model-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [Documents with pictures](../iterations/phase-40-product/README.md#498--documents-with-pictures-). |
-| 433 | [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#433--why-models-make-things-up) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 434 | [Looking inside: what the layers know](../iterations/phase-36-inside-modern-llms/README.md#434--looking-inside-what-the-layers-know) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 112 (5%). |
-| 435 | [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 436 | [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#436--languages-beyond-english) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 234 (3%). |
-| 437 | [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 438 | [Review: inside modern language models](../iterations/phase-36-inside-modern-llms/README.md#438--review-inside-modern-language-models) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 427 | [Rotating positions: RoPE](../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 221 (6%), ML 101 (5%). The next hand-written piece of this phase may use what it writes. |
+| 428 | [A modern block](../iterations/phase-36-inside-modern-llms/README.md#428--a-modern-block) | Evolve | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 429 | [Fewer heads to remember: grouped attention](../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) | Scratch | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 79 (15%), ML 206 (15%), AI 111 (5%). The next hand-written piece of this phase may use what it writes. |
+| 430 | [Attention is quadratic](../iterations/phase-36-inside-modern-llms/README.md#430--attention-is-quadratic-) | Lab | AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 77 (25%), AI 78 (20%), ML 207 (18%) and 2 more. |
+| 431 | [Keeping a big run stable](../iterations/phase-36-inside-modern-llms/README.md#431--keeping-a-big-run-stable) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 216 (6%). |
+| 432 | [The second big run](../iterations/phase-36-inside-modern-llms/README.md#432--the-second-big-run) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 433 | [Three shapes of transformer](../iterations/phase-36-inside-modern-llms/README.md#433--three-shapes-of-transformer-) | Lab | AI, ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 203 (20%). |
+| 434 | [Mixture of experts](../iterations/phase-36-inside-modern-llms/README.md#434--mixture-of-experts) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 80 (25%), ML 214 (12%). |
+| 435 | [Beyond attention, and below sixteen bits](../iterations/phase-36-inside-modern-llms/README.md#435--beyond-attention-and-below-sixteen-bits) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 223 (5%), ML 242 (5%). |
+| 436 | [Pictures for a language model](../iterations/phase-36-inside-modern-llms/README.md#436--pictures-for-a-language-model-) | Lab | ML | medium ★ | **No**. A later iteration builds on it. Named in [Documents with pictures](../iterations/phase-40-product/README.md#503--documents-with-pictures-). |
+| 437 | [Why models make things up](../iterations/phase-36-inside-modern-llms/README.md#437--why-models-make-things-up) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 438 | [Looking inside: what the layers know](../iterations/phase-36-inside-modern-llms/README.md#438--looking-inside-what-the-layers-know) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 112 (5%). |
+| 439 | [Learning inside the prompt](../iterations/phase-36-inside-modern-llms/README.md#439--learning-inside-the-prompt) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 440 | [Languages beyond English](../iterations/phase-36-inside-modern-llms/README.md#440--languages-beyond-english) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 234 (3%). |
+| 441 | [Benchmarks and their traps](../iterations/phase-36-inside-modern-llms/README.md#441--benchmarks-and-their-traps) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 442 | [Review: inside modern language models](../iterations/phase-36-inside-modern-llms/README.md#442--review-inside-modern-language-models) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 37: Streams II: processing and change capture](../iterations/phase-37-stream-processing-cdc/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 439 | [Event time and watermarks](../iterations/phase-37-stream-processing-cdc/README.md#439--event-time-and-watermarks-) | Scratch | DE | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 336 (15%), DE 337 (15%), DE 356 (5%) and 1 more. |
-| 440 | [Flink, Spark Structured Streaming or Kafka Streams?](../iterations/phase-37-stream-processing-cdc/README.md#440--flink-spark-structured-streaming-or-kafka-streams) | Lab | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 441 | [Windows](../iterations/phase-37-stream-processing-cdc/README.md#441--windows) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 442 | [State and checkpoints in a stream](../iterations/phase-37-stream-processing-cdc/README.md#442--state-and-checkpoints-in-a-stream) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 355 (5%), DE 374 (<5%). |
-| 443 | [Remove duplicates from a stream](../iterations/phase-37-stream-processing-cdc/README.md#443--remove-duplicates-from-a-stream) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 444 | [Joining streams](../iterations/phase-37-stream-processing-cdc/README.md#444--joining-streams) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 445 | [Change data capture](../iterations/phase-37-stream-processing-cdc/README.md#445--change-data-capture) | Evolve | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 446 | [From changes to history](../iterations/phase-37-stream-processing-cdc/README.md#446--from-changes-to-history) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 447 | [Streams into the lakehouse](../iterations/phase-37-stream-processing-cdc/README.md#447--streams-into-the-lakehouse) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 448 | [Testing and paying for streams](../iterations/phase-37-stream-processing-cdc/README.md#448--testing-and-paying-for-streams) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 449 | [Lambda, then Kappa](../iterations/phase-37-stream-processing-cdc/README.md#449--lambda-then-kappa) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 450 | [Answers in under a second: a serving store](../iterations/phase-37-stream-processing-cdc/README.md#450--answers-in-under-a-second-a-serving-store) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
-| 451 | [Review: streaming design](../iterations/phase-37-stream-processing-cdc/README.md#451--review-streaming-design) | Review | DE, AI | high | **No**. A later iteration builds on it. Named in [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#640--design-prices-that-move). |
+| 443 | [Event time and watermarks](../iterations/phase-37-stream-processing-cdc/README.md#443--event-time-and-watermarks-) | Scratch | DE | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: DE 336 (15%), DE 337 (15%), DE 356 (5%) and 1 more. |
+| 444 | [Flink, Spark Structured Streaming or Kafka Streams?](../iterations/phase-37-stream-processing-cdc/README.md#444--flink-spark-structured-streaming-or-kafka-streams) | Lab | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 445 | [Windows](../iterations/phase-37-stream-processing-cdc/README.md#445--windows) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 446 | [State and checkpoints in a stream](../iterations/phase-37-stream-processing-cdc/README.md#446--state-and-checkpoints-in-a-stream) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 355 (5%), DE 374 (<5%). |
+| 447 | [Remove duplicates from a stream](../iterations/phase-37-stream-processing-cdc/README.md#447--remove-duplicates-from-a-stream) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 448 | [Joining streams](../iterations/phase-37-stream-processing-cdc/README.md#448--joining-streams) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 449 | [Change data capture](../iterations/phase-37-stream-processing-cdc/README.md#449--change-data-capture) | Evolve | DE | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 450 | [From changes to history](../iterations/phase-37-stream-processing-cdc/README.md#450--from-changes-to-history) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 451 | [Streams into the lakehouse](../iterations/phase-37-stream-processing-cdc/README.md#451--streams-into-the-lakehouse) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 452 | [Testing and paying for streams](../iterations/phase-37-stream-processing-cdc/README.md#452--testing-and-paying-for-streams) | Build | DE | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 453 | [Mystery: events go missing](../iterations/phase-37-stream-processing-cdc/README.md#453--mystery-events-go-missing) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 454 | [Lambda, then Kappa](../iterations/phase-37-stream-processing-cdc/README.md#454--lambda-then-kappa) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 455 | [Answers in under a second: a serving store](../iterations/phase-37-stream-processing-cdc/README.md#455--answers-in-under-a-second-a-serving-store) | Evolve | DE | high | **No**. It changes the product, and the iterations after it use the new version. |
+| 456 | [Review: streaming design](../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) | Review | DE, AI | high | **No**. A later iteration builds on it. Named in [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#646--design-prices-that-move). |
 
 #### [Phase 38: Post-training: from a text predictor to an assistant](../iterations/phase-38-post-training/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 452 | [From text predictor to assistant](../iterations/phase-38-post-training/README.md#452--from-text-predictor-to-assistant) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 453 | [Too many passes](../iterations/phase-38-post-training/README.md#453--too-many-passes) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 283 (15%), ML 261 (5%). |
-| 454 | [LoRA by hand](../iterations/phase-38-post-training/README.md#454--lora-by-hand-) | Scratch | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 270 (30%), ML 250 (22%), AI 272 (12%) and 1 more. The next hand-written piece of this phase may use what it writes. |
-| 455 | [Training data from your own system](../iterations/phase-38-post-training/README.md#455--training-data-from-your-own-system-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../iterations/phase-56-capstone/README.md#663--the-feedback-loop). |
-| 456 | [QLoRA on the large model](../iterations/phase-38-post-training/README.md#456--qlora-on-the-large-model-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model). |
-| 457 | [Four ways to adapt a model](../iterations/phase-38-post-training/README.md#457--four-ways-to-adapt-a-model-) | Lab | AI, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 267 (25%), AI 256 (20%), AI 285 (15%). |
-| 458 | [Soft prompts](../iterations/phase-38-post-training/README.md#458--soft-prompts) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 273 (20%), ML 264 (4%). The next hand-written piece of this phase may use what it writes. |
-| 459 | [Forgetting](../iterations/phase-38-post-training/README.md#459--forgetting-) | Lab | AI, ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 274 (20%), ML 237 (8%), ML 258 (6%) and 1 more. |
-| 460 | [A classifier: large model or small?](../iterations/phase-38-post-training/README.md#460--a-classifier-large-model-or-small-) | Lab | ML | medium ★ | **Yes**. No question is lost: other iterations teach its questions too. |
-| 461 | [Which answer is better? Preference data](../iterations/phase-38-post-training/README.md#461--which-answer-is-better-preference-data) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Labels and human review](../iterations/phase-48-data-for-ai/README.md#593--labels-and-human-review). |
-| 462 | [A reward model](../iterations/phase-38-post-training/README.md#462--a-reward-model) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 262 (8%). The next hand-written piece of this phase may use what it writes. |
-| 463 | [A little reinforcement learning](../iterations/phase-38-post-training/README.md#463--a-little-reinforcement-learning) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
-| 464 | [RLHF: the three steps](../iterations/phase-38-post-training/README.md#464--rlhf-the-three-steps-) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 275 (20%), ML 246 (20%), ML 249 (10%). |
-| 465 | [DPO: preferences without a judge](../iterations/phase-38-post-training/README.md#465--dpo-preferences-without-a-judge-) | Scratch | AI, ML | medium ★ | **No**. It is a step in the evolution log: the product goes through it. |
-| 466 | [Rewards you can check](../iterations/phase-38-post-training/README.md#466--rewards-you-can-check) | Lab | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 277 (10%), ML 248 (10%), ML 263 (6%). |
-| 467 | [Teaching refusals, and the price](../iterations/phase-38-post-training/README.md#467--teaching-refusals-and-the-price) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 255 (6%). |
-| 468 | [A model that grades a model](../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 289 (8%), ML 254 (6%). |
-| 469 | [Your view on AI safety](../iterations/phase-38-post-training/README.md#469--your-view-on-ai-safety) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 470 | [Made-up data that helps](../iterations/phase-38-post-training/README.md#470--made-up-data-that-helps) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
-| 471 | [Review: post-training](../iterations/phase-38-post-training/README.md#471--review-post-training) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 265 (3%). |
+| 457 | [From text predictor to assistant](../iterations/phase-38-post-training/README.md#457--from-text-predictor-to-assistant) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 458 | [Too many passes](../iterations/phase-38-post-training/README.md#458--too-many-passes) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 283 (15%), ML 261 (5%). |
+| 459 | [LoRA by hand](../iterations/phase-38-post-training/README.md#459--lora-by-hand-) | Scratch | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 270 (30%), ML 250 (22%), AI 272 (12%) and 1 more. The next hand-written piece of this phase may use what it writes. |
+| 460 | [Training data from your own system](../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../iterations/phase-56-capstone/README.md#669--the-feedback-loop). |
+| 461 | [QLoRA on the large model](../iterations/phase-38-post-training/README.md#461--qlora-on-the-large-model-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model). |
+| 462 | [Four ways to adapt a model](../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) | Lab | AI, ML | medium ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 267 (25%), AI 256 (20%), AI 285 (15%). |
+| 463 | [Soft prompts](../iterations/phase-38-post-training/README.md#463--soft-prompts) | Scratch | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 273 (20%), ML 264 (4%). The next hand-written piece of this phase may use what it writes. |
+| 464 | [Forgetting](../iterations/phase-38-post-training/README.md#464--forgetting-) | Lab | AI, ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 274 (20%), ML 237 (8%), ML 258 (6%) and 1 more. |
+| 465 | [A classifier: large model or small?](../iterations/phase-38-post-training/README.md#465--a-classifier-large-model-or-small-) | Lab | ML | medium ★ | **Yes**. No question is lost: other iterations teach its questions too. |
+| 466 | [Which answer is better? Preference data](../iterations/phase-38-post-training/README.md#466--which-answer-is-better-preference-data) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [Labels and human review](../iterations/phase-48-data-for-ai/README.md#598--labels-and-human-review). |
+| 467 | [A reward model](../iterations/phase-38-post-training/README.md#467--a-reward-model) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 262 (8%). The next hand-written piece of this phase may use what it writes. |
+| 468 | [A little reinforcement learning](../iterations/phase-38-post-training/README.md#468--a-little-reinforcement-learning) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes. |
+| 469 | [RLHF: the three steps](../iterations/phase-38-post-training/README.md#469--rlhf-the-three-steps-) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 275 (20%), ML 246 (20%), ML 249 (10%). |
+| 470 | [DPO: preferences without a judge](../iterations/phase-38-post-training/README.md#470--dpo-preferences-without-a-judge-) | Scratch | AI, ML | medium ★ | **No**. It is a step in the evolution log: the product goes through it. |
+| 471 | [Rewards you can check](../iterations/phase-38-post-training/README.md#471--rewards-you-can-check) | Lab | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 277 (10%), ML 248 (10%), ML 263 (6%). |
+| 472 | [Teaching refusals, and the price](../iterations/phase-38-post-training/README.md#472--teaching-refusals-and-the-price) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 255 (6%). |
+| 473 | [A model that grades a model](../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 289 (8%), ML 254 (6%). |
+| 474 | [Your view on AI safety](../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 475 | [Made-up data that helps](../iterations/phase-38-post-training/README.md#475--made-up-data-that-helps) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
+| 476 | [Review: post-training](../iterations/phase-38-post-training/README.md#476--review-post-training) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 265 (3%). |
 
 #### [Phase 39: Fast and cheap: serving language models](../iterations/phase-39-llm-inference/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 472 | [Memory for a 70B model](../iterations/phase-39-llm-inference/README.md#472--memory-for-a-70b-model) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 222 (15%), AI 247 (12%). |
-| 473 | [Prefill and decode](../iterations/phase-39-llm-inference/README.md#473--prefill-and-decode-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 216 (50%), AI 253 (15%), ML 289 (10%) and 1 more. |
-| 474 | [The speed limit of a card](../iterations/phase-39-llm-inference/README.md#474--the-speed-limit-of-a-card) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 241 (10%), ML 314 (6%). |
-| 475 | [Many users at once: batching](../iterations/phase-39-llm-inference/README.md#475--many-users-at-once-batching-) | Lab | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
-| 476 | [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 477 | [From our loop to an inference engine](../iterations/phase-39-llm-inference/README.md#477--from-our-loop-to-an-inference-engine) | Evolve | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
-| 478 | [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model) | Lab | AI, ML | high | **No**. It is a step in the evolution log: the product goes through it. |
-| 479 | [Guess ahead: speculative decoding](../iterations/phase-39-llm-inference/README.md#479--guess-ahead-speculative-decoding) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 227 (20%), ML 307 (12%). |
-| 480 | [One model on several cards](../iterations/phase-39-llm-inference/README.md#480--one-model-on-several-cards) | Lab | AI, ML | medium | **No**. A later iteration builds on it. Named in [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards). |
-| 481 | [Cache tricks](../iterations/phase-39-llm-inference/README.md#481--cache-tricks) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 246 (8%), ML 309 (8%). |
-| 482 | [What does a million tokens cost?](../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost) | Lab | ML | medium | **No**. A later iteration builds on it. Named in [What a GPU cluster costs](../iterations/phase-52-scale/README.md#629--what-a-gpu-cluster-costs). |
-| 483 | [Our own cards or an API?](../iterations/phase-39-llm-inference/README.md#483--our-own-cards-or-an-api) | Lab | AI, ML | high | **Yes**. You lose 3 questions that no other iteration teaches: AI 229 (35%), AI 248 (10%), AI 264 (10%). |
-| 484 | [Many adapters on one base](../iterations/phase-39-llm-inference/README.md#484--many-adapters-on-one-base) | Build | AI, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 485 | [Serve the fine-tuned model](../iterations/phase-39-llm-inference/README.md#485--serve-the-fine-tuned-model) | Build | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 486 | [Drill: a rate limiter](../iterations/phase-39-llm-inference/README.md#486--drill-a-rate-limiter) | Drill | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 487 | [Watching the service](../iterations/phase-39-llm-inference/README.md#487--watching-the-service) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 488 | [Load test and capacity](../iterations/phase-39-llm-inference/README.md#488--load-test-and-capacity-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 232 (20%), AI 251 (20%), AI 257 (15%) and 1 more. |
-| 489 | [A serving platform for many teams](../iterations/phase-39-llm-inference/README.md#489--a-serving-platform-for-many-teams) | Review | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 238 (20%), AI 239 (10%), ML 311 (10%). |
-| 490 | [Embeddings as a service](../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 491 | [Small machines and compiled models](../iterations/phase-39-llm-inference/README.md#491--small-machines-and-compiled-models) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 319 (6%). |
-| 492 | [Review: serving language models](../iterations/phase-39-llm-inference/README.md#492--review-serving-language-models) | Review | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 404 (25%), AI 258 (20%), AI 240 (8%). |
+| 477 | [Memory for a 70B model](../iterations/phase-39-llm-inference/README.md#477--memory-for-a-70b-model) | Scratch | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 222 (15%), AI 247 (12%). |
+| 478 | [Prefill and decode](../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 216 (50%), AI 253 (15%), ML 289 (10%) and 1 more. |
+| 479 | [The speed limit of a card](../iterations/phase-39-llm-inference/README.md#479--the-speed-limit-of-a-card) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 241 (10%), ML 314 (6%). |
+| 480 | [Many users at once: batching](../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) | Lab | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
+| 481 | [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 482 | [From our loop to an inference engine](../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) | Evolve | AI, ML | medium | **No**. It changes the product, and the iterations after it use the new version. |
+| 483 | [Fewer bits for a big model](../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model) | Lab | AI, ML | high | **No**. It is a step in the evolution log: the product goes through it. |
+| 484 | [Guess ahead: speculative decoding](../iterations/phase-39-llm-inference/README.md#484--guess-ahead-speculative-decoding) | Lab | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 227 (20%), ML 307 (12%). |
+| 485 | [One model on several cards](../iterations/phase-39-llm-inference/README.md#485--one-model-on-several-cards) | Lab | AI, ML | medium | **No**. A later iteration builds on it. Named in [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#633--three-ways-to-split-a-model-over-cards). |
+| 486 | [Cache tricks](../iterations/phase-39-llm-inference/README.md#486--cache-tricks) | Lab | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 246 (8%), ML 309 (8%). |
+| 487 | [What does a million tokens cost?](../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost) | Lab | ML | medium | **No**. A later iteration builds on it. Named in [What a GPU cluster costs](../iterations/phase-52-scale/README.md#635--what-a-gpu-cluster-costs). |
+| 488 | [Our own cards or an API?](../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) | Lab | AI, ML | high | **Yes**. You lose 3 questions that no other iteration teaches: AI 229 (35%), AI 248 (10%), AI 264 (10%). |
+| 489 | [Many adapters on one base](../iterations/phase-39-llm-inference/README.md#489--many-adapters-on-one-base) | Build | AI, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 490 | [Serve the fine-tuned model](../iterations/phase-39-llm-inference/README.md#490--serve-the-fine-tuned-model) | Build | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 491 | [Drill: a rate limiter](../iterations/phase-39-llm-inference/README.md#491--drill-a-rate-limiter) | Drill | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 492 | [Watching the service](../iterations/phase-39-llm-inference/README.md#492--watching-the-service) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 493 | [Load test and capacity](../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-) | Lab | AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 232 (20%), AI 251 (20%), AI 257 (15%) and 1 more. |
+| 494 | [A serving platform for many teams](../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) | Review | AI, ML | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 238 (20%), AI 239 (10%), ML 311 (10%). |
+| 495 | [Embeddings as a service](../iterations/phase-39-llm-inference/README.md#495--embeddings-as-a-service) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 496 | [Small machines and compiled models](../iterations/phase-39-llm-inference/README.md#496--small-machines-and-compiled-models) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 319 (6%). |
+| 497 | [Review: serving language models](../iterations/phase-39-llm-inference/README.md#497--review-serving-language-models) | Review | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 404 (25%), AI 258 (20%), AI 240 (8%). |
 
 #### [Phase 40: The product](../iterations/phase-40-product/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 493 | [The API service](../iterations/phase-40-product/README.md#493--the-api-service) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 494 | [Login, tenants and quotas](../iterations/phase-40-product/README.md#494--login-tenants-and-quotas) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 495 | [The chat page](../iterations/phase-40-product/README.md#495--the-chat-page) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 496 | [The support assistant](../iterations/phase-40-product/README.md#496--the-support-assistant-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 497 | [Sort, draft, escalate](../iterations/phase-40-product/README.md#497--sort-draft-escalate) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 498 | [Documents with pictures](../iterations/phase-40-product/README.md#498--documents-with-pictures-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 499 | [Voice](../iterations/phase-40-product/README.md#499--voice-) | Lab | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation). |
-| 500 | [Summaries of long texts](../iterations/phase-40-product/README.md#500--summaries-of-long-texts) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 501 | [One command starts everything](../iterations/phase-40-product/README.md#501--one-command-starts-everything-) | Build | AI | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 502 | [Review: product design](../iterations/phase-40-product/README.md#502--review-product-design-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 11 questions that no other iteration teaches: AI 401 (40%), AI 480 (30%), AI 252 (25%) and 8 more. |
+| 498 | [The API service](../iterations/phase-40-product/README.md#498--the-api-service) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 499 | [Login, tenants and quotas](../iterations/phase-40-product/README.md#499--login-tenants-and-quotas) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 500 | [The chat page](../iterations/phase-40-product/README.md#500--the-chat-page) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 501 | [The support assistant](../iterations/phase-40-product/README.md#501--the-support-assistant-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 502 | [Sort, draft, escalate](../iterations/phase-40-product/README.md#502--sort-draft-escalate) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 503 | [Documents with pictures](../iterations/phase-40-product/README.md#503--documents-with-pictures-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 504 | [Voice](../iterations/phase-40-product/README.md#504--voice-) | Lab | AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation). |
+| 505 | [Summaries of long texts](../iterations/phase-40-product/README.md#505--summaries-of-long-texts) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 506 | [One command starts everything](../iterations/phase-40-product/README.md#506--one-command-starts-everything-) | Build | AI | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 507 | [Review: product design](../iterations/phase-40-product/README.md#507--review-product-design-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 11 questions that no other iteration teaches: AI 401 (40%), AI 480 (30%), AI 252 (25%) and 8 more. |
 
 ### Stage 7: Recommendations, search and ads
 
@@ -951,105 +960,105 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 503 | [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#503--most-popular-and-how-to-keep-score) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 504 | [Two stages: candidates, then ranking](../iterations/phase-41-candidates/README.md#504--two-stages-candidates-then-ranking-) | Build | ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 505 | [People who bought this also bought](../iterations/phase-41-candidates/README.md#505--people-who-bought-this-also-bought) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 356 (10%). The next hand-written piece of this phase may use what it writes. |
-| 506 | [By behaviour or by description?](../iterations/phase-41-candidates/README.md#506--by-behaviour-or-by-description-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 327 (20%). |
-| 507 | [Matrix factorisation by hand](../iterations/phase-41-candidates/README.md#507--matrix-factorisation-by-hand) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
-| 508 | [Clicks are not ratings](../iterations/phase-41-candidates/README.md#508--clicks-are-not-ratings) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 328 (12%). The next hand-written piece of this phase may use what it writes. |
-| 509 | [Two towers](../iterations/phase-41-candidates/README.md#509--two-towers-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 510 | [Which negatives?](../iterations/phase-41-candidates/README.md#510--which-negatives) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 352 (6%). |
-| 511 | [Nearest neighbours, approximately](../iterations/phase-41-candidates/README.md#511--nearest-neighbours-approximately) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. Named in [From our index to a library](../iterations/phase-41-candidates/README.md#512--from-our-index-to-a-library). |
-| 512 | [From our index to a library](../iterations/phase-41-candidates/README.md#512--from-our-index-to-a-library) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 513 | [Tables of vectors that do not fit](../iterations/phase-41-candidates/README.md#513--tables-of-vectors-that-do-not-fit) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 362 (6%). |
-| 514 | [Many sources of candidates](../iterations/phase-41-candidates/README.md#514--many-sources-of-candidates) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 515 | [Drill: sparse vectors and bits](../iterations/phase-41-candidates/README.md#515--drill-sparse-vectors-and-bits) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 54 (8%), ML 63 (4%). |
-| 516 | [Review: finding candidates](../iterations/phase-41-candidates/README.md#516--review-finding-candidates) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 508 | [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 509 | [Two stages: candidates, then ranking](../iterations/phase-41-candidates/README.md#509--two-stages-candidates-then-ranking-) | Build | ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 510 | [People who bought this also bought](../iterations/phase-41-candidates/README.md#510--people-who-bought-this-also-bought) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 356 (10%). The next hand-written piece of this phase may use what it writes. |
+| 511 | [By behavior or by description?](../iterations/phase-41-candidates/README.md#511--by-behavior-or-by-description-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 327 (20%). |
+| 512 | [Matrix factorization by hand](../iterations/phase-41-candidates/README.md#512--matrix-factorization-by-hand) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
+| 513 | [Clicks are not ratings](../iterations/phase-41-candidates/README.md#513--clicks-are-not-ratings) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 328 (12%). The next hand-written piece of this phase may use what it writes. |
+| 514 | [Two towers](../iterations/phase-41-candidates/README.md#514--two-towers-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 515 | [Which negatives?](../iterations/phase-41-candidates/README.md#515--which-negatives) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 352 (6%). |
+| 516 | [Nearest neighbors, approximately](../iterations/phase-41-candidates/README.md#516--nearest-neighbors-approximately) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. Named in [From our index to a library](../iterations/phase-41-candidates/README.md#517--from-our-index-to-a-library). |
+| 517 | [From our index to a library](../iterations/phase-41-candidates/README.md#517--from-our-index-to-a-library) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 518 | [Tables of vectors that do not fit](../iterations/phase-41-candidates/README.md#518--tables-of-vectors-that-do-not-fit) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 362 (6%). |
+| 519 | [Many sources of candidates](../iterations/phase-41-candidates/README.md#519--many-sources-of-candidates) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 520 | [Drill: sparse vectors and bits](../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 54 (8%), ML 63 (4%). |
+| 521 | [Review: finding candidates](../iterations/phase-41-candidates/README.md#521--review-finding-candidates) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 42: Inside the database](../iterations/phase-42-database-internals/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 517 | [Pages and B-trees](../iterations/phase-42-database-internals/README.md#517--pages-and-b-trees) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 518 | [LSM trees: built for writing](../iterations/phase-42-database-internals/README.md#518--lsm-trees-built-for-writing) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 519 | [The write-ahead log](../iterations/phase-42-database-internals/README.md#519--the-write-ahead-log) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 520 | [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#520--join-algorithms-by-hand) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 521 | [The query optimizer](../iterations/phase-42-database-internals/README.md#521--the-query-optimizer) | Lab | DE | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 522 | [Why columnar engines are fast](../iterations/phase-42-database-internals/README.md#522--why-columnar-engines-are-fast) | Scratch | DE | high | **Yes**. You lose 6 questions that no other iteration teaches: DE 443 (10%), DE 444 (5%), DE 445 (5%) and 3 more. The next hand-written piece of this phase may use what it writes. |
-| 523 | [Counting roughly, but fast](../iterations/phase-42-database-internals/README.md#523--counting-roughly-but-fast) | Scratch | DE, ML | medium | **No**. A later iteration builds on it. Named in [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream). |
-| 524 | [Review: inside the database](../iterations/phase-42-database-internals/README.md#524--review-inside-the-database) | Review | DE, AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 477 (25%), DE 243 (15%). |
+| 522 | [Pages and B-trees](../iterations/phase-42-database-internals/README.md#522--pages-and-b-trees) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 523 | [LSM trees: built for writing](../iterations/phase-42-database-internals/README.md#523--lsm-trees-built-for-writing) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 524 | [The write-ahead log](../iterations/phase-42-database-internals/README.md#524--the-write-ahead-log) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 525 | [Join algorithms by hand](../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) | Scratch | DE | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 526 | [The query optimizer](../iterations/phase-42-database-internals/README.md#526--the-query-optimizer) | Lab | DE | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 527 | [Why columnar engines are fast](../iterations/phase-42-database-internals/README.md#527--why-columnar-engines-are-fast) | Scratch | DE | high | **Yes**. You lose 6 questions that no other iteration teaches: DE 443 (10%), DE 444 (5%), DE 445 (5%) and 3 more. The next hand-written piece of this phase may use what it writes. |
+| 528 | [Counting roughly, but fast](../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast) | Scratch | DE, ML | medium | **No**. A later iteration builds on it. Named in [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream). |
+| 529 | [Review: inside the database](../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) | Review | DE, AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 477 (25%), DE 243 (15%). |
 
 #### [Phase 43: Recommendations II: ranking](../iterations/phase-43-ranking/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 525 | [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
-| 526 | [Features for ranking](../iterations/phase-43-ranking/README.md#526--features-for-ranking-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 527 | [A ranker from boosted trees](../iterations/phase-43-ranking/README.md#527--a-ranker-from-boosted-trees) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 528 | [Three ways to learn an order](../iterations/phase-43-ranking/README.md#528--three-ways-to-learn-an-order) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 338 (12%). |
-| 529 | [Neural rankers](../iterations/phase-43-ranking/README.md#529--neural-rankers) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 530 | [What you did a minute ago](../iterations/phase-43-ranking/README.md#530--what-you-did-a-minute-ago) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 531 | [Many goals, one score](../iterations/phase-43-ranking/README.md#531--many-goals-one-score) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 532 | [Clicked because it was first](../iterations/phase-43-ranking/README.md#532--clicked-because-it-was-first) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 337 (12%). |
-| 533 | [Better offline, worse online](../iterations/phase-43-ranking/README.md#533--better-offline-worse-online-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 339 (18%). |
-| 534 | [Drill: merging streams and running medians](../iterations/phase-43-ranking/README.md#534--drill-merging-streams-and-running-medians) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 23 (9%), ML 32 (8%). |
-| 535 | [Review: ranking](../iterations/phase-43-ranking/README.md#535--review-ranking) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 530 | [Ranking metrics by hand](../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes. |
+| 531 | [Features for ranking](../iterations/phase-43-ranking/README.md#531--features-for-ranking-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 532 | [A ranker from boosted trees](../iterations/phase-43-ranking/README.md#532--a-ranker-from-boosted-trees) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 533 | [Three ways to learn an order](../iterations/phase-43-ranking/README.md#533--three-ways-to-learn-an-order) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 338 (12%). |
+| 534 | [Neural rankers](../iterations/phase-43-ranking/README.md#534--neural-rankers) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 535 | [What you did a minute ago](../iterations/phase-43-ranking/README.md#535--what-you-did-a-minute-ago) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 536 | [Many goals, one score](../iterations/phase-43-ranking/README.md#536--many-goals-one-score) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 537 | [Clicked because it was first](../iterations/phase-43-ranking/README.md#537--clicked-because-it-was-first) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 337 (12%). |
+| 538 | [Better offline, worse online](../iterations/phase-43-ranking/README.md#538--better-offline-worse-online-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 339 (18%). |
+| 539 | [Drill: merging streams and running medians](../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 23 (9%), ML 32 (8%). |
+| 540 | [Review: ranking](../iterations/phase-43-ranking/README.md#540--review-ranking) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 44: Recommendations III: a system that lives](../iterations/phase-44-living-recommender/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 536 | [The recommender goes live](../iterations/phase-44-living-recommender/README.md#536--the-recommender-goes-live) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 537 | [The same features in training and in serving](../iterations/phase-44-living-recommender/README.md#537--the-same-features-in-training-and-in-serving) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 538 | [Nobody knows the newcomer: cold start](../iterations/phase-44-living-recommender/README.md#538--nobody-knows-the-newcomer-cold-start-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 335 (25%). |
-| 539 | [Try new things: bandits](../iterations/phase-44-living-recommender/README.md#539--try-new-things-bandits) | Scratch | ML | medium | **No**. A later iteration builds on it. Named in [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#613--a-bandit-or-an-ab-test). |
-| 540 | [The rich get richer: feedback loops](../iterations/phase-44-living-recommender/README.md#540--the-rich-get-richer-feedback-loops) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 341 (10%). |
-| 541 | [Not ten of the same](../iterations/phase-44-living-recommender/README.md#541--not-ten-of-the-same) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 542 | [Hide this: negative signals](../iterations/phase-44-living-recommender/README.md#542--hide-this-negative-signals) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 350 (6%). |
-| 543 | [Clicks today or customers next year?](../iterations/phase-44-living-recommender/README.md#543--clicks-today-or-customers-next-year) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 351 (8%). |
-| 544 | [Judging a new recommender from old logs](../iterations/phase-44-living-recommender/README.md#544--judging-a-new-recommender-from-old-logs) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 354 (6%). |
-| 545 | [Fresh signals](../iterations/phase-44-living-recommender/README.md#545--fresh-signals) | Lab | DE, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 349 (8%), DE 494 (<5%). |
-| 546 | [Fair to sellers](../iterations/phase-44-living-recommender/README.md#546--fair-to-sellers) | Lab | ML | low | **No**. A later iteration builds on it. Named in [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace). |
-| 547 | [Language models in recommendations](../iterations/phase-44-living-recommender/README.md#547--language-models-in-recommendations) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 360 (6%), ML 359 (4%). |
-| 548 | [Recommendations by push](../iterations/phase-44-living-recommender/README.md#548--recommendations-by-push) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 357 (6%), ML 386 (4%). |
-| 549 | [Drill: group and count](../iterations/phase-44-living-recommender/README.md#549--drill-group-and-count) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 36 (6%), ML 46 (5%). |
-| 550 | [Review: design a video feed](../iterations/phase-44-living-recommender/README.md#550--review-design-a-video-feed-) | Review | ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 366 (25%), ML 367 (20%), ML 375 (12%). |
+| 541 | [The recommender goes live](../iterations/phase-44-living-recommender/README.md#541--the-recommender-goes-live) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 542 | [The same features in training and in serving](../iterations/phase-44-living-recommender/README.md#542--the-same-features-in-training-and-in-serving) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 543 | [Nobody knows the newcomer: cold start](../iterations/phase-44-living-recommender/README.md#543--nobody-knows-the-newcomer-cold-start-) | Lab | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 335 (25%). |
+| 544 | [Try new things: bandits](../iterations/phase-44-living-recommender/README.md#544--try-new-things-bandits) | Scratch | ML | medium | **No**. A later iteration builds on it. Named in [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#618--a-bandit-or-an-ab-test). |
+| 545 | [The rich get richer: feedback loops](../iterations/phase-44-living-recommender/README.md#545--the-rich-get-richer-feedback-loops) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 341 (10%). |
+| 546 | [Not ten of the same](../iterations/phase-44-living-recommender/README.md#546--not-ten-of-the-same) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 547 | [Hide this: negative signals](../iterations/phase-44-living-recommender/README.md#547--hide-this-negative-signals) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 350 (6%). |
+| 548 | [Clicks today or customers next year?](../iterations/phase-44-living-recommender/README.md#548--clicks-today-or-customers-next-year) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 351 (8%). |
+| 549 | [Judging a new recommender from old logs](../iterations/phase-44-living-recommender/README.md#549--judging-a-new-recommender-from-old-logs) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 354 (6%). |
+| 550 | [Fresh signals](../iterations/phase-44-living-recommender/README.md#550--fresh-signals) | Lab | DE, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 349 (8%), DE 494 (<5%). |
+| 551 | [Fair to sellers](../iterations/phase-44-living-recommender/README.md#551--fair-to-sellers) | Lab | ML | low | **No**. A later iteration builds on it. Named in [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#568--two-sides-of-a-marketplace). |
+| 552 | [Language models in recommendations](../iterations/phase-44-living-recommender/README.md#552--language-models-in-recommendations) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 360 (6%), ML 359 (4%). |
+| 553 | [Recommendations by push](../iterations/phase-44-living-recommender/README.md#553--recommendations-by-push) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 357 (6%), ML 386 (4%). |
+| 554 | [Drill: group and count](../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 36 (6%), ML 46 (5%). |
+| 555 | [Review: design a video feed](../iterations/phase-44-living-recommender/README.md#555--review-design-a-video-feed-) | Review | ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 366 (25%), ML 367 (20%), ML 375 (12%). |
 
 #### [Phase 45: Search and ads](../iterations/phase-45-search-and-ads/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 551 | [Search, version one](../iterations/phase-45-search-and-ads/README.md#551--search-version-one) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 552 | [Understand the query](../iterations/phase-45-search-and-ads/README.md#552--understand-the-query) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 553 | [Search by meaning](../iterations/phase-45-search-and-ads/README.md#553--search-by-meaning) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 554 | [Learning to rank for search](../iterations/phase-45-search-and-ads/README.md#554--learning-to-rank-for-search) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 555 | [Drill: a trie and autocomplete](../iterations/phase-45-search-and-ads/README.md#555--drill-a-trie-and-autocomplete) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 416 (12%), ML 37 (10%). |
-| 556 | [Typeahead with a model](../iterations/phase-45-search-and-ads/README.md#556--typeahead-with-a-model) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 557 | [The assistant goes shopping](../iterations/phase-45-search-and-ads/README.md#557--the-assistant-goes-shopping) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 558 | [Predicting clicks on ads](../iterations/phase-45-search-and-ads/README.md#558--predicting-clicks-on-ads) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 559 | [Honest probabilities for ads](../iterations/phase-45-search-and-ads/README.md#559--honest-probabilities-for-ads) | Lab | — | none | **No**. It is a step in the evolution log: the product goes through it. |
-| 560 | [The auction](../iterations/phase-45-search-and-ads/README.md#560--the-auction) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 343 (8%). The next hand-written piece of this phase may use what it writes. |
-| 561 | [Conversions that arrive late](../iterations/phase-45-search-and-ads/README.md#561--conversions-that-arrive-late) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 344 (6%). |
-| 562 | [Spending a budget evenly](../iterations/phase-45-search-and-ads/README.md#562--spending-a-budget-evenly) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 345 (4%). |
-| 563 | [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 355 (8%), ML 358 (3%). |
-| 564 | [Drill: every combination](../iterations/phase-45-search-and-ads/README.md#564--drill-every-combination) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 39 (7%), ML 38 (6%). |
-| 565 | [Review: design an ad click system](../iterations/phase-45-search-and-ads/README.md#565--review-design-an-ad-click-system-) | Review | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 368 (18%). |
+| 556 | [Search, version one](../iterations/phase-45-search-and-ads/README.md#556--search-version-one) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 557 | [Understand the query](../iterations/phase-45-search-and-ads/README.md#557--understand-the-query) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 558 | [Search by meaning](../iterations/phase-45-search-and-ads/README.md#558--search-by-meaning) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 559 | [Learning to rank for search](../iterations/phase-45-search-and-ads/README.md#559--learning-to-rank-for-search) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 560 | [Drill: a trie and autocomplete](../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 416 (12%), ML 37 (10%). |
+| 561 | [Typeahead with a model](../iterations/phase-45-search-and-ads/README.md#561--typeahead-with-a-model) | Build | ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 562 | [The assistant goes shopping](../iterations/phase-45-search-and-ads/README.md#562--the-assistant-goes-shopping) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 563 | [Predicting clicks on ads](../iterations/phase-45-search-and-ads/README.md#563--predicting-clicks-on-ads) | Build | ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 564 | [Honest probabilities for ads](../iterations/phase-45-search-and-ads/README.md#564--honest-probabilities-for-ads) | Lab | — | none | **No**. It is a step in the evolution log: the product goes through it. |
+| 565 | [The auction](../iterations/phase-45-search-and-ads/README.md#565--the-auction) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 343 (8%). The next hand-written piece of this phase may use what it writes. |
+| 566 | [Conversions that arrive late](../iterations/phase-45-search-and-ads/README.md#566--conversions-that-arrive-late) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 344 (6%). |
+| 567 | [Spending a budget evenly](../iterations/phase-45-search-and-ads/README.md#567--spending-a-budget-evenly) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 345 (4%). |
+| 568 | [Two sides of a marketplace](../iterations/phase-45-search-and-ads/README.md#568--two-sides-of-a-marketplace) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 355 (8%), ML 358 (3%). |
+| 569 | [Drill: every combination](../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) | Drill | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 39 (7%), ML 38 (6%). |
+| 570 | [Review: design an ad click system](../iterations/phase-45-search-and-ads/README.md#570--review-design-an-ad-click-system-) | Review | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 368 (18%). |
 
 #### [Phase 46: Backend and distributed systems](../iterations/phase-46-backend-systems/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 566 | [Drill: a key-value store, levels one and two](../iterations/phase-46-backend-systems/README.md#566--drill-a-key-value-store-levels-one-and-two) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 48 (12%). |
-| 567 | [Drill: a key-value store, levels three and four](../iterations/phase-46-backend-systems/README.md#567--drill-a-key-value-store-levels-three-and-four) | Drill | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
-| 568 | [From our own store to Redis](../iterations/phase-46-backend-systems/README.md#568--from-our-own-store-to-redis) | Evolve | DE, AI | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 569 | [SQL or NoSQL? Chat history three ways](../iterations/phase-46-backend-systems/README.md#569--sql-or-nosql-chat-history-three-ways) | Lab | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 570 | [Copies and shards](../iterations/phase-46-backend-systems/README.md#570--copies-and-shards) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 395 (15%). |
-| 571 | [CAP, consistency and idempotency](../iterations/phase-46-backend-systems/README.md#571--cap-consistency-and-idempotency) | Scratch | DE, AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 394 (15%), DE 237 (10%). |
-| 572 | [A concurrent web crawler](../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler) | Build | AI, ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [The knowledge pipeline](../iterations/phase-48-data-for-ai/README.md#588--the-knowledge-pipeline). |
-| 573 | [Drill: design for change](../iterations/phase-46-backend-systems/README.md#573--drill-design-for-change) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 443 (20%), AI 410 (8%). |
-| 574 | [Infrastructure as code](../iterations/phase-46-backend-systems/README.md#574--infrastructure-as-code) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 575 | [Review: classic system design](../iterations/phase-46-backend-systems/README.md#575--review-classic-system-design-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 389 (40%), ML 430 (20%), DE 272 (10%). |
-| 576 | [Review: search and autocomplete at scale](../iterations/phase-46-backend-systems/README.md#576--review-search-and-autocomplete-at-scale) | Review | DE, AI, ML | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 388 (15%), AI 265 (10%), AI 381 (8%) and 1 more. |
+| 571 | [Drill: a key-value store, levels one and two](../iterations/phase-46-backend-systems/README.md#571--drill-a-key-value-store-levels-one-and-two) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 48 (12%). |
+| 572 | [Drill: a key-value store, levels three and four](../iterations/phase-46-backend-systems/README.md#572--drill-a-key-value-store-levels-three-and-four) | Drill | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
+| 573 | [From our own store to Redis](../iterations/phase-46-backend-systems/README.md#573--from-our-own-store-to-redis) | Evolve | DE, AI | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 574 | [SQL or NoSQL? Chat history three ways](../iterations/phase-46-backend-systems/README.md#574--sql-or-nosql-chat-history-three-ways) | Lab | AI | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 575 | [Copies and shards](../iterations/phase-46-backend-systems/README.md#575--copies-and-shards) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 395 (15%). |
+| 576 | [CAP, consistency and idempotency](../iterations/phase-46-backend-systems/README.md#576--cap-consistency-and-idempotency) | Scratch | DE, AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 394 (15%), DE 237 (10%). |
+| 577 | [A concurrent web crawler](../iterations/phase-46-backend-systems/README.md#577--a-concurrent-web-crawler) | Build | AI, ML | low | **No**. It builds a part of the product, and later iterations use that part. Named in [The knowledge pipeline](../iterations/phase-48-data-for-ai/README.md#593--the-knowledge-pipeline). |
+| 578 | [Drill: design for change](../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) | Drill | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 443 (20%), AI 410 (8%). |
+| 579 | [Infrastructure as code](../iterations/phase-46-backend-systems/README.md#579--infrastructure-as-code) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 580 | [Review: classic system design](../iterations/phase-46-backend-systems/README.md#580--review-classic-system-design-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 389 (40%), ML 430 (20%), DE 272 (10%). |
+| 581 | [Review: search and autocomplete at scale](../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) | Review | DE, AI, ML | medium | **Yes**. You lose 4 questions that no other iteration teaches: AI 388 (15%), AI 265 (10%), AI 381 (8%) and 1 more. |
 
 ### Stage 8: Production at scale
 
@@ -1057,92 +1066,93 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 577 | [The same feature, five times](../iterations/phase-47-feature-platform/README.md#577--the-same-feature-five-times) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 578 | [Features as they were then](../iterations/phase-47-feature-platform/README.md#578--features-as-they-were-then) | Scratch | DE, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 406 (12%), DE 477 (5%). |
-| 579 | [The offline store](../iterations/phase-47-feature-platform/README.md#579--the-offline-store) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 580 | [The online store](../iterations/phase-47-feature-platform/README.md#580--the-online-store) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 581 | [Features from a stream](../iterations/phase-47-feature-platform/README.md#581--features-from-a-stream) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 582 | [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream) | Drill | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 583 | [Scheduling the pipelines](../iterations/phase-47-feature-platform/README.md#583--scheduling-the-pipelines) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 584 | [Features with Spark](../iterations/phase-47-feature-platform/README.md#584--features-with-spark) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 585 | [Our own store or a framework?](../iterations/phase-47-feature-platform/README.md#585--our-own-store-or-a-framework) | Lab | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 586 | [Fraud in real time](../iterations/phase-47-feature-platform/README.md#586--fraud-in-real-time) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 587 | [Review: design a feature store](../iterations/phase-47-feature-platform/README.md#587--review-design-a-feature-store) | Review | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 388 (8%), ML 393 (4%). |
+| 582 | [The same feature, five times](../iterations/phase-47-feature-platform/README.md#582--the-same-feature-five-times) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 583 | [Features as they were then](../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) | Scratch | DE, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 406 (12%), DE 477 (5%). |
+| 584 | [The offline store](../iterations/phase-47-feature-platform/README.md#584--the-offline-store) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 585 | [The online store](../iterations/phase-47-feature-platform/README.md#585--the-online-store) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 586 | [Features from a stream](../iterations/phase-47-feature-platform/README.md#586--features-from-a-stream) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 587 | [Drill: heavy hitters in a stream](../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) | Drill | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 588 | [Scheduling the pipelines](../iterations/phase-47-feature-platform/README.md#588--scheduling-the-pipelines) | Build | ML | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 589 | [Features with Spark](../iterations/phase-47-feature-platform/README.md#589--features-with-spark) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 590 | [Our own store or a framework?](../iterations/phase-47-feature-platform/README.md#590--our-own-store-or-a-framework) | Lab | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 591 | [Fraud in real time](../iterations/phase-47-feature-platform/README.md#591--fraud-in-real-time) | Build | AI, ML | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 592 | [Review: design a feature store](../iterations/phase-47-feature-platform/README.md#592--review-design-a-feature-store) | Review | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 388 (8%), ML 393 (4%). |
 
 #### [Phase 48: Data for AI](../iterations/phase-48-data-for-ai/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 588 | [The knowledge pipeline](../iterations/phase-48-data-for-ai/README.md#588--the-knowledge-pipeline) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 589 | [Fresh knowledge: updates and deletes](../iterations/phase-48-data-for-ai/README.md#589--fresh-knowledge-updates-and-deletes) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 590 | [Change the embedding model without downtime](../iterations/phase-48-data-for-ai/README.md#590--change-the-embedding-model-without-downtime) | Evolve | DE, AI, ML | low | **No**. It changes the product, and the iterations after it use the new version. |
-| 591 | [Keep permissions in step](../iterations/phase-48-data-for-ai/README.md#591--keep-permissions-in-step) | Build | DE, AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 592 | [A language model inside a pipeline](../iterations/phase-48-data-for-ai/README.md#592--a-language-model-inside-a-pipeline) | Lab | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 489 (5%). |
-| 593 | [Labels and human review](../iterations/phase-48-data-for-ai/README.md#593--labels-and-human-review) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 594 | [Review: data for AI](../iterations/phase-48-data-for-ai/README.md#594--review-data-for-ai) | Review | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 247 (10%), DE 248 (10%), DE 280 (5%). |
+| 593 | [The knowledge pipeline](../iterations/phase-48-data-for-ai/README.md#593--the-knowledge-pipeline) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 594 | [Fresh knowledge: updates and deletes](../iterations/phase-48-data-for-ai/README.md#594--fresh-knowledge-updates-and-deletes) | Build | DE, AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 595 | [Change the embedding model without downtime](../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) | Evolve | DE, AI, ML | low | **No**. It changes the product, and the iterations after it use the new version. |
+| 596 | [Keep permissions in step](../iterations/phase-48-data-for-ai/README.md#596--keep-permissions-in-step) | Build | DE, AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 597 | [A language model inside a pipeline](../iterations/phase-48-data-for-ai/README.md#597--a-language-model-inside-a-pipeline) | Lab | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 489 (5%). |
+| 598 | [Labels and human review](../iterations/phase-48-data-for-ai/README.md#598--labels-and-human-review) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 599 | [Review: data for AI](../iterations/phase-48-data-for-ai/README.md#599--review-data-for-ai) | Review | DE | medium | **Yes**. You lose 3 questions that no other iteration teaches: DE 247 (10%), DE 248 (10%), DE 280 (5%). |
 
 #### [Phase 49: Monitoring, drift and retraining](../iterations/phase-49-monitoring-and-retraining/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 595 | [What to watch](../iterations/phase-49-monitoring-and-retraining/README.md#595--what-to-watch-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 596 | [The world moved: drift by hand](../iterations/phase-49-monitoring-and-retraining/README.md#596--the-world-moved-drift-by-hand-) | Scratch | DE, AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
-| 597 | [A real drift: the rides of 2020](../iterations/phase-49-monitoring-and-retraining/README.md#597--a-real-drift-the-rides-of-2020) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 598 | [Labels that arrive late](../iterations/phase-49-monitoring-and-retraining/README.md#598--labels-that-arrive-late) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 599 | [When to train again](../iterations/phase-49-monitoring-and-retraining/README.md#599--when-to-train-again) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 408 (12%). |
-| 600 | [Retraining without hands](../iterations/phase-49-monitoring-and-retraining/README.md#600--retraining-without-hands) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 601 | [Game day: the silent feature](../iterations/phase-49-monitoring-and-retraining/README.md#601--game-day-the-silent-feature) | Drill | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
-| 602 | [Review: design monitoring for ML](../iterations/phase-49-monitoring-and-retraining/README.md#602--review-design-monitoring-for-ml) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 387 (8%). |
+| 600 | [What to watch](../iterations/phase-49-monitoring-and-retraining/README.md#600--what-to-watch-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 601 | [The world moved: drift by hand](../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) | Scratch | DE, AI, ML | high ★ | **No**. It is a step in the evolution log: the product goes through it. |
+| 602 | [A real drift: the rides of 2020](../iterations/phase-49-monitoring-and-retraining/README.md#602--a-real-drift-the-rides-of-2020) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 603 | [Labels that arrive late](../iterations/phase-49-monitoring-and-retraining/README.md#603--labels-that-arrive-late) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 604 | [When to train again](../iterations/phase-49-monitoring-and-retraining/README.md#604--when-to-train-again) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 408 (12%). |
+| 605 | [Retraining without hands](../iterations/phase-49-monitoring-and-retraining/README.md#605--retraining-without-hands) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 606 | [Game day: the silent feature](../iterations/phase-49-monitoring-and-retraining/README.md#606--game-day-the-silent-feature) | Drill | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
+| 607 | [Review: design monitoring for ML](../iterations/phase-49-monitoring-and-retraining/README.md#607--review-design-monitoring-for-ml) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 387 (8%). |
 
 #### [Phase 50: Experiments in depth](../iterations/phase-50-experiments/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 603 | [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 604 | [Is the split broken?](../iterations/phase-50-experiments/README.md#604--is-the-split-broken) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 438 (6%). The next hand-written piece of this phase may use what it writes. |
-| 605 | [Do not peek](../iterations/phase-50-experiments/README.md#605--do-not-peek) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 436 (8%). |
-| 606 | [Less noise: CUPED](../iterations/phase-50-experiments/README.md#606--less-noise-cuped) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
-| 607 | [Ratios are tricky](../iterations/phase-50-experiments/README.md#607--ratios-are-tricky) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 444 (5%). The next hand-written piece of this phase may use what it writes. |
-| 608 | [New and shiny](../iterations/phase-50-experiments/README.md#608--new-and-shiny) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 434 (8%), ML 442 (4%). |
-| 609 | [Users who influence each other](../iterations/phase-50-experiments/README.md#609--users-who-influence-each-other) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 435 (8%), ML 443 (4%). |
-| 610 | [Reading a result](../iterations/phase-50-experiments/README.md#610--reading-a-result-) | Lab | ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: ML 440 (8%), ML 441 (6%), ML 445 (4%) and 1 more. |
-| 611 | [Who should get the discount? Uplift](../iterations/phase-50-experiments/README.md#611--who-should-get-the-discount-uplift) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 612 | [Two rankers in one list](../iterations/phase-50-experiments/README.md#612--two-rankers-in-one-list) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 353 (5%). The next hand-written piece of this phase may use what it writes. |
-| 613 | [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#613--a-bandit-or-an-ab-test) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 446 (6%). |
-| 614 | [When you cannot run a test](../iterations/phase-50-experiments/README.md#614--when-you-cannot-run-a-test) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 454 (5%). |
-| 615 | [The one number to steer by](../iterations/phase-50-experiments/README.md#615--the-one-number-to-steer-by) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 448 (8%). |
-| 616 | [Review: design an experimentation platform](../iterations/phase-50-experiments/README.md#616--review-design-an-experimentation-platform-) | Review | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 495 (35%), ML 390 (6%). |
+| 608 | [An A/B test for a ranking model](../iterations/phase-50-experiments/README.md#608--an-ab-test-for-a-ranking-model-) | Build | ML | medium ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 609 | [Is the split broken?](../iterations/phase-50-experiments/README.md#609--is-the-split-broken) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 438 (6%). The next hand-written piece of this phase may use what it writes. |
+| 610 | [Do not peek](../iterations/phase-50-experiments/README.md#610--do-not-peek) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 436 (8%). |
+| 611 | [Less noise: CUPED](../iterations/phase-50-experiments/README.md#611--less-noise-cuped) | Scratch | ML | low | **No**. It is a step in the evolution log: the product goes through it. |
+| 612 | [Ratios are tricky](../iterations/phase-50-experiments/README.md#612--ratios-are-tricky) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 444 (5%). The next hand-written piece of this phase may use what it writes. |
+| 613 | [New and shiny](../iterations/phase-50-experiments/README.md#613--new-and-shiny) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 434 (8%), ML 442 (4%). |
+| 614 | [Users who influence each other](../iterations/phase-50-experiments/README.md#614--users-who-influence-each-other) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 435 (8%), ML 443 (4%). |
+| 615 | [Reading a result](../iterations/phase-50-experiments/README.md#615--reading-a-result-) | Lab | ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: ML 440 (8%), ML 441 (6%), ML 445 (4%) and 1 more. |
+| 616 | [Who should get the discount? Uplift](../iterations/phase-50-experiments/README.md#616--who-should-get-the-discount-uplift) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 617 | [Two rankers in one list](../iterations/phase-50-experiments/README.md#617--two-rankers-in-one-list) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 353 (5%). The next hand-written piece of this phase may use what it writes. |
+| 618 | [A bandit or an A/B test?](../iterations/phase-50-experiments/README.md#618--a-bandit-or-an-ab-test) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 446 (6%). |
+| 619 | [When you cannot run a test](../iterations/phase-50-experiments/README.md#619--when-you-cannot-run-a-test) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 454 (5%). |
+| 620 | [The one number to steer by](../iterations/phase-50-experiments/README.md#620--the-one-number-to-steer-by) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 448 (8%). |
+| 621 | [Review: design an experimentation platform](../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) | Review | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 495 (35%), ML 390 (6%). |
 
 #### [Phase 51: The platform at scale](../iterations/phase-51-platform-at-scale/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 617 | [Drill: estimates on paper](../iterations/phase-51-platform-at-scale/README.md#617--drill-estimates-on-paper) | Drill | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 266 (10%). |
-| 618 | [Recovering from disaster](../iterations/phase-51-platform-at-scale/README.md#618--recovering-from-disaster) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 619 | [Several regions and data residency](../iterations/phase-51-platform-at-scale/README.md#619--several-regions-and-data-residency) | Lab | DE, ML | low | **Yes**. You lose 1 question that no other iteration teaches: DE 270 (5%). |
-| 620 | [A platform for many teams](../iterations/phase-51-platform-at-scale/README.md#620--a-platform-for-many-teams) | Lab | DE, AI | high | **Yes**. You lose 5 questions that no other iteration teaches: DE 466 (15%), DE 470 (10%), AI 363 (10%) and 2 more. |
-| 621 | [Identity resolution](../iterations/phase-51-platform-at-scale/README.md#621--identity-resolution) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 622 | [Places on a map](../iterations/phase-51-platform-at-scale/README.md#622--places-on-a-map) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 623 | [A migration plan with a way back](../iterations/phase-51-platform-at-scale/README.md#623--a-migration-plan-with-a-way-back-) | Lab | DE, ML | high ★ | **No**. A later iteration builds on it. Named in [Paying back a debt: a migration](../iterations/phase-52-scale/README.md#635--paying-back-a-debt-a-migration). |
-| 624 | [A platform in ninety days](../iterations/phase-51-platform-at-scale/README.md#624--a-platform-in-ninety-days) | Lab | DE, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: DE 260 (10%). |
-| 625 | [Fast, cheap or correct?](../iterations/phase-51-platform-at-scale/README.md#625--fast-cheap-or-correct-) | Lab | DE, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: DE 295 (15%). |
-| 626 | [Review: the staff round](../iterations/phase-51-platform-at-scale/README.md#626--review-the-staff-round-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 8 questions that no other iteration teaches: AI 467 (45%), AI 468 (45%), AI 497 (20%) and 5 more. |
+| 622 | [Drill: estimates on paper](../iterations/phase-51-platform-at-scale/README.md#622--drill-estimates-on-paper) | Drill | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 266 (10%). |
+| 623 | [Recovering from disaster](../iterations/phase-51-platform-at-scale/README.md#623--recovering-from-disaster) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 624 | [Mystery: the night of three incidents](../iterations/phase-51-platform-at-scale/README.md#624--mystery-the-night-of-three-incidents) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 625 | [Several regions and data residency](../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency) | Lab | DE, ML | low | **Yes**. You lose 1 question that no other iteration teaches: DE 270 (5%). |
+| 626 | [A platform for many teams](../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) | Lab | DE, AI | high | **Yes**. You lose 5 questions that no other iteration teaches: DE 466 (15%), DE 470 (10%), AI 363 (10%) and 2 more. |
+| 627 | [Identity resolution](../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution) | Build | DE, ML | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 628 | [Places on a map](../iterations/phase-51-platform-at-scale/README.md#628--places-on-a-map) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 629 | [A migration plan with a way back](../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-) | Lab | DE, ML | high ★ | **No**. A later iteration builds on it. Named in [Paying back a debt: a migration](../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration). |
+| 630 | [A platform in ninety days](../iterations/phase-51-platform-at-scale/README.md#630--a-platform-in-ninety-days) | Lab | DE, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: DE 260 (10%). |
+| 631 | [Fast, cheap or correct?](../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-) | Lab | DE, ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: DE 295 (15%). |
+| 632 | [Review: the staff round](../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 8 questions that no other iteration teaches: AI 467 (45%), AI 468 (45%), AI 497 (20%) and 5 more. |
 
 #### [Phase 52: Scale: clusters, cost and big training](../iterations/phase-52-scale/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 627 | [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 628 | [Sharing the weights: ZeRO and FSDP](../iterations/phase-52-scale/README.md#628--sharing-the-weights-zero-and-fsdp) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
-| 629 | [What a GPU cluster costs](../iterations/phase-52-scale/README.md#629--what-a-gpu-cluster-costs) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 630 | [Who gets the cards?](../iterations/phase-52-scale/README.md#630--who-gets-the-cards) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 631 | [Design: a training platform for a hundred teams](../iterations/phase-52-scale/README.md#631--design-a-training-platform-for-a-hundred-teams) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 389 (6%). |
-| 632 | [Build or buy?](../iterations/phase-52-scale/README.md#632--build-or-buy-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 60 (20%), AI 406 (20%), AI 485 (20%) and 3 more. |
-| 633 | [Private data, and where it may live](../iterations/phase-52-scale/README.md#633--private-data-and-where-it-may-live) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 634 | [Ten times bigger](../iterations/phase-52-scale/README.md#634--ten-times-bigger) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 635 | [Paying back a debt: a migration](../iterations/phase-52-scale/README.md#635--paying-back-a-debt-a-migration) | Evolve | ML | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 636 | [A platform that others use](../iterations/phase-52-scale/README.md#636--a-platform-that-others-use) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 495 (20%), ML 498 (8%). |
-| 637 | [Review: scale](../iterations/phase-52-scale/README.md#637--review-scale) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 633 | [Three ways to split a model over cards](../iterations/phase-52-scale/README.md#633--three-ways-to-split-a-model-over-cards) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 634 | [Sharing the weights: ZeRO and FSDP](../iterations/phase-52-scale/README.md#634--sharing-the-weights-zero-and-fsdp) | Lab | AI, ML | medium | **No**. It is a step in the evolution log: the product goes through it. |
+| 635 | [What a GPU cluster costs](../iterations/phase-52-scale/README.md#635--what-a-gpu-cluster-costs) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 636 | [Who gets the cards?](../iterations/phase-52-scale/README.md#636--who-gets-the-cards) | Scratch | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 637 | [Design: a training platform for a hundred teams](../iterations/phase-52-scale/README.md#637--design-a-training-platform-for-a-hundred-teams) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 389 (6%). |
+| 638 | [Build or buy?](../iterations/phase-52-scale/README.md#638--build-or-buy-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 6 questions that no other iteration teaches: AI 60 (20%), AI 406 (20%), AI 485 (20%) and 3 more. |
+| 639 | [Private data, and where it may live](../iterations/phase-52-scale/README.md#639--private-data-and-where-it-may-live) | Lab | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 640 | [Ten times bigger](../iterations/phase-52-scale/README.md#640--ten-times-bigger) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 641 | [Paying back a debt: a migration](../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration) | Evolve | ML | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 642 | [A platform that others use](../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 495 (20%), ML 498 (8%). |
+| 643 | [Review: scale](../iterations/phase-52-scale/README.md#643--review-scale) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 ### Stage 9: Interview craft and capstone
 
@@ -1150,55 +1160,55 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 638 | [The design round, minute by minute](../iterations/phase-53-ml-system-design/README.md#638--the-design-round-minute-by-minute) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 639 | [Design: people you may know](../iterations/phase-53-ml-system-design/README.md#639--design-people-you-may-know) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 371 (10%). |
-| 640 | [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#640--design-prices-that-move) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 374 (5%). |
-| 641 | [Design: events near you](../iterations/phase-53-ml-system-design/README.md#641--design-events-near-you) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 377 (5%). |
-| 642 | [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 392 (3%). |
-| 643 | [Mock: a design round on recommendations](../iterations/phase-53-ml-system-design/README.md#643--mock-a-design-round-on-recommendations) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 644 | [Mock: a design round on generative AI](../iterations/phase-53-ml-system-design/README.md#644--mock-a-design-round-on-generative-ai) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 645 | [Mock: a design round with a twist](../iterations/phase-53-ml-system-design/README.md#645--mock-a-design-round-with-a-twist) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 646 | [Review: the design portfolio](../iterations/phase-53-ml-system-design/README.md#646--review-the-design-portfolio) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 644 | [The design round, minute by minute](../iterations/phase-53-ml-system-design/README.md#644--the-design-round-minute-by-minute) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 645 | [Design: people you may know](../iterations/phase-53-ml-system-design/README.md#645--design-people-you-may-know) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 371 (10%). |
+| 646 | [Design: prices that move](../iterations/phase-53-ml-system-design/README.md#646--design-prices-that-move) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 374 (5%). |
+| 647 | [Design: events near you](../iterations/phase-53-ml-system-design/README.md#647--design-events-near-you) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 377 (5%). |
+| 648 | [Design: voice and translation](../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 392 (3%). |
+| 649 | [Mock: a design round on recommendations](../iterations/phase-53-ml-system-design/README.md#649--mock-a-design-round-on-recommendations) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 650 | [Mock: a design round on generative AI](../iterations/phase-53-ml-system-design/README.md#650--mock-a-design-round-on-generative-ai) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 651 | [Mock: a design round with a twist](../iterations/phase-53-ml-system-design/README.md#651--mock-a-design-round-with-a-twist) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 652 | [Review: the design portfolio](../iterations/phase-53-ml-system-design/README.md#652--review-the-design-portfolio) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 54: The coding rounds](../iterations/phase-54-coding-gym/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 647 | [Drill: a bank system, levels one and two](../iterations/phase-54-coding-gym/README.md#647--drill-a-bank-system-levels-one-and-two) | Drill | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 421 (10%), ML 50 (8%). |
-| 648 | [Drill: a bank system, levels three and four](../iterations/phase-54-coding-gym/README.md#648--drill-a-bank-system-levels-three-and-four) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 649 | [Drill: palindromes inside a text](../iterations/phase-54-coding-gym/README.md#649--drill-palindromes-inside-a-text) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 40 (5%). |
-| 650 | [With an assistant: fix a repository you do not know](../iterations/phase-54-coding-gym/README.md#650--with-an-assistant-fix-a-repository-you-do-not-know-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 431 (35%), AI 432 (25%), ML 67 (20%) and 1 more. |
-| 651 | [With an assistant: add a feature](../iterations/phase-54-coding-gym/README.md#651--with-an-assistant-add-a-feature) | Drill | DE, AI, ML | high | **Yes**. You lose 4 questions that no other iteration teaches: AI 448 (25%), AI 433 (15%), ML 68 (15%) and 1 more. |
-| 652 | [Mock: two tasks against the clock](../iterations/phase-54-coding-gym/README.md#652--mock-two-tasks-against-the-clock) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 653 | [Mock: ML coding at an AI lab](../iterations/phase-54-coding-gym/README.md#653--mock-ml-coding-at-an-ai-lab) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 654 | [Review: the pattern sheet](../iterations/phase-54-coding-gym/README.md#654--review-the-pattern-sheet) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 653 | [Drill: a bank system, levels one and two](../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) | Drill | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 421 (10%), ML 50 (8%). |
+| 654 | [Drill: a bank system, levels three and four](../iterations/phase-54-coding-gym/README.md#654--drill-a-bank-system-levels-three-and-four) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 655 | [Drill: palindromes inside a text](../iterations/phase-54-coding-gym/README.md#655--drill-palindromes-inside-a-text) | Drill | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 40 (5%). |
+| 656 | [With an assistant: fix a repository you do not know](../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 431 (35%), AI 432 (25%), ML 67 (20%) and 1 more. |
+| 657 | [With an assistant: add a feature](../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) | Drill | DE, AI, ML | high | **Yes**. You lose 4 questions that no other iteration teaches: AI 448 (25%), AI 433 (15%), ML 68 (15%) and 1 more. |
+| 658 | [Mock: two tasks against the clock](../iterations/phase-54-coding-gym/README.md#658--mock-two-tasks-against-the-clock) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 659 | [Mock: ML coding at an AI lab](../iterations/phase-54-coding-gym/README.md#659--mock-ml-coding-at-an-ai-lab) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 660 | [Review: the pattern sheet](../iterations/phase-54-coding-gym/README.md#660--review-the-pattern-sheet) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 55: Stories and leadership](../iterations/phase-55-stories/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 655 | [The story bank](../iterations/phase-55-stories/README.md#655--the-story-bank) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 656 | [Hard choices](../iterations/phase-55-stories/README.md#656--hard-choices) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 657 | [People](../iterations/phase-55-stories/README.md#657--people) | Review | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 490 (15%). |
-| 658 | [Leading without a title](../iterations/phase-55-stories/README.md#658--leading-without-a-title) | Review | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 479 (15%), ML 499 (6%). |
-| 659 | [From fog to plan](../iterations/phase-55-stories/README.md#659--from-fog-to-plan-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 469 (25%), DE 141 (10%), ML 488 (10%) and 1 more. |
-| 660 | [Why us?](../iterations/phase-55-stories/README.md#660--why-us) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 661 | [The recruiter call](../iterations/phase-55-stories/README.md#661--the-recruiter-call) | Review | DE, AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: AI 484 (35%). |
-| 662 | [Mock: the behavioural round](../iterations/phase-55-stories/README.md#662--mock-the-behavioural-round) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 661 | [The story bank](../iterations/phase-55-stories/README.md#661--the-story-bank) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 662 | [Hard choices](../iterations/phase-55-stories/README.md#662--hard-choices) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 663 | [People](../iterations/phase-55-stories/README.md#663--people) | Review | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 490 (15%). |
+| 664 | [Leading without a title](../iterations/phase-55-stories/README.md#664--leading-without-a-title) | Review | AI, ML | low | **Yes**. You lose 2 questions that no other iteration teaches: AI 479 (15%), ML 499 (6%). |
+| 665 | [From fog to plan](../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 469 (25%), DE 141 (10%), ML 488 (10%) and 1 more. |
+| 666 | [Why us?](../iterations/phase-55-stories/README.md#666--why-us) | Review | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 667 | [The recruiter call](../iterations/phase-55-stories/README.md#667--the-recruiter-call) | Review | DE, AI, ML | medium | **Yes**. You lose 1 question that no other iteration teaches: AI 484 (35%). |
+| 668 | [Mock: the behavioral round](../iterations/phase-55-stories/README.md#668--mock-the-behavioral-round) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
 
 #### [Phase 56: The capstone](../iterations/phase-56-capstone/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 663 | [The feedback loop](../iterations/phase-56-capstone/README.md#663--the-feedback-loop) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 664 | [A clean start on an empty machine](../iterations/phase-56-capstone/README.md#664--a-clean-start-on-an-empty-machine) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 665 | [The demo page](../iterations/phase-56-capstone/README.md#665--the-demo-page) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 666 | [The final benchmark](../iterations/phase-56-capstone/README.md#666--the-final-benchmark) | Lab | AI | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 667 | [The write-up](../iterations/phase-56-capstone/README.md#667--the-write-up) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 668 | [Decisions that aged well, and badly](../iterations/phase-56-capstone/README.md#668--decisions-that-aged-well-and-badly) | Review | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 498 (20%). |
-| 669 | [The project deep dive](../iterations/phase-56-capstone/README.md#669--the-project-deep-dive) | Review | DE, AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 499 (25%). |
-| 670 | [Mock interview: data engineering](../iterations/phase-56-capstone/README.md#670--mock-interview-data-engineering) | Review | DE | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 671 | [Mock interview: AI engineering](../iterations/phase-56-capstone/README.md#671--mock-interview-ai-engineering) | Review | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 483 (25%), AI 473 (12%). |
-| 672 | [Mock interview: ML engineering, part one](../iterations/phase-56-capstone/README.md#672--mock-interview-ml-engineering-part-one) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 673 | [Mock interview: ML engineering, part two](../iterations/phase-56-capstone/README.md#673--mock-interview-ml-engineering-part-two) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 674 | [Review: what next](../iterations/phase-56-capstone/README.md#674--review-what-next) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 669 | [The feedback loop](../iterations/phase-56-capstone/README.md#669--the-feedback-loop) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 670 | [A clean start on an empty machine](../iterations/phase-56-capstone/README.md#670--a-clean-start-on-an-empty-machine) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 671 | [The demo page](../iterations/phase-56-capstone/README.md#671--the-demo-page) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 672 | [The final benchmark](../iterations/phase-56-capstone/README.md#672--the-final-benchmark) | Lab | AI | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 673 | [The write-up](../iterations/phase-56-capstone/README.md#673--the-write-up) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 674 | [Decisions that aged well, and badly](../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) | Review | AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 498 (20%). |
+| 675 | [The project deep dive](../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) | Review | DE, AI, ML | low | **Yes**. You lose 1 question that no other iteration teaches: AI 499 (25%). |
+| 676 | [Mock interview: data engineering](../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) | Review | DE | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 677 | [Mock interview: AI engineering](../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) | Review | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 483 (25%), AI 473 (12%). |
+| 678 | [Mock interview: ML engineering, part one](../iterations/phase-56-capstone/README.md#678--mock-interview-ml-engineering-part-one) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 679 | [Mock interview: ML engineering, part two](../iterations/phase-56-capstone/README.md#679--mock-interview-ml-engineering-part-two) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 680 | [Review: what next](../iterations/phase-56-capstone/README.md#680--review-what-next) | Review | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |

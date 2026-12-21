@@ -87,15 +87,22 @@ bank = "AI 326 327 328; ML 300"
 [[iteration]]
 title = "Promises and incidents"
 type = "Build"
-do = "Write down what the assistant promises, in the form you used for the model service (answers start within two seconds, 99.9% of the time), and measure it. Then practise an incident that only an AI system has: the assistant has given wrong refund advice for three hours, and nothing crashed. Who does what, and in which order?"
+do = "Write down what the assistant promises, in the form you used for the model service (answers start within two seconds, 99.9% of the time), and measure it. Then practice an incident that only an AI system has: the assistant has given wrong refund advice for three hours, and nothing crashed. Who does what, and in which order?"
 terms = "error budget, incident response, severity, postmortem, flaky failure"
 ask = "Walk me through your response to an AI system giving wrong answers in production."
 bank = "AI 335 356 449"
 
 [[iteration]]
+title = "Mystery: the assistant got worse"
+type = "Drill"
+do = "Teach the gremlin three tricks for the AI system: slow down one tool, switch the prompt back to an older version, or fill the cache with stale answers. Let it pick one in secret. Users only say that the assistant 'feels worse', and nothing has crashed. Find the cause with the traces, the dashboards of the gateway and the evals, then write the incident report."
+terms = "regression, prompt version, stale cache, triage"
+ask = "Users say your AI assistant got worse, but nothing crashed. Where do you look first?"
+
+[[iteration]]
 title = "Slow work in the background"
 type = "Build"
-do = "Summarising ten thousand reviews should not make anyone wait at a screen. Put the work into a queue (a table in the database is enough for now), process it in the background when the graphics cards have time, and tell the user when it is finished. Paid model services sell such patient work at a lower price."
+do = "Summarizing ten thousand reviews should not make anyone wait at a screen. Put the work into a queue (a table in the database is enough for now), process it in the background when the graphics cards have time, and tell the user when it is finished. Paid model services sell such patient work at a lower price."
 terms = "queue, background job, worker, batch inference, asynchronous processing, message broker"
 ask = "When do you use a queue in an AI system?"
 bank = "DE 491; AI 244 332 392; ML 403"

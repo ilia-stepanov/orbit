@@ -76,8 +76,8 @@ ask = "What must the backward pass do when the forward pass used broadcasting?"
 [[iteration]]
 title = "Layers, losses and a loop on our engine"
 type = "Scratch"
-do = "Give the engine what a library needs: a layer, a loss, an optimiser and a loop. Train a network on images of handwritten digits and pass 95% correct, on code in which every line is yours."
-terms = "module, parameter, optimiser step, zero the gradients, mini-batch loop, MNIST"
+do = "Give the engine what a library needs: a layer, a loss, an optimizer and a loop. Train a network on images of handwritten digits and pass 95% correct, on code in which every line is yours."
+terms = "module, parameter, optimizer step, zero the gradients, mini-batch loop, MNIST"
 ask = "What happens, step by step, in one iteration of training?"
 
 [[iteration]]

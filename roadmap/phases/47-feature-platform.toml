@@ -31,7 +31,7 @@ bank = "DE 477; ML 406"
 title = "The offline store"
 type = "Build"
 do = "Write features as small definitions in code, compute their full history into tables of the lakehouse, and build any training set with one call. Record which version of the data and of the code produced each table, so that every model can name its ingredients."
-terms = "offline store, feature view, materialisation, training set builder, data versioning, lineage"
+terms = "offline store, feature view, materialization, training set builder, data versioning, lineage"
 ask = "How do you version data and track which data a model was trained on?"
 bank = "DE 481; ML 415"
 

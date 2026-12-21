@@ -4,7 +4,7 @@
 
 `ML` · iterations 020–027 · about 4 hours
 
-Machine learning means letting a program find a rule in examples, instead of writing the rule yourself. Before going deep, you walk the whole road once with the smallest possible model: look at the data, train, measure, save, predict. Everything later in the machine learning phases makes one of these steps better. You also practise the three things almost every interview has: a design question, a coding task and the story of your project.
+Machine learning means letting a program find a rule in examples, instead of writing the rule yourself. Before going deep, you walk the whole road once with the smallest possible model: look at the data, train, measure, save, predict. Everything later in the machine learning phases makes one of these steps better. You also practice the three things almost every interview has: a design question, a coding task and the story of your project.
 
 **What works at the end:** A first model that predicts which of Orbit's orders will arrive late, and a seven-step recipe for any ML design question.
 
@@ -36,6 +36,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 `Build` · Train a small ready-made model (a logistic regression, which gives a probability, taken from scikit-learn, the standard Python library of such models, and used here as a closed box) on three columns, among them the distance between the seller and the customer and the weight of the parcel. A helper works out the distance for you, and you write such a helper yourself later, in 'Features from time and place'. Score the model on the exam, save it to a file, load it again and predict for a brand-new order. The whole life of a model in thirty lines, with every step named.
 
+- **Milestone:** Your first model predicts which orders will arrive late.
 - **New words:** training (fit), inference (predict), probability, scikit-learn, scikit-learn pipeline, model file, life cycle of a model
 - **Interview question:** Walk me through the life cycle of a machine learning model.
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
@@ -69,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ### 026 · How to read a paper
 
-`Review` · New ideas in this field arrive as research papers, and interviewers ask about the last one you read. Learn to read one in three passes, and practise on the paper of this phase: retell it in three minutes, and say what you would question.
+`Review` · New ideas in this field arrive as research papers, and interviewers ask about the last one you read. Learn to read one in three passes, and practice on the paper of this phase: retell it in three minutes, and say what you would question.
 
 - **New words:** research paper, abstract, three-pass reading, claim and evidence, ablation, arXiv
 - **Interview question:** Tell me about a paper you read recently. What did you like about it?

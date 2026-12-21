@@ -31,9 +31,9 @@ bank = "AI 11 69 437; ML 105 179"
 [[iteration]]
 title = "Search by meaning in NumPy"
 type = "Build"
-do = "Write the smallest possible search engine with NumPy, the Python library for fast maths on tables of numbers: compare the question with every stored piece of text and return the closest five. No database, about twenty lines."
-terms = "nearest-neighbour search, brute-force search, top-k results, vectorisation"
-ask = "Implement cosine nearest-neighbour search in NumPy."
+do = "Write the smallest possible search engine with NumPy, the Python library for fast math on tables of numbers: compare the question with every stored piece of text and return the closest five. No database, about twenty lines."
+terms = "nearest-neighbor search, brute-force search, top-k results, vectorization"
+ask = "Implement cosine nearest-neighbor search in NumPy."
 bank = "AI 52 436; ML 84 104 468"
 
 [[iteration]]
@@ -80,7 +80,7 @@ bank = "AI 17 18 50"
 [[iteration]]
 title = "Drill: build a RAG from an empty file"
 type = "Drill"
-do = "Companies often send a take-home task: build a small RAG in a few hours, then defend it. Rebuild yours from an empty file against the clock, and practise explaining each choice you made."
+do = "Companies often send a take-home task: build a small RAG in a few hours, then defend it. Rebuild yours from an empty file against the clock, and practice explaining each choice you made."
 terms = "take-home assignment, trade-off, README, defending a design"
 ask = "Walk me through your take-home solution. What would you do with one more week?"
 bank = "AI 445 446"

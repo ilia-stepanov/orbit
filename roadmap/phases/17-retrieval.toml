@@ -46,8 +46,8 @@ bank = "AI 10 44 45; ML 268 299"
 [[iteration]]
 title = "How vector indexes work"
 type = "Scratch"
-do = "Comparing a question with every stored vector is too slow for millions of pages. Build two shortcuts by hand: sort the vectors into groups (a ready-made function does the grouping here, and you write it yourself in 'K-means') and search only the nearest groups, or walk through a network of neighbours. Both trade a little accuracy for a lot of speed."
-terms = "approximate nearest neighbour (ANN), HNSW, IVF, product quantization, recall and latency trade-off, index build time"
+do = "Comparing a question with every stored vector is too slow for millions of pages. Build two shortcuts by hand: sort the vectors into groups (a ready-made function does the grouping here, and you write it yourself in 'K-means') and search only the nearest groups, or walk through a network of neighbors. Both trade a little accuracy for a lot of speed."
+terms = "approximate nearest neighbor (ANN), HNSW, IVF, product quantization, recall and latency trade-off, index build time"
 ask = "How do HNSW and IVF work?"
 bank = "AI 12; ML 106 271"
 

@@ -5,9 +5,9 @@ title = "Stories and leadership"
 track = "Craft"
 stage = 9
 story = """
-The questions asked most often in all three question banks are not technical: tell me about your project, a hard decision, a failure, a conflict. You now have real material for every one of them, because this project made you decide, fail and repair things. In this phase you turn that material into stories with numbers, prepare the answers that are about the company and not about you, and practise the first call with a recruiter. The stories can be started at any time, and they get better every time you tell them.
+The questions asked most often in all three question banks are not technical: tell me about your project, a hard decision, a failure, a conflict. You now have real material for every one of them, because this project made you decide, fail and repair things. In this phase you turn that material into stories with numbers, prepare the answers that are about the company and not about you, and practice the first call with a recruiter. The stories can be started at any time, and they get better every time you tell them.
 """
-outcome = "A bank of ten stories with numbers, each mapped to the questions it answers, prepared answers for the recruiter call, and a recorded behavioural round that you have listened to and scored."
+outcome = "A bank of ten stories with numbers, each mapped to the questions it answers, prepared answers for the recruiter call, and a recorded behavioral round that you have listened to and scored."
 needs = []
 needs_note = "As much of the course as you have done. The stories can be started at any time."
 paper = "Will Larson, *Staff Engineer: Leadership Beyond the Management Track* (2021). A book this time: read the part about what staff engineers do all day."
@@ -48,7 +48,7 @@ bank = "AI 479; ML 476 478 499"
 title = "From fog to plan"
 type = "Review"
 do = "Stories about scope: a vague task you made concrete, a deadline that forced you to choose, a deadline you missed, and a project you made smaller or stopped. Interviewers ask them to see how you think when not everything can be done."
-terms = "ambiguity, prioritisation, scope cut, missed deadline, stopping a project"
+terms = "ambiguity, prioritization, scope cut, missed deadline, stopping a project"
 ask = "Tell me about a time you had to narrow down a vague problem."
 bank = "DE 141; AI 469; ML 477 479 487 488"
 
@@ -63,14 +63,14 @@ bank = "ML 481 484 493 500"
 [[iteration]]
 title = "The recruiter call"
 type = "Review"
-do = "The first conversation decides whether there is a second. Practise a two-minute introduction, an answer about salary that does not harm you, your plans for the next few years, and good questions to ask at the end."
+do = "The first conversation decides whether there is a second. Practice a two-minute introduction, an answer about salary that does not harm you, your plans for the next few years, and good questions to ask at the end."
 terms = "recruiter screen, salary expectation, notice period, career goal, questions for the interviewer"
 ask = "What are your salary expectations?"
 bank = "DE 143 144; AI 484 486 487; ML 500"
 
 [[iteration]]
-title = "Mock: the behavioural round"
+title = "Mock: the behavioral round"
 type = "Review"
 do = "Five questions drawn at random, two minutes each, recorded. Listen to the recording: is there a number in every result, do you say 'I' where you mean yourself, does any story run too long?"
-terms = "behavioural round, answer length, specificity, self-review of a recording"
+terms = "behavioral round, answer length, specificity, self-review of a recording"
 ask = "Tell me about a failure."

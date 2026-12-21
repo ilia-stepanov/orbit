@@ -5,18 +5,18 @@ title = "The rest of the classic toolbox"
 track = "ML"
 stage = 3
 story = """
-Linear models and trees do most of the work, and the rest of the classic methods are what interviewers use to test breadth: neighbours, Bayes, margins, clusters, fewer dimensions, forecasts, unusual events. You build each one small, by hand, and see the one situation where it shines and the one where it breaks.
+Linear models and trees do most of the work, and the rest of the classic methods are what interviewers use to test breadth: neighbors, Bayes, margins, clusters, fewer dimensions, forecasts, unusual events. You build each one small, by hand, and see the one situation where it shines and the one where it breaks.
 """
 outcome = "The `scratch` library holds every classic model an interviewer can name, each tested against scikit-learn (the standard Python library of classic models), and Orbit has a forecast of next week's rides."
 needs = ["features-and-data", "statistics"]
 paper = "Leo Breiman, *Statistical Modeling: The Two Cultures* (2001). An argument about what a model is for, still quoted today."
 
 [[iteration]]
-title = "Nearest neighbours"
+title = "Nearest neighbors"
 type = "Scratch"
 do = "Predict from the most similar past cases: no training at all. The search for the closest cases is the one you may have written in 'Search by meaning in NumPy'. Here it becomes a model. Write it without loops, then add more and more columns and watch 'nearest' lose its meaning."
-terms = "k-nearest neighbours (KNN), distance metric, lazy learning, curse of dimensionality, feature scaling"
-ask = "Implement KNN with vectorised distances. Why does it work badly in many dimensions?"
+terms = "k-nearest neighbors (KNN), distance metric, lazy learning, curse of dimensionality, feature scaling"
+ask = "Implement KNN with vectorized distances. Why does it work badly in many dimensions?"
 bank = "AI 304; ML 84 131"
 
 [[iteration]]
@@ -55,7 +55,7 @@ bank = "ML 83"
 title = "Clusters of other shapes"
 type = "Lab"
 do = "K-means expects round groups of equal size. Give it rings, stretched blobs and noise, watch it fail, and try two methods built for exactly those cases."
-terms = "Gaussian mixture model, expectation-maximisation, soft assignment, DBSCAN, density, noise point"
+terms = "Gaussian mixture model, expectation-maximization, soft assignment, DBSCAN, density, noise point"
 ask = "What are the limits of k-means, and what would you use instead?"
 bank = "ML 133"
 
@@ -71,14 +71,14 @@ bank = "ML 111"
 title = "Maps of data: t-SNE and UMAP"
 type = "Lab"
 do = "Draw thousands of products as dots on a screen so that similar ones lie close together. The pictures are beautiful and easy to misread: change one setting and the story changes. Learn what you may and may not conclude."
-terms = "t-SNE, UMAP, perplexity, local and global structure, visualisation, embedding plot"
+terms = "t-SNE, UMAP, perplexity, local and global structure, visualization, embedding plot"
 ask = "When would you use PCA, and when t-SNE or UMAP?"
 bank = "ML 134"
 
 [[iteration]]
 title = "Unusual things: anomaly detection"
 type = "Lab"
-do = "Find strange rides and strange payments when nobody has labelled anything. Compare a simple rule on averages with a forest that isolates odd points, and decide how many alarms a person can check in a day."
+do = "Find strange rides and strange payments when nobody has labeled anything. Compare a simple rule on averages with a forest that isolates odd points, and decide how many alarms a person can check in a day."
 terms = "anomaly detection, z-score, isolation forest, contamination, alert budget, unsupervised learning"
 ask = "How do you detect anomalies when you have no labels?"
 bank = "ML 157"
@@ -101,9 +101,9 @@ ask = "How do you give a prediction together with a range that can be trusted?"
 [[iteration]]
 title = "Few labels: let the model ask"
 type = "Lab"
-do = "Labels cost money. Start with a hundred labelled reviews and thousands without labels. Let the model label what it is sure about, and let it choose which examples a person should label next. Compare both with labelling at random."
-terms = "semi-supervised learning, pseudo-label, active learning, uncertainty sampling, human in the loop, labelling budget"
-ask = "You have a small labelling budget. How do you spend it?"
+do = "Labels cost money. Start with a hundred labeled reviews and thousands without labels. Let the model label what it is sure about, and let it choose which examples a person should label next. Compare both with labeling at random."
+terms = "semi-supervised learning, pseudo-label, active learning, uncertainty sampling, human in the loop, labeling budget"
+ask = "You have a small labeling budget. How do you spend it?"
 bank = "ML 159 391"
 
 [[iteration]]
@@ -118,7 +118,7 @@ bank = "ML 163 381"
 title = "Drill: k-means from a blank file"
 type = "Drill"
 do = "One of the most common ML coding tasks. Empty file, fifteen minutes: write k-means with a good start and with care for empty groups, then answer the follow-ups about speed and about when to stop."
-terms = "blank-file exercise, vectorised assignment, convergence test, random restart"
+terms = "blank-file exercise, vectorized assignment, convergence test, random restart"
 ask = "Write k-means from scratch."
 bank = "AI 304"
 
