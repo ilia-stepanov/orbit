@@ -254,8 +254,8 @@ Questions 216–265. In one interview loop you can expect about 8.4 of them.
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 216 | How do you reduce latency in GenAI apps? | 50% | [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
-| 217 | TTFT vs TPOT vs throughput; percentiles | 30% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) |
-| 218 | Implementing streaming responses | 30% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) |
+| 217 | TTFT vs TPOT vs throughput; percentiles | 30% | [002](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md) |
+| 218 | Implementing streaming responses | 30% | [002](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md) |
 | 219 | Why decode is memory-bound | 15% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) |
 | 220 | Static vs continuous batching | 20% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
 | 221 | PagedAttention and vLLM | 20% | [482](../../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) |

@@ -363,7 +363,7 @@ Questions 301–325. In one interview loop you can expect about 2.1 of them.
 | 302 | Continuous batching | 12% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
 | 303 | PagedAttention/vLLM | 12% | [482](../../iterations/phase-39-llm-inference/README.md#482--from-our-loop-to-an-inference-engine) |
 | 304 | Prefill vs decode, compute- vs memory-bound | 15% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
-| 305 | TTFT, TPOT, throughput | 12% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
+| 305 | TTFT, TPOT, throughput | 12% | [002](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md), [478](../../iterations/phase-39-llm-inference/README.md#478--prefill-and-decode-) |
 | 306 | INT8/INT4/FP8, AWQ/GPTQ | 15% | [483](../../iterations/phase-39-llm-inference/README.md#483--fewer-bits-for-a-big-model) |
 | 307 | Speculative decoding | 12% | [484](../../iterations/phase-39-llm-inference/README.md#484--guess-ahead-speculative-decoding) |
 | 308 | Tensor parallel на инференсе | 8% | [485](../../iterations/phase-39-llm-inference/README.md#485--one-model-on-several-cards) |
@@ -371,7 +371,7 @@ Questions 301–325. In one interview loop you can expect about 2.1 of them.
 | 310 | Автоскейлинг GPU, cold start | 8% | [493](../../iterations/phase-39-llm-inference/README.md#493--load-test-and-capacity-), [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
 | 311 | Мультитенантная платформа LLM serving | 10% (Labs 25%) | [494](../../iterations/phase-39-llm-inference/README.md#494--a-serving-platform-for-many-teams) |
 | 312 | Batching vs латентность | 10% | [480](../../iterations/phase-39-llm-inference/README.md#480--many-users-at-once-batching-) |
-| 313 | Стриминг ответа | 5% | [002](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
+| 313 | Стриминг ответа | 5% | [002](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md), [481](../../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats) |
 | 314 | Arithmetic intensity / roofline | 6% | [479](../../iterations/phase-39-llm-inference/README.md#479--the-speed-limit-of-a-card) |
 | 315 | Стоимость 1M токенов | 8% | [487](../../iterations/phase-39-llm-inference/README.md#487--what-does-a-million-tokens-cost), [488](../../iterations/phase-39-llm-inference/README.md#488--our-own-cards-or-an-api) |
 | 316 | Multi-LoRA serving | 5% | [489](../../iterations/phase-39-llm-inference/README.md#489--many-adapters-on-one-base) |

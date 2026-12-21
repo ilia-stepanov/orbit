@@ -822,7 +822,7 @@ Result: common words become one token, rare words stay as several pieces. Becaus
 ---
 
 <!-- nav:start (written by scripts/build_roadmap.py, do not edit by hand) -->
-**Previous:** [000 · Setup and first LLM call](000-setup-and-first-llm-call.md) · **Next:** *Serve the model as an API* (planned) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [000 · Setup and first LLM call](000-setup-and-first-llm-call.md) · **Next:** [002 · Serve the model as an API](002-serve-the-model-as-an-api.md) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 21 iterations)
 <!-- nav:end -->

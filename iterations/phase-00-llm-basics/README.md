@@ -21,7 +21,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Milestone:** A language model answers you from your own server.
 - **New words:** GPU, VRAM, fp16 and bf16, memory bandwidth, virtual environment, lock file, inference
 - **Interview question:** How do you estimate how much GPU memory you need to serve a model?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the model as an API](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the model as an API](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md).
 - **Question bank:** [DE](../../docs/coverage/de.md) 184 (<5%) · [AI](../../docs/coverage/ai.md) 219 (15%), 223 (25%), 243 (10%), 290 (12%) · [ML](../../docs/coverage/ml.md) 175 (12%), 301 (15%)
 
 ### 001 · [Tokens and generation](001-tokens-and-generation.md) ★
@@ -33,7 +33,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p).
 - **Question bank:** [DE](../../docs/coverage/de.md) 499 (<5%) · [AI](../../docs/coverage/ai.md) 61 (55%), 66 (40%), 67 (25%), 68 (25%), 71 (50%), 72 (25%), 73 (20%), 76 (30%), 83 (45%), 230 (30%) · [ML](../../docs/coverage/ml.md) 209 (15%), 224 (20%), 229 (12%), 233 (6%), 238 (5%), 304 (15%)
 
-### 002 · Serve the model as an API ★
+### 002 · [Serve the model as an API](002-serve-the-model-as-an-api.md) ★
 
 `Build` · Turn the model into a service: a small program of your own, built around Transformers, the library that ran the model in 'Setup and first LLM call', that waits for requests from other programs and answers them. Call it from the terminal and from Python, and watch the answer arrive word by word.
 

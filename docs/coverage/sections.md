@@ -516,7 +516,7 @@ Questions 216–265. 32 iterations.
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 3 |
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 1 |
-| 002 | [Serve the model as an API](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) ★ | Build | 00 · Talk to a model | 2 |
+| 002 | [Serve the model as an API](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md) ★ | Build | 00 · Talk to a model | 2 |
 | 006 | [Structured output](../../iterations/phase-00-llm-basics/README.md#006--structured-output-) ★ | Build | 00 · Talk to a model | 1 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/README.md#008--thinking-models-and-choosing-a-model-) ★ | Lab | 00 · Talk to a model | 1 |
 | 249 | [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) | Lab | 21 · The agent platform | 1 |
@@ -1061,7 +1061,7 @@ Questions 301–325. 21 iterations.
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 1 |
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 1 |
-| 002 | [Serve the model as an API](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-) ★ | Build | 00 · Talk to a model | 2 |
+| 002 | [Serve the model as an API](../../iterations/phase-00-llm-basics/002-serve-the-model-as-an-api.md) ★ | Build | 00 · Talk to a model | 2 |
 | 352 | [Small enough for production](../../iterations/phase-29-generative-and-small-models/README.md#352--small-enough-for-production) | Lab | 29 · Generative models, transfer and smaller models | 1 |
 | 369 | [Rate limiting](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) ★ | Build | 31 · Running it for real | 1 |
 | 370 | [Fallbacks and circuit breakers](../../iterations/phase-31-llmops/README.md#370--fallbacks-and-circuit-breakers) | Build | 31 · Running it for real | 1 |
