@@ -12,7 +12,7 @@ On tables of data, such as orders, payments and customers, the strongest models 
 
 **The paper of the phase:** Tianqi Chen and Carlos Guestrin, *XGBoost: A Scalable Tree Boosting System* (2016).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** decision tree, split, Gini impurity, entropy, information gain, leaf
 - **Interview question:** How does a decision tree choose where to split?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 85 (8%)
 
 ### 141 · Grow the tree, then stop it
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recursion, tree depth, minimum samples per leaf, pruning, regression tree, overfitting
 - **Interview question:** How do you stop a decision tree from overfitting?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 127 (12%)
 
 ### 142 · Drill: trees level by level ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** binary tree, breadth-first traversal, queue, depth-first traversal, level order, diameter
 - **Interview question:** Return the values you see when you look at a binary tree from the right.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 180 (<5%) · [AI](../../docs/coverage/ai.md) 413 (30%) · [ML](../../docs/coverage/ml.md) 13 (10%), 14 (7%), 16 (7%)
 
 ### 143 · A forest of random trees ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ensemble, bootstrap sample, bagging, random forest, feature subsampling, out-of-bag error
 - **Interview question:** How does a random forest work, and what is the out-of-bag error?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 126 (18%)
 
 ### 144 · Boosting on stumps
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** boosting, weak learner, decision stump, residual, additive model, shrinkage (learning rate)
 - **Interview question:** Implement gradient boosting on decision stumps.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 112 (4%)
 
 ### 145 · Gradient boosting for any loss ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** gradient boosting, pseudo-residual, loss gradient, subsampling, early stopping, bias and variance of ensembles
 - **Interview question:** Compare gradient boosting with a random forest.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 124 (30%)
 
 ### 146 · XGBoost, LightGBM and CatBoost
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** XGBoost, LightGBM, CatBoost, histogram-based split, leaf-wise and level-wise growth, ordered boosting, second-order gradient
 - **Interview question:** What are the differences between XGBoost, LightGBM and CatBoost?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 125 (15%)
 
 ### 147 · A stronger model takes over
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The late-delivery model: logistic regression is replaced by LightGBM, served through the same API.
 - **New words:** model replacement, like-for-like comparison, regression test for a model, decision record
 - **Interview question:** You have a new model that scores better offline. What do you check before replacing the old one?
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 148 · Tuning without fooling yourself
 
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** hyperparameter, grid search, random search, Bayesian optimisation, successive halving, Optuna, nested validation
 - **Interview question:** How do you tune hyperparameters without overfitting to the validation set?
+- **In interviews:** low. **Can you skip it?** **No**. A later iteration builds on it. Named in [A search on eight GPUs](../../iterations/phase-26-gpus-and-training-runs/README.md#311--a-search-on-eight-gpus).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 155 (10%)
 
 ### 149 · Which features matter
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature importance, gain importance, permutation importance, SHAP value, correlated features
 - **Interview question:** Compare gain, permutation and SHAP feature importance.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 138 (15%)
 
 ### 150 · A model that must explain itself
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** credit scoring, interpretable model, scorecard, monotonic constraint, reason code, regulator, fairness check
 - **Interview question:** Design a credit scoring model for a bank. How do you balance accuracy and interpretability?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 162 (8%), 382 (4%)
 
 ### 151 · Stacking and blending
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** stacking, blending, meta-model, out-of-fold prediction, model diversity
 - **Interview question:** What is stacking, and how do you avoid leakage when you build it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 156 (8%)
 
 ### 152 · Drill: ancestors and trees as text
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** lowest common ancestor, parent pointer, serialisation, preorder traversal, null marker
 - **Interview question:** Find the lowest common ancestor of two nodes in a binary tree.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 15 (10%), 17 (6%)
 
 ### 153 · Review: trees and boosting
@@ -126,6 +139,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ablation table, model selection, small and large data, baseline comparison
 - **Interview question:** Why did you choose this model, and which alternatives did you try?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 161 (10%), AI 310 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 310 (8%) · [ML](../../docs/coverage/ml.md) 161 (10%), 494 (40%)
 
 ---

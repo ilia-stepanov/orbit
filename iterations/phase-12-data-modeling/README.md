@@ -12,7 +12,7 @@ The shop's database was designed for taking orders, not for answering questions.
 
 **The paper of the phase:** Ralph Kimball and Margy Ross, *The Data Warehouse Toolkit* (third edition, 2013), chapters 1 and 3. A book this time: the first chapter explains facts and dimensions, and the third walks through the four steps of designing a star schema.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** grain, fact table, dimension table, measure, additive, semi-additive and non-additive measure, date dimension
 - **Interview question:** What is the grain of a fact table, and why do you decide it first?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 72 (40%), DE 74 (30%), DE 89 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 72 (40%), 74 (30%), 89 (10%)
 
 ### 128 · A star schema for the shop ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** star schema, snowflake schema, dimensional modeling, data warehouse, staging table, degenerate dimension, junk dimension
 - **Interview question:** Design a star schema for an online shop.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 71 (40%), 77 (25%), 90 (10%), 99 (10%)
 
 ### 129 · Keys
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** natural key, surrogate key, business key, hash key, unknown member, referential integrity
 - **Interview question:** Surrogate key or natural key: which do you use, and why?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 78 (20%)
 
 ### 130 · One big table or a star? ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** one big table (OBT), wide table, denormalization, nested and repeated fields, entity-attribute-value (EAV), pre-aggregated rollup
 - **Interview question:** When is one wide table better than a star schema?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 79 (20%), DE 96 (10%), DE 115 (5%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 79 (20%), 96 (10%), 115 (5%), 117 (5%), 119 (5%)
 
 ### 131 · History: slowly changing dimensions ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** slowly changing dimension (SCD), type 1, type 2, type 3, valid-from and valid-to dates, current flag, MERGE, mini-dimension
 - **Interview question:** Explain slowly changing dimensions of type 1, 2 and 3. How do you load a type 2 table?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 63 (5%), 73 (40%), 75 (30%), 103 (5%), 104 (5%)
 
 ### 132 · The right version at the right time
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** point-in-time join, as-of join, late-arriving fact, late-arriving dimension, placeholder row
 - **Interview question:** How do you join a fact table to the correct version of a type 2 dimension?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Features as they were then](../../iterations/phase-47-feature-platform/README.md#578--features-as-they-were-then).
 - **Question bank:** [DE](../../docs/coverage/de.md) 82 (15%), 101 (10%)
 
 ### 133 · Kinds of fact table ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** transaction fact, periodic snapshot, accumulating snapshot, factless fact table, adjustment row, currency conversion
 - **Interview question:** What are the three kinds of fact table, and when do you use each?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 83 (15%), 91 (10%), 94 (10%), 108 (5%), 109 (5%)
 
 ### 134 · Many-to-many and hierarchies
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** many-to-many relationship, bridge table, weighting factor, hierarchy, parent-child table, closure table
 - **Interview question:** How do you model a many-to-many relationship in a star schema?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 81 (15%), 102 (5%)
 
 ### 135 · From a business question to a schema ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** business process, metric, product sense, north-star metric, conceptual, logical and physical model, schema review
 - **Interview question:** The product team wants to measure engagement. Which metrics do you propose, and which tables do they need?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 76 (30%), 107 (10%), 118 (10%), 123 (<5%), 124 (5%), 125 (5%)
 
 ### 136 · Drill: model five businesses ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** entity, relationship, cardinality, whiteboard design, assumption
 - **Interview question:** Design the data model for a ride-sharing app.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 7 questions that no other iteration teaches: DE 80 (20%), DE 88 (15%), DE 92 (10%) and 4 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 80 (20%), 88 (15%), 92 (10%), 93 (10%), 100 (10%), 106 (5%), 122 (5%)
 
 ### 137 · Kimball, Inmon and Data Vault ★
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Kimball, Inmon, Data Vault, hub, link and satellite, conformed dimension, bus matrix, data mart, activity schema, anchor modeling
 - **Interview question:** Compare the Kimball, Inmon and Data Vault approaches.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: DE 84 (15%), DE 85 (15%), DE 86 (15%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 84 (15%), 85 (15%), 86 (15%), 105 (<5%), 111 (5%), 112 (<5%)
 
 ### 138 · Drill: intervals and stacks in Python ★
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** interval, merge intervals, sweep line, stack, sorting, two pointers
 - **Interview question:** Merge all overlapping intervals in a list. What is the complexity?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Drill: brackets and stacks](../../iterations/phase-24-training-deep-nets/README.md#288--drill-brackets-and-stacks-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 149 (15%), 158 (10%), 166 (10%), 168 (5%), 169 (5%) · [AI](../../docs/coverage/ai.md) 415 (20%) · [ML](../../docs/coverage/ml.md) 4 (15%), 45 (8%), 59 (6%)
 
 ### 139 · Review: the data modeling round ★
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** requirements gathering, ambiguity, salary range, notice period
 - **Interview question:** Tell me about a time when the requirements were unclear.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 463 (50%), DE 133 (30%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 133 (30%), 144 (50%) · [AI](../../docs/coverage/ai.md) 463 (50%), 487 (80%) · [ML](../../docs/coverage/ml.md) 477 (25%)
 
 ---

@@ -12,7 +12,7 @@ Until now the assistant is called from the command line or from other programs. 
 
 **The paper of the phase:** Eugene Yan and others, *What We Learned from a Year of Building with LLMs* (2024). An essay this time: lessons from people who shipped such products.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** FastAPI, endpoint, request and response model, server-sent events (SSE), WebSocket, cancellation, asynchronous job
 - **Interview question:** Design the API for an LLM product. How do you stream the answer?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 255 (8%), 396 (15%), 397 (15%), 439 (5%)
 
 ### 494 · Login, tenants and quotas
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** authentication, authorisation, JSON Web Token (JWT), tenant, multi-tenancy, quota
 - **Interview question:** How do you keep tenants apart in a shared AI service?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 325 (12%), 352 (12%)
 
 ### 495 · The chat page
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** front end, streaming user interface, event loop, state, citation link, chart rendering
 - **Interview question:** Design a chat service like ChatGPT.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 367 (30%), 450 (10%)
 
 ### 496 · The support assistant ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** customer support assistant, order lookup, policy grounding, intent, handoff to a human
 - **Interview question:** Design a customer support chatbot.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 366 (45%) · [ML](../../docs/coverage/ml.md) 290 (12%), 379 (18%)
 
 ### 497 · Sort, draft, escalate
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** triage, classification, draft reply, escalation rule, confidence threshold, small classifier
 - **Interview question:** Design an agent that sorts support tickets, drafts replies and escalates.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 146 (35%), 382 (12%), 383 (8%) · [ML](../../docs/coverage/ml.md) 257 (10%), 298 (8%)
 
 ### 498 · Documents with pictures ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multimodal model, vision encoder, image embedding, CLIP, document understanding, field extraction
 - **Interview question:** How does a multimodal model take an image as input?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 56 (12%), 113 (12%), 114 (15%), 372 (20%), 386 (10%) · [ML](../../docs/coverage/ml.md) 228 (8%), 297 (6%)
 
 ### 499 · Voice ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** speech-to-text (STT), text-to-speech (TTS), cascade pipeline, speech-to-speech model, turn detection, barge-in, latency budget
 - **Interview question:** Design a real-time voice agent. What is your latency budget?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Design: voice and translation](../../iterations/phase-53-ml-system-design/README.md#642--design-voice-and-translation).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 203 (8%), 375 (20%), 376 (12%), 377 (12%), 378 (8%) · [ML](../../docs/coverage/ml.md) 384 (3%)
 
 ### 500 · Summaries of long texts
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** summarisation, map-reduce summarisation, refine method, hierarchical summary, factual consistency
 - **Interview question:** How do you summarise a text that does not fit into the context window?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 184 (25%), 373 (8%), 374 (10%), 384 (10%)
 
 ### 501 · One command starts everything ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Docker Compose, service, health check, environment configuration, deployment, prototype and production
 - **Interview question:** How do you take an AI prototype to production?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 362 (20%), 403 (20%), 407 (20%)
 
 ### 502 · Review: product design ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design framework, requirements, estimation, stakeholder, customer conversation
 - **Interview question:** What is your framework for designing an AI system?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 11 questions that no other iteration teaches: AI 401 (40%), AI 480 (30%), AI 252 (25%) and 8 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 137 (20%) · [AI](../../docs/coverage/ai.md) 252 (25%), 370 (15%), 371 (20%), 380 (15%), 387 (5%), 401 (40%), 480 (30%), 491 (25%), 492 (15%) · [ML](../../docs/coverage/ml.md) 292 (6%), 484 (10%), 490 (12%)
 
 ---

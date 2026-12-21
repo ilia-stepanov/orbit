@@ -12,7 +12,7 @@ Machine learning means letting a program find a rule in examples, instead of wri
 
 **The paper of the phase:** Pedro Domingos, *A Few Useful Things to Know About Machine Learning* (2012). Twelve lessons that textbooks leave out, written in plain words.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** machine learning, model, example, label, prediction, baseline, accuracy
 - **Interview question:** What is a baseline, and why do you build one before any model?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 021 · Look before you model
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dataset, row and column, feature, target, class balance, missing value, training set and test set, split by time, pandas, DataFrame
 - **Interview question:** What do you look at first when you get a new dataset?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 022 · The first model, end to end
 
@@ -36,6 +38,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** training (fit), inference (predict), probability, scikit-learn, scikit-learn pipeline, model file, life cycle of a model
 - **Interview question:** Walk me through the life cycle of a machine learning model.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 023 · From a business goal to an ML task ★
 
@@ -43,6 +46,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** problem framing, business metric, proxy metric, label, offline and online metric, the seven steps of a design answer
 - **Interview question:** How do you turn a business goal into a machine learning problem?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 394 (60%), ML 395 (35%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 394 (60%), 395 (35%)
 
 ### 024 · How fast is your code?
@@ -51,6 +55,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** time complexity, space complexity, big O notation, constant, linear and quadratic time, hash map, worst case
 - **Interview question:** What is the time and space complexity of your solution?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 65 (70%)
 
 ### 025 · Drill: two numbers that add up ★
@@ -59,6 +64,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** brute force, dictionary (hash map), two pointers, edge case, unit test, thinking out loud
 - **Interview question:** Find two numbers in a list that add up to a given target.
+- **In interviews:** high. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 9 (12%), 66 (45%)
 
 ### 026 · How to read a paper
@@ -67,6 +73,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** research paper, abstract, three-pass reading, claim and evidence, ablation, arXiv
 - **Interview question:** Tell me about a paper you read recently. What did you like about it?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 115 (35%), ML 491 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 115 (35%) · [ML](../../docs/coverage/ml.md) 491 (10%)
 
 ### 027 · Review: the whole loop, small ★
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** STAR method (situation, task, action, result), project deep dive, stakeholder, AI-assisted work
 - **Interview question:** Tell me about your most significant machine learning project.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 482 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 165 (15%), 471 (75%), 482 (15%)
 
 ---

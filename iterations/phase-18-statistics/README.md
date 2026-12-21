@@ -12,7 +12,7 @@ Is the new model really better, or was it luck? Statistics is the part of the jo
 
 **The paper of the phase:** Ron Kohavi and others, *Controlled experiments on the web: survey and practical guide* (2009).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** probability, conditional probability, independence, expected value, linearity of expectation, simulation
 - **Interview question:** How many times do you expect to throw a die until you see a six?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 147 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 147 (12%)
 
 ### 200 · Bayes' rule: the medical test
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Bayes' rule, prior, base rate, sensitivity, specificity, posterior, false positive
 - **Interview question:** A test for a rare disease is 99% accurate and you test positive. How likely is it that you have the disease?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 146 (10%), AI 314 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 314 (8%) · [ML](../../docs/coverage/ml.md) 146 (10%)
 
 ### 201 · The distributions you meet at work
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** probability distribution, binomial, Poisson, exponential, normal, mean and variance of a distribution
 - **Interview question:** Where would you use the binomial, the Poisson and the exponential distribution?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 148 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 148 (8%)
 
 ### 202 · Averages become bell-shaped
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** central limit theorem, sampling distribution, standard error, confidence interval, sample size
 - **Interview question:** What does the central limit theorem say, and why does it matter in practice?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 145 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 145 (15%)
 
 ### 203 · p-values and two kinds of error ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** null hypothesis, p-value, significance level, type I error, type II error, power, t-test
 - **Interview question:** What is a p-value? What are type I and type II errors?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 144 (25%), AI 305 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 305 (12%) · [ML](../../docs/coverage/ml.md) 144 (25%)
 
 ### 204 · How many users do we need?
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sample size, statistical power, minimum detectable effect, baseline rate, variance, test duration
 - **Interview question:** How do you calculate the sample size of an A/B test?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 433 (15%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 433 (15%)
 
 ### 205 · Twenty metrics, one lucky winner
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multiple testing, family-wise error, Bonferroni correction, false discovery rate, Benjamini-Hochberg
 - **Interview question:** You test twenty metrics at once. What is the problem, and how do you correct for it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 150 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 150 (8%)
 
 ### 206 · Moving together is not causing
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** correlation, causation, confounder, Simpson's paradox, randomised experiment, selection bias
 - **Interview question:** What is the difference between correlation and causation? Explain Simpson's paradox.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 149 (10%), ML 449 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 149 (10%), 449 (5%)
 
 ### 207 · Statistics on a stream
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** online algorithm, running mean and variance, Welford's method, entropy, rolling window, constant memory
 - **Interview question:** Compute the mean and variance of a stream without storing it.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 58 (6%), ML 108 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 58 (6%), 108 (5%)
 
 ### 208 · Drill: fair random picks ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** weighted random choice, cumulative sum, reservoir sampling, alias method, uniform random number
 - **Interview question:** Pick a random item from a stream of unknown length, each with equal probability.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 26 (9%), ML 55 (8%), ML 103 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 26 (9%), 55 (8%), 103 (4%)
 
 ### 209 · When the bell curve does not fit
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** skewed distribution, heavy tail, Mann-Whitney U test, rank, non-parametric test, median
 - **Interview question:** When would you use a Mann-Whitney test instead of a t-test?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 451 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 451 (6%)
 
 ### 210 · The first A/B test ★
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** A/B test, control and treatment, randomisation, primary metric, guardrail metric, user simulator
 - **Interview question:** How do you choose the primary metric and the guardrail metrics of an experiment?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 432 (20%)
 
 ### 211 · Review: the statistics round
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** statistics round, plain-language explanation, common misreadings
 - **Interview question:** Explain a confidence interval to someone who is not technical.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

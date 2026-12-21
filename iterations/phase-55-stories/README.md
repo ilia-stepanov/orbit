@@ -12,7 +12,7 @@ The questions asked most often in all three question banks are not technical: te
 
 **The paper of the phase:** Will Larson, *Staff Engineer: Leadership Beyond the Management Track* (2021). A book this time: read the part about what staff engineers do all day.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** story bank, STAR method, measurable result, mapping stories to questions
 - **Interview question:** Tell me about a result you achieved that had a measurable effect.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 483 (25%)
 
 ### 656 · Hard choices
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** trade-off, decision under uncertainty, reversible and irreversible decision, decision record
 - **Interview question:** Tell me about the hardest technical trade-off you have made.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 472 (40%), 480 (15%)
 
 ### 657 · People
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** conflict story, disagree and commit, feedback, cross-team friction, taking ownership
 - **Interview question:** Tell me about a conflict with a colleague or a stakeholder.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 490 (15%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 490 (15%) · [ML](../../docs/coverage/ml.md) 474 (40%), 475 (30%), 489 (12%), 490 (12%)
 
 ### 658 · Leading without a title
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** influence without authority, mentoring, hiring bar, staff-level scope
 - **Interview question:** Tell me about a time you influenced several teams without having authority over them.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 479 (15%), ML 499 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 479 (15%) · [ML](../../docs/coverage/ml.md) 476 (25%), 478 (25%), 499 (6%)
 
 ### 659 · From fog to plan ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ambiguity, prioritisation, scope cut, missed deadline, stopping a project
 - **Interview question:** Tell me about a time you had to narrow down a vague problem.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 469 (25%), DE 141 (10%), ML 488 (10%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 141 (10%) · [AI](../../docs/coverage/ai.md) 469 (25%) · [ML](../../docs/coverage/ml.md) 477 (25%), 479 (20%), 487 (8%), 488 (10%)
 
 ### 660 · Why us?
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** motivation, company mission, customer focus, first ninety days, questions for the interviewer
 - **Interview question:** Why do you want to work here?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 481 (45%), 484 (10%), 493 (8%), 500 (30%)
 
 ### 661 · The recruiter call
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recruiter screen, salary expectation, notice period, career goal, questions for the interviewer
 - **Interview question:** What are your salary expectations?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 484 (35%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 143 (60%), 144 (50%) · [AI](../../docs/coverage/ai.md) 484 (35%), 486 (90%), 487 (80%) · [ML](../../docs/coverage/ml.md) 500 (30%)
 
 ### 662 · Mock: the behavioural round
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** behavioural round, answer length, specificity, self-review of a recording
 - **Interview question:** Tell me about a failure.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

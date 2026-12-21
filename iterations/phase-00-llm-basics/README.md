@@ -10,7 +10,7 @@ Before building anything, you need to be able to talk to a language model and to
 
 **The paper of the phase:** Tom Brown and others, *Language Models are Few-Shot Learners* (2020). The GPT-3 paper: one model, steered only by the text you give it.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -20,6 +20,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** GPU, VRAM, fp16 and bf16, memory bandwidth, virtual environment, lock file, inference
 - **Interview question:** How do you estimate how much GPU memory you need to serve a model?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the model as an API](../../iterations/phase-00-llm-basics/README.md#002--serve-the-model-as-an-api-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 184 (<5%) · [AI](../../docs/coverage/ai.md) 219 (15%), 223 (25%), 243 (10%), 290 (12%) · [ML](../../docs/coverage/ml.md) 175 (12%), 301 (15%)
 
 ### 001 · [Tokens and generation](001-tokens-and-generation.md) ★
@@ -28,6 +29,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** token, tokenizer, BPE, vocabulary, logit, softmax, temperature, top-k, top-p, greedy decoding, sampling, prefill and decode
 - **Interview question:** Explain temperature, top-k and top-p. Which settings would you use to generate SQL?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Text into pieces: BPE by hand](../../iterations/phase-32-tokens-and-attention/README.md#377--text-into-pieces-bpe-by-hand), [Sampling: temperature, top-k and top-p](../../iterations/phase-34-our-own-gpt/README.md#408--sampling-temperature-top-k-and-top-p).
 - **Question bank:** [DE](../../docs/coverage/de.md) 499 (<5%) · [AI](../../docs/coverage/ai.md) 61 (55%), 66 (40%), 67 (25%), 68 (25%), 71 (50%), 72 (25%), 73 (20%), 76 (30%), 83 (45%), 230 (30%) · [ML](../../docs/coverage/ml.md) 209 (15%), 224 (20%), 229 (12%), 233 (6%), 238 (5%), 304 (15%)
 
 ### 002 · Serve the model as an API ★
@@ -36,6 +38,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** API, HTTP, server, OpenAI-compatible API, chat completion, streaming, server-sent events, time to first token
 - **Interview question:** What happens between a request arriving at the server and the first word of the answer coming back?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#248--reuse-the-start-of-the-prompt), [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 217 (30%), 218 (30%) · [ML](../../docs/coverage/ml.md) 305 (12%), 313 (5%)
 
 ### 003 · Messages, roles and the context window ★
@@ -44,6 +47,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** message, role (system, user, assistant), system prompt, chat template, special token, context window, stateless
 - **Interview question:** What does the model actually receive when you send it a prompt?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 67 (25%), 74 (45%), 99 (25%) · [ML](../../docs/coverage/ml.md) 244 (12%)
 
 ### 004 · How a language model works ★
@@ -52,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** next-token prediction, parameter, pretraining, fine-tuning, instruction tuning, transformer, attention, hallucination, open and closed weights
 - **Interview question:** How does a large language model work, and why does it sometimes make things up?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 62 (50%), AI 63 (45%), AI 82 (35%) and 2 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 61 (55%), 62 (50%), 63 (45%), 82 (35%), 83 (45%), 90 (30%), 268 (30%) · [ML](../../docs/coverage/ml.md) 210 (15%), 224 (20%), 240 (15%)
 
 ### 005 · Prompting techniques ★
@@ -60,6 +65,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompt, zero-shot, few-shot, chain of thought, role prompt, delimiter, prompt as code
 - **Interview question:** The model ignores one of your instructions. How do you find out why and fix it?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 95 (45%), AI 97 (35%), AI 102 (25%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 95 (45%), 97 (35%), 102 (25%) · [ML](../../docs/coverage/ml.md) 225 (12%)
 
 ### 006 · Structured output ★
@@ -68,6 +74,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** JSON, schema, JSON mode, constrained decoding, grammar, validation, Pydantic, retry with feedback
 - **Interview question:** How do you get reliable JSON out of a language model?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../../iterations/phase-39-llm-inference/README.md#476--streaming-and-exact-formats).
 - **Question bank:** [DE](../../docs/coverage/de.md) 177 (5%) · [AI](../../docs/coverage/ai.md) 93 (40%), 94 (15%), 263 (5%), 428 (15%), 438 (15%) · [ML](../../docs/coverage/ml.md) 245 (10%)
 
 ### 007 · A client that survives errors ★
@@ -76,6 +83,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, global interpreter lock (GIL)
 - **Interview question:** Write a client for a model API with timeouts, retries and backoff.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/README.md#123--threads-processes-and-async).
 - **Question bank:** [DE](../../docs/coverage/de.md) 163 (10%) · [AI](../../docs/coverage/ai.md) 319 (25%), 365 (20%), 424 (25%), 425 (20%), 426 (15%) · [ML](../../docs/coverage/ml.md) 460 (10%)
 
 ### 008 · Thinking models and choosing a model ★
@@ -84,6 +92,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** reasoning model, test-time compute, thinking tokens, benchmark, model licence, latency, cost per token
 - **Interview question:** How do you choose a model for a product?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/README.md#160--think-first-or-act-first).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 81 (35%), 262 (15%), 360 (35%) · [ML](../../docs/coverage/ml.md) 226 (12%), 235 (15%)
 
 ### 009 · Review: talking to a model ★
@@ -92,6 +101,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** STAR method, elevator pitch
 - **Interview question:** Explain how a language model works to a person with no technical background.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 451 (95%), DE 126 (90%), AI 500 (20%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 126 (90%), 145 (15%) · [AI](../../docs/coverage/ai.md) 451 (95%), 500 (20%) · [ML](../../docs/coverage/ml.md) 165 (15%)
 
 ---

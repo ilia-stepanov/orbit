@@ -12,7 +12,7 @@ A language model does one thing: it guesses the next piece of text, again and ag
 
 **The paper of the phase:** Ashish Vaswani and others, *Attention Is All You Need* (2017).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** language model, next-token prediction, bigram, sampling, negative log-likelihood, baseline
 - **Interview question:** What does a language model predict, and how do you measure how good it is?
+- **In interviews:** none. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 
 ### 377 · Text into pieces: BPE by hand
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** token, tokenizer, vocabulary, byte-pair encoding (BPE), merge rule, encode and decode
 - **Interview question:** Implement the training and the encoding step of a BPE tokenizer.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 105 (12%), ML 76 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 105 (12%) · [ML](../../docs/coverage/ml.md) 76 (8%)
 
 ### 378 · Tokenizers in the wild
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** WordPiece, Unigram tokenizer, vocabulary size, tokens per word, multilingual tokenization, special token, SentencePiece (a library that trains tokenizers)
 - **Interview question:** How do you choose a vocabulary size? Why are language models bad at counting letters?
+- **In interviews:** none. **Can you skip it?** **No**. A later iteration builds on it. Named in [Languages beyond English](../../iterations/phase-36-inside-modern-llms/README.md#436--languages-beyond-english).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 209 (15%), 233 (6%), 238 (5%)
 
 ### 379 · Drill: a calculator from text ★
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tokenizing an expression, operator precedence, stack evaluation, recursion, interpreter
 - **Interview question:** Evaluate an arithmetic expression given as a string.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 27 (8%), ML 29 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 27 (8%), 29 (5%), 52 (4%)
 
 ### 380 · Attention: every piece looks at every piece ★
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** self-attention, query, key and value, attention weight, scaled dot-product attention, scaling by the square root of the dimension
 - **Interview question:** Walk through self-attention step by step. Why do we divide by the square root of the key dimension?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: ML 201 (30%), AI 103 (25%), ML 71 (25%) and 1 more. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 103 (25%) · [ML](../../docs/coverage/ml.md) 71 (25%), 201 (30%), 202 (20%)
 
 ### 381 · Masks: no looking ahead
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** causal mask, padding mask, attention mask, minus infinity before softmax, information leak
 - **Interview question:** Implement causal and padding masks correctly.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 73 (15%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 65 (30%) · [ML](../../docs/coverage/ml.md) 73 (15%)
 
 ### 382 · Many heads ★
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-head attention, head, reshape and transpose, head dimension, output projection
 - **Interview question:** Implement multi-head attention.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 64 (30%), ML 72 (18%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 64 (30%) · [ML](../../docs/coverage/ml.md) 72 (18%)
 
 ### 383 · Where am I? Position ★
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** positional encoding, sinusoidal encoding, learned position embedding, permutation invariance, absolute and relative position
 - **Interview question:** Why does a transformer need positional encodings, and what kinds exist?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 204 (18%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 70 (25%) · [ML](../../docs/coverage/ml.md) 204 (18%)
 
 ### 384 · The transformer block ★
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** transformer block, feed-forward network, residual stream, pre-norm and post-norm, layer stack
 - **Interview question:** Implement a transformer block. What is the difference between pre-norm and post-norm?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 88 (15%), ML 74 (12%), ML 217 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 88 (15%) · [ML](../../docs/coverage/ml.md) 74 (12%), 217 (8%)
 
 ### 385 · A tiny GPT that writes
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** GPT, decoder-only transformer, token embedding, context length, language-model head, training on shifted targets
 - **Interview question:** Explain how a small character-level GPT is trained.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 102 (6%)
 
 ### 386 · Drill: attention from a blank file
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** blank-file exercise, shape annotation, complexity of attention
 - **Interview question:** Implement scaled dot-product attention with a mask.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 104 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 104 (20%)
 
 ### 387 · Review: tokens and attention
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** whiteboard explanation, end-to-end data flow
 - **Interview question:** Explain the transformer architecture from input text to output probabilities.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

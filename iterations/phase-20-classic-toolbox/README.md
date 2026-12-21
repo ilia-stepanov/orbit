@@ -12,7 +12,7 @@ Linear models and trees do most of the work, and the rest of the classic methods
 
 **The paper of the phase:** Leo Breiman, *Statistical Modeling: The Two Cultures* (2001). An argument about what a model is for, still quoted today.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** k-nearest neighbours (KNN), distance metric, lazy learning, curse of dimensionality, feature scaling
 - **Interview question:** Implement KNN with vectorised distances. Why does it work badly in many dimensions?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 131 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 304 (12%) · [ML](../../docs/coverage/ml.md) 84 (12%), 131 (10%)
 
 ### 225 · Naive Bayes ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** bag of words, naive Bayes, conditional independence, Laplace smoothing, generative and discriminative model
 - **Interview question:** What does naive Bayes assume, and what is the difference between a generative and a discriminative model?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 142 (8%), ML 132 (6%), ML 86 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 86 (5%), 132 (6%), 142 (8%)
 
 ### 226 · Margins: the support vector machine
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** support vector machine (SVM), margin, support vector, hinge loss, kernel, kernel trick, RBF kernel
 - **Interview question:** What is the margin of an SVM, and what is the kernel trick?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 130 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 130 (10%)
 
 ### 227 · Drill: the best k with a heap ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** priority queue, quickselect, bucket counting
 - **Interview question:** Find the k most frequent elements of a list.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 5 (14%), ML 7 (9%), DE 172 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 172 (5%) · [ML](../../docs/coverage/ml.md) 5 (14%), 6 (15%), 7 (9%)
 
 ### 228 · K-means ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** clustering, k-means, centroid, k-means++, inertia, elbow method, silhouette score
 - **Interview question:** Implement k-means. How do you choose k, and what can go wrong?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 83 (20%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 83 (20%)
 
 ### 229 · Clusters of other shapes
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Gaussian mixture model, expectation-maximisation, soft assignment, DBSCAN, density, noise point
 - **Interview question:** What are the limits of k-means, and what would you use instead?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 133 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 133 (12%)
 
 ### 230 · PCA by hand
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dimensionality reduction, principal component analysis (PCA), singular value decomposition (SVD), explained variance, projection
 - **Interview question:** Implement PCA with SVD. What do the principal components mean?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 111 (6%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 111 (6%)
 
 ### 231 · Maps of data: t-SNE and UMAP
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** t-SNE, UMAP, perplexity, local and global structure, visualisation, embedding plot
 - **Interview question:** When would you use PCA, and when t-SNE or UMAP?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 134 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 134 (15%)
 
 ### 232 · Unusual things: anomaly detection
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** anomaly detection, z-score, isolation forest, contamination, alert budget, unsupervised learning
 - **Interview question:** How do you detect anomalies when you have no labels?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 157 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 157 (8%)
 
 ### 233 · Forecasting: next week's rides
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** time series, seasonality, trend, lag feature, forecast horizon, backtesting, seasonal naive baseline
 - **Interview question:** How do you forecast demand, and how do you keep the future from leaking into the past?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 158 (10%), 383 (6%)
 
 ### 234 · A range, not one number
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prediction interval, quantile, pinball loss (another name for the quantile loss), coverage, conformal prediction, calibration set
 - **Interview question:** How do you give a prediction together with a range that can be trusted?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 235 · Few labels: let the model ask
 
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** semi-supervised learning, pseudo-label, active learning, uncertainty sampling, human in the loop, labelling budget
 - **Interview question:** You have a small labelling budget. How do you spend it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 159 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 159 (6%), 391 (6%)
 
 ### 236 · Who leaves, and when
@@ -117,6 +129,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** churn, label definition, observation window, survival analysis, censoring, Kaplan-Meier curve, hazard
 - **Interview question:** Design a system that predicts which customers are about to leave.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 381 (6%), ML 163 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 163 (5%), 381 (6%)
 
 ### 237 · Drill: k-means from a blank file
@@ -125,6 +138,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** blank-file exercise, vectorised assignment, convergence test, random restart
 - **Interview question:** Write k-means from scratch.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 304 (12%)
 
 ### 238 · Review: the classic toolbox
@@ -133,6 +147,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model map, rule of thumb, breadth round
 - **Interview question:** You get a new prediction problem. Which model do you try first, and why?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

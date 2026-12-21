@@ -12,7 +12,7 @@ The agent works, but it is one program in which everything is tied together. To 
 
 **The paper of the phase:** Charles Packer and others, *MemGPT: Towards LLMs as Operating Systems* (2023). Memory for an agent, managed the way a computer manages its own.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -23,6 +23,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Tools move from functions inside the agent to MCP servers.
 - **New words:** Model Context Protocol (MCP), host, client, server, tool, resource, prompt, stdio transport
 - **Interview question:** What is MCP, and when would you not use it?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 127 (30%), 128 (20%) · [ML](../../docs/coverage/ml.md) 283 (6%)
 
 ### 240 · MCP over the network
@@ -31,6 +32,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** transport, streamable HTTP, authentication, OAuth, access token, token audience, agent-to-agent protocol (A2A)
 - **Interview question:** How do you secure a remote MCP server?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 129 (10%), 161 (8%)
 
 ### 241 · Short-term memory ★
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** working memory, context window, context rot, compaction, summarisation, sliding window of messages, sub-agent
 - **Interview question:** How do you manage context in a long-running agent?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 92 (20%), 101 (15%), 130 (35%), 157 (20%)
 
 ### 242 · Long-term memory
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** long-term memory, episodic and semantic memory, memory extraction, memory retrieval, forgetting, user profile
 - **Interview question:** Design memory that works across conversations.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 131 (20%)
 
 ### 243 · State and checkpoints
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** state, checkpoint, durable execution, resume, thread, persistence
 - **Interview question:** How do you make a long-running agent survive a crash?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 134 (20%)
 
 ### 244 · Ask a human ★
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** human-in-the-loop, approval, interrupt, irreversible action, autonomy level, escalation
 - **Interview question:** Where do you put a human in the loop, and how do you decide?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 135 (25%), 163 (20%), 164 (15%)
 
 ### 245 · A sandbox for code
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sandbox, code interpreter, container isolation, resource limit, network isolation, untrusted code
 - **Interview question:** How do you run model-generated code safely?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 136 (25%)
 
 ### 246 · Our own loop or a framework?
@@ -80,6 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of LangGraph against the home-made loop. The decision is recorded, whichever way it goes.
 - **New words:** agent framework, LangGraph, graph of nodes, abstraction, lock-in, maintainability
 - **Interview question:** When would you use an agent framework, and when plain code?
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 154 (25%)
 
 ### 247 · A team of agents?
@@ -89,6 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of several cooperating agents. It is rolled back unless it clearly beats the single agent.
 - **New words:** multi-agent system, orchestrator and workers, handoff, supervisor, shared context, coordination cost
 - **Interview question:** When is a multi-agent system worth the extra complexity?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 132 (35%), 133 (20%) · [ML](../../docs/coverage/ml.md) 282 (6%)
 
 ### 248 · Reuse the start of the prompt
@@ -97,6 +106,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompt caching, prefix cache, cache hit, static prefix, cache breakpoint
 - **Interview question:** How does prompt caching work, and how do you structure a prompt to benefit from it?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Cache tricks](../../iterations/phase-39-llm-inference/README.md#481--cache-tricks).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 98 (30%), 231 (15%)
 
 ### 249 · Review: the agent platform ★
@@ -105,6 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** coding agent, computer-use agent, shared platform, disagree and commit
 - **Interview question:** Tell me about a time you disagreed with a decision but committed to it.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 462 (45%), AI 150 (20%), DE 139 (15%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 139 (15%) · [AI](../../docs/coverage/ai.md) 147 (15%), 149 (10%), 150 (20%), 165 (12%), 462 (45%) · [ML](../../docs/coverage/ml.md) 475 (30%)
 
 ---

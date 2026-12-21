@@ -12,7 +12,7 @@ The shop's managers ask questions every day: who are our best sellers, how many 
 
 **The paper of the phase:** Viktor Leis and others, *Efficient Processing of Window Functions in Analytical SQL Queries* (2015). What a database does when you write OVER (...).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** window function, OVER, PARTITION BY, ROW_NUMBER, RANK, DENSE_RANK, ties, top N per group, QUALIFY
 - **Interview question:** Find the top 3 sellers by revenue in each city. What happens when two sellers tie?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 1 (55%), 2 (45%), 3 (40%), 30 (15%), 45 (10%), 59 (5%) · [AI](../../docs/coverage/ai.md) 430 (20%) · [ML](../../docs/coverage/ml.md) 456 (12%), 458 (8%)
 
 ### 039 · Window functions: running totals ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** running total, moving average, window frame, ROWS and RANGE, default frame, FIRST_VALUE and LAST_VALUE, share of total
 - **Interview question:** Calculate a 7-day moving average of revenue. What is the difference between ROWS and RANGE?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 4 (40%), 14 (25%), 21 (20%), 26 (15%), 37 (10%)
 
 ### 040 · Window functions: comparing rows in time ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LAG, LEAD, day-over-day, month-over-month, year-over-year, growth rate
 - **Interview question:** Calculate month-over-month revenue growth.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 5 (40%), 27 (15%), 51 (10%), 52 (5%)
 
 ### 041 · Duplicates and upserts ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** duplicate, deduplication, upsert, MERGE, INSERT ON CONFLICT, row hash, table diff
 - **Interview question:** A table has several versions of each record. Keep only the latest one.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 6 (40%), 28 (15%), 35 (10%)
 
 ### 042 · Product metrics: active users, retention, churn ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** DAU, MAU, stickiness, cohort, retention, churn, histogram
 - **Interview question:** Calculate day-1, day-7 and day-30 retention by signup cohort.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../../iterations/phase-41-candidates/README.md#503--most-popular-and-how-to-keep-score).
 - **Question bank:** [DE](../../docs/coverage/de.md) 11 (30%), 12 (30%), 39 (10%), 41 (10%) · [ML](../../docs/coverage/ml.md) 452 (8%), 457 (10%)
 
 ### 043 · Funnels and pivots ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** funnel, conversion rate, conditional aggregation, CASE WHEN, pivot, ratio of sums, GROUPING SETS, ROLLUP, CUBE
 - **Interview question:** Build a conversion funnel from page view to payment in one query.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 15 (25%), 20 (20%), 31 (15%), 64 (5%), 66 (<5%)
 
 ### 044 · Sessions, streaks and overlaps ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sessionization, gaps and islands, streak, overlapping intervals, concurrent sessions
 - **Interview question:** Find the users who were active on at least three days in a row.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 13 (30%), 22 (20%), 38 (10%), 43 (10%)
 
 ### 045 · Time, dates and missing days ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** date spine, time zone, UTC, as-of join, range join, attribution, first touch and last touch
 - **Interview question:** Report daily orders, including the days that had none.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 23 (15%), 33 (15%), 44 (10%), 56 (5%), 57 (5%)
 
 ### 046 · Messy data in SQL ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** regular expression, JSON, array, UNNEST, LATERAL, median, percentile, standard deviation, outlier, reproducible sampling
 - **Interview question:** Find the median order value per category.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 24 (15%), 29 (15%), 53 (5%), 54 (5%), 55 (5%), 70 (<5%)
 
 ### 047 · Why did the number drop?
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** root cause analysis, segmentation, drill-down, data problem or real change, correlated subquery
 - **Interview question:** A key metric dropped 10% overnight. How do you investigate?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 40 (10%), DE 62 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 40 (10%), 62 (10%)
 
 ### 048 · Review: the SQL round ★
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock interview, root cause, STAR method
 - **Interview question:** Tell me about a time you had to dig deep to find the root cause of a problem.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 494 (30%), DE 138 (20%), DE 242 (20%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 138 (20%), 242 (20%) · [AI](../../docs/coverage/ai.md) 494 (30%) · [ML](../../docs/coverage/ml.md) 480 (15%)
 
 ---

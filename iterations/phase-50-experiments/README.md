@@ -12,7 +12,7 @@ An A/B test looks simple: two groups and a comparison. In practice there are a d
 
 **The paper of the phase:** Alex Deng, Ya Xu, Ron Kohavi and Toby Walker, *Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data* (2013). The CUPED paper.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** experiment design, unit of randomisation, assignment, primary and guardrail metric, experiment duration
 - **Interview question:** How would you A/B test a new ranking model?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 431 (25%)
 
 ### 604 · Is the split broken?
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sample ratio mismatch (SRM), chi-square test, assignment bug, logging loss, experiment health check
 - **Interview question:** What is a sample ratio mismatch, and what causes it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 438 (6%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 438 (6%)
 
 ### 605 · Do not peek
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** peeking, optional stopping, inflated false positive rate, sequential testing, alpha spending
 - **Interview question:** What is wrong with checking an A/B test every day and stopping when it is significant?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 436 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 436 (8%)
 
 ### 606 · Less noise: CUPED
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** variance reduction, CUPED, covariate, pre-experiment data, adjusted metric
 - **Interview question:** What is CUPED, and why does it help?
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 437 (8%)
 
 ### 607 · Ratios are tricky
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ratio metric, unit of analysis, delta method, bootstrap for metrics, dependent observations
 - **Interview question:** How do you compute a confidence interval for a ratio metric such as CTR?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 444 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 444 (5%), 450 (5%)
 
 ### 608 · New and shiny
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** novelty effect, primacy effect, effect over time, long-term holdout
 - **Interview question:** What are novelty and primacy effects, and how do you account for them?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 434 (8%), ML 442 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 434 (8%), 442 (4%)
 
 ### 609 · Users who influence each other
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** network effect, interference, cluster randomisation, switchback test, marketplace experiment
 - **Interview question:** How do you run an experiment when users affect each other?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 435 (8%), ML 443 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 435 (8%), 443 (4%)
 
 ### 610 · Reading a result ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** non-significant result, confidence interval of the effect, multiple metrics, heterogeneous effect, pre-registered decision rule
 - **Interview question:** Your experiment shows no significant difference. What do you conclude?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: ML 440 (8%), ML 441 (6%), ML 445 (4%) and 1 more.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 440 (8%), 441 (6%), 445 (4%), 455 (3%)
 
 ### 611 · Who should get the discount? Uplift
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** uplift, treatment effect for one user, persuadable user, two-model approach, uplift curve, Qini coefficient
 - **Interview question:** How would you decide which users should receive a promotion?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 612 · Two rankers in one list
 
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** interleaving, team-draft interleaving, preference between rankers, sensitivity
 - **Interview question:** What is interleaving, and when is it better than an A/B test?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 353 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 353 (5%)
 
 ### 613 · A bandit or an A/B test?
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** bandit experiment, adaptive allocation, regret and learning, statistical validity
 - **Interview question:** When would you use a bandit and not an A/B test?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 446 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 446 (6%)
 
 ### 614 · When you cannot run a test
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** causal inference, difference-in-differences, parallel trends, control group, observational data
 - **Interview question:** How do you estimate the effect of a change when you cannot run an A/B test?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 454 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 454 (5%)
 
 ### 615 · The one number to steer by
@@ -117,6 +129,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** north-star metric, input metric, counter-metric, gaming a metric
 - **Interview question:** Choose a north-star metric for a marketplace and defend it.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 448 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 448 (8%)
 
 ### 616 · Review: design an experimentation platform ★
@@ -125,6 +138,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** experimentation platform, assignment service, metric pipeline, overlapping experiments
 - **Interview question:** How did you measure the impact of your model?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 495 (35%), ML 390 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 390 (6%), 495 (35%)
 
 ---

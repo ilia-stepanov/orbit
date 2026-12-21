@@ -12,7 +12,7 @@ Orbit, our made-up company, runs an online shop. Every order, customer and payme
 
 **The paper of the phase:** Edgar Codd, *A Relational Model of Data for Large Shared Data Banks* (1970). The paper that invented tables with keys. The first few pages are enough.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** database, table, row, column, primary key, foreign key, CSV, Docker, container, Docker Compose
 - **Interview question:** How do you set up a development environment that works the same on every machine?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 184 (<5%), 334 (5%)
 
 ### 011 · SELECT and the order of execution ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT, aggregate function, COUNT, logical order of execution
 - **Interview question:** What is the difference between WHERE and HAVING?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 8 (30%), 17 (20%), 34 (10%), 69 (10%)
 
 ### 012 · Joins and their traps ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** INNER JOIN, LEFT JOIN, FULL JOIN, CROSS JOIN, self-join, join key, fan-out, UNION and UNION ALL, INTERSECT, EXCEPT
 - **Interview question:** After a join, total revenue doubled. What happened, and how do you fix it?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 7 (35%), 9 (30%), 25 (15%), 32 (15%) · [ML](../../docs/coverage/ml.md) 457 (10%)
 
 ### 013 · NULL: the value that is not there ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** NULL, three-valued logic, IS NULL, COALESCE, NOT IN, NOT EXISTS, anti-join
 - **Interview question:** Find the customers who never placed an order, in three ways. Which way breaks when there are NULLs?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 10 (30%), 18 (20%)
 
 ### 014 · Keys and normal forms
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** primary key, foreign key, normalization of tables, first, second and third normal form, redundancy, update anomaly, denormalization, entity-relationship diagram
 - **Interview question:** Explain the first three normal forms. When would you break them on purpose?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 50 (10%)
 
 ### 015 · Transactions and isolation
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** transaction, ACID, commit, rollback, isolation level, dirty read, non-repeatable read, phantom read, lock, deadlock, MVCC
 - **Interview question:** Explain the isolation levels. What can go wrong at each one?
+- **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 49 (10%), 67 (<5%)
 
 ### 016 · Indexes and query plans ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** index, B-tree, covering index, sequential scan, index scan, EXPLAIN, EXPLAIN ANALYZE, selectivity, query plan
 - **Interview question:** A query is slow. How do you find out why?
+- **In interviews:** high. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 16 (25%), 36 (10%)
 
 ### 017 · CTEs, subqueries and views ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** subquery, correlated subquery, CTE, recursive CTE, temporary table, view, materialized view, stored procedure, user-defined function
 - **Interview question:** When do you use a CTE, a subquery, a temporary table or a view?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#134--many-to-many-and-hierarchies).
 - **Question bank:** [DE](../../docs/coverage/de.md) 19 (20%), 42 (10%), 60 (5%), 65 (<5%)
 
 ### 018 · Drill: count things with Python ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dictionary, hash map, Counter, heap, top-K, big O notation, time and space complexity
 - **Interview question:** Parse this log file and return the ten most frequent IP addresses. What is the complexity?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [How fast is your code?](../../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#227--drill-the-best-k-with-a-heap-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 146 (35%), 147 (25%), 150 (15%), 160 (15%) · [AI](../../docs/coverage/ai.md) 411 (60%), 414 (25%), 444 (40%) · [ML](../../docs/coverage/ml.md) 6 (15%), 9 (12%), 65 (70%)
 
 ### 019 · Review: SQL basics ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** thinking out loud, clarifying question, edge case
 - **Interview question:** Why do you want to work at this company?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 452 (90%), DE 130 (50%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 130 (50%) · [AI](../../docs/coverage/ai.md) 452 (90%) · [ML](../../docs/coverage/ml.md) 481 (45%)
 
 ---

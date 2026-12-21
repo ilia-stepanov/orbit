@@ -12,7 +12,7 @@ Until now data moved once a night. But rides happen all the time, and the busine
 
 **The paper of the phase:** Jay Kreps, Neha Narkhede and Jun Rao, *Kafka: a Distributed Messaging System for Log Processing* (2011).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** append-only log, offset, producer, consumer, sequential write, retention
 - **Interview question:** What is a log, and why is it a good base for a streaming system?
+- **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 339 (15%)
 
 ### 389 · Kafka basics
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Kafka, broker, topic, partition, consumer group, rebalancing, KRaft, throughput
 - **Interview question:** Explain topics, partitions, offsets and consumer groups.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 339 (15%), 351 (5%), 370 (<5%), 371 (5%)
 
 ### 390 · Order and keys
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** message key, partitioner, ordering guarantee, hot partition, global order
 - **Interview question:** How does Kafka guarantee the order of messages?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 340 (10%), DE 378 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 340 (10%), 378 (<5%)
 
 ### 391 · Delivered once, twice or never ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** at-most-once, at-least-once, exactly-once, offset commit, idempotent sink, replay
 - **Interview question:** What do at-least-once and exactly-once mean? How do you get exactly-once results?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 287 (15%), DE 338 (15%), DE 362 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 287 (15%), 338 (15%), 362 (5%)
 
 ### 392 · Safe writing: acknowledgements and transactions
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** acknowledgement (acks), replica, in-sync replica (ISR), idempotent producer, transaction, outbox pattern
 - **Interview question:** What do the acks settings mean, and what can you lose with each?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 343 (10%), DE 344 (5%), DE 367 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 343 (10%), 344 (5%), 367 (<5%)
 
 ### 393 · Falling behind: lag and backpressure
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** consumer lag, backpressure, throughput, scaling consumers, stream monitoring
 - **Interview question:** Consumer lag keeps growing. What do you do?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 342 (10%), DE 350 (5%), DE 364 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 342 (10%), 350 (5%), 364 (5%)
 
 ### 394 · The shape of messages
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** schema registry, Avro, backward and forward compatibility, schema evolution, serialisation
 - **Interview question:** How do you change the schema of a stream without downtime?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 349 (10%), 372 (5%)
 
 ### 395 · Broken messages
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** poison message, dead-letter queue (DLQ), retry topic, skip, error handling
 - **Interview question:** What is a dead-letter queue, and when do you use one?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 352 (10%)
 
 ### 396 · Keeping, cleaning and replaying
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** retention, log compaction, tombstone, replay, reprocessing, tiered storage
 - **Interview question:** What is log compaction, and when is it useful?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 353 (5%), DE 357 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 353 (5%), 357 (5%)
 
 ### 397 · A log or a queue?
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** message queue, RabbitMQ, SQS, Kinesis, Pub/Sub, work queue, publish and subscribe, access control
 - **Interview question:** When would you choose Kafka, and when a message queue such as RabbitMQ or SQS?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 359 (5%), DE 366 (5%), DE 377 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 359 (5%), 366 (5%), 377 (<5%)
 
 ### 398 · Review: streaming basics ★
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** throughput estimate, partition count, ingestion design, ownership
 - **Interview question:** Tell me about a time you took ownership of a problem outside your area.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 496 (30%), DE 252 (25%), DE 245 (15%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 245 (15%), 252 (25%), 267 (10%), 275 (5%) · [AI](../../docs/coverage/ai.md) 496 (30%)
 
 ---

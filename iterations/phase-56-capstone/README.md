@@ -12,7 +12,7 @@ The product is built. This last phase closes the loop and prepares you to presen
 
 **The paper of the phase:** Your own project. Write its results as a two-page paper: the question, the method, the numbers, what did not work.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data flywheel, feedback loop, continuous improvement, trace mining, release cycle
 - **Interview question:** How does your system get better over time?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 187 (20%), 279 (15%)
 
 ### 664 · A clean start on an empty machine
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** one-command start, service dependencies, health check, sample data, dead code
 - **Interview question:** How would a new colleague start your whole system on their first day?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 665 · The demo page
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** demo, web front end, API gateway, end-to-end request, first impression
 - **Interview question:** Show me your project working.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 666 · The final benchmark
 
@@ -44,6 +47,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** benchmark table, baseline, before and after, reproducible measurement, like-for-like comparison, confidence interval, honest reporting
 - **Interview question:** Show me the numbers of your project. Which one are you least sure about?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 482 (40%)
 
 ### 667 · The write-up
@@ -52,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** README, architecture diagram, quick start, results section, honest limitations
 - **Interview question:** Give me a two-minute tour of your project.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 668 · Decisions that aged well, and badly
 
@@ -59,6 +64,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** decision record, hindsight, lesson learned, reversal
 - **Interview question:** Tell me about an architecture decision that aged badly.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 498 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 457 (50%), 498 (20%) · [ML](../../docs/coverage/ml.md) 496 (30%)
 
 ### 669 · The project deep dive
@@ -67,6 +73,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** project deep dive, layers of detail, ablation, impact, hindsight
 - **Interview question:** Tell me about your most significant machine learning project.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 499 (25%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 127 (70%) · [AI](../../docs/coverage/ai.md) 454 (60%), 499 (25%) · [ML](../../docs/coverage/ml.md) 471 (75%)
 
 ### 670 · Mock interview: data engineering
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock interview, interview loop, self-assessment, weak spot
 - **Interview question:** Walk me through the data platform you built, from source to dashboard.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 241 (30%), 251 (25%)
 
 ### 671 · Mock interview: AI engineering
@@ -83,6 +91,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock interview, interview loop, self-assessment, weak spot
 - **Interview question:** Tell me about something you built with AI outside work.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 483 (25%), AI 473 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 473 (12%), 483 (25%)
 
 ### 672 · Mock interview: ML engineering, part one
@@ -91,6 +100,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** interview loop, coding round, ML coding round, scoring checklist
 - **Interview question:** Two coding rounds in a row: an algorithm task, then attention from a blank file.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 673 · Mock interview: ML engineering, part two
 
@@ -98,6 +108,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, behavioural round, debrief, weak spots
 - **Interview question:** A design round, then a behavioural round: how did each go, and why?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 674 · Review: what next
 
@@ -105,6 +116,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** spaced repetition, target company loop, gap list, next steps
 - **Interview question:** What would you add to this project next, and why?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

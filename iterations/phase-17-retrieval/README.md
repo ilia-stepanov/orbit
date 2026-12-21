@@ -12,7 +12,7 @@ The first search engine you built finds text with a similar meaning. It fails on
 
 **The paper of the phase:** Stephen Robertson and Hugo Zaragoza, *The Probabilistic Relevance Framework: BM25 and Beyond* (2009). Where the keyword formula comes from. Read the first sections.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** keyword search, inverted index, term frequency, inverse document frequency, BM25, sparse vector, SPLADE
 - **Interview question:** When does keyword search beat vector search?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 6 (45%), AI 47 (8%), AI 53 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 6 (45%), 47 (8%), 53 (8%)
 
 ### 187 · Hybrid search
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** hybrid search, dense and sparse retrieval, score fusion, reciprocal rank fusion (RRF), weighting
 - **Interview question:** How do you combine keyword search and vector search?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 486 (<5%) · [AI](../../docs/coverage/ai.md) 7 (40%) · [ML](../../docs/coverage/ml.md) 269 (15%)
 
 ### 188 · Reranking ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** reranker, bi-encoder, cross-encoder, two-stage retrieval, late interaction (ColBERT), lost in the middle
 - **Interview question:** What does a cross-encoder reranker add, and what does it cost?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Learning inside the prompt](../../iterations/phase-36-inside-modern-llms/README.md#435--learning-inside-the-prompt).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 8 (40%), 9 (25%), 25 (25%), 32 (8%) · [ML](../../docs/coverage/ml.md) 239 (8%), 270 (15%)
 
 ### 189 · Choosing an embedding model ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding model, MTEB benchmark, vector dimension, Matryoshka embedding, multilingual model, vector quantization
 - **Interview question:** How do you choose an embedding model?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 10 (35%), AI 45 (15%), ML 268 (12%) and 2 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 10 (35%), 44 (10%), 45 (15%) · [ML](../../docs/coverage/ml.md) 268 (12%), 299 (4%)
 
 ### 190 · How vector indexes work ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** approximate nearest neighbour (ANN), HNSW, IVF, product quantization, recall and latency trade-off, index build time
 - **Interview question:** How do HNSW and IVF work?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [K-means](../../iterations/phase-20-classic-toolbox/README.md#228--k-means-).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 12 (30%) · [ML](../../docs/coverage/ml.md) 106 (4%), 271 (15%)
 
 ### 191 · pgvector or a vector database?
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of a dedicated vector database next to pgvector. The decision is recorded, whichever way it goes.
 - **New words:** vector database, Qdrant, filtered search, memory per vector, sharding, operational cost
 - **Interview question:** How would you scale a RAG system to more than ten million documents?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 479 (5%) · [AI](../../docs/coverage/ai.md) 22 (35%), 46 (15%)
 
 ### 192 · Search that respects permissions
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** access control list (ACL), permission filter, pre-filtering and post-filtering, data leakage
 - **Interview question:** How do you prevent a RAG system from showing users documents they may not see?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 485 (<5%) · [AI](../../docs/coverage/ai.md) 43 (25%) · [ML](../../docs/coverage/ml.md) 291 (10%)
 
 ### 193 · Rewrite the question
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query rewriting, query expansion, multi-query, HyDE (hypothetical document embeddings), decomposition
 - **Interview question:** What is query rewriting, and when does it help?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 21 (25%), ML 277 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 21 (25%) · [ML](../../docs/coverage/ml.md) 277 (8%)
 
 ### 194 · Smarter chunks
@@ -87,6 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** contextual retrieval, parent-child chunks, late chunking, near-duplicate, deduplication, recency, document version
 - **Interview question:** How do you keep the context that is lost when a document is cut into chunks?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 31 (15%), AI 57 (12%), AI 42 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 31 (15%), 42 (10%), 57 (12%)
 
 ### 195 · Hard documents: PDFs with tables
@@ -95,6 +104,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** PDF parsing, layout, OCR (optical character recognition), table extraction, Markdown conversion, document parser
 - **Interview question:** How do you process large PDFs with tables and scanned pages?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 484 (<5%) · [AI](../../docs/coverage/ai.md) 5 (35%)
 
 ### 196 · Follow-up questions and multi-step questions ★
@@ -103,6 +113,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** conversational RAG, history condensation, multi-hop question, iterative retrieval, knowledge graph, GraphRAG
 - **Interview question:** How do you handle follow-up questions in a RAG chat?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 29 (20%), 30 (20%), 36 (20%) · [ML](../../docs/coverage/ml.md) 278 (5%)
 
 ### 197 · Drill: the best snippet (sliding window) ★
@@ -111,6 +122,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sliding window, two pointers, substring, window invariant, O(n) time
 - **Interview question:** Find the shortest substring that contains all the given characters.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 418 (25%), ML 10 (10%), ML 11 (7%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 418 (25%) · [ML](../../docs/coverage/ml.md) 1 (10%), 10 (10%), 11 (7%), 33 (6%), 34 (6%)
 
 ### 198 · Review: retrieval ★
@@ -119,6 +131,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** latency budget, cost per query, per-stage evaluation, lessons learned
 - **Interview question:** Tell me about a failure and what you learned from it.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 461 (60%), DE 131 (35%), AI 38 (30%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 131 (35%) · [AI](../../docs/coverage/ai.md) 35 (12%), 38 (30%), 39 (30%), 369 (30%), 457 (50%), 461 (60%)
 
 ---

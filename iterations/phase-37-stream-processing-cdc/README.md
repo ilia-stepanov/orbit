@@ -12,7 +12,7 @@ Moving events is half of streaming. The other half is computing on them while th
 
 **The paper of the phase:** Tyler Akidau and others, *The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing* (2015). Event time, windows and watermarks in one paper.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** event time, processing time, out-of-order event, late event, watermark, allowed lateness
 - **Interview question:** What is the difference between event time and processing time? What is a watermark?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 336 (15%), DE 337 (15%), DE 356 (5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 336 (15%), 337 (15%), 356 (5%), 365 (<5%)
 
 ### 440 · Flink, Spark Structured Streaming or Kafka Streams?
@@ -31,6 +32,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Stream processing moves from hand-written consumers to a stream processing engine, chosen by measurement.
 - **New words:** Apache Flink, Spark Structured Streaming, Kafka Streams, micro-batch, continuous processing, Flink SQL
 - **Interview question:** Compare Flink, Spark Structured Streaming and Kafka Streams.
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 345 (10%), 368 (<5%), 373 (5%)
 
 ### 441 · Windows
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** window, tumbling window, sliding window, session window, trigger, output mode
 - **Interview question:** Explain tumbling, sliding and session windows.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 341 (10%), 354 (5%), 363 (5%)
 
 ### 442 · State and checkpoints in a stream
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** state, state store, RocksDB, checkpoint, savepoint, state time to live, stateful upgrade
 - **Interview question:** How does a streaming job recover its state after a failure?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 355 (5%), DE 374 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 346 (10%), 355 (5%), 374 (<5%)
 
 ### 443 · Remove duplicates from a stream
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** deduplication, event id, bounded state, time to live, Bloom filter, idempotent write
 - **Interview question:** How do you deduplicate events at scale?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 265 (10%), 347 (10%)
 
 ### 444 · Joining streams
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** stream-stream join, stream-table join, join window, temporal join, enrichment
 - **Interview question:** How do you join two streams?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 348 (5%), 369 (<5%)
 
 ### 445 · Change data capture
@@ -72,6 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Nightly full copies of the shop's database are replaced by change data capture with Debezium, a tool that reads a database's journal of changes.
 - **New words:** change data capture (CDC), Debezium, write-ahead log, change event, initial snapshot, delete event, event sourcing
 - **Interview question:** How does change data capture work, and what can go wrong?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 259 (15%), 358 (10%), 376 (<5%)
 
 ### 446 · From changes to history
@@ -80,6 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** changelog, upsert stream, type 2 history, out-of-order change, merge
 - **Interview question:** How do you build a type 2 history table from a CDC stream?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 116 (10%)
 
 ### 447 · Streams into the lakehouse
@@ -88,6 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** streaming sink, commit interval, small files, compaction, concurrent writers, exactly-once sink
 - **Interview question:** What problems appear when a stream writes into a lakehouse table?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 360 (5%), 455 (<5%)
 
 ### 448 · Testing and paying for streams
@@ -96,6 +105,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** test harness, recorded stream, always-on cost, freshness requirement, cost of streaming and of batch
 - **Interview question:** When is streaming not worth its cost?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 281 (10%), 379 (<5%), 380 (<5%), 419 (5%)
 
 ### 449 · Lambda, then Kappa
@@ -105,6 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The two parallel pipelines (Lambda) are replaced by a single streaming pipeline that can replay history (Kappa).
 - **New words:** Lambda architecture, Kappa architecture, batch layer, speed layer, reprocessing by replay
 - **Interview question:** Compare the Lambda and Kappa architectures.
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 255 (20%), 273 (10%)
 
 ### 450 · Answers in under a second: a serving store
@@ -114,6 +125,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** ClickHouse is added as a serving store next to the lakehouse.
 - **New words:** serving layer, real-time OLAP, ClickHouse, Druid, Pinot, materialized view, pre-aggregation, counter
 - **Interview question:** Design a dashboard that shows data less than a minute old.
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 258 (15%), 269 (5%), 282 (5%), 283 (5%), 361 (5%)
 
 ### 451 · Review: streaming design
@@ -122,6 +134,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** real-time design, surge pricing, fraud detection, attribution
 - **Interview question:** Tell me about a time when data changed your mind.
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Design: prices that move](../../iterations/phase-53-ml-system-design/README.md#640--design-prices-that-move).
 - **Question bank:** [DE](../../docs/coverage/de.md) 246 (10%), 261 (10%), 262 (10%), 274 (5%) · [AI](../../docs/coverage/ai.md) 481 (25%)
 
 ---

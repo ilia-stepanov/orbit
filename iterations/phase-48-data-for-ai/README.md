@@ -12,7 +12,7 @@ An AI system is only as good as the data behind it, and keeping that data correc
 
 **The paper of the phase:** Nithya Sambasivan and others, *'Everyone wants to do the model work, not the data work': Data Cascades in High-Stakes AI* (2021).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ingestion pipeline, document lineage, chunk provenance, text quality check, batch and streaming ingestion
 - **Interview question:** Design the ingestion pipeline for a RAG system.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 500 (<5%) · [AI](../../docs/coverage/ai.md) 398 (15%), 399 (10%)
 
 ### 589 · Fresh knowledge: updates and deletes
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** incremental indexing, content hash, change detection, stale embedding, tombstone, index freshness
 - **Interview question:** How do you keep a vector index fresh when documents change?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 487 (<5%) · [AI](../../docs/coverage/ai.md) 23 (30%)
 
 ### 590 · Change the embedding model without downtime
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The search index moves to a new embedding model through a parallel index and a single switch.
 - **New words:** re-embedding, backfill, dual index, shadow index, cutover, rollback, index version
 - **Interview question:** How do you migrate to a new embedding model without downtime?
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 480 (5%) · [AI](../../docs/coverage/ai.md) 24 (15%) · [ML](../../docs/coverage/ml.md) 424 (4%)
 
 ### 591 · Keep permissions in step
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** permission sync, access control list, group membership, propagation delay, security trimming
 - **Interview question:** How do you keep document permissions in a search index up to date?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 485 (<5%) · [AI](../../docs/coverage/ai.md) 58 (10%)
 
 ### 592 · A language model inside a pipeline
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** batch inference, cost per row, throughput, result cache, sampling for quality, structured extraction
 - **Interview question:** You need to run a language model over a hundred million rows. How do you do it without wasting money?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 489 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 489 (5%)
 
 ### 593 · Labels and human review
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** labelling, annotation guideline, inter-annotator agreement, review queue, active learning, gold label
 - **Interview question:** How do you build a data labelling pipeline?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 497 (<5%) · [ML](../../docs/coverage/ml.md) 391 (6%)
 
 ### 594 · Review: data for AI
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data platform for machine learning, trade-off, bias for action
 - **Interview question:** Tell me about a time you had to act quickly without complete information.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 247 (10%), DE 248 (10%), DE 280 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 247 (10%), 248 (10%), 280 (5%)
 
 ---

@@ -12,7 +12,7 @@ In real projects the model is rarely what holds you back: the data is. Raw table
 
 **The paper of the phase:** Liudmila Prokhorenkova and others, *CatBoost: unbiased boosting with categorical features* (2018). Read it for the leak hidden inside target encoding.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** categorical feature, one-hot encoding, cardinality, hashing trick, target encoding, out-of-fold encoding, smoothing
 - **Interview question:** How do you encode a categorical feature with thousands of values, and where is the leakage risk?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 135 (18%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 135 (18%)
 
 ### 179 · Gaps and wild values ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** missing value, imputation, missing indicator, outlier, clipping, robust scaling, log transform
 - **Interview question:** How do you handle missing values and outliers?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 136 (15%), ML 137 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 136 (15%), 137 (10%)
 
 ### 180 · Features from time and place
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature engineering, cyclical feature, haversine distance, taxi zone, estimated time of arrival (ETA)
 - **Interview question:** Which features would you build to predict the duration of a ride?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 181 · SQL for features
 
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature query, join, group by, window function, lag and lead, rolling window, top N per group, leakage from the future
 - **Interview question:** Write a query that gives, for every order, the number of orders the same customer placed in the seven days before it.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 456 (12%), 458 (8%)
 
 ### 182 · Duplicates at scale
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** deduplication, hash, near-duplicate, MinHash, locality-sensitive hashing, union-find, connected components
 - **Interview question:** How do you remove duplicates from a dataset of a billion rows?
+- **In interviews:** low. **Can you skip it?** **No**. A later iteration builds on it. Named in [Identity resolution](../../iterations/phase-51-platform-at-scale/README.md#621--identity-resolution).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 61 (6%), 466 (5%)
 
 ### 183 · Check the data before the model sees it
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data validation, schema, range check, null rate, distribution check, fail fast
 - **Interview question:** How do you validate data quality in a training pipeline?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 416 (8%)
 
 ### 184 · Wrong labels
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** label noise, annotation error, confident learning, loss-based filtering, label audit
 - **Interview question:** How do you train a model when some of the labels are wrong?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 315 (8%), ML 160 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 315 (8%) · [ML](../../docs/coverage/ml.md) 160 (8%)
 
 ### 185 · Review: design the arrival-time service
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, latency requirement, feature freshness, fallback prediction
 - **Interview question:** Design a system that predicts the arrival time of a ride or a delivery.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 373 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 373 (6%)
 
 ---

@@ -12,7 +12,7 @@ A recommender is not a model that you train once. It shapes what people see, wha
 
 **The paper of the phase:** Zhe Zhao and others, *Recommending What Video to Watch Next: A Multitask Ranking System* (2019).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -23,6 +23,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Recommendations in the shop: the list of best-sellers is replaced by a two-stage system of candidates and a ranker.
 - **New words:** end-to-end recommender, stage timeout, fallback list, service composition
 - **Interview question:** Walk me through one request to your recommender, from the click to the list.
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 537 · The same features in training and in serving
 
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature logging, point of serving, feature consistency check, skew report
 - **Interview question:** How do you keep features consistent between training and serving?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 363 (8%)
 
 ### 538 · Nobody knows the newcomer: cold start ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cold start, new user and new item, content features, prior, onboarding signal, warm-up
 - **Interview question:** How do you recommend for a new user, and how do you recommend a new item?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 335 (25%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 335 (25%)
 
 ### 539 · Try new things: bandits
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** exploration and exploitation, multi-armed bandit, epsilon-greedy, upper confidence bound (UCB), Thompson sampling, regret
 - **Interview question:** How do you balance exploration and exploitation in a recommender?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [A bandit or an A/B test?](../../iterations/phase-50-experiments/README.md#613--a-bandit-or-an-ab-test).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 336 (15%)
 
 ### 540 · The rich get richer: feedback loops
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feedback loop, popularity bias, exposure, simulation of a recommender, degenerate loop
 - **Interview question:** How does a recommender create a feedback loop, and how do you limit it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 341 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 341 (10%)
 
 ### 541 · Not ten of the same
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** re-ranking, diversity, maximal marginal relevance (MMR), freshness, business rule, slate
 - **Interview question:** How do you add diversity and freshness to recommendations?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 340 (12%)
 
 ### 542 · Hide this: negative signals
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** negative feedback, skip, hide, explicit and implicit negative, label design
 - **Interview question:** How do you use negative signals such as skips and hides?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 350 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 350 (6%)
 
 ### 543 · Clicks today or customers next year?
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** long-term value, short-term proxy, clickbait, retention signal, surrogate metric
 - **Interview question:** How do you optimise for long-term value and not only for clicks?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 351 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 351 (8%)
 
 ### 544 · Judging a new recommender from old logs
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** counterfactual evaluation, logging policy, propensity, inverse propensity scoring (IPS), off-policy estimate, variance of the estimate
 - **Interview question:** How do you evaluate a new ranking policy from logged data?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 354 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 354 (6%)
 
 ### 545 · Fresh signals
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** real-time feature, session feature, feature freshness, online learning, incremental update
 - **Interview question:** When do you need real-time features or online learning?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 349 (8%), DE 494 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 494 (<5%) · [ML](../../docs/coverage/ml.md) 349 (8%)
 
 ### 546 · Fair to sellers
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** exposure fairness, provider-side fairness, Gini coefficient, fairness constraint, trade-off curve
 - **Interview question:** How do you measure and improve the fairness of exposure in a recommender?
+- **In interviews:** low. **Can you skip it?** **No**. A later iteration builds on it. Named in [Two sides of a marketplace](../../iterations/phase-45-search-and-ads/README.md#563--two-sides-of-a-marketplace).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 364 (4%)
 
 ### 547 · Language models in recommendations
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** text embedding as a feature, LLM reranker, semantic ID, generative retrieval, generative recommendation
 - **Interview question:** How can language models be used in a recommender system?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 360 (6%), ML 359 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 359 (4%), 360 (6%)
 
 ### 548 · Recommendations by push
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** notification ranking, send-time optimisation, notification fatigue, opt-out rate, volume cap
 - **Interview question:** Design a system that decides which notification to send to a user, and when.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 357 (6%), ML 386 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 357 (6%), 386 (4%)
 
 ### 549 · Drill: group and count
@@ -126,6 +139,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** hash key, frequency count, greedy scheduling, cooldown, most frequent first
 - **Interview question:** Group the words that are anagrams of each other.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 36 (6%), ML 46 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 36 (6%), 46 (5%)
 
 ### 550 · Review: design a video feed ★
@@ -134,6 +148,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, feed ranking, engagement and satisfaction, cold start in the design
 - **Interview question:** Design the recommendation system for a short-video feed.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 366 (25%), ML 367 (20%), ML 375 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 366 (25%), 367 (20%), 375 (12%)
 
 ---

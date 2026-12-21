@@ -12,7 +12,7 @@ You have used databases as boxes with a query language. In this phase you look i
 
 **The paper of the phase:** Patrick O'Neil and others, *The Log-Structured Merge-Tree (LSM-Tree)* (1996). The idea inside most databases that are built for writing.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** page, block, B-tree, node, fan-out, tree height, point lookup, range scan
 - **Interview question:** How does a B-tree index work?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 16 (25%), 36 (10%)
 
 ### 518 · LSM trees: built for writing
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LSM tree, memtable, sorted string table (SSTable), compaction, write amplification, Bloom filter, RocksDB
 - **Interview question:** Compare B-trees with LSM trees.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 288 (10%), 346 (10%)
 
 ### 519 · The write-ahead log
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** write-ahead log (WAL), durability, crash recovery, fsync, redo, checkpoint
 - **Interview question:** What is a write-ahead log, and what is it for?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 49 (10%), 67 (<5%)
 
 ### 520 · Join algorithms by hand
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** nested loop join, hash join, sort-merge join, build side and probe side, memory limit
 - **Interview question:** How does a hash join work? When is a sort-merge join better?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 174 (10%), 189 (25%)
 
 ### 521 · The query optimizer
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query optimizer, cost model, table statistics, cardinality estimate, join order, selectivity, histogram
 - **Interview question:** How does a database decide how to run a query?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 36 (10%), 401 (10%)
 
 ### 522 · Why columnar engines are fast
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** vectorised execution, batch of values, CPU cache, SIMD, compression, massively parallel processing (MPP), micro-partition, distribution key, slot
 - **Interview question:** Why are columnar databases fast for analytics?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: DE 443 (10%), DE 444 (5%), DE 445 (5%) and 3 more. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 68 (<5%), 443 (10%), 444 (5%), 445 (5%), 446 (5%), 452 (5%)
 
 ### 523 · Counting roughly, but fast
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** approximate counting, HyperLogLog, count-min sketch, heavy hitters, error bound, probabilistic data structure
 - **Interview question:** How does an approximate count of distinct values work?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Drill: heavy hitters in a stream](../../iterations/phase-47-feature-platform/README.md#582--drill-heavy-hitters-in-a-stream).
 - **Question bank:** [DE](../../docs/coverage/de.md) 46 (10%), 227 (5%) · [ML](../../docs/coverage/ml.md) 56 (6%)
 
 ### 524 · Review: inside the database
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query lifecycle, parsing, planning, execution, technical debt
 - **Interview question:** How do you decide between paying off technical debt and building new features?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 477 (25%), DE 243 (15%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 243 (15%) · [AI](../../docs/coverage/ai.md) 477 (25%)
 
 ---

@@ -12,7 +12,7 @@ A model that is right 97% of the time can be useless, and a model that looks bri
 
 **The paper of the phase:** Shachar Kaufman and others, *Leakage in Data Mining: Formulation, Detection, and Avoidance* (2012). How the answer sneaks into the data, with real competition stories.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** confusion matrix, true and false positive, true and false negative, precision, recall, F1 score
 - **Interview question:** When do you care about precision, and when about recall?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 120 (30%), AI 295 (25%), ML 94 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 295 (25%) · [ML](../../docs/coverage/ml.md) 94 (12%), 120 (30%)
 
 ### 095 · The threshold is a business decision
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** decision threshold, cost of an error, cost matrix, expected cost, operating point
 - **Interview question:** How do you choose the decision threshold when the two kinds of mistake have different costs?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 164 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 164 (8%)
 
 ### 096 · ROC-AUC by hand
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ROC curve, true positive rate, false positive rate, area under the curve (AUC), ranking quality
 - **Interview question:** Compute ROC-AUC from a list of scores and labels. What does the number mean?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 93 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 93 (12%)
 
 ### 097 · ROC or precision-recall? ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** precision-recall curve, PR-AUC, average precision, base rate, imbalanced data
 - **Interview question:** When is PR-AUC a better choice than ROC-AUC?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 121 (25%), AI 309 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 309 (10%) · [ML](../../docs/coverage/ml.md) 121 (25%)
 
 ### 098 · Rare classes ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** class imbalance, class weight, oversampling and undersampling, SMOTE, prior shift, threshold moving
 - **Interview question:** How do you handle a dataset in which only 1% of the examples are positive?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 119 (35%), AI 301 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 301 (12%) · [ML](../../docs/coverage/ml.md) 119 (35%)
 
 ### 099 · Is 70% really 70%? Calibration
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** calibration, reliability diagram, expected calibration error, Platt scaling, isotonic regression, Brier score
 - **Interview question:** What is calibration, and how do you fix a model that is badly calibrated?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 139 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 139 (15%)
 
 ### 100 · An honest exam: validation ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** validation set, k-fold cross-validation, stratified split, time-based split, group split, holdout
 - **Interview question:** How do you validate a model when the data has a time order or repeated users?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 123 (25%), AI 300 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 300 (12%) · [ML](../../docs/coverage/ml.md) 123 (25%)
 
 ### 101 · Leakage: when the answer hides in the data ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data leakage, target leakage, train-test contamination, feature available at prediction time, too-good-to-be-true check
 - **Interview question:** What is data leakage? Give examples and say how you would detect it.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 122 (25%), AI 297 (12%), DE 478 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 478 (5%) · [AI](../../docs/coverage/ai.md) 297 (12%) · [ML](../../docs/coverage/ml.md) 122 (25%)
 
 ### 102 · Overfitting, bias and variance ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** underfitting, overfitting, bias, variance, learning curve, model capacity, generalisation gap
 - **Interview question:** How do you tell whether a model suffers from high bias or high variance, and what do you do in each case?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 116 (40%), ML 117 (35%), AI 294 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 294 (20%) · [ML](../../docs/coverage/ml.md) 116 (40%), 117 (35%)
 
 ### 103 · Drill: binary search without mistakes ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** binary search, loop invariant, boundary condition, search on the answer, rotated array
 - **Interview question:** Search for a value in a sorted array that has been rotated.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 441 (15%), ML 30 (8%), ML 31 (7%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 171 (5%) · [AI](../../docs/coverage/ai.md) 441 (15%) · [ML](../../docs/coverage/ml.md) 30 (8%), 31 (7%), 64 (6%)
 
 ### 104 · Drill: metrics from a blank file
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** blank-file exercise, tie handling, sorting by score, cumulative counts
 - **Interview question:** Write a function that returns precision, recall and F1 for a given threshold.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 105 · Review: measuring models
 
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** robustness, distribution shift, slice analysis, error analysis, uncertainty
 - **Interview question:** Beyond accuracy, how do you evaluate a model before you trust it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 200 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 200 (8%)
 
 ---

@@ -12,7 +12,7 @@ The transformer of 2017 and the models of today differ in a dozen details, and i
 
 **The paper of the phase:** Jianlin Su and others, *RoFormer: Enhanced Transformer with Rotary Position Embedding* (2021).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** rotary position embedding (RoPE), relative position, rotation of vector pairs, ALiBi, context extension, RoPE scaling
 - **Interview question:** Implement RoPE. Why is it preferred over learned absolute positions?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 221 (6%), ML 101 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 70 (25%) · [ML](../../docs/coverage/ml.md) 101 (5%), 221 (6%)
 
 ### 424 · A modern block
@@ -31,6 +32,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Our GPT block: learned positions, LayerNorm and a GELU feed-forward layer are replaced by RoPE, RMSNorm and SwiGLU.
 - **New words:** RMSNorm, SwiGLU, gated feed-forward layer, role of the feed-forward network, ablation
 - **Interview question:** What is the role of the feed-forward layer in a transformer block?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 86 (10%), 87 (8%) · [ML](../../docs/coverage/ml.md) 218 (6%)
 
 ### 425 · Fewer heads to remember: grouped attention
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-head attention (MHA), multi-query attention (MQA), grouped-query attention (GQA), latent attention (MLA), KV cache size
 - **Interview question:** Compare multi-head, multi-query and grouped-query attention.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 79 (15%), ML 206 (15%), AI 111 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 79 (15%), 111 (5%) · [ML](../../docs/coverage/ml.md) 206 (15%)
 
 ### 426 · Attention is quadratic ★
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** quadratic cost, sliding-window attention, sparse attention, FlashAttention, memory traffic, long context
 - **Interview question:** Attention costs O(n²). What are the ways to handle long contexts?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 77 (25%), AI 78 (20%), ML 207 (18%) and 2 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 77 (25%), 78 (20%) · [ML](../../docs/coverage/ml.md) 207 (18%), 208 (15%), 222 (6%)
 
 ### 427 · Keeping a big run stable
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** loss spike, logit growth, QK-norm, z-loss, training stability, update size
 - **Interview question:** The loss of a large run suddenly spikes. What could cause it, and how do you make training more stable?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 216 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 216 (6%)
 
 ### 428 · The second big run
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** like-for-like comparison, training budget, ablation at full scale, model version
 - **Interview question:** How do you prove that a change to the architecture really helped?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 429 · Three shapes of transformer ★
 
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** encoder-only model, decoder-only model, encoder-decoder model, masked language modelling (MLM), BERT, bidirectional attention
 - **Interview question:** Compare encoder-only, decoder-only and encoder-decoder models. When would you use each?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 203 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 65 (30%) · [ML](../../docs/coverage/ml.md) 203 (20%), 210 (15%)
 
 ### 430 · Mixture of experts
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mixture of experts (MoE), router, top-k routing, load balancing loss, sparse activation
 - **Interview question:** How does a mixture-of-experts layer work, and why does routing need balancing?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 80 (25%), ML 214 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 80 (25%) · [ML](../../docs/coverage/ml.md) 214 (12%)
 
 ### 431 · Beyond attention, and below sixteen bits
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** state-space model, Mamba, linear-time sequence model, selective state, FP8 training, number format support
 - **Interview question:** How do state-space models such as Mamba compare with transformers?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 223 (5%), ML 242 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 223 (5%), 242 (5%)
 
 ### 432 · Pictures for a language model ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** vision transformer (ViT), patch, inductive bias, vision encoder, projector, multimodal model
 - **Interview question:** How does a vision transformer work, and how is an image fed into a language model?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Documents with pictures](../../iterations/phase-40-product/README.md#498--documents-with-pictures-).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 189 (5%), 190 (6%), 228 (8%)
 
 ### 433 · Why models make things up
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** calibration of a language model, abstention, grounding, training data gap
 - **Interview question:** Why do language models hallucinate, and how do you reduce it?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 224 (20%)
 
 ### 434 · Looking inside: what the layers know
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** interpretability, attention pattern, logit lens, probe, ablation, induction head
 - **Interview question:** How would you find out which part of a model is responsible for a behaviour?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 112 (5%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 112 (5%)
 
 ### 435 · Learning inside the prompt
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** in-context learning, chain of thought, prompt position
 - **Interview question:** What is in-context learning? What is the 'lost in the middle' effect?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 225 (12%), 239 (8%)
 
 ### 436 · Languages beyond English
@@ -126,6 +139,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multilingual model, dialect, low-resource language, script, Arabic language models (Jais, Falcon), evaluation by language
 - **Interview question:** What is hard about building a language model for Arabic?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 234 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 234 (3%)
 
 ### 437 · Benchmarks and their traps
@@ -134,6 +148,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** benchmark, MMLU, HumanEval, benchmark contamination, saturation, held-out test
 - **Interview question:** What are the limits of benchmarks such as MMLU and HumanEval?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 230 (6%), 294 (8%)
 
 ### 438 · Review: inside modern language models
@@ -142,6 +157,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** config reading, architecture review, design choice and alternative
 - **Interview question:** Here is the config of a modern language model. Explain the choices in it.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

@@ -12,7 +12,7 @@ A model starts to age on the day it is released. The world it learned from moves
 
 **The paper of the phase:** João Gama and others, *A Survey on Concept Drift Adaptation* (2014).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model monitoring, service metric, data metric, prediction distribution, outcome metric, dashboard
 - **Interview question:** Which metrics do you monitor for a model in production?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 402 (18%)
 
 ### 596 · The world moved: drift by hand ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data drift, concept drift, population stability index (PSI), Kolmogorov-Smirnov test, reference window
 - **Interview question:** What is the difference between data drift and concept drift, and how do you detect them?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [DE](../../docs/coverage/de.md) 422 (<5%), 488 (5%) · [AI](../../docs/coverage/ai.md) 312 (15%) · [ML](../../docs/coverage/ml.md) 401 (20%)
 
 ### 597 · A real drift: the rides of 2020
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** replay of history, degradation curve, early-warning signal, seasonal change and real drift
 - **Interview question:** How would you notice that a model has degraded in production?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 598 · Labels that arrive late
 
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** delayed ground truth, proxy signal, prediction drift, label lag, partial labels
 - **Interview question:** How do you monitor a model when the true labels arrive weeks later?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 599 · When to train again
 
@@ -52,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** retraining schedule, retraining trigger, training window, cost of retraining, staleness
 - **Interview question:** How often should a model be retrained, and what should trigger it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 408 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 408 (12%)
 
 ### 600 · Retraining without hands
@@ -60,6 +65,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** continuous training, automated pipeline, champion and challenger, approval step, audit trail
 - **Interview question:** Describe an automated retraining pipeline and its safety checks.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 601 · Game day: the silent feature
 
@@ -67,6 +73,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** silent failure, upstream change, debugging a metric drop, bisecting, incident report
 - **Interview question:** After a launch the metrics dropped. How do you find the cause?
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 453 (8%)
 
 ### 602 · Review: design monitoring for ML
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, observability platform, alert fatigue, ownership
 - **Interview question:** Design a monitoring system for machine learning models.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 387 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 387 (8%)
 
 ---

@@ -40,6 +40,7 @@ how_to_read = """
 - A **track** says which area of the job a phase belongs to: data engineering, AI engineering, classic machine learning and so on. The table below lists the tracks. Their phases take turns, so that everything grows together. Each phase also says which phases it needs first, so you can follow one track and leave the others for later.
 - An **iteration** is one 30-minute session in one file: a quiz, a short theory, something to build, a second quiz and interview questions. How to work through one is described in [iterations/README.md](iterations/README.md).
 - A ★ marks the iterations worth the most in interviews: the ones that teach the questions asked most often, according to the three question banks in [questions/](questions/). If you are short of time before an interview, do the ★ iterations of the phases you need, or follow the fast path for your job in [docs/coverage/roles.md](docs/coverage/roles.md).
+- **Can you skip an iteration?** [docs/index.md](docs/index.md) lists every iteration with what it is worth in interviews and whether a later iteration needs it. It also lists the iterations to leave out first when you are short of time.
 - Each phase names **the paper of the phase**: one famous paper (now and then a book or an essay) to read on the side and to retell in three minutes. 'Tell me about a paper you read lately' is an interview question too.
 """
 

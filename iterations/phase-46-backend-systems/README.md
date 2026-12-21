@@ -12,7 +12,7 @@ Data engineers, AI engineers and machine learning engineers are all asked classi
 
 **The paper of the phase:** Giuseppe DeCandia and others, *Dynamo: Amazon's Highly Available Key-value Store* (2007). Copies, shards and eventual consistency in one real system.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** key-value store, progressive coding task, interface design, prefix scan, extensible code
 - **Interview question:** Implement an in-memory key-value store with set, get, delete and a scan by prefix.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 48 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 48 (12%)
 
 ### 567 · Drill: a key-value store, levels three and four
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** time to live (TTL), expiry, snapshot, versioned value, time-based lookup, transaction (begin, commit, rollback), backward compatibility
 - **Interview question:** Extend the key-value store with expiry and with reads as of a past time.
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 420 (15%) · [ML](../../docs/coverage/ml.md) 49 (8%)
 
 ### 568 · From our own store to Redis
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The gateway's cache and rate limiter move from a store in the gateway's own memory to Redis.
 - **New words:** Redis, in-memory database, atomic operation, eviction policy, persistence, hash slot
 - **Interview question:** Design a distributed cache.
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 181 (<5%) · [AI](../../docs/coverage/ai.md) 391 (15%)
 
 ### 569 · SQL or NoSQL? Chat history three ways
@@ -48,6 +51,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of MongoDB for chat history against PostgreSQL. The decision is recorded, and the loser is removed.
 - **New words:** relational database, document database, MongoDB, JSONB, schema-on-read, key-value, wide-column and graph databases
 - **Interview question:** SQL or NoSQL: how do you choose?
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 393 (20%)
 
 ### 570 · Copies and shards
@@ -56,6 +60,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** replication, primary and replica, replication lag, failover, sharding, shard key, rebalancing
 - **Interview question:** What is the difference between replication and sharding?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 395 (15%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 395 (15%)
 
 ### 571 · CAP, consistency and idempotency
@@ -64,6 +69,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** CAP theorem, network partition, strong and eventual consistency, quorum, idempotency, PACELC
 - **Interview question:** Explain the CAP theorem with an example.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 394 (15%), DE 237 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 237 (10%) · [AI](../../docs/coverage/ai.md) 394 (15%)
 
 ### 572 · A concurrent web crawler
@@ -72,6 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** concurrency, thread, coroutine, worker pool, producer and consumer, visited set, politeness delay, lock
 - **Interview question:** Write a concurrent web crawler.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [The knowledge pipeline](../../iterations/phase-48-data-for-ai/README.md#588--the-knowledge-pipeline).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 400 (10%), 423 (10%) · [ML](../../docs/coverage/ml.md) 53 (7%)
 
 ### 573 · Drill: design for change
@@ -80,6 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** object-oriented design, class, interface, composition and inheritance, extensibility, single responsibility
 - **Interview question:** Design the classes for a parking garage. Now add electric-car charging.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 443 (20%), AI 410 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 410 (8%), 443 (20%) · [ML](../../docs/coverage/ml.md) 52 (4%)
 
 ### 574 · Infrastructure as code
@@ -88,6 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** infrastructure as code, Terraform, declarative configuration, state file, plan and apply, drift
 - **Interview question:** What is infrastructure as code, and why does it matter?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 319 (5%)
 
 ### 575 · Review: classic system design ★
@@ -96,6 +105,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** functional and non-functional requirements, capacity estimate, load balancer, database choice, bottleneck
 - **Interview question:** Design a URL shortener.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 389 (40%), ML 430 (20%), DE 272 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 272 (10%) · [AI](../../docs/coverage/ai.md) 389 (40%) · [ML](../../docs/coverage/ml.md) 430 (20%)
 
 ### 576 · Review: search and autocomplete at scale
@@ -104,6 +114,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** inverted index, index shard, trie, prefix search, typeahead, fan-out query, tail latency
 - **Interview question:** Design autocomplete for a search box.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 388 (15%), AI 265 (10%), AI 381 (8%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 278 (<5%) · [AI](../../docs/coverage/ai.md) 265 (10%), 381 (8%), 388 (15%) · [ML](../../docs/coverage/ml.md) 347 (6%), 385 (6%)
 
 ---

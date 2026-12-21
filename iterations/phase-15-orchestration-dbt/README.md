@@ -12,7 +12,7 @@ Orbit now has a dozen pipelines, and they depend on each other: the report needs
 
 **The paper of the phase:** Maxime Beauchemin, *Functional Data Engineering: a modern paradigm for batch data processing* (2018). An essay by the author of Airflow on pipelines that can always be run again.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** DAG (directed acyclic graph), dependency, topological sort, task, cycle, orchestrator
 - **Interview question:** Write a function that runs tasks in dependency order.
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Drill: the order of dependencies](../../iterations/phase-22-backprop-and-autograd/README.md#255--drill-the-order-of-dependencies).
 - **Question bank:** [DE](../../docs/coverage/de.md) 170 (10%), 179 (5%) · [ML](../../docs/coverage/ml.md) 18 (10%)
 
 ### 166 · Airflow: the first DAG
@@ -31,6 +32,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Scheduling moves from cron and the home-made runner to Airflow.
 - **New words:** Airflow, DAG file, operator, task instance, scheduler, executor, worker, metadata database
 - **Interview question:** Describe the architecture of Airflow.
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 298 (15%), 299 (10%), 305 (5%) · [ML](../../docs/coverage/ml.md) 409 (6%)
 
 ### 167 · Run for a date: backfill and catchup ★
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** logical date, data interval, backfill, catchup, partition by date, time zone, daylight saving time, throttling
 - **Interview question:** How do you backfill 90 days of data without creating duplicates?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 254 (20%), 293 (5%), 296 (20%), 297 (15%), 332 (5%)
 
 ### 168 · Retries, alerts and limits ★
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** retry, alert, SLA, pool, concurrency limit, trigger rule, runbook, on-call
 - **Interview question:** A pipeline failed at 3 a.m. What happens next?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 249 (5%), 277 (10%), 300 (10%), 315 (5%), 316 (5%), 317 (10%), 335 (<5%)
 
 ### 169 · Passing data and waiting for events ★
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** XCom, sensor, deferrable operator, dataset-driven scheduling, event-driven and schedule-driven, dynamic task mapping
 - **Interview question:** The data from another team arrives late on some days. How does your pipeline cope?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 301 (10%), 302 (5%), 303 (10%), 304 (5%), 324 (10%), 325 (5%)
 
 ### 170 · dbt: SQL as code
@@ -64,6 +69,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Table-building logic moves from Python scripts to dbt models.
 - **New words:** dbt, model, ref, source, staging, intermediate and mart layers, Jinja, macro, lineage graph
 - **Interview question:** What is dbt, and what problem does it solve?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 114 (5%), 306 (15%), 321 (<5%), 326 (5%), 327 (<5%)
 
 ### 171 · Rebuild everything or only what is new? ★
@@ -72,6 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** materialization, view, table, incremental model, ephemeral model, full refresh, late-arriving data, lookback window
 - **Interview question:** How does an incremental model handle data that arrives late?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 256 (20%), DE 307 (15%), DE 308 (10%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 256 (20%), 307 (15%), 308 (10%), 406 (5%)
 
 ### 172 · Tests, contracts and snapshots in dbt
@@ -80,6 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data test, unique and not-null tests, relationship test, model contract, snapshot, code review
 - **Interview question:** How do you test data transformations?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 309 (10%), 310 (10%), 328 (5%), 329 (5%)
 
 ### 173 · CI/CD for data
@@ -88,6 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** git branch, pull request, continuous integration (CI), continuous delivery (CD), slim CI, deferral, deployment, environment
 - **Interview question:** What does CI/CD look like for data pipelines?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 311 (15%), 318 (5%) · [AI](../../docs/coverage/ai.md) 447 (8%) · [ML](../../docs/coverage/ml.md) 407 (10%)
 
 ### 174 · A bad deploy: undo wrong data
@@ -96,6 +105,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** rollback, write-audit-publish, blue-green deployment, incident, postmortem, blast radius, versioned dataset
 - **Interview question:** A deploy wrote wrong data to production. How do you roll it back?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 330 (10%), DE 396 (10%), DE 320 (5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 320 (5%), 330 (10%), 331 (<5%), 396 (10%)
 
 ### 175 · Define a number once: the semantic layer
@@ -105,6 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The SQL assistant takes the definitions of the important numbers from the semantic layer. Until now it worked each one out again for every question.
 - **New words:** semantic layer, metric definition, dimension, measure, single source of truth, metrics store
 - **Interview question:** Two teams disagree about the definition of a metric. What do you do?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 98 (10%), 250 (15%)
 
 ### 176 · A second opinion: Dagster and Prefect
@@ -114,6 +125,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of Dagster next to Airflow. The decision is recorded, whichever way it goes.
 - **New words:** Dagster, software-defined asset, Prefect, task-centric and asset-centric orchestration, trade-off
 - **Interview question:** Compare Airflow, Dagster and Prefect.
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 313 (10%), 322 (<5%), 323 (5%)
 
 ### 177 · Review: orchestration ★
@@ -122,6 +134,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** incident response, root cause, blameless postmortem, STAR method
 - **Interview question:** Tell me about a production incident you handled.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 128 (50%), AI 476 (40%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 128 (50%) · [AI](../../docs/coverage/ai.md) 476 (40%) · [ML](../../docs/coverage/ml.md) 473 (40%)
 
 ---

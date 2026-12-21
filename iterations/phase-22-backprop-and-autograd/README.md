@@ -12,7 +12,7 @@ A neural network is a long chain of simple calculations with thousands or billio
 
 **The paper of the phase:** David Rumelhart, Geoffrey Hinton and Ronald Williams, *Learning representations by back-propagating errors* (1986). Four pages that started it all.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** neuron, layer, activation function, hidden layer, multilayer perceptron (MLP), forward pass, XOR problem
 - **Interview question:** Why does a neural network need a non-linear activation function?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 251 · Backpropagation with pen and paper ★
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** backpropagation, chain rule, computational graph, local gradient, upstream gradient, backward pass
 - **Interview question:** Explain backpropagation and the chain rule.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 166 (20%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 166 (20%)
 
 ### 252 · A two-layer network by hand
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** batch of examples, weight matrix, gradient of a layer, shape check, parameter update
 - **Interview question:** Write the backward pass of a two-layer MLP by hand.
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 87 (12%)
 
 ### 253 · Gradients of matrix multiply and softmax
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Jacobian, gradient through a matrix product, softmax gradient, cross-entropy gradient, logits
 - **Interview question:** Derive the gradient of cross-entropy loss with respect to the logits.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 88 (8%), ML 199 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 88 (8%), 199 (5%)
 
 ### 254 · Check your gradients
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** gradient check, finite difference, relative error, numerical precision, float64
 - **Interview question:** How do you verify that a hand-written backward pass is correct?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 109 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 109 (4%)
 
 ### 255 · Drill: the order of dependencies
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** directed graph, topological sort, in-degree, cycle detection, depth-first search
 - **Interview question:** Given courses and their prerequisites, can all courses be finished?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 60 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 18 (10%), 60 (4%)
 
 ### 256 · Our own autograd: one number at a time
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** automatic differentiation, reverse mode, computation node, operator overloading, backward function
 - **Interview question:** How does automatic differentiation work?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 257 · Our own autograd: whole tensors
 
@@ -76,6 +83,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tensor, broadcasting in the backward pass, reduction, gradient accumulation, in-place operation
 - **Interview question:** What must the backward pass do when the forward pass used broadcasting?
+- **In interviews:** none. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 
 ### 258 · Layers, losses and a loop on our engine
 
@@ -83,6 +91,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** module, parameter, optimiser step, zero the gradients, mini-batch loop, MNIST
 - **Interview question:** What happens, step by step, in one iteration of training?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 259 · Our engine against PyTorch
 
@@ -90,6 +99,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** PyTorch, requires_grad, backward, no_grad, dynamic graph, GPU tensor
 - **Interview question:** What does PyTorch's autograd do when you call backward?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 260 · Drill: backpropagation from a blank file
 
@@ -97,6 +107,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** blank-file exercise, derive then code, shape comments, self-check
 - **Interview question:** Implement a two-layer network with manual backpropagation in NumPy.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 261 · Review: backpropagation
 
@@ -104,6 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** whiteboard explanation, extending an engine
 - **Interview question:** Add a new operation to an autograd engine. What do you need to define?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

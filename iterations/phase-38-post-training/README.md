@@ -12,7 +12,7 @@ A freshly trained language model only continues text. Everything that makes it a
 
 **The paper of the phase:** Rafael Rafailov and others, *Direct Preference Optimization: Your Language Model is Secretly a Reward Model* (2023).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** supervised fine-tuning (SFT), instruction data, chat template, special token, assistant turn, loss only on the answer
 - **Interview question:** How do you turn a base model into a chat model? How much instruction data do you need, and of what quality?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 252 (10%)
 
 ### 453 · Too many passes
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** epoch, overfitting in fine-tuning, memorisation, sequence packing, padding waste
 - **Interview question:** How do you notice and prevent overfitting during supervised fine-tuning?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 283 (15%), ML 261 (5%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 283 (15%) · [ML](../../docs/coverage/ml.md) 261 (5%)
 
 ### 454 · LoRA by hand ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** low-rank adaptation (LoRA), rank, adapter, frozen weights, alpha scaling, target modules, merging an adapter
 - **Interview question:** Implement the forward pass of a LoRA layer. How do you choose the rank and where to put it?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 270 (30%), ML 250 (22%), AI 272 (12%) and 1 more. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 270 (30%), 272 (12%) · [ML](../../docs/coverage/ml.md) 113 (4%), 250 (22%)
 
 ### 455 · Training data from your own system ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** instruction format, data quality, synthetic data, model collapse, licence
 - **Interview question:** How do you prepare data for fine-tuning?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../../iterations/phase-56-capstone/README.md#663--the-feedback-loop).
 - **Question bank:** [DE](../../docs/coverage/de.md) 482 (<5%) · [AI](../../docs/coverage/ai.md) 269 (25%), 279 (15%), 280 (12%), 288 (12%) · [ML](../../docs/coverage/ml.md) 252 (10%)
 
 ### 456 · QLoRA on the large model ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** QLoRA, 4-bit base model (NF4), memory budget, adapter training, held-out exam, baseline comparison, win rate
 - **Interview question:** How do you show that a fine-tuned model is better than the baseline?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Fewer bits for a big model](../../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 224 (15%), 271 (20%), 282 (20%), 286 (8%) · [ML](../../docs/coverage/ml.md) 260 (12%)
 
 ### 457 · Four ways to adapt a model ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompting, retrieval-augmented generation (RAG), parameter-efficient fine-tuning (PEFT), full fine-tuning, hosted fine-tuning API, decision table
 - **Interview question:** Full fine-tuning, PEFT, prompting or RAG: how do you choose?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 267 (25%), AI 256 (20%), AI 285 (15%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 256 (20%), 267 (25%), 285 (15%) · [ML](../../docs/coverage/ml.md) 251 (25%)
 
 ### 458 · Soft prompts
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompt tuning, soft prompt, prefix tuning, virtual token, frozen model
 - **Interview question:** What are prompt tuning and prefix tuning?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 273 (20%), ML 264 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 273 (20%) · [ML](../../docs/coverage/ml.md) 264 (4%)
 
 ### 459 · Forgetting ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** catastrophic forgetting, replay data, regularised fine-tuning, continued pretraining, domain adaptation
 - **Interview question:** What is catastrophic forgetting, and how do you reduce it during fine-tuning?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 274 (20%), ML 237 (8%), ML 258 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 274 (20%) · [ML](../../docs/coverage/ml.md) 237 (8%), 258 (6%), 259 (6%)
 
 ### 460 · A classifier: large model or small? ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** zero-shot classification, text encoder, fine-tuned classifier, cost per prediction, labelling cost
 - **Interview question:** For a classification task, when do you use a large language model and when a small fine-tuned encoder?
+- **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 257 (10%), 298 (8%)
 
 ### 461 · Which answer is better? Preference data
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** preference pair, pairwise comparison, annotator agreement, Cohen's kappa, annotation guideline
 - **Interview question:** How do you collect preference data, and how do you measure the agreement between annotators?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Labels and human review](../../iterations/phase-48-data-for-ai/README.md#593--labels-and-human-review).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 253 (6%)
 
 ### 462 · A reward model
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** reward model, Bradley-Terry model, pairwise loss, score difference, ranking from comparisons
 - **Interview question:** How is a reward model trained from pairwise preferences?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 262 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 262 (8%)
 
 ### 463 · A little reinforcement learning
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** reinforcement learning, policy, reward, policy gradient, REINFORCE, baseline, variance
 - **Interview question:** Explain the policy gradient in plain words.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 464 · RLHF: the three steps ★
 
@@ -117,6 +129,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** RLHF, proximal policy optimisation (PPO), KL penalty, reference model, reward hacking
 - **Interview question:** Describe the RLHF pipeline. What is reward hacking, and how does a KL penalty help?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 275 (20%), ML 246 (20%), ML 249 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 275 (20%) · [ML](../../docs/coverage/ml.md) 246 (20%), 249 (10%)
 
 ### 465 · DPO: preferences without a judge ★
@@ -125,6 +138,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** direct preference optimisation (DPO), implicit reward, reference model, beta, preferred and rejected answer
 - **Interview question:** How does DPO differ from PPO-based RLHF?
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 276 (15%), 278 (8%) · [ML](../../docs/coverage/ml.md) 247 (18%)
 
 ### 466 · Rewards you can check
@@ -133,6 +147,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** verifiable reward (RLVR), GRPO, group of samples, advantage within a group, best-of-n, rejection sampling
 - **Interview question:** What is GRPO, and when can you use rewards that are checked automatically?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 277 (10%), ML 248 (10%), ML 263 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 277 (10%) · [ML](../../docs/coverage/ml.md) 248 (10%), 263 (6%)
 
 ### 467 · Teaching refusals, and the price
@@ -141,6 +156,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** safety fine-tuning, refusal, over-refusal, alignment tax, red-teaming, jailbreak
 - **Interview question:** How do you train a model to refuse harmful requests, and what is the alignment tax?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 255 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 255 (6%), 256 (10%)
 
 ### 468 · A model that grades a model
@@ -149,6 +165,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** RLAIF, AI feedback, constitution (written principles), Constitutional AI, judge bias
 - **Interview question:** What is Constitutional AI, and how does feedback from a model differ from feedback from people?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 289 (8%), ML 254 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 289 (8%) · [ML](../../docs/coverage/ml.md) 254 (6%)
 
 ### 469 · Your view on AI safety
@@ -157,6 +174,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** AI safety, misuse, misalignment, responsible AI, safety evaluation, responsible scaling policy
 - **Interview question:** What is your view on AI safety?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 492 (6%)
 
 ### 470 · Made-up data that helps
@@ -165,6 +183,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** synthetic data, data generation prompt, filtering, distillation of a language model
 - **Interview question:** When is synthetic data useful, and how do you distil a large language model into a small one?
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 91 (20%), 281 (20%) · [ML](../../docs/coverage/ml.md) 231 (8%), 236 (10%)
 
 ### 471 · Review: post-training
@@ -173,6 +192,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model merging, weight averaging, task vector, results table
 - **Interview question:** Walk me through how a base model becomes an aligned assistant.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 265 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 265 (3%)
 
 ---

@@ -12,7 +12,7 @@ Three practical arts of deep learning close this stage. Networks that create new
 
 **The paper of the phase:** Geoffrey Hinton, Oriol Vinyals and Jeff Dean, *Distilling the Knowledge in a Neural Network* (2015).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** autoencoder, encoder and decoder, latent space, reconstruction loss, variational autoencoder (VAE), KL term
 - **Interview question:** What is the difference between an autoencoder and a variational autoencoder?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 191 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 191 (5%)
 
 ### 341 · Two networks that fight
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** generative adversarial network (GAN), generator, discriminator, mode collapse, training instability
 - **Interview question:** Why are GANs hard to train?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 193 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 193 (3%)
 
 ### 342 · From noise to picture: diffusion
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** diffusion model, forward (noising) process, noise schedule, denoising network, sampling steps
 - **Interview question:** Explain how a diffusion model generates an image.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 192 (6%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 192 (6%)
 
 ### 343 · Stand on a trained model
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** transfer learning, pretrained model, feature extraction, freezing layers, fine-tuning, layer-wise learning rate
 - **Interview question:** When you fine-tune a pretrained network, which layers do you freeze, and why?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 181 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 181 (12%)
 
 ### 344 · One network, two jobs
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-task learning, shared trunk, task head, loss weighting, negative transfer
 - **Interview question:** How do you weight the losses in multi-task learning?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 187 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 187 (8%)
 
 ### 345 · More weight on the hard examples: focal loss
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** focal loss, easy and hard example, focusing parameter, class weighting
 - **Interview question:** What is focal loss, and when does it help?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 188 (6%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 188 (6%)
 
 ### 346 · A small model learns from a big one
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** knowledge distillation, teacher and student, soft target, distillation temperature
 - **Interview question:** What is knowledge distillation, and why does it work?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 185 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 185 (10%)
 
 ### 347 · Fewer bits: quantisation by hand
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** quantisation, int8, scale and zero-point, post-training quantisation, quantisation error, calibration data
 - **Interview question:** Quantise a tensor to int8 and back. What do you lose?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Fewer bits for a big model](../../iterations/phase-39-llm-inference/README.md#478--fewer-bits-for-a-big-model).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 114 (4%), 186 (10%)
 
 ### 348 · Cut the weights: pruning
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** pruning, magnitude pruning, sparsity, structured and unstructured pruning, fine-tuning after pruning
 - **Interview question:** Compare quantisation and pruning as ways to shrink a model.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 349 · Small enough for production
 
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model compression, latency budget, CPU and GPU inference, batch of one, cost per prediction
 - **Interview question:** How do you shrink a model for production, and when is a CPU enough?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 235 (20%), ML 421 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 235 (20%) · [ML](../../docs/coverage/ml.md) 318 (6%), 421 (6%)
 
 ### 350 · A filter for harmful text ★
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** content moderation, text classifier, fine-tuning a text encoder, human review queue, precision at the top, appeal
 - **Interview question:** Design a system that detects harmful content or spam.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Batching requests on the fly](../../iterations/phase-30-serving-and-releases/README.md#353--batching-requests-on-the-fly).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 369 (15%), 376 (5%)
 
 ### 351 · Review: deep learning
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock round, breadth round, failure story
 - **Interview question:** Tell me about a time a model you trained did not work. How did you find the cause?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

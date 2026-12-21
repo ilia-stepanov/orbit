@@ -12,7 +12,7 @@ Backpropagation gives the direction. It does not promise that a deep network act
 
 **The paper of the phase:** Diederik Kingma and Jimmy Ba, *Adam: A Method for Stochastic Optimization* (2014).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -23,6 +23,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The neural network library: our own autograd engine is replaced by PyTorch. Our engine stays in `scratch` as the reference we understand.
 - **New words:** nn.Module, Parameter, optimiser, device, state dict, moving to the GPU
 - **Interview question:** What are the main building blocks of a PyTorch training script?
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 277 · The training loop, properly
 
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** DataLoader, training and evaluation mode, validation loop, checkpoint, logging
 - **Interview question:** Write a training loop from scratch, with evaluation and checkpoints.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 303 (12%) · [ML](../../docs/coverage/ml.md) 98 (15%)
 
 ### 278 · Optimisers by hand: momentum and Adam ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** momentum, RMSProp, Adam, bias correction, AdamW, weight decay, adaptive learning rate
 - **Interview question:** How does Adam work, and how is AdamW different?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 172 (20%), AI 298 (15%), ML 89 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 298 (15%) · [ML](../../docs/coverage/ml.md) 89 (8%), 172 (20%)
 
 ### 279 · Learning-rate schedules
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** learning-rate schedule, warm-up, cosine decay, learning-rate range test, peak learning rate
 - **Interview question:** Why do we use learning-rate warm-up, and what is a cosine schedule?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 173 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 173 (12%)
 
 ### 280 · Where to start: initialisation
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** weight initialisation, symmetry breaking, Xavier (Glorot) initialisation, He initialisation, activation statistics
 - **Interview question:** Why does weight initialisation matter? Explain Xavier and He initialisation.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 169 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 169 (10%)
 
 ### 281 · Activations
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sigmoid, tanh, ReLU, dead neuron, GELU, SiLU, SwiGLU, saturation
 - **Interview question:** Compare ReLU and GELU. What is a dead ReLU?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 168 (12%), AI 307 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 307 (10%) · [ML](../../docs/coverage/ml.md) 168 (12%)
 
 ### 282 · Gradients that vanish or explode ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** vanishing gradient, exploding gradient, gradient norm, residual connection, skip connection, depth
 - **Interview question:** What causes vanishing and exploding gradients? Why do residual connections help?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 299 (10%) · [ML](../../docs/coverage/ml.md) 167 (20%), 174 (12%)
 
 ### 283 · Normalisation by hand ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** batch normalisation, layer normalisation, RMSNorm, running statistics, training and inference behaviour
 - **Interview question:** Compare batch norm, layer norm and RMSNorm. Why do transformers not use batch norm?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 170 (20%), ML 90 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 108 (15%), 308 (10%) · [ML](../../docs/coverage/ml.md) 90 (8%), 170 (20%)
 
 ### 284 · Dropout and other brakes ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dropout, inverted dropout, weight decay, early stopping, data augmentation, label smoothing
 - **Interview question:** How does dropout behave differently in training and at inference?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Deeper with shortcuts](../../iterations/phase-28-vision-sequences-embeddings/README.md#328--deeper-with-shortcuts).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 296 (20%), 308 (10%) · [ML](../../docs/coverage/ml.md) 91 (6%), 171 (12%), 182 (12%), 198 (5%)
 
 ### 285 · Drill: a network that does not learn
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sanity check, overfit one batch, silent bug, loss at initialisation, frozen parameter, shuffled labels
 - **Interview question:** Your model trains without errors, but the loss does not go down. What do you check, and in what order?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 99 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 99 (12%)
 
 ### 286 · The loss is NaN ★
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** NaN, infinity, exploding loss, log of zero, division by zero, anomaly detection, gradient clipping
 - **Interview question:** The loss is NaN. In what order do you look for the cause?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 183 (20%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 183 (20%)
 
 ### 287 · Strange curves: double descent and grokking
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** double descent, interpolation threshold, over-parameterised model, grokking, delayed generalisation
 - **Interview question:** What is double descent?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 195 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 195 (3%)
 
 ### 288 · Drill: brackets and stacks ★
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** stack, matching brackets, nested structure, last in first out
 - **Interview question:** Remove the smallest number of brackets to make a string of brackets valid.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 2 (10%), ML 28 (5%), ML 44 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 2 (10%), 28 (5%), 44 (5%)
 
 ### 289 · Review: making networks train
@@ -126,6 +139,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** timed challenge, training recipe
 - **Interview question:** You must train a new network on a new dataset. What is your recipe?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

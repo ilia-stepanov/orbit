@@ -12,7 +12,7 @@ An assistant that reads documents and can take actions can be tricked. Somebody 
 
 **The paper of the phase:** Kai Greshake and others, *Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection* (2023).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompt injection, direct and indirect injection, jailbreak, untrusted content, attack surface
 - **Interview question:** What is prompt injection? What is the difference between direct and indirect injection?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 336 (45%), AI 137 (35%), AI 338 (15%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 137 (35%), 336 (45%), 338 (15%) · [ML](../../docs/coverage/ml.md) 284 (10%)
 
 ### 291 · Defending against injection ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** defence in depth, delimiter, privilege separation, input filtering, dual-model pattern, regression test for attacks
 - **Interview question:** How do you defend against prompt injection?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 337 (40%), 354 (10%), 408 (15%)
 
 ### 292 · Guardrails ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** guardrail, input and output filter, content moderation, classifier, false positive, policy
 - **Interview question:** When do you add guardrails, and where do they go?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 204 (8%), 339 (35%), 344 (25%) · [ML](../../docs/coverage/ml.md) 286 (8%)
 
 ### 293 · Personal data in prompts and logs
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** personal data (PII), detection, redaction, masking, data retention, regulated data, data processing agreement
 - **Interview question:** How do you handle personal data in prompts and logs?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Personal data: find it and hide it](../../iterations/phase-27-data-quality-governance/README.md#319--personal-data-find-it-and-hide-it).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 340 (30%), 343 (15%), 364 (12%) · [ML](../../docs/coverage/ml.md) 285 (8%)
 
 ### 294 · Least privilege
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** least privilege, scope, role, tenant isolation, service account, permission boundary
 - **Interview question:** How do you design permissions for an agent?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 490 (<5%) · [AI](../../docs/coverage/ai.md) 140 (25%), 352 (12%)
 
 ### 295 · How data leaks out
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data exfiltration, lethal trifecta, insecure output handling, markdown image leak, system prompt leak, tool poisoning, confused deputy
 - **Interview question:** How can an agent be made to leak private data, and how do you prevent it?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 138 (15%), AI 342 (15%), AI 139 (10%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 138 (15%), 139 (10%), 342 (15%), 346 (10%)
 
 ### 296 · Red teaming
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** red teaming, adversarial test, attack success rate, attack library, safety evaluation
 - **Interview question:** How do you red-team an LLM application?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 199 (20%), 355 (8%) · [ML](../../docs/coverage/ml.md) 256 (10%)
 
 ### 297 · Harmful and unfair output
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** bias, fairness, toxicity, policy violation, moderation model, watermark, AI-generated content detection
 - **Interview question:** How do you test a model for bias and harmful output?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 379 (20%), AI 200 (15%), AI 349 (15%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 200 (15%), 349 (15%), 351 (5%), 379 (20%)
 
 ### 298 · Poisoned data, stolen keys and abuse
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data poisoning, supply chain, secret management, key rotation, abuse detection, usage anomaly
 - **Interview question:** How do you manage API keys and secrets in an AI system?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 329 (12%), AI 347 (8%), AI 353 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 329 (12%), 347 (8%), 353 (8%)
 
 ### 299 · Audit logs and the rules
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** audit log, tamper-evident log, compliance, OWASP Top 10 for LLM applications, EU AI Act, risk level
 - **Interview question:** What are the main risks in the OWASP Top 10 for LLM applications?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 341 (15%), 348 (12%)
 
 ### 300 · Review: safety ★
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** threat model, risk assessment, trade-off between speed and safety
 - **Interview question:** What does AI safety mean to you?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Your view on AI safety](../../iterations/phase-38-post-training/README.md#469--your-view-on-ai-safety).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 350 (20%), 471 (15%), 472 (20%), 493 (20%) · [ML](../../docs/coverage/ml.md) 486 (10%), 492 (6%)
 
 ---

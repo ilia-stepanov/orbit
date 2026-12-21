@@ -12,7 +12,7 @@ Training happens once, and serving happens on every request for ever. So most of
 
 **The paper of the phase:** Woosuk Kwon and others, *Efficient Memory Management for Large Language Model Serving with PagedAttention* (2023). The paper behind vLLM.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** weight memory, bytes per parameter, KV cache memory, concurrent requests, context length, headroom
 - **Interview question:** How much GPU memory do you need to serve a 70B model?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 222 (15%), AI 247 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 222 (15%), 247 (12%) · [ML](../../docs/coverage/ml.md) 301 (15%)
 
 ### 473 · Prefill and decode ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prefill, decode, time to first token (TTFT), time per output token (TPOT), throughput, queueing time, compute-bound and memory-bound, disaggregated serving
 - **Interview question:** What is the difference between prefill and decode? Define TTFT, TPOT and throughput.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 216 (50%), AI 253 (15%), ML 289 (10%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 216 (50%), 236 (8%), 253 (15%) · [ML](../../docs/coverage/ml.md) 289 (10%), 304 (15%), 305 (12%)
 
 ### 474 · The speed limit of a card
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** roofline model, arithmetic intensity, bandwidth limit, compute limit, operations per byte
 - **Interview question:** What is arithmetic intensity, and what does the roofline model tell you?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 241 (10%), ML 314 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 241 (10%) · [ML](../../docs/coverage/ml.md) 314 (6%)
 
 ### 475 · Many users at once: batching ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** static batching, batch size and latency, continuous batching, request scheduler, queueing delay
 - **Interview question:** What is continuous batching? How do you trade throughput against latency?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 220 (20%), 245 (15%), 259 (5%) · [ML](../../docs/coverage/ml.md) 302 (12%), 312 (10%)
 
 ### 476 · Streaming and exact formats
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** streaming, server-sent events, structured output, JSON schema, constrained decoding, function calling
 - **Interview question:** How do you get reliable structured output from a language model?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 245 (10%), 313 (5%)
 
 ### 477 · From our loop to an inference engine
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** How the assistant's language model is run: the simple server is replaced by the vLLM inference engine. Our own GPT stays in our own generation loop.
 - **New words:** inference engine, vLLM, PagedAttention, memory fragmentation, TGI, TensorRT-LLM and SGLang, load test, OpenAI-compatible API
 - **Interview question:** What problem does PagedAttention solve?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 221 (20%), 233 (15%) · [ML](../../docs/coverage/ml.md) 303 (12%)
 
 ### 478 · Fewer bits for a big model
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** INT8, INT4, FP8, AWQ, GPTQ, calibration set, quality after quantisation
 - **Interview question:** Compare the ways of quantising a language model. How do you check what you lost?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 225 (30%), 226 (15%) · [ML](../../docs/coverage/ml.md) 306 (15%)
 
 ### 479 · Guess ahead: speculative decoding
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** speculative decoding, draft model, target model, acceptance rate, verification step
 - **Interview question:** How does speculative decoding work, and why does it not change the output?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 227 (20%), ML 307 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 227 (20%) · [ML](../../docs/coverage/ml.md) 307 (12%)
 
 ### 480 · One model on several cards
@@ -87,6 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tensor parallelism, model sharding, communication cost, NVLink, per-layer synchronisation
 - **Interview question:** How does tensor parallelism work at inference time, and what limits it?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Three ways to split a model over cards](../../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 228 (15%) · [ML](../../docs/coverage/ml.md) 308 (8%)
 
 ### 481 · Cache tricks
@@ -95,6 +104,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** shared prompt prefix, KV cache quantisation, cache offloading, cache eviction, cache hit rate
 - **Interview question:** What is prefix caching, and what else can you do with the KV cache?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 246 (8%), ML 309 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 246 (8%) · [ML](../../docs/coverage/ml.md) 309 (8%)
 
 ### 482 · What does a million tokens cost?
@@ -103,6 +113,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cost per million tokens, utilisation, amortised hardware cost, small and large model, latency target
 - **Interview question:** How do you estimate the cost of serving a million tokens? When do you choose a smaller model?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [What a GPU cluster costs](../../iterations/phase-52-scale/README.md#629--what-a-gpu-cluster-costs).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 235 (15%), 315 (8%), 317 (8%)
 
 ### 483 · Our own cards or an API?
@@ -111,6 +122,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** total cost of ownership, cost per million tokens, utilisation, break-even point, GPU type, on-device inference
 - **Interview question:** Self-hosting or an API: how do you decide?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 229 (35%), AI 248 (10%), AI 264 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 229 (35%), 248 (10%), 264 (10%) · [ML](../../docs/coverage/ml.md) 315 (8%), 318 (6%), 320 (4%), 414 (6%)
 
 ### 484 · Many adapters on one base
@@ -119,6 +131,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-LoRA serving, adapter per request, shared base weights, adapter cache
 - **Interview question:** How do you serve many fine-tuned variants of one model efficiently?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 237 (8%) · [ML](../../docs/coverage/ml.md) 316 (5%)
 
 ### 485 · Serve the fine-tuned model
@@ -128,6 +141,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A fine-tuned adapter takes over one task from the plain large model, if the live comparison supports it.
 - **New words:** model deployment, adapter loading, fine-tuning pipeline, model card, rollout
 - **Interview question:** Design a pipeline for fine-tuning: from data to a deployed model.
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 287 (10%), 293 (15%)
 
 ### 486 · Drill: a rate limiter
@@ -136,6 +150,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** rate limiting, token bucket, sliding window, burst, per-user limit, token budget
 - **Interview question:** Implement a rate limiter.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 47 (10%)
 
 ### 487 · Watching the service
@@ -144,6 +159,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** observability, metric, dashboard, percentile latency, queue depth, alert
 - **Interview question:** Which metrics would you monitor for a service that serves a language model?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 323 (6%)
 
 ### 488 · Load test and capacity ★
@@ -152,6 +168,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** load test, requests per second, capacity planning, autoscaling, cold start, load balancing, traffic spike
 - **Interview question:** Estimate how many GPUs you need to serve a given number of requests per second.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 232 (20%), AI 251 (20%), AI 257 (15%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 232 (20%), 250 (8%), 251 (20%), 257 (15%) · [ML](../../docs/coverage/ml.md) 310 (8%), 321 (6%)
 
 ### 489 · A serving platform for many teams
@@ -160,6 +177,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-tenancy, load balancing, replica, autoscaling, cold start, fair share, fallback, multi-region serving
 - **Interview question:** Design a multi-tenant platform for serving language models.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 238 (20%), AI 239 (10%), ML 311 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 238 (20%), 239 (10%) · [ML](../../docs/coverage/ml.md) 310 (8%), 311 (10%), 321 (6%), 322 (5%), 325 (5%)
 
 ### 490 · Embeddings as a service
@@ -168,6 +186,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding model, embedding service, dynamic batching, throughput, vector dimension
 - **Interview question:** How would you serve an embedding model at scale?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 254 (12%), 260 (5%) · [ML](../../docs/coverage/ml.md) 324 (6%)
 
 ### 491 · Small machines and compiled models
@@ -176,6 +195,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** on-device inference, memory limit, quantised small model, GGUF, torch.compile, ONNX, TensorRT, graph optimisation
 - **Interview question:** What limits a model that runs on a device? What do tools such as torch.compile and TensorRT do?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 319 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 319 (6%), 320 (4%)
 
 ### 492 · Review: serving language models
@@ -184,6 +204,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** capacity planning, back-of-the-envelope estimate, service-level target, queue of slow jobs
 - **Interview question:** Plan the hardware for serving a language model to ten thousand users a day.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 404 (25%), AI 258 (20%), AI 240 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 240 (8%), 258 (20%), 404 (25%)
 
 ---

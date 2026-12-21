@@ -12,7 +12,7 @@ Coding drills run through the whole course, one family of tasks at a time. This 
 
 **The paper of the phase:** No paper this time. Read the official interview guide of the company you are aiming for: several publish one, and it says what they score.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** progressive coding task, object-oriented design, data model, input validation, ranking query
 - **Interview question:** Implement a banking system with accounts, deposits and transfers.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 421 (10%), ML 50 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 421 (10%) · [ML](../../docs/coverage/ml.md) 50 (8%)
 
 ### 648 · Drill: a bank system, levels three and four
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** scheduled operation, cancellation, merging records, history of changes, refactoring under time pressure
 - **Interview question:** Extend the banking system with scheduled payments and account merging.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 649 · Drill: palindromes inside a text
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** palindromic substring, expand around the centre, table of answers, quadratic and linear time
 - **Interview question:** Find the longest palindromic substring.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 40 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 40 (5%)
 
 ### 650 · With an assistant: fix a repository you do not know ★
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** AI-assisted coding round, unfamiliar codebase, failing test, verification, reading before writing
 - **Interview question:** These tests fail in a codebase you have not seen. Fix them, with an AI assistant at hand.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 431 (35%), AI 432 (25%), ML 67 (20%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 182 (5%) · [AI](../../docs/coverage/ai.md) 431 (35%), 432 (25%) · [ML](../../docs/coverage/ml.md) 67 (20%)
 
 ### 651 · With an assistant: add a feature
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** test first, task decomposition, reviewing generated code, design ownership
 - **Interview question:** Add this feature to an existing codebase, with an AI assistant at hand.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 448 (25%), AI 433 (15%), ML 68 (15%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 496 (10%) · [AI](../../docs/coverage/ai.md) 433 (15%), 448 (25%) · [ML](../../docs/coverage/ml.md) 68 (15%)
 
 ### 652 · Mock: two tasks against the clock
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock coding round, time split, dry run, communication, follow-up question
 - **Interview question:** Solve two medium algorithm tasks in one sitting, explaining as you go.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 653 · Mock: ML coding at an AI lab
 
@@ -68,6 +74,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ML coding round, from-scratch implementation, numerical check, debugging under time pressure
 - **Interview question:** Implement top-p sampling, then find the bug in this training loop.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 654 · Review: the pattern sheet
 
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** task pattern, recognition cue, cheat sheet, spaced repetition
 - **Interview question:** How do you recognise which technique a coding task needs?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

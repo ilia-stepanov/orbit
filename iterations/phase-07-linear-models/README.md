@@ -12,7 +12,7 @@ The two oldest models are still the ones interviewers ask you to write on the sp
 
 **The paper of the phase:** Robert Tibshirani, *Regression Shrinkage and Selection via the Lasso* (1996). The paper that made 'L1' a household word.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** linear regression, weight, bias (intercept), mean squared error, closed-form solution, normal equation
 - **Interview question:** Implement linear regression. When would you not use the closed-form solution?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 82 (15%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 82 (15%)
 
 ### 070 · Linear regression by gradient descent
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature scaling, standardisation, gradient of the loss, convergence check, reference implementation
 - **Interview question:** Why does gradient descent need the features to be scaled?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 071 · What a straight line assumes
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** residual, linearity, constant variance, independent errors, multicollinearity, variance inflation factor
 - **Interview question:** What are the assumptions of linear regression, and how do you check them?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 129 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 129 (15%)
 
 ### 072 · Losses: how a model is punished ★
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mean squared error, mean absolute error, Huber loss, log loss, quantile loss, quantile regression, P90
 - **Interview question:** Compare MSE, MAE and Huber loss. How would you predict the 90th percentile of delivery time?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [A range, not one number](../../iterations/phase-20-classic-toolbox/README.md#234--a-range-not-one-number).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 140 (15%), 141 (6%)
 
 ### 073 · Logistic regression by hand ★
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** logistic regression, sigmoid, probability, log loss (cross-entropy), decision boundary
 - **Interview question:** Implement logistic regression with gradient descent.
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 302 (8%) · [ML](../../docs/coverage/ml.md) 81 (22%)
 
 ### 074 · What the weights mean ★
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** coefficient, odds, log-odds, odds ratio, maximum likelihood, interpretation
 - **Interview question:** How do you interpret the coefficients of a logistic regression?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 128 (25%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 128 (25%)
 
 ### 075 · Regularisation: L1 and L2 ★
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** regularisation, L1 (lasso), L2 (ridge), sparsity, regularisation path, elastic net, AIC and BIC
 - **Interview question:** What is the difference between L1 and L2 regularisation, and why does L1 give sparse weights?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 118 (30%), ML 152 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 118 (30%), 152 (4%)
 
 ### 076 · Likelihood and priors
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** likelihood, maximum likelihood estimate (MLE), prior, posterior, maximum a posteriori (MAP), Bayesian view of regularisation
 - **Interview question:** What is the difference between MLE and MAP?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 143 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 143 (8%)
 
 ### 077 · Many classes: softmax ★
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** softmax, logit, cross-entropy, one-hot vector, numerical stability, overflow, log-sum-exp
 - **Interview question:** Implement a numerically stable softmax.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 79 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 108 (15%) · [ML](../../docs/coverage/ml.md) 79 (20%)
 
 ### 078 · Drill: two pointers on text ★
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** two pointers, palindrome, abbreviation, greedy check, early exit
 - **Interview question:** Can a string become a palindrome after deleting at most one character?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 3 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 1 (10%), 3 (8%)
 
 ### 079 · Drill: logistic regression from a blank file
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** blank-file exercise, vectorised gradient, sanity check, stopping rule
 - **Interview question:** Write logistic regression from scratch, and tell me how you would test it.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 080 · Review: linear models
 
@@ -108,6 +119,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** simple model first, interpretability, baseline model
 - **Interview question:** When would you choose a linear model over something more powerful?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

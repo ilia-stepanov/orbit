@@ -12,7 +12,7 @@ Candidates can be found, and now a careful model puts them in order. It sees eve
 
 **The paper of the phase:** Heng-Tze Cheng and others, *Wide & Deep Learning for Recommender Systems* (2016).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** NDCG, discounted gain, mean reciprocal rank (MRR), mean average precision (MAP), cut-off k
 - **Interview question:** Implement NDCG at k, MRR and MAP at k.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 95 (10%)
 
 ### 526 · Features for ranking ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** user feature, item feature, context feature, cross feature, counting feature, impression log
 - **Interview question:** Which features would you use to rank items for a user?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 331 (20%)
 
 ### 527 · A ranker from boosted trees
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** click prediction, ranking by predicted probability, impression, negative example, ranking baseline
 - **Interview question:** How would you build the first version of a ranking model?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 528 · Three ways to learn an order
 
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** learning to rank, pointwise, pairwise and listwise loss, RankNet, LambdaMART
 - **Interview question:** Compare pointwise, pairwise and listwise learning to rank.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 338 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 338 (12%)
 
 ### 529 · Neural rankers
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Wide and Deep, DeepFM, DCN, feature interaction, embedding of sparse features, memorisation and generalisation
 - **Interview question:** Explain Wide and Deep. How do DeepFM and DCN differ from it?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 332 (10%)
 
 ### 530 · What you did a minute ago
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sequential recommendation, SASRec, session, next-item prediction, self-attention over a history
 - **Interview question:** How do sequential recommenders such as SASRec work?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 333 (10%)
 
 ### 531 · Many goals, one score
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-task ranking, shared layers, task head, MMoE, final score formula, weights of the goals
 - **Interview question:** How do you rank for several goals at once, and how do you combine them into one score?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 334 (15%)
 
 ### 532 · Clicked because it was first
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** position bias, examination, inverse propensity weighting, position as a feature, unbiased learning to rank, randomised exposure
 - **Interview question:** What is position bias, and how do you correct for it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 337 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 337 (12%)
 
 ### 533 · Better offline, worse online ★
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** offline and online metric, click-through rate (CTR), dwell time, retention, metric mismatch, distribution shift
 - **Interview question:** Your offline metric improved and the online metric dropped. Why could that be?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 339 (18%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 339 (18%), 439 (20%), 452 (8%)
 
 ### 534 · Drill: merging streams and running medians
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** k-way merge, min-heap, two heaps for a median, monotonic deque, sliding window maximum
 - **Interview question:** Merge k sorted lists into one sorted list.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 23 (9%), ML 32 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 23 (9%), 32 (8%), 33 (6%)
 
 ### 535 · Review: ranking
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ranking stage, whiteboard design, objective and metric
 - **Interview question:** Design the ranking stage of a recommender.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

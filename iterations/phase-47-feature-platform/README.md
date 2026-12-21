@@ -12,7 +12,7 @@ By now Orbit has a dozen models, and each one computes its own features in its o
 
 **The paper of the phase:** Martin Zinkevich, *Rules of Machine Learning: Best Practices for ML Engineering* (Google). Forty-three short rules, most of them about features and pipelines.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** feature definition, duplication, feature store, offline and online store, feature reuse
 - **Interview question:** What problems does a feature store solve?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 578 · Features as they were then
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** point-in-time correctness, as-of join, event time, feature timestamp, leakage from the future
 - **Interview question:** What is a point-in-time join, and why does a feature store need it?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 406 (12%), DE 477 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 477 (5%) · [ML](../../docs/coverage/ml.md) 406 (12%)
 
 ### 579 · The offline store
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** offline store, feature view, materialisation, training set builder, data versioning, lineage
 - **Interview question:** How do you version data and track which data a model was trained on?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 481 (10%) · [ML](../../docs/coverage/ml.md) 415 (6%)
 
 ### 580 · The online store
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Online features: values computed inside each service are replaced by one online store in Redis.
 - **New words:** online store, low-latency lookup, Redis, feature freshness, write path and read path
 - **Interview question:** How do the offline and the online part of a feature store stay consistent?
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 581 · Features from a stream
 
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** real-time feature, stream processing, tumbling and sliding window, late event, watermark, feature freshness
 - **Interview question:** How do you compute real-time features?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 375 (<5%) · [ML](../../docs/coverage/ml.md) 418 (8%)
 
 ### 582 · Drill: heavy hitters in a stream
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** heavy hitters, count-min sketch, hash partitioning, external memory, approximate counting
 - **Interview question:** Find the ten most frequent URLs in a 10 GB log with limited memory.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 56 (6%), 57 (6%)
 
 ### 583 · Scheduling the pipelines
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** orchestration, directed acyclic graph (DAG), task, retry, schedule, Airflow, Kubeflow
 - **Interview question:** How do you orchestrate a training pipeline?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 409 (6%)
 
 ### 584 · Features with Spark
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** backfill, Spark, partition, shuffle, data skew, salting, consistency check
 - **Interview question:** When do you use Spark and not pandas? What is data skew?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 419 (6%), 469 (5%)
 
 ### 585 · Our own store or a framework?
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of Feast next to our own feature store. The decision is recorded, whichever way it goes.
 - **New words:** Feast, feature registry, build or adopt, trial, decision record
 - **Interview question:** Would you build a feature store or adopt an existing one?
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 586 · Fraud in real time
 
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** fraud detection, real-time scoring, latency budget, delayed label, rule engine with a model, adversary
 - **Interview question:** Design a real-time fraud detection system for payments.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 313 (15%) · [ML](../../docs/coverage/ml.md) 372 (15%)
 
 ### 587 · Review: design a feature store
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, feature platform, account takeover, bot detection
 - **Interview question:** Design a feature store.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 388 (8%), ML 393 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 388 (8%), 393 (4%)
 
 ---

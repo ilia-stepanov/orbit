@@ -12,7 +12,7 @@ The assistant answers questions, but how good is it? 'It looks fine to me' is no
 
 **The paper of the phase:** Lianmin Zheng and others, *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena* (2023). How far a grading model agrees with people, and where it is biased.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** evaluation (eval), error analysis, failure mode, open coding, success metric, trace
 - **Interview question:** How do you evaluate an LLM application?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 166 (65%), AI 169 (25%), AI 215 (25%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 166 (65%), 169 (25%), 215 (25%)
 
 ### 060 · Build a golden set ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** golden set, ground truth, test case, coverage, unanswerable question, data split
 - **Interview question:** How do you build a golden dataset for a RAG system?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model).
 - **Question bank:** [DE](../../docs/coverage/de.md) 483 (<5%) · [AI](../../docs/coverage/ai.md) 48 (35%), 168 (40%) · [ML](../../docs/coverage/ml.md) 274 (12%)
 
 ### 061 · Search scores
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recall@k, precision@k, MRR (mean reciprocal rank), nDCG, relevance, hit rate
 - **Interview question:** Explain recall@k, MRR and nDCG. Which one would you report, and why?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../../iterations/phase-43-ranking/README.md#525--ranking-metrics-by-hand).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 19 (45%), 202 (10%) · [ML](../../docs/coverage/ml.md) 95 (10%)
 
 ### 062 · Answer scores ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** faithfulness, answer relevance, context precision, context recall, exact match, BLEU and ROUGE, BERTScore
 - **Interview question:** What is the difference between faithfulness, answer relevance and context precision?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 20 (35%), 167 (45%), 183 (20%), 209 (25%) · [ML](../../docs/coverage/ml.md) 272 (22%)
 
 ### 063 · A model as the grader ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LLM-as-judge, rubric, binary and Likert scale, reference answer, judge prompt
 - **Interview question:** How do you design an LLM-as-judge evaluator?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../../iterations/phase-38-post-training/README.md#468--a-model-that-grades-a-model).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 170 (45%), 172 (15%), 211 (15%) · [ML](../../docs/coverage/ml.md) 273 (15%)
 
 ### 064 · Can we trust the grader? ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** agreement, true positive rate, true negative rate, Cohen's kappa, position bias, verbosity bias, self-preference, pairwise comparison
 - **Interview question:** How do you validate an LLM judge against human labels?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 171 (20%), AI 192 (20%), AI 210 (20%) and 3 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 171 (20%), 173 (15%), 188 (15%), 192 (20%), 197 (10%), 210 (20%)
 
 ### 065 · Hallucinations: measure and reduce ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** hallucination, hallucination rate, groundedness, claim verification, self-check, abstention
 - **Interview question:** How do you detect and reduce hallucinations?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 174 (60%), AI 175 (30%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 174 (60%), 175 (30%)
 
 ### 066 · The eval harness and the gate ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** eval harness, regression test, continuous integration (CI), release gate, threshold, baseline, eval cost
 - **Interview question:** How do you know that a prompt change made things better and not worse?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#173--cicd-for-data).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 179 (30%), 180 (25%), 196 (10%), 201 (15%), 206 (30%), 214 (20%), 434 (15%)
 
 ### 067 · Is the difference real? ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sample size, variance, standard error, confidence interval, bootstrap, paired comparison, statistical significance, pass@k, non-determinism
 - **Interview question:** Your eval set has 60 questions. How sure can you be that version B is better than version A?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../../iterations/phase-18-statistics/README.md#202--averages-become-bell-shaped).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 190 (15%), 213 (15%), 306 (10%) · [ML](../../docs/coverage/ml.md) 107 (6%), 151 (8%), 450 (5%)
 
 ### 068 · Review: evaluation
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** evaluation plan, offline and online evaluation, quality bar
 - **Interview question:** Tell me about a time you raised the standards of your team.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 489 (30%), AI 478 (25%), DE 140 (15%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 140 (15%), 244 (15%) · [AI](../../docs/coverage/ai.md) 478 (25%), 489 (30%)
 
 ---

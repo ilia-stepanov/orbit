@@ -12,7 +12,7 @@ Before the transformer took over, each kind of data had its own kind of network:
 
 **The paper of the phase:** Kaiming He and others, *Deep Residual Learning for Image Recognition* (2015).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** convolution, kernel (filter), stride, padding, feature map, channel
 - **Interview question:** Implement a naive two-dimensional convolution.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 92 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 92 (4%)
 
 ### 327 · A network that sees
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** convolutional neural network (CNN), pooling, receptive field, weight sharing, translation invariance
 - **Interview question:** What is a receptive field, and why do convolutions work so well for images?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 177 (10%)
 
 ### 328 · Deeper with shortcuts
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** residual block, ResNet, degradation problem, batch normalisation in CNNs, image augmentation
 - **Interview question:** Why can a very deep plain network be worse than a shallower one, and what fixed that?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 329 · Finding things in a picture
 
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** object detection, bounding box, intersection over union (IoU), non-maximum suppression (NMS), confidence score, mean average precision, segmentation
 - **Interview question:** Implement IoU and non-maximum suppression.
+- **In interviews:** none. **Can you skip it?** **No**. A later iteration builds on it. Named in [Words as vectors: word2vec](../../iterations/phase-28-vision-sequences-embeddings/README.md#331--words-as-vectors-word2vec), [By behaviour or by description?](../../iterations/phase-41-candidates/README.md#506--by-behaviour-or-by-description-).
 
 ### 330 · Drill: islands on a grid ★
 
@@ -52,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** grid as a graph, breadth-first search, depth-first search, visited set, flood fill, shortest path
 - **Interview question:** Count the islands in a grid of land and water.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 412 (35%), ML 12 (13%), ML 21 (6%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 412 (35%) · [ML](../../docs/coverage/ml.md) 12 (13%), 21 (6%)
 
 ### 331 · Words as vectors: word2vec
@@ -60,6 +65,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding, embedding table, word2vec, skip-gram, context window, negative sampling
 - **Interview question:** What is an embedding, and how are word embeddings trained?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 179 (15%)
 
 ### 332 · A network with a memory
@@ -68,6 +74,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recurrent neural network (RNN), hidden state, time step, backpropagation through time, truncated backpropagation
 - **Interview question:** How does a recurrent neural network process a sequence?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 333 · LSTM, and why transformers won
 
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LSTM, gate, cell state, GRU, long-range dependency, sequential computation, parallel training
 - **Interview question:** Why did transformers replace RNNs and LSTMs?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 178 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 178 (10%)
 
 ### 334 · Sequence to sequence
@@ -83,6 +91,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** encoder, decoder, sequence-to-sequence, teacher forcing, exposure bias, attention as a bridge
 - **Interview question:** What is teacher forcing, and what problem does it cause?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 194 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 194 (5%)
 
 ### 335 · Pull together, push apart
@@ -91,6 +100,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** contrastive learning, positive and negative pair, InfoNCE loss, temperature, SimCLR, self-supervised learning
 - **Interview question:** Implement a contrastive (InfoNCE) loss and explain it.
+- **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 110 (5%), 180 (10%)
 
 ### 336 · Fine-tune the search model
@@ -100,6 +110,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The embedding model behind the assistant's search: the general model gives way to one trained on Orbit's own pages, if it wins on the search exam.
 - **New words:** hard negative, in-batch negatives, synthetic training pair, re-embedding
 - **Interview question:** How do you fine-tune an embedding model for your domain?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version. Named in [Test questions written by a model](../../iterations/phase-35-online-evals/README.md#416--test-questions-written-by-a-model).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 33 (15%), 284 (10%) · [ML](../../docs/coverage/ml.md) 110 (5%), 180 (10%), 227 (10%)
 
 ### 337 · Pictures and words in one space
@@ -108,6 +119,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** CLIP, image encoder, text encoder, shared embedding space, zero-shot classification, visual search
 - **Interview question:** Design a visual search feature for an online shop.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Documents with pictures](../../iterations/phase-40-product/README.md#498--documents-with-pictures-).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 378 (5%)
 
 ### 338 · Drill: copies, ladders and shortest paths ★
@@ -116,6 +128,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** graph copy, hash map of clones, implicit graph, Dijkstra's algorithm, priority queue, weighted edge
 - **Interview question:** How long does a signal take to reach every node of a network?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 22 (7%), ML 19 (6%), ML 20 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 19 (6%), 20 (6%), 22 (7%)
 
 ### 339 · Review: pictures, sequences and embeddings
@@ -124,6 +137,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** inductive bias, comparison table, architecture choice, feature engineering and representation learning
 - **Interview question:** Compare fully connected, convolutional and recurrent networks. Where does each give way to the transformer?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 311 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 311 (8%)
 
 ---

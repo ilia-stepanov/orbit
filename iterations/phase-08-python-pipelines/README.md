@@ -12,7 +12,7 @@ Data does not arrive in the database by itself. Somebody writes a program that f
 
 **The paper of the phase:** Sergey Melnik and others, *Dremel: Interactive Analysis of Web-Scale Datasets* (2010). The ideas behind the Parquet file format.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data pipeline, ETL and ELT, extract, transform, load, validation, logging, exception
 - **Interview question:** Write a small ETL in Python: read a CSV, validate it, write the result.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 153 (15%), 165 (10%)
 
 ### 082 · Get data from an API ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** API, endpoint, pagination, rate limit, retry, backoff, secret, environment variable, nested JSON, flatten
 - **Interview question:** How do you pull data from a paginated API that sometimes fails?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 148 (20%), 156 (15%), 314 (5%)
 
 ### 083 · Files bigger than memory ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Python generator, iterator, lazy evaluation, streaming, chunk, memory footprint, external sort, merge of sorted streams
 - **Interview question:** How do you process a file that does not fit in memory?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers).
 - **Question bank:** [DE](../../docs/coverage/de.md) 151 (20%), 152 (15%), 155 (15%), 157 (10%) · [ML](../../docs/coverage/ml.md) 57 (6%), 459 (10%), 464 (5%), 465 (8%)
 
 ### 084 · Test the pipeline
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** unit test, pytest, fixture, edge case, integration test, data test, type hint
 - **Interview question:** How do you test a data pipeline?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#183--check-the-data-before-the-model-sees-it).
 - **Question bank:** [DE](../../docs/coverage/de.md) 164 (10%), 312 (15%) · [ML](../../docs/coverage/ml.md) 66 (45%), 467 (6%)
 
 ### 085 · Idempotency: safe to run twice
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** idempotent, re-run, overwrite a partition, upsert, atomic write, temporary file and rename
 - **Interview question:** What makes a pipeline idempotent, and why does it matter?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 253 (25%) · [ML](../../docs/coverage/ml.md) 470 (5%)
 
 ### 086 · File formats
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** CSV, JSON, Avro, Parquet, ORC, row-based and columnar format, compression codec, splittable file, schema
 - **Interview question:** Compare Parquet, Avro, ORC, JSON and CSV. When would you choose each?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 232 (20%), DE 233 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 232 (20%), 233 (5%)
 
 ### 087 · Inside a Parquet file
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** row group, column chunk, page, footer, dictionary encoding, run-length encoding, min and max statistics, predicate pushdown, projection, data type
 - **Interview question:** What is inside a Parquet file, and why is reading it fast?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 202 (10%), DE 436 (10%), DE 176 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 176 (5%), 202 (10%), 436 (10%)
 
 ### 088 · Row store or column store?
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The heavy reporting queries of the pipeline move from PostgreSQL to DuckDB on Parquet files. PostgreSQL keeps serving the shop itself.
 - **New words:** OLTP, OLAP, row store, column store, analytical query, DuckDB, key-value store
 - **Interview question:** What is the difference between OLTP and OLAP, and between row and column storage?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 48 (10%), 288 (10%)
 
 ### 089 · pandas, Polars and DuckDB
@@ -87,6 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** DataFrame, pandas, Polars, DuckDB, group-by, merge, pivot, hash join, vectorised operation, column type (dtype)
 - **Interview question:** Join two lists of dictionaries without pandas. What is the complexity?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Join algorithms by hand](../../iterations/phase-42-database-internals/README.md#520--join-algorithms-by-hand).
 - **Question bank:** [DE](../../docs/coverage/de.md) 154 (15%), 174 (10%), 175 (5%), 178 (<5%) · [AI](../../docs/coverage/ai.md) 429 (20%) · [ML](../../docs/coverage/ml.md) 463 (6%)
 
 ### 090 · Python traps that interviewers love
@@ -95,6 +104,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mutable and immutable object, reference, default argument, shallow copy, deep copy, identity and equality, sort key, stable sort
 - **Interview question:** What is wrong with using a list as a default argument?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 159 (10%), ML 461 (8%), DE 162 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 159 (10%), 162 (5%) · [ML](../../docs/coverage/ml.md) 461 (8%)
 
 ### 091 · Generators, decorators and context managers
@@ -103,6 +113,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** yield, decorator, context manager, with statement
 - **Interview question:** What is a generator, and when would you use one?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 427 (15%), DE 161 (10%), ML 462 (6%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 161 (10%) · [AI](../../docs/coverage/ai.md) 427 (15%) · [ML](../../docs/coverage/ml.md) 459 (10%), 462 (6%)
 
 ### 092 · Run it every night: cron
@@ -111,6 +122,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cron, schedule, shell script, exit code, log file, run lock (a file that stops two runs at once), SFTP
 - **Interview question:** Files arrive over SFTP at irregular times. How do you load them reliably?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 185 (5%), 263 (10%)
 
 ### 093 · Review: a daily batch pipeline ★
@@ -119,6 +131,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** batch processing, SLA, freshness, data volume, requirements, clarifying question
 - **Interview question:** Design a daily batch pipeline from an API and a database into files in cheap storage.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 464 (40%), DE 132 (30%), DE 286 (20%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 132 (30%), 143 (60%), 251 (25%), 286 (20%) · [AI](../../docs/coverage/ai.md) 464 (40%), 486 (90%) · [ML](../../docs/coverage/ml.md) 479 (20%), 500 (30%)
 
 ---

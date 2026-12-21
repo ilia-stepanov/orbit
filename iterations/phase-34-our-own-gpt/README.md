@@ -12,7 +12,7 @@ A toy that imitates Shakespeare is not yet a language model. In this phase you t
 
 **The paper of the phase:** Jordan Hoffmann and others, *Training Compute-Optimal Large Language Models* (2022). How big a model to train for a given budget.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model config, parameter count, embedding matrix, attention and feed-forward parameters, weight tying
 - **Interview question:** Estimate the number of parameters of a transformer from its config.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 213 (10%), ML 219 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 213 (10%), 219 (4%)
 
 ### 400 · Count the work: FLOPs and the 6ND rule
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** FLOP, forward and backward cost, compute budget, the 6ND rule, GPU-hours, utilisation
 - **Interview question:** Estimate the compute needed to train a model with N parameters on D tokens.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 212 (10%), ML 115 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 115 (5%), 212 (10%)
 
 ### 401 · Data for pretraining
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** pretraining corpus, deduplication, quality filter, quality classifier, shard, tokenised dataset
 - **Interview question:** How would you prepare data for pretraining a language model?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 215 (10%)
 
 ### 402 · The loss of a language model ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cross-entropy over a sequence, ignore index, label smoothing, perplexity, bits per token
 - **Interview question:** Implement cross-entropy with a mask. What is perplexity, and what are its limits?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 89 (20%), ML 220 (12%), ML 80 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 89 (20%) · [ML](../../docs/coverage/ml.md) 80 (10%), 220 (12%)
 
 ### 403 · The training pipeline, end to end
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** training pipeline, held-out loss, evaluation interval, throughput in tokens per second, run config
 - **Interview question:** Describe the full pipeline for training a GPT from scratch.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 240 (15%)
 
 ### 404 · How big should the model be?
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** scaling law, power law, compute-optimal model, tokens per parameter, Chinchilla
 - **Interview question:** What do the scaling laws for language models say?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 84 (15%), ML 211 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 84 (15%) · [ML](../../docs/coverage/ml.md) 211 (12%)
 
 ### 405 · Mixing data
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data mixture, sampling weight, curriculum, domain balance, held-out set per domain
 - **Interview question:** How do you decide the mixture of data sources for pretraining?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 232 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 232 (5%)
 
 ### 406 · Start the big run
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** memory budget, per-GPU batch, checkpoint interval, run log, overnight run
 - **Interview question:** How do you budget memory for training a language model, and how do you protect a long run?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 241 (8%)
 
 ### 407 · Reading the loss curve
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** training and validation curve, plateau, base model, held-out perplexity, sample inspection, probe task
 - **Interview question:** How do you evaluate a base model before any fine-tuning?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 243 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 243 (8%)
 
 ### 408 · Sampling: temperature, top-k and top-p
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** greedy decoding, temperature, top-k, top-p (nucleus sampling), repetition, diversity
 - **Interview question:** Implement temperature, top-k and top-p sampling. How does decoding affect quality?
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 106 (15%) · [ML](../../docs/coverage/ml.md) 77 (12%), 229 (12%)
 
 ### 409 · Beam search
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** beam search, beam width, sequence score, length penalty, search and sampling
 - **Interview question:** Implement beam search. When is it a bad choice?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 110 (8%), ML 78 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 110 (8%) · [ML](../../docs/coverage/ml.md) 78 (8%)
 
 ### 410 · The KV cache ★
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** KV cache, incremental decoding, cache memory formula, layers times heads times length, decode step
 - **Interview question:** What is the KV cache, and how much memory does it need?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 75 (40%), 107 (10%) · [ML](../../docs/coverage/ml.md) 75 (12%), 205 (25%)
 
 ### 411 · Drill: a transformer with four bugs
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** debugging by experiment, expected loss at start, overfit a small batch, attention map check
 - **Interview question:** This transformer trains but performs badly. How do you find the bugs?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 109 (15%), ML 100 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 109 (15%) · [ML](../../docs/coverage/ml.md) 100 (8%)
 
 ### 412 · Review: our own GPT
@@ -126,6 +139,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** deep dive, run report, what I would do differently
 - **Interview question:** You trained a language model from scratch. What would you change with ten times the compute?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

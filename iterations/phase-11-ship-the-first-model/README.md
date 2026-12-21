@@ -12,7 +12,7 @@ A model in a notebook helps nobody. A machine learning engineer is the person wh
 
 **The paper of the phase:** D. Sculley and others, *Hidden Technical Debt in Machine Learning Systems* (2015). Why the model is the small box in the middle of the picture.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** module, package, type hint, docstring, linter, formatter, project layout
 - **Interview question:** What does clean, production-quality Python look like to you?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 467 (6%)
 
 ### 117 · Tests for machine learning code
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data test, behaviour test, smoke test
 - **Interview question:** How do you test machine learning code?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 407 (10%)
 
 ### 118 · Track every experiment
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** experiment tracking, run, parameter of a run, metric, artefact, MLflow
 - **Interview question:** How do you keep track of your experiments?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 425 (5%)
 
 ### 119 · Which model is the real one? A registry
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model registry, model version, stage (staging and production), reproducibility, lineage, data version
 - **Interview question:** How do you make a model reproducible six months later?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 492 (5%) · [ML](../../docs/coverage/ml.md) 405 (10%)
 
 ### 120 · A prediction service
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** API, HTTP, endpoint, request and response schema, FastAPI, latency, p50 and p99
 - **Interview question:** What happens between a request arriving and the prediction going back?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 121 · Online or batch?
 
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** online inference, batch inference, freshness, throughput, precomputed prediction
 - **Interview question:** When do you serve predictions online, and when in batch?
+- **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 403 (15%)
 
 ### 122 · One feature, two codes: training-serving skew ★
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** training-serving skew, feature logic, single source of truth, consistency check
 - **Interview question:** What is training-serving skew, and how do you prevent it?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [The same features in training and in serving](../../iterations/phase-44-living-recommender/README.md#537--the-same-features-in-training-and-in-serving).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 400 (18%)
 
 ### 123 · Threads, processes and async
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** thread, process, I/O-bound and CPU-bound
 - **Interview question:** What is the GIL? When do you use threads, processes or asyncio?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 460 (10%)
 
 ### 124 · Drill: an LRU cache ★
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cache, LRU (least recently used), doubly linked list, time to live (TTL), lock, LFU
 - **Interview question:** Implement an LRU cache with get and put in constant time.
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [DE](../../docs/coverage/de.md) 167 (5%) · [AI](../../docs/coverage/ai.md) 419 (15%), 442 (12%) · [ML](../../docs/coverage/ml.md) 24 (18%), 25 (4%)
 
 ### 125 · Code review: find the bugs
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** code review, silent bug, review comment, reproduction
 - **Interview question:** Here is a training script. What is wrong with it?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 69 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 69 (15%)
 
 ### 126 · Review: ship the first model
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** architecture decision record (ADR), bottleneck, capacity estimate
 - **Interview question:** Your model service is too slow. How do you find out why?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

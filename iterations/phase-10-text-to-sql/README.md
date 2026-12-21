@@ -12,7 +12,7 @@ The handbook answers 'what is our refund rule?'. It cannot answer 'how many refu
 
 **The paper of the phase:** Tao Yu and others, *Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task* (2018). The exam that text-to-SQL systems are measured on.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** structured and unstructured data, router, intent, aggregation, tabular data
 - **Interview question:** A user asks for a number that lives in a database. Why is RAG the wrong tool, and what do you use?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 34 (20%), AI 55 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 34 (20%), 55 (8%)
 
 ### 107 · A safe SQL tool
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** read-only role, SQL parser, allow-list, statement timeout, row limit, SQL injection, validation before execution
 - **Interview question:** A model writes SQL that will run on your database. What can go wrong, and how do you prevent it?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 495 (<5%) · [AI](../../docs/coverage/ai.md) 345 (20%)
 
 ### 108 · Text-to-SQL, version one
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** text-to-SQL, SQL dialect, execution error, self-correction, repair loop
 - **Interview question:** Design an assistant that answers analytics questions by writing SQL.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 385 (15%)
 
 ### 109 · An exam made of your own queries
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** execution accuracy, exact match, result-set comparison, ambiguous question, test suite
 - **Interview question:** How do you measure whether generated SQL is correct?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 168 (40%), 385 (15%)
 
 ### 110 · The schema as context
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** schema, data dictionary, column description, sample rows, context engineering, context budget
 - **Interview question:** What do you put into the context of a model, and why?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 96 (35%)
 
 ### 111 · Examples that fit the question
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** few-shot example, dynamic example selection, similarity search, prompt template
 - **Interview question:** How do you choose which few-shot examples to show the model?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 100 (15%)
 
 ### 112 · Where the SQL goes wrong
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** error taxonomy, slice, failure analysis, schema linking, ambiguity
 - **Interview question:** Your text-to-SQL system is right 70% of the time. How do you find out what to fix first?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 207 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 207 (12%)
 
 ### 113 · Numbers you can trust: tables and charts ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** provenance, deterministic computation, clarifying question, sanity check, chart specification
 - **Interview question:** What happens in your product when the model is wrong?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 185 (30%), 405 (35%)
 
 ### 114 · Drill: did you mean? Edit distance ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** edit distance, dynamic programming, memoisation, recursion, subproblem, table of results
 - **Interview question:** Compute the edit distance between two strings. Explain the table you fill in.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 440 (15%), ML 41 (7%), ML 43 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 440 (15%) · [ML](../../docs/coverage/ml.md) 41 (7%), 42 (5%), 43 (6%)
 
 ### 115 · Review: text-to-SQL ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** trade-off, alternative, ablation, ownership
 - **Interview question:** Why did you choose this approach over the alternatives?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 456 (55%), AI 455 (50%), AI 474 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 455 (50%), 456 (55%), 474 (20%) · [ML](../../docs/coverage/ml.md) 494 (40%)
 
 ---

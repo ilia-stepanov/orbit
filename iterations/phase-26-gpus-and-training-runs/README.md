@@ -12,7 +12,7 @@ Deep learning is limited by hardware, and a machine learning engineer is expecte
 
 **The paper of the phase:** Paulius Micikevicius and others, *Mixed Precision Training* (2017). Why half-size numbers work, and the trick that keeps small gradients alive.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** GPU, CUDA, FLOPS, memory bandwidth, VRAM, compute-bound and memory-bound, Tensor Core, memory hierarchy
 - **Interview question:** How do newer GPUs such as the A100 and H100 differ from older ones, and what does that change for training?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 242 (8%), ML 426 (5%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 242 (8%) · [ML](../../docs/coverage/ml.md) 426 (5%)
 
 ### 302 · Where does the memory go?
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** parameter memory, gradient memory, optimiser state, activation memory, out of memory (OOM), peak memory
 - **Interview question:** What takes up GPU memory during training?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 196 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 196 (15%)
 
 ### 303 · Half precision on a V100
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** fp32, fp16, bf16, mixed precision, autocast, underflow, loss scaling, GradScaler
 - **Interview question:** What is the difference between fp16 and bf16, and why does fp16 training need loss scaling?
+- **In interviews:** none. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 175 (12%)
 
 ### 304 · Bigger batches than fit ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** gradient accumulation, effective batch size, gradient clipping, large-batch training, linear scaling rule
 - **Interview question:** How does the batch size affect training? What is gradient accumulation?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 176 (10%), ML 184 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 291 (8%) · [ML](../../docs/coverage/ml.md) 176 (10%), 184 (10%)
 
 ### 305 · Trade time for memory
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** activation checkpointing, recomputation, memory-time trade-off, segment
 - **Interview question:** What is activation (gradient) checkpointing, and when do you use it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 197 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 291 (8%) · [ML](../../docs/coverage/ml.md) 197 (8%)
 
 ### 306 · The card is idle: feeding data
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** GPU utilisation, data loading bottleneck, DataLoader worker, pinned memory, prefetching, preprocessing cache
 - **Interview question:** GPU utilisation is low during training. How do you find the cause?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 412 (8%), DE 493 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 493 (<5%) · [ML](../../docs/coverage/ml.md) 412 (8%)
 
 ### 307 · Drill: producers and consumers
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** thread, lock, condition variable, bounded queue, producer-consumer, thread pool, race condition
 - **Interview question:** Implement a bounded blocking queue for producers and consumers.
+- **In interviews:** low. **Can you skip it?** **No**. A later iteration builds on it. Named in [A concurrent web crawler](../../iterations/phase-46-backend-systems/README.md#572--a-concurrent-web-crawler).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 53 (7%)
 
 ### 308 · Find the slow line: profiling
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** profiler, hot spot, asynchronous GPU execution, synchronise, warm-up run, time per step
 - **Interview question:** How do you profile a slow PyTorch training loop?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 427 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 427 (5%)
 
 ### 309 · Two GPUs, then eight ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data parallelism, DistributedDataParallel (DDP), process rank, all-reduce, NCCL, NVLink, scaling efficiency
 - **Interview question:** How does data-parallel training on several GPUs work?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Three ways to split a model over cards](../../iterations/phase-52-scale/README.md#627--three-ways-to-split-a-model-over-cards).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 396 (20%), 398 (8%)
 
 ### 310 · Runs that survive a crash
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** resume, fault tolerance, optimiser state, atomic save, terminal multiplexer (tmux)
 - **Interview question:** How do you make a long training run tolerant to failures?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 413 (8%)
 
 ### 311 · A search on eight GPUs
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** parallel trials, trial scheduler, early stopping of trials, GPU assignment
 - **Interview question:** How would you run a hyperparameter search on a shared set of GPUs?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 312 · Review: GPUs and training runs
 
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** memory budget, options ladder, trade-off
 - **Interview question:** Your model does not fit on one GPU. What are your options?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 399 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 399 (15%)
 
 ---

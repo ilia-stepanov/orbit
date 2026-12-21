@@ -12,7 +12,7 @@ The first model went live in one step, and nobody would have noticed if it had b
 
 **The paper of the phase:** Eric Breck and others, *The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction* (2017).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** latency breakdown, tail latency, p99, serialisation, model runtime, caching
 - **Interview question:** How do you reduce the latency of a model service?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 411 (12%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 411 (12%)
 
 ### 353 · Batching requests on the fly
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dynamic batching, batch window, maximum batch size, throughput and latency, model server
 - **Interview question:** What is dynamic batching, and how do you tune it?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Embeddings as a service](../../iterations/phase-39-llm-inference/README.md#490--embeddings-as-a-service).
 
 ### 354 · Promises: SLA and SLO
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** service-level indicator (SLI), service-level objective (SLO), service-level agreement (SLA), error budget, availability
 - **Interview question:** What are SLA and SLO, and how would you define them for an ML service?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 429 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 429 (6%)
 
 ### 355 · In a box: containers
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** image, Dockerfile, image tag, reproducible deployment
 - **Interview question:** Why are containers used to deploy models?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [One command starts everything](../../iterations/phase-40-product/README.md#501--one-command-starts-everything-).
 
 ### 356 · A pipeline that guards the door
 
@@ -52,6 +56,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** CI/CD for machine learning, quality gate, model validation step, build pipeline, promotion
 - **Interview question:** What does a CI/CD pipeline for a machine learning model contain?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 357 · Shadow mode
 
@@ -59,6 +64,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** shadow deployment, traffic mirroring, prediction log, disagreement rate, replay
 - **Interview question:** What is a shadow deployment, and why log every prediction?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Change data capture](../../iterations/phase-37-stream-processing-cdc/README.md#445--change-data-capture).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 420 (6%)
 
 ### 358 · Canary and blue-green
@@ -67,6 +73,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** canary release, traffic split, automatic promotion, blue-green deployment, release check
 - **Interview question:** Compare shadow, canary and blue-green deployment.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 404 (15%)
 
 ### 359 · Game day: roll back
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** rollback, incident, on-call, postmortem, root cause, action item
 - **Interview question:** A newly deployed model performs worse than the old one. What do you do?
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 417 (10%)
 
 ### 360 · Many copies of a service
@@ -83,6 +91,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** replica, load balancer, health check, autoscaling, high availability, multi-region, failover
 - **Interview question:** How do you make a model service highly available?
+- **In interviews:** low. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 422 (4%)
 
 ### 361 · Kubernetes in thirty minutes
@@ -92,6 +101,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of Kubernetes next to Docker Compose (the tool that starts several containers with one command). Compose stays as the default way to start the project.
 - **New words:** Kubernetes, pod, deployment, service, resource request, GPU scheduling, node
 - **Interview question:** How does Kubernetes schedule workloads that need GPUs?
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 333 (5%) · [ML](../../docs/coverage/ml.md) 410 (6%)
 
 ### 362 · Drill: iterators
@@ -100,6 +110,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** iterator protocol, lazy flattening, peeking iterator, stack of iterators, address range
 - **Interview question:** Implement an iterator that flattens a nested list.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 51 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 51 (6%)
 
 ### 363 · Review: serving and releases
@@ -108,6 +119,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** incident story, STAR method, blameless report, release decision
 - **Interview question:** Tell me about a time you stopped the rollout of a model that was not ready.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 473 (40%), 486 (10%)
 
 ---

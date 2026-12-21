@@ -238,6 +238,23 @@ class Iteration:
     expected: dict = field(default_factory=dict)
     market: dict = field(default_factory=dict)  # the same for each market of the ML bank
     star: bool = False
+    # The answers of the index (docs/index.md), filled in by rate_iterations():
+    value: float = 0.0  # its share of all the interview value of the course, in percent
+    worth: str = ""  # that value in words: "high", "medium", "low" or "none"
+    in_chain: bool = False  # True if it is a step of the evolution log in plan.toml
+    needed_by: list = field(default_factory=list)  # later iterations that name it
+    lost: list = field(default_factory=list)  # questions that no other iteration teaches
+
+    @property
+    def skippable(self) -> bool:
+        """True if you can leave the iteration out without breaking a later one.
+
+        Build and Evolve iterations make the product, and later iterations use what they made.
+        A step of the evolution log is a step of the product too. Any other iteration can be
+        left out, unless a later one names it, because then the later one builds on it.
+        """
+        product = self.type in ("Build", "Evolve") or self.change or self.in_chain
+        return not product and not self.needed_by
 
     @property
     def file(self) -> str:
@@ -550,6 +567,50 @@ def link_questions(phases: list, banks: dict, errors: list) -> None:
         teachers.sort(key=lambda it: -it.expected[code])
         for it in teachers[: round(len(teachers) * STAR_SHARE)]:
             it.star = True
+
+
+def rate_iterations(plan: dict, phases: list, banks: dict) -> None:
+    """Decide for every iteration whether it can be skipped, and what skipping it costs.
+
+    The answers go into the fields value, worth, in_chain, needed_by and lost of each iteration,
+    and docs/index.md shows them. Run this after link_questions(), which fills in `expected`.
+    """
+    iterations = [it for phase in phases for it in phase.iterations]
+    # Step 1: the value. The banks do not count in the same way (see link_questions), so each
+    # bank is first turned into shares of its own total: every bank, and so every job, counts
+    # the same. Example: an iteration with 2% of the DE value and 1% of the AI value gets 3.
+    totals = {code: sum(it.expected[code] for it in iterations) or 1 for code in BANKS}
+    for it in iterations:
+        it.value = sum(100 * it.expected[code] / totals[code] for code in BANKS)
+    # Step 2: the value in words. The iterations with any value are split into three equal
+    # groups: the best third is "high", the next "medium", the last "low". An iteration with
+    # no value only repeats questions that an earlier iteration teaches first: "none".
+    scored = sorted((it for it in iterations if it.value > 0), key=lambda it: -it.value)
+    third = len(scored) / 3
+    for rank, it in enumerate(scored):
+        it.worth = "high" if rank < third else "medium" if rank < 2 * third else "low"
+    for it in iterations:
+        it.worth = it.worth or "none"
+    # Step 3: the steps of the evolution log, which the product goes through.
+    titles = {title for chain in plan["chain"] for _, title in chain["steps"]}
+    for it in iterations:
+        it.in_chain = it.title in titles
+    # Step 4: which later iterations name this one. The plan names an iteration by its title in
+    # quotes ('Shadow mode') or in italics (*Shadow mode*). A later text that names an iteration
+    # builds on it, so skipping the earlier one would leave a gap in the later one.
+    for position, it in enumerate(iterations):
+        names = (f"'{it.title}'", f"*{it.title}*")
+        for later in iterations[position + 1 :]:
+            text = f"{later.do} {later.change} {later.ask}"
+            if any(name in text for name in names):
+                it.needed_by.append(later)
+    # Step 5: the questions you would lose: the ones that this iteration is the only one to teach.
+    for it in iterations:
+        for code, nums in it.bank.items():
+            for num in nums:
+                if banks[code][num].where == [it]:
+                    it.lost.append(banks[code][num])
+        it.lost.sort(key=lambda q: -q.percent)
 
 
 def check_plan(plan: dict, phases: list, errors: list) -> None:
@@ -868,7 +929,8 @@ def render_phase(phase: Phase, phases: list, banks: dict) -> str:
             "Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions "
             "asked most often in interviews. *New words* are the terms the iteration teaches: you "
             "are not expected to know them yet. An iteration whose title is a link is ready to do; "
-            "the others are planned."
+            "the others are planned. *In interviews* and *Can you skip it?* are explained in "
+            "[the index](../../docs/index.md)."
         ),
         "",
         "## Iterations",
@@ -882,6 +944,9 @@ def render_phase(phase: Phase, phases: list, banks: dict) -> str:
         if it.change:
             out.append(f"- **What changes in the product:** {it.change}")
         out += [f"- **New words:** {it.terms}", f"- **Interview question:** {it.ask}"]
+        out.append(
+            f"- **In interviews:** {it.worth}. **Can you skip it?** {skip_answer(it, '../../')}"
+        )
         refs = bank_line(it, banks, "../../")
         if refs:
             out.append(f"- **Question bank:** {refs}")
@@ -1327,6 +1392,136 @@ def render_nav(it: Iteration, everything: list) -> str:
     return " · ".join(parts)
 
 
+def skip_answer(it: Iteration, base: str) -> str:
+    """The answer to "can I skip this iteration?" in one or two sentences.
+
+    `base` is the way from the page that shows the answer to the top folder of the repo, so
+    that the names of later iterations can be links.
+    """
+
+    def link(other: Iteration) -> str:
+        return f"[{other.title}]({base}{page_of(other)})"
+
+    if not it.skippable:
+        if it.type == "Evolve" or it.change:
+            reason = "It changes the product, and the iterations after it use the new version."
+        elif it.type == "Build":
+            reason = "It builds a part of the product, and later iterations use that part."
+        elif it.in_chain:
+            reason = "It is a step in the evolution log: the product goes through it."
+        else:
+            reason = "A later iteration builds on it."
+        if it.needed_by:
+            names = ", ".join(link(other) for other in it.needed_by[:2])
+            more = len(it.needed_by) - 2
+            reason += f" Named in {names}" + (f" and {more} more." if more > 0 else ".")
+        return f"**No**. {reason}"
+    if it.lost:
+        shown = ", ".join(f"{q.bank} {q.num} ({chance(q).split()[0]})" for q in it.lost[:3])
+        more = len(it.lost) - 3
+        count = f"{len(it.lost)} question" + ("s" if len(it.lost) > 1 else "")
+        answer = f"**Yes**. You lose {count} that no other iteration teaches: {shown}"
+        answer += f" and {more} more." if more > 0 else "."
+    elif it.bank:
+        answer = "**Yes**. No question is lost: other iterations teach its questions too."
+    else:
+        answer = "**Yes**. It is there for understanding: no question of the banks needs it."
+    # A piece written by hand is often used by the next hand-written piece of the same phase.
+    rest = it.phase.iterations[it.phase.iterations.index(it) + 1 :]
+    if it.type == "Scratch" and any(other.type == "Scratch" for other in rest):
+        answer += " The next hand-written piece of this phase may use what it writes."
+    return answer
+
+
+def render_index(plan: dict, phases: list) -> str:
+    """The text of docs/index.md: every iteration, what it is worth, and whether you can skip it."""
+    everything = [it for p in phases for it in p.iterations]
+    can_skip = [it for it in everything if it.skippable]
+    first = [it for it in can_skip if it.worth in ("none", "low")]
+    out = [
+        "# Index: what each iteration gives, and what you can skip",
+        "",
+        "<!-- Generated by scripts/build_roadmap.py from roadmap/. Edit the plan, not this page. -->",
+        "",
+        (
+            "The course is long. This page helps you decide, as you go, which iterations you can "
+            "leave out. For every iteration it answers two questions."
+        ),
+        "",
+        (
+            "**What is it worth in interviews?** Every question in the three question banks in "
+            "[questions/](../questions/) comes with an estimate of how often it is asked. An "
+            "iteration is worth the questions it is the first to teach. The three banks count the "
+            "same, so that no job wins only because its bank uses bigger numbers. *High*, "
+            "*medium* and *low* split the iterations that teach a question into three equal "
+            "groups. *None* means that the iteration teaches no question first: it practises, "
+            "repeats or goes deeper. A ★ marks the iterations that cover the questions asked "
+            "most often (the same ★ as on the roadmap)."
+        ),
+        "",
+        (
+            "**Can you skip it?** *No* if something later needs it: an iteration that builds or "
+            "changes a part of the product (types Build and Evolve), a step of the evolution log "
+            "(the list of how each part of the product changes, in [ROADMAP.md](../ROADMAP.md)), "
+            "or an iteration that a later one names. *Yes* for the others: then the answer says "
+            "which bank questions you lose, that is, the questions no other iteration teaches. "
+            "The rule is careful but not perfect: before you skip, read the next iteration's "
+            "line on its phase page."
+        ),
+        "",
+        "| | Iterations | Hours |",
+        "|---|---|---|",
+        f"| All | {len(everything)} | {hours(len(everything))} |",
+        (
+            f"| Needed later: do not skip | {len(everything) - len(can_skip)} "
+            f"| {hours(len(everything) - len(can_skip))} |"
+        ),
+        f"| Can be skipped | {len(can_skip)} | {hours(len(can_skip))} |",
+        (
+            f"| Can be skipped, and worth little or nothing in interviews | {len(first)} "
+            f"| {hours(len(first))} |"
+        ),
+        "",
+        "## Skip these first",
+        "",
+        (
+            "If you are short of time, these are the iterations to leave out first: nothing "
+            "later needs them, and they are worth little or nothing in interviews. Two warnings. "
+            "Many of them teach a basic idea, such as vectors or the derivative, that later "
+            "pages use and explain again only briefly: skip such an iteration only if you "
+            "already know its topic. And many of them are the most fun to do."
+        ),
+        "",
+        "| # | Iteration | Type | In interviews | What you lose |",
+        "|---|---|---|---|---|",
+    ]
+    for it in first:
+        lost = ", ".join(f"{q.bank} {q.num} ({chance(q).split()[0]})" for q in it.lost) or "nothing"
+        out.append(
+            f"| {it.id} | [{cell(it.title)}](../{page_of(it)}) | {it.type} | {it.worth} | {lost} |"
+        )
+    out += ["", "## Every iteration", ""]
+    stages = {stage["id"]: stage["title"] for stage in plan["stage"]}
+    for phase in phases:
+        if phase is phases[0] or phase.stage != phases[phases.index(phase) - 1].stage:
+            out += [f"### Stage {phase.stage}: {stages[phase.stage]}", ""]
+        out += [
+            f"#### [{phase_heading(phase)}](../iterations/{phase.folder}/README.md)",
+            "",
+            "| # | Iteration | Type | Banks | In interviews | Can you skip it? |",
+            "|---|---|---|---|---|---|",
+        ]
+        for it in phase.iterations:
+            banks_used = ", ".join(code for code in BANKS if it.bank.get(code)) or "—"
+            worth = it.worth + (" ★" if it.star else "")
+            out.append(
+                f"| {it.id} | [{cell(it.title)}](../{page_of(it)}) | {it.type} | {banks_used} "
+                f"| {worth} | {skip_answer(it, '../')} |"
+            )
+        out.append("")
+    return "\n".join(out)
+
+
 def render_phase_list(plan: dict, phases: list) -> str:
     """The table of all phases, for iterations/README.md."""
     stages = {stage["id"]: stage["title"] for stage in plan["stage"]}
@@ -1362,6 +1557,8 @@ def main() -> int:
     link_questions(phases, banks, errors)
     check_plan(plan, phases, errors)
     check_files(phases, errors)
+    if not errors:  # rating needs a plan without mistakes, for example in the evolution log
+        rate_iterations(plan, phases, banks)
 
     everything = [it for p in phases for it in p.iterations]
     by_track = {t: sum(len(p.iterations) for p in phases if p.track == t) for t in TRACKS}
@@ -1372,6 +1569,9 @@ def main() -> int:
     for code in BANKS:
         covered = sum(bool(q.where) for q in banks[code].values())
         print(f"{code} bank: {covered} of {len(banks[code])} questions covered")
+    if not errors:
+        skip = sum(it.skippable for it in everything)
+        print(f"Index: {len(everything) - skip} needed later, {skip} can be skipped")
     if errors:
         return show_problems(errors)
 
@@ -1401,6 +1601,7 @@ def main() -> int:
     pages[coverage / "sections.md"] = render_sections(phases, sections)
     pages[coverage / "roles.md"] = render_roles(phases, banks)
     pages[coverage / "markets.md"] = render_markets(phases)
+    pages[ROOT / "docs" / "index.md"] = render_index(plan, phases)
     # Two pages are written by hand. Only their marked blocks are filled in.
     readme = ROOT / "README.md"
     text = fill_block(readme.read_text(), "status", render_status(phases), "README.md", errors)

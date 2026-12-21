@@ -12,7 +12,7 @@ So far the program decides every step and the model only fills in text. An agent
 
 **The paper of the phase:** Shunyu Yao and others, *ReAct: Synergizing Reasoning and Acting in Language Models* (2022). The loop of thinking, acting and looking that agents still use.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tool, function calling, tool schema, tool call, tool result, argument
 - **Interview question:** How does function calling work, and how does the model choose a tool?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 118 (45%), 119 (30%)
 
 ### 155 · The agent loop from scratch ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** agent, agent loop, step, observation, final answer, agentic system, orchestrator
 - **Interview question:** Implement a tool-calling agent loop from scratch. What makes a system agentic?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 116 (55%), 117 (45%), 151 (25%), 152 (20%) · [ML](../../docs/coverage/ml.md) 280 (15%)
 
 ### 156 · Workflow or agent? ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** workflow, prompt chaining, routing, autonomy, predictability, determinism
 - **Interview question:** When is an agent the wrong solution?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 120 (40%), AI 155 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 120 (40%), 155 (20%)
 
 ### 157 · Knowing when to stop ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** termination condition, step limit, budget, loop detection, compounding error, timeout
 - **Interview question:** How do you detect and stop an agent that is stuck in a loop?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 122 (30%), 123 (25%), 153 (10%), 159 (20%) · [ML](../../docs/coverage/ml.md) 281 (10%)
 
 ### 158 · When tools fail
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tool error, retry, idempotency key, error message as feedback, reflection, graceful degradation
 - **Interview question:** How should an agent handle a tool that fails?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 124 (35%), 158 (20%)
 
 ### 159 · Tools the model uses correctly
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** tool description, tool parameter, enum, tool selection, tool retrieval, parallel tool calls
 - **Interview question:** How do you design tool schemas that a model uses correctly?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 125 (25%), AI 126 (15%), AI 156 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 125 (25%), 126 (15%), 156 (10%)
 
 ### 160 · Think first or act first?
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ReAct, plan-and-execute, planner, executor, replanning, reasoning model
 - **Interview question:** Compare ReAct with plan-and-execute.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 121 (30%), AI 162 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 121 (30%), 162 (12%)
 
 ### 161 · The data agent, version one
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** agentic RAG, retrieval as a tool, multi-tool question, tool routing
 - **Interview question:** Design a chat assistant that uses both retrieval and tools.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 28 (30%), 368 (25%)
 
 ### 162 · The agent asks a model
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model as a tool, prediction service, tool schema, probability in an answer, tool routing
 - **Interview question:** How would you let an agent use a machine learning model as one of its tools?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 163 · See what the agent did: tracing ★
 
@@ -93,6 +102,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** trace, span, observability, OpenTelemetry, token usage, latency, cost per run
 - **Interview question:** How do you monitor and debug agents in production?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 143 (30%), 144 (25%), 145 (10%)
 
 ### 164 · Review: agents ★
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** system design, autonomy boundary, conflict, STAR method
 - **Interview question:** Tell me about a conflict with a colleague and how you resolved it.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 460 (60%), DE 129 (40%), AI 148 (15%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 129 (40%) · [AI](../../docs/coverage/ai.md) 148 (15%), 460 (60%) · [ML](../../docs/coverage/ml.md) 474 (40%)
 
 ---

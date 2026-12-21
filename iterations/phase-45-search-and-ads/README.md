@@ -12,7 +12,7 @@ Search and advertising are close relatives of recommendation, with one twist eac
 
 **The paper of the phase:** Xinran He and others, *Practical Lessons from Predicting Clicks on Ads at Facebook* (2014).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** search engine, inverted index, relevance label, query, search baseline, failure analysis
 - **Interview question:** How do you evaluate a search engine?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 552 · Understand the query
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query understanding, spelling correction, query classification, entity extraction, query expansion, intent
 - **Interview question:** What happens to a search query before retrieval?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 346 (12%)
 
 ### 553 · Search by meaning
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding-based retrieval, query tower and product tower, semantic match, hybrid retrieval for search
 - **Interview question:** When does embedding-based retrieval beat keyword search, and how do you combine them?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 348 (8%)
 
 ### 554 · Learning to rank for search
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** learning to rank for search, ranking feature, relevance and business signals, click data as labels
 - **Interview question:** Design the search ranking for an online shop.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 370 (15%)
 
 ### 555 · Drill: a trie and autocomplete
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** trie (prefix tree), prefix search, autocomplete, top completions per node
 - **Interview question:** Implement a trie with insert, search and autocomplete.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 416 (12%), ML 37 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 416 (12%) · [ML](../../docs/coverage/ml.md) 37 (10%)
 
 ### 556 · Typeahead with a model
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query autocomplete, typeahead, candidate completions, personalised ranking, keystroke latency
 - **Interview question:** Design a query autocomplete system.
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 347 (6%), 385 (6%)
 
 ### 557 · The assistant goes shopping
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** shopping assistant, search as a tool, recommender as a tool, grounded product answer, tool result format
 - **Interview question:** Design a shopping assistant that uses the shop's search and its recommender as tools.
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 379 (18%)
 
 ### 558 · Predicting clicks on ads
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** click-through rate prediction, sparse feature, feature hashing, hash collision, log loss, negative downsampling
 - **Interview question:** How do you predict the click-through rate of ads from very sparse features?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 342 (15%)
 
 ### 559 · Honest probabilities for ads
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** calibration of click models, downsampling correction, predicted and observed CTR, normalised entropy
 - **Interview question:** Why must click probabilities be calibrated, and how do you fix them after downsampling?
+- **In interviews:** none. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 
 ### 560 · The auction
 
@@ -92,6 +101,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ad auction, bid, eCPM, second-price auction, expected revenue, quality score
 - **Interview question:** How does an ad auction rank ads, and why does it use the predicted click-through rate?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 343 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 343 (8%)
 
 ### 561 · Conversions that arrive late
@@ -100,6 +110,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** conversion, delayed feedback, attribution window, false negative label, delay model
 - **Interview question:** How do you train a conversion model when conversions arrive with a delay?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 344 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 344 (6%)
 
 ### 562 · Spending a budget evenly
@@ -108,6 +119,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** budget pacing, spend rate, throttling, bid adjustment, feedback controller
 - **Interview question:** What is budget pacing, and how would you implement it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 345 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 345 (4%)
 
 ### 563 · Two sides of a marketplace
@@ -116,6 +128,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** two-sided marketplace, supply and demand, seller health, location-aware recommendation, delivery radius
 - **Interview question:** How is recommending in a two-sided marketplace different?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 355 (8%), ML 358 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 355 (8%), 358 (3%)
 
 ### 564 · Drill: every combination
@@ -124,6 +137,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** backtracking, recursion tree, choose and un-choose, pruning, permutation and combination
 - **Interview question:** Generate all subsets of a set.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 39 (7%), ML 38 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 38 (6%), 39 (7%)
 
 ### 565 · Review: design an ad click system ★
@@ -132,6 +146,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** design round, ads ranking, model freshness, calibration in production
 - **Interview question:** Design a system that predicts the click-through rate of ads.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 368 (18%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 368 (18%)
 
 ---

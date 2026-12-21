@@ -12,7 +12,7 @@ Almost every model in this course is made of the same few things: lists of numbe
 
 **The paper of the phase:** Charles Harris and others, *Array programming with NumPy* (Nature, 2020). Why arrays, and how the library works inside.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** vector, dimension, dot product, norm, cosine similarity, NumPy array
 - **Interview question:** Given a table of embeddings, find the k rows most similar to a query.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 105 (10%)
 
 ### 050 · Matrices: tables that transform
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** matrix, shape, matrix multiplication, transpose, identity matrix, linear transformation
 - **Interview question:** What are the shapes of the result when you multiply two matrices, and what does the product cost?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 051 · Broadcasting: maths without loops
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** vectorisation, broadcasting, axis, view and copy, pairwise distance, memory layout
 - **Interview question:** Rewrite this double loop as one NumPy expression.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 104 (12%), 468 (6%)
 
 ### 052 · Drill: running totals ★
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prefix sum, running total, hash map of sums, from quadratic to linear time
 - **Interview question:** Count the subarrays whose sum equals k.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: ML 70 (40%), ML 8 (12%), ML 35 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 435 (5%) · [ML](../../docs/coverage/ml.md) 8 (12%), 35 (6%), 70 (40%)
 
 ### 053 · Slopes: the derivative
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** function, derivative, slope, partial derivative, gradient, chain rule, numerical derivative
 - **Interview question:** What is a gradient, in plain words?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
 ### 054 · Gradient descent by hand ★
 
@@ -60,6 +65,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** loss function, gradient descent, learning rate, step, convergence, divergence
 - **Interview question:** What happens when the learning rate is too high, and when it is too low?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 153 (20%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 153 (20%)
 
 ### 055 · Batches, noise and bumpy ground
@@ -68,6 +74,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** batch of examples, stochastic gradient descent (SGD), mini-batch, epoch, convex and non-convex function, local minimum, saddle point
 - **Interview question:** Compare batch, stochastic and mini-batch gradient descent.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 154 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 154 (6%)
 
 ### 056 · Randomness you can repeat
@@ -76,6 +83,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** random seed, random number generator, sampling, mean, variance, standard deviation, reproducibility
 - **Interview question:** Two runs of the same training give different scores. Why, and what do you do about it?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 057 · Drill: tables in place
 
@@ -83,6 +91,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** in-place change, index arithmetic, layer by layer, boundary
 - **Interview question:** Rotate a square matrix by ninety degrees in place.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 417 (10%), ML 62 (5%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 417 (10%) · [ML](../../docs/coverage/ml.md) 62 (5%)
 
 ### 058 · Review: numbers and gradients
@@ -91,6 +100,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ML coding round, blank-file exercise
 - **Interview question:** Implement gradient descent for a simple function and explain each line.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

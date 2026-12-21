@@ -12,7 +12,7 @@ A senior engineer makes one model work. A staff engineer makes it possible for a
 
 **The paper of the phase:** Samyam Rajbhandari and others, *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models* (2020).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data parallelism, tensor parallelism, pipeline parallelism, communication overhead, pipeline bubble
 - **Interview question:** Compare data, tensor and pipeline parallelism.
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 396 (20%)
 
 ### 628 · Sharing the weights: ZeRO and FSDP
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ZeRO, sharded optimiser state, fully sharded data parallel (FSDP), gather and scatter, memory per GPU
 - **Interview question:** What do ZeRO and FSDP do?
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 292 (8%) · [ML](../../docs/coverage/ml.md) 397 (12%)
 
 ### 629 · What a GPU cluster costs
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** GPU-hour, on-demand, reserved and spot price, utilisation, total cost of ownership, cost per run
 - **Interview question:** How do you estimate and reduce the cost of a GPU cluster?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 414 (6%)
 
 ### 630 · Who gets the cards?
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** job scheduler, queue, priority, fair share, preemption, quota, starvation
 - **Interview question:** How would you share a GPU cluster between many teams?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 631 · Design: a training platform for a hundred teams
 
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** training platform, self-service, golden path, multi-tenancy, platform as a product
 - **Interview question:** Design a training platform for a hundred teams.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 389 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 389 (6%)
 
 ### 632 · Build or buy? ★
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** build or buy, open source and vendor, lock-in, total cost of ownership, maintenance cost, core competence
 - **Interview question:** How do you decide whether to build something or buy it?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 60 (20%), AI 406 (20%), AI 485 (20%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 468 (15%) · [AI](../../docs/coverage/ai.md) 60 (20%), 406 (20%), 485 (20%), 488 (20%) · [ML](../../docs/coverage/ml.md) 428 (5%)
 
 ### 633 · Private data, and where it may live
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** personal data, GDPR, PDPL, data residency, memorised training data, right to erasure for a model, federated learning, differential privacy
 - **Interview question:** How do privacy and data-residency rules change the design of an ML system?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 423 (4%)
 
 ### 634 · Ten times bigger
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** scaling bottleneck, order of magnitude, redesign, hindsight
 - **Interview question:** What would break if your system had ten times the load, and what would you do differently?
+- **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 496 (30%)
 
 ### 635 · Paying back a debt: a migration
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The oldest part of the platform, the training script of the first model, moves onto the shared pipeline, and the old code is removed.
 - **New words:** technical debt, migration plan, parallel run, cutover, deprecation
 - **Interview question:** Tell me about a migration or a piece of technical debt that you led.
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 497 (10%)
 
 ### 636 · A platform that others use
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** platform documentation, developer experience, adoption, technical strategy, abstraction
 - **Interview question:** Tell me about a platform or an abstraction you built that other teams use.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 495 (20%), ML 498 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 495 (20%) · [ML](../../docs/coverage/ml.md) 485 (12%), 498 (8%)
 
 ### 637 · Review: scale
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** staff-level round, ambiguous problem, setting direction, cost awareness
 - **Interview question:** Our model training is too slow and too expensive. What do you do?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

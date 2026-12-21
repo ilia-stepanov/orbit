@@ -12,7 +12,7 @@ Orbit's taxi service has grown, and so has its data: millions of trips every mon
 
 **The paper of the phase:** Michael Armbrust, Ali Ghodsi, Reynold Xin and Matei Zaharia, *Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics* (2021).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data lake, object storage, bucket, S3, MinIO, HDFS, folder layout, external table, Hive metastore, data swamp
 - **Interview question:** What is the difference between a data warehouse, a data lake and a lakehouse?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 238 (5%), 257 (20%), 441 (5%), 447 (5%), 464 (5%), 465 (<5%)
 
 ### 213 · Why a folder of files is not a table
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** atomicity, concurrent write, partial write, consistency, schema drift, listing files
 - **Interview question:** Why is a folder of Parquet files not enough?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 448 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 426 (15%), 448 (5%)
 
 ### 214 · Iceberg tables: safe changes on plain files
@@ -39,6 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Ride data moves from plain Parquet folders to Apache Iceberg tables.
 - **New words:** table format, Apache Iceberg, snapshot, catalog, atomic commit, optimistic concurrency, ACID on files, Trino
 - **Interview question:** How does a table format give ACID guarantees on top of plain files?
+- **In interviews:** low. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 426 (15%), 434 (5%), 437 (5%)
 
 ### 215 · Inside Iceberg
@@ -47,6 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** metadata file, manifest list, manifest file, data file, file-level statistics, metadata pruning
 - **Interview question:** Describe the layers of metadata in Iceberg.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 428 (10%), DE 456 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 428 (10%), 456 (<5%)
 
 ### 216 · Time travel and undo
@@ -55,6 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** time travel, snapshot id, rollback, branch, tag, audit, reproducibility
 - **Interview question:** A bad write damaged a table. How do you restore it?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 292 (5%), 429 (10%), 449 (<5%), 461 (5%)
 
 ### 217 · Change the shape of a table
@@ -63,6 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** schema evolution, column id, add, rename and drop column, type promotion, backward compatibility
 - **Interview question:** How does schema evolution work without rewriting the data?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 97 (10%), 430 (10%)
 
 ### 218 · Partitioning and clustering ★
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** partitioning, partition pruning, hidden partitioning, partition evolution, clustering, sort order, Z-order, data skipping, bloom filter
 - **Interview question:** A query filters on the partition column and still scans the whole table. Why?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 7 questions that no other iteration teaches: DE 47 (10%), DE 95 (10%), DE 289 (10%) and 4 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 47 (10%), 61 (5%), 95 (10%), 289 (10%), 431 (5%), 435 (5%), 453 (5%)
 
 ### 219 · Housekeeping: small files and old versions
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** small-files problem, compaction, snapshot expiry, orphan file, VACUUM, storage tier, lifecycle rule
 - **Interview question:** What is the small-files problem, and how do you fix it?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 198 (15%), 402 (5%), 432 (10%), 457 (<5%)
 
 ### 220 · Updates and deletes: two strategies
@@ -87,6 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** copy-on-write, merge-on-read, delete file, deletion vector, write amplification, read overhead
 - **Interview question:** Compare copy-on-write with merge-on-read.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 433 (5%), DE 439 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 433 (5%), 439 (<5%)
 
 ### 221 · Many engines, one table
@@ -95,6 +104,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** query engine, REST catalog, federation, compute and storage separation, engine-independent table
 - **Interview question:** Why separate storage from compute?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 440 (5%), 454 (5%), 459 (<5%), 462 (<5%)
 
 ### 222 · Bronze, silver, gold
@@ -104,6 +114,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** The warehouse tables move into bronze, silver and gold layers on Iceberg, and the assistant's SQL tool reads the gold tables instead of PostgreSQL.
 - **New words:** medallion architecture, bronze, silver and gold layers, raw layer, layer contract, reprocessing
 - **Interview question:** What is the medallion architecture, and what does each layer guarantee?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 87 (15%), 442 (10%)
 
 ### 223 · Review: the lakehouse ★
@@ -112,6 +123,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** migration, vendor lock-in, dual write, cutover, influence without authority
 - **Interview question:** Tell me about a time you influenced a decision without having authority.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 466 (55%), DE 135 (25%), DE 438 (5%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 135 (25%), 438 (5%), 451 (5%), 458 (5%) · [AI](../../docs/coverage/ai.md) 466 (55%) · [ML](../../docs/coverage/ml.md) 476 (25%)
 
 ---

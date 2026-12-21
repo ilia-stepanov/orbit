@@ -12,7 +12,7 @@ A demo answers one person once. A product answers thousands of people all day, a
 
 **The paper of the phase:** Lingjiao Chen, Matei Zaharia and James Zou, *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance* (2023).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** LLM gateway, proxy, provider abstraction, unified API, vendor lock-in, model deprecation
 - **Interview question:** What is an LLM gateway, and why would you build one?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 316 (25%), 330 (20%), 331 (12%), 333 (15%)
 
 ### 365 · A crowd of made-up users
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** synthetic traffic, load generator, simulated user, persona, traffic label, arrival rate
 - **Interview question:** How do you test an AI service under realistic load before it has any real users?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Serve the fine-tuned model](../../iterations/phase-39-llm-inference/README.md#485--serve-the-fine-tuned-model).
 
 ### 366 · Rate limiting ★
 
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** rate limit, token bucket, sliding window, quota, HTTP 429, fairness, throttling
 - **Interview question:** Design a rate limiter.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 173 (<5%) · [AI](../../docs/coverage/ai.md) 317 (25%), 359 (15%), 390 (20%), 422 (15%) · [ML](../../docs/coverage/ml.md) 47 (10%), 322 (5%)
 
 ### 367 · Fallbacks and circuit breakers
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** fallback, graceful degradation, circuit breaker, health check, kill switch, timeout
 - **Interview question:** Your model provider has an outage. What does your system do?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 318 (30%), 334 (15%), 361 (8%) · [ML](../../docs/coverage/ml.md) 325 (5%)
 
 ### 368 · Caching: exact, then by meaning ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** A trial of a semantic cache on top of the exact cache. It stays only if it gives no wrong answers on the test set.
 - **New words:** exact cache, semantic cache, cache key, similarity threshold, false hit, invalidation, time to live
 - **Interview question:** Design a semantic cache. What are the risks?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 27 (30%), 320 (30%), 321 (15%), 409 (15%) · [ML](../../docs/coverage/ml.md) 287 (8%)
 
 ### 369 · Budgets and who spent what
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** token accounting, cost attribution, budget, spending cap, cost per request, unit economics
 - **Interview question:** How do you control and attribute LLM spending?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 261 (15%), 324 (25%), 325 (12%)
 
 ### 370 · A small model or a large one?
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** model routing, cascade, difficulty classifier, escalation, cost and quality trade-off
 - **Interview question:** How do you route requests between small and large models?
+- **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [What does a million tokens cost?](../../iterations/phase-39-llm-inference/README.md#482--what-does-a-million-tokens-cost).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 234 (35%) · [ML](../../docs/coverage/ml.md) 288 (12%)
 
 ### 371 · Watching a live AI system ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** monitoring, metric, percentile latency (p50, p95, p99), error rate, input drift, dashboard, alert
 - **Interview question:** How do you monitor an LLM application in production?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 322 (30%), 323 (35%), 357 (20%), 358 (15%) · [ML](../../docs/coverage/ml.md) 323 (6%)
 
 ### 372 · Prompts as code ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** prompt registry, prompt version, feature flag, gradual rollout, CI/CD for AI, rollback
 - **Interview question:** How is CI/CD for an AI application different from ordinary CI/CD?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Shadow, canary and safe rollout](../../iterations/phase-35-online-evals/README.md#418--shadow-canary-and-safe-rollout).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 326 (25%), 327 (12%), 328 (20%) · [ML](../../docs/coverage/ml.md) 300 (8%)
 
 ### 373 · Promises and incidents
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** error budget, incident response, severity, postmortem, flaky failure
 - **Interview question:** Walk me through your response to an AI system giving wrong answers in production.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 335 (15%), 356 (20%), 449 (10%)
 
 ### 374 · Slow work in the background
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** queue, background job, worker, batch inference, asynchronous processing, message broker
 - **Interview question:** When do you use a queue in an AI system?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 491 (<5%) · [AI](../../docs/coverage/ai.md) 244 (15%), 332 (15%), 392 (20%) · [ML](../../docs/coverage/ml.md) 403 (15%)
 
 ### 375 · Review: LLMOps ★
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cost, latency and quality triangle, operational metric, business metric
 - **Interview question:** Tell me about a time you reduced the cost or latency of a production system.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 458 (45%), AI 195 (35%), AI 402 (35%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 142 (10%) · [AI](../../docs/coverage/ai.md) 195 (35%), 402 (35%), 458 (45%), 459 (35%)
 
 ---

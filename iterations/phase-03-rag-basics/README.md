@@ -12,7 +12,7 @@ Orbit has a handbook, written for this course: rules for refunds, delivery promi
 
 **The paper of the phase:** Patrick Lewis and others, *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks* (2020). The paper that gave RAG its name.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** retrieval-augmented generation (RAG), knowledge cutoff, retrieval, context, grounding, long context, fine-tuning
 - **Interview question:** Explain RAG from start to finish. When would you use it?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 476 (5%) · [AI](../../docs/coverage/ai.md) 1 (80%), 3 (35%), 266 (55%) · [ML](../../docs/coverage/ml.md) 251 (25%), 266 (30%), 279 (12%)
 
 ### 029 · Embeddings: meaning as numbers ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding, vector, dimension, embedding model, cosine similarity, dot product, Euclidean distance, normalization of a vector
 - **Interview question:** What is an embedding? What is the difference between cosine similarity and dot product?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 11 (25%), 69 (35%), 437 (20%) · [ML](../../docs/coverage/ml.md) 105 (10%), 179 (15%)
 
 ### 030 · Search by meaning in NumPy ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** nearest-neighbour search, brute-force search, top-k results, vectorisation
 - **Interview question:** Implement cosine nearest-neighbour search in NumPy.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbours](../../iterations/phase-20-classic-toolbox/README.md#224--nearest-neighbours).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 52 (25%), 436 (5%) · [ML](../../docs/coverage/ml.md) 84 (12%), 104 (12%), 468 (6%)
 
 ### 031 · Chunking ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** chunk, chunk size, overlap, fixed-size and structure-aware chunking, metadata
 - **Interview question:** How do you split documents into chunks, and how do you choose the chunk size?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 498 (<5%) · [AI](../../docs/coverage/ai.md) 4 (55%), 54 (15%) · [ML](../../docs/coverage/ml.md) 267 (18%)
 
 ### 032 · The whole RAG pipeline
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** ingestion, indexing, retriever, generator (the part of RAG that writes the answer), context budget, RAG pipeline
 - **Interview question:** Write a minimal RAG pipeline while I watch.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 26 (25%), 51 (25%)
 
 ### 033 · Grounded answers and citations ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** grounded answer, citation, source attribution, abstention, unanswerable question, prompt template
 - **Interview question:** The retrieved text does not contain the answer, and the model makes one up. What do you do?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 15 (35%), 16 (50%), 37 (25%), 41 (25%) · [ML](../../docs/coverage/ml.md) 276 (15%)
 
 ### 034 · Keep the vectors in a database ★
@@ -71,6 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Vectors move from a NumPy file in memory to PostgreSQL with pgvector.
 - **New words:** vector store, pgvector, extension, upsert, metadata filter, persistence
 - **Interview question:** Where do you store embeddings, and why?
+- **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 13 (30%), 14 (35%)
 
 ### 035 · Why RAG fails ★
@@ -79,6 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** failure mode, retrieval failure, generation failure, error analysis, triage
 - **Interview question:** A RAG system gives bad answers. How do you tell whether retrieval or generation is at fault?
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 17 (50%), 18 (40%), 50 (35%)
 
 ### 036 · Drill: build a RAG from an empty file ★
@@ -87,6 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** take-home assignment, trade-off, README, defending a design
 - **Interview question:** Walk me through your take-home solution. What would you do with one more week?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 445 (35%), AI 446 (30%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 445 (35%), 446 (30%)
 
 ### 037 · Review: RAG basics ★
@@ -95,6 +104,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** system design, requirements, trade-off, project walkthrough
 - **Interview question:** Design a RAG system over a company's internal documents.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 453 (85%), AI 2 (55%), AI 40 (40%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 127 (70%) · [AI](../../docs/coverage/ai.md) 2 (55%), 40 (40%), 453 (85%), 454 (60%) · [ML](../../docs/coverage/ml.md) 471 (75%)
 
 ---

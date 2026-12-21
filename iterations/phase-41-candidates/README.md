@@ -12,7 +12,7 @@ Which ten of ten million products does the shop show you first? Recommendation i
 
 **The paper of the phase:** Paul Covington, Jay Adams and Emre Sargin, *Deep Neural Networks for YouTube Recommendations* (2016).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** recommender system, interaction log, popularity baseline, leave-last-out split, recall at k, hit rate
 - **Interview question:** How do you evaluate a recommender offline?
+- **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
 ### 504 · Two stages: candidates, then ranking ★
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** candidate generation, ranking, re-ranking, funnel, latency budget, cache
 - **Interview question:** Describe the architecture of a large recommender system.
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 326 (35%), 365 (8%)
 
 ### 505 · People who bought this also bought
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** item-to-item similarity, co-occurrence, cosine similarity of items, popularity correction, similar items
 - **Interview question:** How would you build a 'similar items' feature?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 356 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 356 (10%)
 
 ### 506 · By behaviour or by description? ★
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** collaborative filtering, content-based filtering, item embedding from text, hybrid recommender
 - **Interview question:** Compare collaborative filtering with content-based filtering.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 327 (20%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 327 (20%)
 
 ### 507 · Matrix factorisation by hand
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** user-item matrix, sparsity, matrix factorisation, latent factor, user and item vector
 - **Interview question:** Implement matrix factorisation for recommendations.
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 96 (6%)
 
 ### 508 · Clicks are not ratings
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** implicit feedback, confidence weight, alternating least squares (ALS), missing is not negative
 - **Interview question:** How does matrix factorisation change for implicit feedback?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 328 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 328 (12%)
 
 ### 509 · Two towers ★
@@ -69,6 +75,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** two-tower model, user tower, item tower, in-batch negatives, dot-product score, softmax over the batch
 - **Interview question:** Implement a two-tower model with in-batch negatives.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 97 (6%), 329 (18%)
 
 ### 510 · Which negatives?
@@ -77,6 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** negative sampling, hard negative, sampling bias, popularity correction (logQ), long tail
 - **Interview question:** How do you choose negatives for retrieval, and how do you deal with the long tail?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 352 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 352 (6%)
 
 ### 511 · Nearest neighbours, approximately
@@ -85,6 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** approximate nearest neighbour (ANN), inverted file index (IVF), locality-sensitive hashing (LSH), recall against latency
 - **Interview question:** Implement a simple approximate nearest-neighbour index.
+- **In interviews:** low. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [From our index to a library](../../iterations/phase-41-candidates/README.md#512--from-our-index-to-a-library).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 106 (4%), 330 (12%)
 
 ### 512 · From our index to a library
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Vector search for the shop's candidates: our own index from 'Nearest neighbours, approximately' is replaced by FAISS. The assistant's search stays where it is.
 - **New words:** FAISS, index type, index build time, memory per vector, recall at k, benchmark
 - **Interview question:** How do you choose an index for nearest-neighbour search?
+- **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
 ### 513 · Tables of vectors that do not fit
 
@@ -101,6 +111,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding table, hashing trick, compositional embedding, sharding, embedding refresh, backfill
 - **Interview question:** How do you scale embedding tables, and how do you refresh embeddings after retraining?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 362 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 362 (6%), 424 (4%)
 
 ### 514 · Many sources of candidates
@@ -109,6 +120,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** candidate source, blending, quota, deduplication of candidates, coverage
 - **Interview question:** How do you combine several sources of candidates?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 361 (6%)
 
 ### 515 · Drill: sparse vectors and bits
@@ -117,6 +129,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** sparse vector, index-value pairs, two-pointer merge, bit manipulation, XOR, bit count
 - **Interview question:** Compute the dot product of two sparse vectors.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 54 (8%), ML 63 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 54 (8%), 63 (4%)
 
 ### 516 · Review: finding candidates
@@ -125,6 +138,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** retrieval stage, recall budget, whiteboard design
 - **Interview question:** Design the candidate generation stage of a recommender.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

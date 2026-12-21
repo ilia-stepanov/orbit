@@ -12,7 +12,7 @@ Senior and staff-level interviews change the question from 'how does this work?'
 
 **The paper of the phase:** Zhamak Dehghani, *How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh* (2019). An essay on what happens to a data platform when a hundred teams depend on it.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** back-of-envelope estimate, order of magnitude, events per second, storage per year, peak and average load
 - **Interview question:** A system receives ten billion events a day. Estimate the storage and the throughput.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 266 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 266 (10%)
 
 ### 618 · Recovering from disaster
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** disaster recovery, recovery time objective (RTO), recovery point objective (RPO), backup, replay from raw data, runbook
 - **Interview question:** How do you recover a data platform after a major failure?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 291 (10%)
 
 ### 619 · Several regions and data residency
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-region, data residency, data sovereignty, replication between regions, latency, regional isolation
 - **Interview question:** Design a data platform that must keep each country's data inside that country.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 270 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 270 (5%) · [ML](../../docs/coverage/ml.md) 422 (4%), 423 (4%)
 
 ### 620 · A platform for many teams
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data mesh, data product, self-service platform, domain ownership, platform team, data sharing
 - **Interview question:** How would you organise data ownership across many teams?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 466 (15%), DE 470 (10%), AI 363 (10%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 113 (5%), 279 (<5%), 466 (15%), 470 (10%) · [AI](../../docs/coverage/ai.md) 363 (10%)
 
 ### 621 · Identity resolution
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** identity resolution, entity matching, deterministic and probabilistic matching, union-find, connected components, golden record
 - **Interview question:** How do you recognise that records in different systems belong to the same person?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 121 (5%) · [ML](../../docs/coverage/ml.md) 61 (6%)
 
 ### 622 · Places on a map
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** geospatial data, latitude and longitude, H3 hexagonal grid, geohash, spatial join, nearest-neighbour query
 - **Interview question:** How do you store and query location data at scale?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 120 (<5%), 285 (<5%)
 
 ### 623 · A migration plan with a way back ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** migration, parallel run, reconciliation, cutover, rollback plan, decommissioning, risk register
 - **Interview question:** How would you run a large migration, and what is your rollback plan?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Paying back a debt: a migration](../../iterations/phase-52-scale/README.md#635--paying-back-a-debt-a-migration).
 - **Question bank:** [DE](../../docs/coverage/de.md) 271 (10%), 467 (20%), 474 (5%) · [ML](../../docs/coverage/ml.md) 497 (10%)
 
 ### 624 · A platform in ninety days
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** minimum viable platform, prioritisation, build order, quick win, technical roadmap
 - **Interview question:** You are the first data engineer at a startup. What do you build in the first 90 days?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 260 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 260 (10%) · [ML](../../docs/coverage/ml.md) 493 (8%)
 
 ### 625 · Fast, cheap or correct? ★
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** trade-off, latency, cost, correctness, good enough, requirement
 - **Interview question:** Describe the hardest technical trade-off you have made.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 295 (15%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 295 (15%) · [ML](../../docs/coverage/ml.md) 472 (40%)
 
 ### 626 · Review: the staff round ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** technical strategy, design document, RFC, decision record (ADR), cross-team project, sponsorship
 - **Interview question:** Tell me about a technical direction you set that lasted for more than a year.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 8 questions that no other iteration teaches: AI 467 (45%), AI 468 (45%), AI 497 (20%) and 5 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 469 (15%), 471 (10%), 472 (10%), 473 (10%), 475 (10%) · [AI](../../docs/coverage/ai.md) 467 (45%), 468 (45%), 497 (20%) · [ML](../../docs/coverage/ml.md) 485 (12%)
 
 ---

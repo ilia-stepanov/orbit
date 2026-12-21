@@ -12,7 +12,7 @@ People now make decisions based on Orbit's data, and the assistant answers from 
 
 **The paper of the phase:** Sebastian Schelter and others, *Automating Large-Scale Data Quality Verification* (2018). Checks on data written like unit tests on code.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data quality, freshness, volume, schema check, validity, completeness, expectation, circuit breaker, quality score
 - **Interview question:** How would you build a data quality framework?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 381 (25%), 387 (10%), 407 (5%), 408 (5%), 409 (5%), 423 (5%) · [ML](../../docs/coverage/ml.md) 416 (8%)
 
 ### 314 · Data contracts ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data contract, producer and consumer, schema compatibility, breaking change, versioning, service-level agreement
 - **Interview question:** An upstream team changed a schema without warning. What do you do now, and how do you prevent it next time?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 264 (15%), 383 (15%), 416 (5%)
 
 ### 315 · Quarantine: set bad rows aside
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** quarantine table, dead-letter table, rejection reason, partial load, reprocessing
 - **Interview question:** What do you do with rows that fail validation?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 397 (10%)
 
 ### 316 · Duplicates and reconciliation
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** root cause, reconciliation, row count, checksum, control total, source of truth
 - **Interview question:** You found duplicates in a table. How do you find the cause?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 382 (15%), DE 394 (10%), DE 284 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 284 (5%), 382 (15%), 394 (10%) · [ML](../../docs/coverage/ml.md) 466 (5%)
 
 ### 317 · Freshness promises and unusual numbers ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** service-level objective (SLO), freshness, anomaly detection, seasonality, threshold, alert fatigue, service-level indicator (SLI)
 - **Interview question:** How do you define and monitor freshness for a data product?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Promises: SLA and SLO](../../iterations/phase-30-serving-and-releases/README.md#354--promises-sla-and-slo).
 - **Question bank:** [DE](../../docs/coverage/de.md) 134 (25%), 388 (10%), 395 (5%)
 
 ### 318 · Lineage and the catalog
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data lineage, column-level lineage, OpenLineage, data catalog, metadata, owner, steward, certified dataset
 - **Interview question:** What is data lineage, and what do you use it for?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 294 (<5%), 386 (10%), 392 (5%), 393 (5%), 411 (5%), 418 (5%) · [ML](../../docs/coverage/ml.md) 415 (6%)
 
 ### 319 · Personal data: find it and hide it
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** classification, masking, tokenization, hashing, encryption, key management, anonymisation, k-anonymity
 - **Interview question:** How do you protect personal data in a data platform?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 384 (15%), 399 (5%), 415 (<5%), 424 (<5%), 425 (<5%)
 
 ### 320 · Who may see what
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** role-based access control (RBAC), attribute-based access control (ABAC), row-level security, column-level security, access audit, credential
 - **Interview question:** Explain row-level and column-level security.
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 391 (10%), 398 (5%), 400 (<5%), 412 (5%), 413 (<5%)
 
 ### 321 · The right to be forgotten
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** right to erasure, GDPR, retention policy, hard delete and soft delete, crypto-shredding, snapshot expiry
 - **Interview question:** How do you delete one person's data from a lakehouse that keeps old versions?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 110 (5%), 276 (10%), 385 (10%), 414 (5%)
 
 ### 322 · Why is this query so expensive?
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** bytes scanned, query cost, dry run, quota, pricing model, on-demand and reserved capacity
 - **Interview question:** Why is this query expensive, and how would you make it cheaper?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 405 (5%), DE 421 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 401 (10%), 405 (5%), 421 (5%)
 
 ### 323 · The bill went up by 60 percent
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cost attribution, showback, chargeback, cost per query, unit economics, budget alert
 - **Interview question:** The warehouse bill went up by 60% in a month. How do you investigate?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 389 (10%), DE 390 (10%), DE 404 (<5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 389 (10%), 390 (10%), 404 (<5%), 420 (<5%)
 
 ### 324 · Two dashboards disagree
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** metric definition, discrepancy, single source of truth, filter mismatch, time-zone mismatch
 - **Interview question:** Two dashboards show different numbers for the same metric. How do you debug it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 417 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 417 (10%)
 
 ### 325 · Review: governance ★
@@ -118,6 +130,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data governance, federated governance, data ownership, mentoring
 - **Interview question:** Tell me about a time you mentored someone.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 465 (40%), DE 136 (20%), DE 410 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 136 (20%), 410 (5%) · [AI](../../docs/coverage/ai.md) 465 (40%) · [ML](../../docs/coverage/ml.md) 478 (25%)
 
 ---

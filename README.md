@@ -137,6 +137,7 @@ The folder [questions/](questions/) holds three lists of 500 interview questions
 - where each question is covered, bank by bank: [data engineering](docs/coverage/de.md), [AI engineering](docs/coverage/ai.md) and [machine learning engineering](docs/coverage/ml.md);
 - [which iterations to do before which interview round or topic](docs/coverage/sections.md);
 - [the phases and the fast path for each of the three jobs](docs/coverage/roles.md);
+- [the index: what each iteration is worth in interviews, and which ones you can skip](docs/index.md);
 - [the fast path for four kinds of company](docs/coverage/markets.md), for machine learning engineers: large technology companies, AI labs, companies in the UAE and the Russian-speaking market.
 
 ## Quick start

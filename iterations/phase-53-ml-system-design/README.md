@@ -12,7 +12,7 @@ In the design round you have forty-five minutes to design a machine learning sys
 
 **The paper of the phase:** Chip Huyen, *Designing Machine Learning Systems* (2022), chapters 1 and 2. A book this time: how to frame an ML problem.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** clarifying question, functional and non-functional requirement, scope, success metric, time plan
 - **Interview question:** Walk me through how you approach a machine learning design question.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 639 · Design: people you may know
 
@@ -29,6 +30,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** graph feature, friend of a friend, link prediction, pair candidate, graph embedding, graph neural network
 - **Interview question:** Design the 'people you may know' feature.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 371 (10%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 371 (10%)
 
 ### 640 · Design: prices that move
@@ -37,6 +39,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dynamic pricing, surge, demand and supply forecast, price elasticity, experiment on prices
 - **Interview question:** Design a dynamic pricing system for a ride service.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 374 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 374 (5%)
 
 ### 641 · Design: events near you
@@ -45,6 +48,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** event recommendation, short-lived item, location and time constraint, extreme cold start
 - **Interview question:** Design a recommendation system for local events.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 377 (5%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 377 (5%)
 
 ### 642 · Design: voice and translation
@@ -53,6 +57,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** automatic speech recognition (ASR), word error rate, intent, wake word, machine translation, BLEU
 - **Interview question:** Design a voice assistant.
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 392 (3%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 384 (3%), 392 (3%)
 
 ### 643 · Mock: a design round on recommendations
@@ -61,6 +66,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** mock interview, self-review, scoring rubric, senior and staff signals
 - **Interview question:** Design the home page recommendations of an online shop.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 644 · Mock: a design round on generative AI
 
@@ -68,6 +74,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** generative AI design, evaluation plan, guardrail, cost estimate, failure mode
 - **Interview question:** Design an assistant that answers questions over a company's documents.
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 645 · Mock: a design round with a twist
 
@@ -75,6 +82,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** follow-up question, changed constraint, trade-off under pressure, thinking out loud
 - **Interview question:** Your design works. Now the latency limit is ten times tighter. What changes?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ### 646 · Review: the design portfolio
 
@@ -82,6 +90,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** one-page design, design portfolio, trade-off list
 - **Interview question:** Which of your designs are you least sure about, and why?
+- **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
 ---
 

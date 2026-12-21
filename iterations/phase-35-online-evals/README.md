@@ -12,7 +12,7 @@ The exam you built earlier runs before a release. But users ask things you never
 
 **The paper of the phase:** Shreya Shankar and others, *Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences* (2024).
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** task success, trajectory, tool-call accuracy, step efficiency, outcome and process evaluation
 - **Interview question:** How do you evaluate an agent?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 141 (35%), 142 (20%), 208 (15%) · [ML](../../docs/coverage/ml.md) 293 (8%)
 
 ### 414 · Replay: the same run again
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** deterministic replay, recording, mock, snapshot test, reproducibility
 - **Interview question:** How do you test something that does not give the same answer twice?
+- **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 160 (15%)
 
 ### 415 · Long conversations and summaries
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** multi-turn evaluation, conversation-level metric, summarisation quality, factual consistency
 - **Interview question:** How do you evaluate a multi-turn conversation?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 184 (25%), 186 (20%)
 
 ### 416 · Test questions written by a model
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** synthetic data, question generation, distribution mismatch, diversity, human review
 - **Interview question:** What are the risks of using synthetic data for evaluation?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 49 (20%), AI 189 (15%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 49 (20%), 189 (15%) · [ML](../../docs/coverage/ml.md) 231 (8%)
 
 ### 417 · A/B testing an AI feature ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** A/B test, experiment on a language model, primary metric, guardrail metric, experiment duration
 - **Interview question:** How do you A/B test a new model or a new prompt?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [An A/B test for a ranking model](../../iterations/phase-50-experiments/README.md#603--an-ab-test-for-a-ranking-model-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 268 (10%) · [AI](../../docs/coverage/ai.md) 177 (35%), 178 (30%) · [ML](../../docs/coverage/ml.md) 295 (10%), 432 (20%), 447 (8%)
 
 ### 418 · Shadow, canary and safe rollout
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** shadow deployment, canary release, gradual rollout, automatic rollback, model version, online score
 - **Interview question:** How do you roll out a new model safely?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 205 (20%), 249 (20%) · [ML](../../docs/coverage/ml.md) 404 (15%), 417 (10%)
 
 ### 419 · Feedback from users
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** explicit feedback, implicit feedback, signal, rephrase rate, feedback loop, labelling queue
 - **Interview question:** Which feedback signals do you collect, and how do you use them?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [The feedback loop](../../iterations/phase-56-capstone/README.md#663--the-feedback-loop).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 187 (20%) · [ML](../../docs/coverage/ml.md) 296 (8%)
 
 ### 420 · When the scores lie ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Goodhart's law, overfitting to the eval, eval drift, benchmark contamination, memorisation, held-out set
 - **Interview question:** Your eval scores went up, but users are complaining. What do you do?
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Benchmarks and their traps](../../iterations/phase-36-inside-modern-llms/README.md#437--benchmarks-and-their-traps).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 181 (20%), 182 (8%), 191 (20%), 194 (10%), 212 (12%) · [ML](../../docs/coverage/ml.md) 230 (6%), 294 (8%), 439 (20%)
 
 ### 421 · How sure is the model?
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** log probability, confidence, calibration, abstention threshold, selective answering
 - **Interview question:** What are log probabilities, and how can you use them in production?
+- **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [Why models make things up](../../iterations/phase-36-inside-modern-llms/README.md#433--why-models-make-things-up).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 85 (20%), 193 (15%)
 
 ### 422 · Review: quality in production ★
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** offline and online evaluation, evaluation platform, business impact, feedback
 - **Interview question:** Tell me about a piece of critical feedback you received and how you acted on it.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 176 (35%), AI 470 (35%), AI 59 (20%) and 3 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 59 (20%), 176 (35%), 198 (20%), 470 (35%) · [ML](../../docs/coverage/ml.md) 275 (12%), 380 (8%), 489 (12%)
 
 ---

@@ -12,7 +12,7 @@ Some jobs are too large for one machine. Spark is the standard tool for spreadin
 
 **The paper of the phase:** Matei Zaharia and others, *Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing* (2012). The paper behind Spark.
 
-Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned.
+Each iteration takes 30 minutes. A ★ marks the iterations that cover the questions asked most often in interviews. *New words* are the terms the iteration teaches: you are not expected to know them yet. An iteration whose title is a link is ready to do; the others are planned. *In interviews* and *Can you skip it?* are explained in [the index](../../docs/index.md).
 
 ## Iterations
 
@@ -22,6 +22,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** distributed computing, map, shuffle, reduce, MapReduce, partition, worker, fault tolerance
 - **Interview question:** How does MapReduce work, and why did Spark replace it?
+- **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 218 (5%), DE 236 (<5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 218 (5%), 236 (<5%)
 
 ### 263 · Spark basics: lazy tables ★
@@ -30,6 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Spark, DataFrame, RDD, transformation, action, lazy evaluation, driver, executor, cluster manager
 - **Interview question:** What is lazy evaluation in Spark, and why is it useful?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 183 (<5%), 190 (20%), 195 (15%), 201 (10%), 222 (5%), 225 (<5%)
 
 ### 264 · Jobs, stages and tasks: the Spark UI ★
@@ -38,6 +40,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** job, stage, task, physical plan, Exchange, Spark UI, task duration, shuffle read and write
 - **Interview question:** A Spark job is slow. Where do you look first?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 186 (35%), DE 191 (20%), DE 209 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 186 (35%), 191 (20%), 209 (10%)
 
 ### 265 · The shuffle ★
@@ -46,6 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** narrow and wide transformation, shuffle, repartition, coalesce, number of shuffle partitions, global sort, fetch failure
 - **Interview question:** What is the difference between narrow and wide transformations?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 188 (25%), DE 192 (20%), DE 200 (10%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 188 (25%), 192 (20%), 200 (10%), 226 (<5%), 229 (5%)
 
 ### 266 · Joins in Spark ★
@@ -54,6 +58,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** broadcast hash join, sort-merge join, shuffle hash join, broadcast threshold, bucketing, null-safe equality, cartesian product, broadcast variable, accumulator
 - **Interview question:** Compare broadcast join with sort-merge join. How would you join two tables of one terabyte each?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 193 (20%), DE 203 (10%), DE 216 (10%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 189 (25%), 193 (20%), 203 (10%), 216 (10%), 221 (5%), 228 (5%)
 
 ### 267 · Skew: a few giant keys ★
@@ -62,6 +67,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** data skew, hot key, salting, adaptive query execution (AQE), skew join optimisation, straggler
 - **Interview question:** What is data skew, and how do you deal with it?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 187 (35%), DE 197 (15%), DE 58 (5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 58 (5%), 187 (35%), 197 (15%), 290 (5%) · [ML](../../docs/coverage/ml.md) 469 (5%)
 
 ### 268 · The optimizer, and why your own functions are slow ★
@@ -70,6 +76,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Catalyst optimizer, Tungsten, code generation, user-defined function (UDF), pandas UDF, Arrow, vectorisation, window function, explode
 - **Interview question:** Why are Python UDFs slow in Spark, and what do you use instead?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: DE 196 (15%), DE 204 (10%), DE 205 (10%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 196 (15%), 204 (10%), 205 (10%), 215 (10%), 217 (5%), 224 (<5%)
 
 ### 269 · Memory, spills and crashes ★
@@ -78,6 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** executor memory, memory overhead, out-of-memory error (OOM), spill to disk, garbage collection, executor sizing, dynamic allocation
 - **Interview question:** A Spark executor dies with an out-of-memory error. What do you check?
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 199 (15%), DE 210 (10%), DE 212 (5%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 199 (15%), 210 (10%), 212 (5%), 213 (5%), 230 (<5%)
 
 ### 270 · Caching and recovering from failure
@@ -86,6 +94,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** cache, persist, storage level, checkpoint, lineage, speculative execution, data locality
 - **Interview question:** When does caching hurt in Spark?
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 194 (15%), DE 211 (5%), DE 220 (5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 194 (15%), 211 (5%), 220 (5%), 231 (<5%)
 
 ### 271 · Writing tables with Spark
@@ -94,6 +103,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** dynamic partition overwrite, incremental processing, schema merging, bad records, permissive mode, write mode
 - **Interview question:** How do you reprocess one day of data without touching the rest of the table?
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 206 (5%), 207 (10%), 208 (10%), 214 (5%)
 
 ### 272 · Iceberg, Delta Lake and Hudi
@@ -102,6 +112,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** Delta Lake, transaction log, checkpoint file, Apache Hudi, timeline, UniForm, MERGE, interoperability
 - **Interview question:** Compare Iceberg, Delta Lake and Hudi.
+- **In interviews:** medium. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 427 (10%), DE 223 (5%), DE 460 (5%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 223 (5%), 427 (10%), 450 (<5%), 460 (5%), 463 (<5%)
 
 ### 273 · Testing and paying for Spark jobs
@@ -110,6 +121,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** local mode, test fixture, cost per job, spot instance, YARN, Kubernetes, Databricks
 - **Interview question:** How do you test Spark code?
+- **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 219 (5%), 239 (5%), 240 (5%), 403 (5%)
 
 ### 274 · Do we need Spark at all?
@@ -119,6 +131,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **What changes in the product:** Small and medium jobs move back from Spark to DuckDB. Spark stays for the largest tables.
 - **New words:** single-node engine, scale up and scale out, overhead, break-even point, right-sizing
 - **Interview question:** When would you choose DuckDB or Polars over Spark?
+- **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 234 (5%), 235 (5%) · [ML](../../docs/coverage/ml.md) 419 (6%)
 
 ### 275 · Review: Spark ★
@@ -127,6 +140,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** scale, throughput, SLA, measurable impact
 - **Interview question:** Tell me about the largest system you have worked on.
+- **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 475 (25%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 241 (30%) · [AI](../../docs/coverage/ai.md) 475 (25%), 482 (40%) · [ML](../../docs/coverage/ml.md) 483 (25%), 496 (30%)
 
 ---
