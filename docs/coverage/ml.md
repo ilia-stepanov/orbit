@@ -188,7 +188,7 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
 | 163 | Survival analysis / отток | 5% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
 | 164 | Метрика при асимметричной цене ошибок | 8% | [095](../../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) |
-| 165 | Объясните модель нетехническому стейкхолдеру | 15% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-), [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) |
+| 165 | Объясните модель нетехническому стейкхолдеру | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md), [027](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) |
 
 ## ML P4: Deep learning
 

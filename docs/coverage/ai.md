@@ -523,7 +523,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 451 | Tell me about yourself | 95% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |
+| 451 | Tell me about yourself | 95% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 452 | Why this company / why AI? | 90% | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) |
 | 453 | Walk me through an AI project end-to-end | 85% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
 | 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
@@ -572,4 +572,4 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 497 | How you prioritize a roadmap | 20% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |
 | 498 | An architecture decision that aged well/badly | 20% | [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
 | 499 | 30–45 min presentation of a past project | 25% | [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
-| 500 | Explain a complex concept simply | 20% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |
+| 500 | Explain a complex concept simply | 20% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |

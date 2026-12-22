@@ -315,7 +315,7 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) ★ | Review | 00 · Talk to a model | 2 |
+| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) ★ | Review | 00 · Talk to a model | 2 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) ★ | Review | 01 · The shop's database | 1 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) ★ | Review | 03 · Ask the documents | 1 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) ★ | Review | 04 · Questions in SQL | 2 |
@@ -708,7 +708,7 @@ Questions 451–500. 32 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) ★ | Review | 00 · Talk to a model | 2 |
+| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) ★ | Review | 00 · Talk to a model | 2 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) ★ | Review | 01 · The shop's database | 1 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) ★ | Review | 03 · Ask the documents | 2 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) ★ | Review | 04 · Questions in SQL | 1 |
@@ -865,7 +865,7 @@ Questions 116–165. 45 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) ★ | Review | 00 · Talk to a model | 1 |
+| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) ★ | Review | 00 · Talk to a model | 1 |
 | 054 | [Gradient descent by hand](../../iterations/phase-05-numbers-and-gradients/README.md#054--gradient-descent-by-hand-) ★ | Scratch | 05 · Numbers, vectors and gradients | 1 |
 | 055 | [Batches, noise and bumpy ground](../../iterations/phase-05-numbers-and-gradients/README.md#055--batches-noise-and-bumpy-ground) | Lab | 05 · Numbers, vectors and gradients | 1 |
 | 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |

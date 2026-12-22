@@ -96,7 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 81 (35%), 262 (15%), 360 (35%) · [ML](../../docs/coverage/ml.md) 226 (12%), 235 (15%)
 
-### 009 · Review: talking to a model ★
+### 009 · [Review: talking to a model](009-review-talking-to-a-model.md) ★
 
 `Review` · A quiz on the whole phase, then two interview exercises: explain how a language model works to someone who has never programmed, and prepare the first version of your answer to 'tell me about yourself'.
 

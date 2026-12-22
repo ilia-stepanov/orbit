@@ -540,7 +540,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 126 | Расскажите о себе | 90% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |
+| 126 | Расскажите о себе | 90% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 127 | Самый сложный проект (deep dive) | 70% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 128 | Инцидент в production | 50% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
 | 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
@@ -559,7 +559,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 142 | Результат при малых ресурсах | 10% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 143 | Ваши вопросы к нам | 60% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 144 | Зарплата, notice period | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
-| 145 | Объяснить нетехническому человеку | 15% | [009](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) |
+| 145 | Объяснить нетехническому человеку | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 241 | Самая крупная система: объёмы, SLA | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
 | 242 | Решение при неполной информации | 20% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) |
 | 243 | Техдолг vs фичи | 15% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |

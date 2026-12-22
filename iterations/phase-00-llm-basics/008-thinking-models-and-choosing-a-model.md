@@ -752,7 +752,7 @@ These are reasonable choices from our numbers; another answer is fine if you can
 ---
 
 <!-- nav:start -->
-**Previous:** [007 · A client that survives errors](007-a-client-that-survives-errors.md) · **Next:** *Review: talking to a model* (planned) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [007 · A client that survives errors](007-a-client-that-survives-errors.md) · **Next:** [009 · Review: talking to a model](009-review-talking-to-a-model.md) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 14 iterations)
 <!-- nav:end -->

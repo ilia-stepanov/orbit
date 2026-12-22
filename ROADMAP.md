@@ -317,7 +317,7 @@ Before building anything, you need to be able to talk to a language model and to
 | 006 | [**Structured output**](iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | Programs need answers in an exact shape, for example a form with fixed fields. Make the model fill in such a form every time, check the result with code, and repair it when it is wrong. |
 | 007 | [**A client that survives errors**](iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | Networks fail and servers get busy. Write the small piece of Python that calls the model for the rest of the project: it waits a limited time, tries again politely, and can send many requests at once. |
 | 008 | [**Thinking models and choosing a model**](iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | Some models can reason step by step before answering. Switch that on and off, measure what it costs in time and what it buys in quality, and write down how to choose a model for a task. |
-| 009 | **Review: talking to a model** ★ | Review | A quiz on the whole phase, then two interview exercises: explain how a language model works to someone who has never programmed, and prepare the first version of your answer to 'tell me about yourself'. |
+| 009 | [**Review: talking to a model**](iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) ★ | Review | A quiz on the whole phase, then two interview exercises: explain how a language model works to someone who has never programmed, and prepare the first version of your answer to 'tell me about yourself'. |
 
 ### Phase 01: The shop's database
 

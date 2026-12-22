@@ -59,7 +59,7 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
-| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) | Review | 00 · Talk to a model | 1.05 |
+| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | 00 · Talk to a model | 1.05 |
 | 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/README.md#011--select-and-the-order-of-execution-) | Build | 01 · The shop's database | 0.70 |
 | 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) | Build | 01 · The shop's database | 0.95 |
 | 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/README.md#013--null-the-value-that-is-not-there-) | Build | 01 · The shop's database | 0.50 |
@@ -171,7 +171,7 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) | Build | 00 · Talk to a model | 0.90 |
 | 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) | Build | 00 · Talk to a model | 1.05 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.85 |
-| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) | Review | 00 · Talk to a model | 1.15 |
+| 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | 00 · Talk to a model | 1.15 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.25 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.90 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 1.70 |

@@ -244,7 +244,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 006 | [Structured output](../iterations/phase-00-llm-basics/006-structured-output.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats). |
 | 007 | [A client that survives errors](../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async). |
 | 008 | [Thinking models and choosing a model](../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Think first or act first?](../iterations/phase-14-agents/README.md#161--think-first-or-act-first). |
-| 009 | [Review: talking to a model](../iterations/phase-00-llm-basics/README.md#009--review-talking-to-a-model-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 451 (95%), DE 126 (90%), AI 500 (20%) and 1 more. |
+| 009 | [Review: talking to a model](../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 451 (95%), DE 126 (90%), AI 500 (20%) and 1 more. |
 
 #### [Phase 01: The shop's database](../iterations/phase-01-sql-basics/README.md)
 
