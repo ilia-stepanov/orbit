@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 020 · The first prediction
+### 020 · [The first prediction](020-the-first-prediction.md)
 
 `Build` · The project is already installed and the shop's orders are already in the database. Add the libraries for machine learning to the project, load the orders, and make the simplest prediction there is: 'every order arrives on time'. Measure how often that is right, and see why a high score can mean nothing.
 
@@ -24,7 +24,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What is a baseline, and why do you build one before any model?
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
-### 021 · Look before you model
+### 021 · [Look before you model](021-look-before-you-model.md)
 
 `Lab` · Look at the orders table as the food of a model: how many rows, what each column means, where values are missing, how many orders were late. Then set aside the newest orders as an exam that the model never sees during training.
 
@@ -32,7 +32,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What do you look at first when you get a new dataset?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
-### 022 · The first model, end to end
+### 022 · [The first model, end to end](022-the-first-model-end-to-end.md)
 
 `Build` · Train a small ready-made model (a logistic regression, which gives a probability, taken from scikit-learn, the standard Python library of such models, and used here as a closed box) on three columns, among them the distance between the seller and the customer and the weight of the parcel. A helper works out the distance for you, and you write such a helper yourself later, in 'Features from time and place'. Score the model on the exam, save it to a file, load it again and predict for a brand-new order. The whole life of a model in thirty lines, with every step named.
 
@@ -41,7 +41,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Walk me through the life cycle of a machine learning model.
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
-### 023 · From a business goal to an ML task ★
+### 023 · [From a business goal to an ML task](023-from-a-business-goal-to-an-ml-task.md) ★
 
 `Review` · 'Fewer angry customers' is not something a model can learn. Turn it into a prediction task, a label and a number that shows whether it worked. Then learn the seven steps that every design answer follows: requirements, metrics, data, features, model, serving, monitoring.
 
@@ -50,7 +50,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 394 (60%), ML 395 (35%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 394 (60%), 395 (35%)
 
-### 024 · How fast is your code?
+### 024 · [How fast is your code?](024-how-fast-is-your-code.md)
 
 `Scratch` · You may have said in words how running time grows, in 'Drill: count things with Python'. Now measure it: write the same search in two ways and time both on 1,000, 10,000 and 100,000 items. One gets ten times slower each time, the other a hundred times. Learn to say this in the short form interviewers expect, for time and for memory.
 
@@ -59,7 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 65 (70%)
 
-### 025 · Drill: two numbers that add up ★
+### 025 · [Drill: two numbers that add up](025-drill-two-numbers-that-add-up.md) ★
 
 `Drill` · An interview classic against the clock: find two numbers in a list that add up to a target, first the slow way, then with a dictionary. Then the version with three numbers. Say your plan out loud, write the tests, and name the odd cases before the interviewer does.
 
@@ -68,7 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 9 (12%), 66 (45%)
 
-### 026 · How to read a paper
+### 026 · [How to read a paper](026-how-to-read-a-paper.md)
 
 `Review` · New ideas in this field arrive as research papers, and interviewers ask about the last one you read. Learn to read one in three passes, and practice on the paper of this phase: retell it in three minutes, and say what you would question.
 
@@ -77,7 +77,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 115 (35%), ML 491 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 115 (35%) · [ML](../../docs/coverage/ml.md) 491 (10%)
 
-### 027 · Review: the whole loop, small ★
+### 027 · [Review: the whole loop, small](027-review-the-whole-loop-small.md) ★
 
 `Review` · A quiz on the whole phase, then three interview exercises: explain your first model to someone who has never programmed, write the first draft of the story of your project, and say how you use AI assistants in your work.
 
