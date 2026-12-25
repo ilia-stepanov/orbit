@@ -790,7 +790,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 ---
 
 <!-- nav:start -->
-**Previous:** *Keys and normal forms* (planned) · **Next:** [016 · Indexes and query plans](016-indexes-and-query-plans.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [014 · Keys and normal forms](014-keys-and-normal-forms.md) · **Next:** [016 · Indexes and query plans](016-indexes-and-query-plans.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 7 iterations)
 <!-- nav:end -->

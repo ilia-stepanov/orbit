@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 10 (30%), 18 (20%)
 
-### 014 · Keys and normal forms
+### 014 · [Keys and normal forms](014-keys-and-normal-forms.md)
 
 `Scratch` · Why is the shop's data split into many tables instead of one big sheet? Take a messy sheet, find where it repeats itself, and split it step by step until each fact is stored once.
 
@@ -88,16 +88,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies).
 - **Question bank:** [DE](../../docs/coverage/de.md) 19 (20%), 42 (10%), 60 (5%), 65 (<5%)
 
-### 018 · Drill: count things with Python ★
+### 018 · [Drill: count things with Python](018-drill-count-things-with-python.md) ★
 
 `Drill` · The most common Python interview task for data engineers: read a log file, count things with a dictionary, and find the top ten. Solve it against the clock and say how the running time grows with the input.
 
 - **New words:** dictionary, hash map, Counter, heap, top-K, big O notation, time and space complexity
 - **Interview question:** Parse this log file and return the ten most frequent IP addresses. What is the complexity?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [How fast is your code?](../../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [How fast is your code?](../../iterations/phase-02-first-model/024-how-fast-is-your-code.md), [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 146 (35%), 147 (25%), 150 (15%), 160 (15%) · [AI](../../docs/coverage/ai.md) 411 (60%), 414 (25%), 444 (40%) · [ML](../../docs/coverage/ml.md) 6 (15%), 9 (12%), 65 (70%)
 
-### 019 · Review: SQL basics ★
+### 019 · [Review: SQL basics](019-review-sql-basics.md) ★
 
 `Review` · A quiz on the whole phase and a timed mock round: three SQL questions in fifteen minutes, explained out loud. Then prepare your answer to 'why do you want to work here?'.
 

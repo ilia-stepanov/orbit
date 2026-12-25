@@ -174,7 +174,7 @@ Counting is the same idea as `GROUP BY ... count(*)` in SQL, and PostgreSQL ofte
 ```python
 counts = {}
 for line in lines:
-    ip = line.split(" ", 1)[0]          # the text before the first space: the address
+    ip = line.split(" ", 1)[0]  # the text before the first space: the address
     counts[ip] = counts.get(ip, 0) + 1  # get(ip, 0): its count so far, or 0 if new
 ```
 
@@ -238,13 +238,13 @@ After counting we have u = 155,155 pairs (address, count) and want the ten bigge
 To find the ten biggest counts, keep a heap of at most ten items. Its top, position 0, is the weakest of the ten best so far, like a club with ten seats where the weakest member sits by the door. For each new count: if it is not bigger than the weakest member, it is thrown away after one comparison, which is what happens to almost all of them; if it is bigger, the weakest leaves and the new one takes a seat, about log₂ 10 ≈ 3 steps. Time O(u log k), and memory for only k items: O(k).
 
 ```python
-heap = []                                   # at most k (count, address) pairs
+heap = []  # at most k (count, address) pairs
 for ip, n in counts.items():
     if len(heap) < k:
-        heapq.heappush(heap, (n, ip))       # not full yet: take it
-    elif n > heap[0][0]:                    # beats the weakest of the k best?
-        heapq.heapreplace(heap, (n, ip))    # the weakest leaves, the new one comes in
-top = sorted(heap, reverse=True)            # sort only the k winners
+        heapq.heappush(heap, (n, ip))  # not full yet: take it
+    elif n > heap[0][0]:  # beats the weakest of the k best?
+        heapq.heapreplace(heap, (n, ip))  # the weakest leaves, the new one comes in
+top = sorted(heap, reverse=True)  # sort only the k winners
 ```
 
 `heapq.nsmallest(k, items, key=...)` does the same in one call. With the key (minus the count, the address), "smallest" means "the most requests", and Python's documentation promises the same result as `sorted(items, key=key)[:k]`. `Counter.most_common(k)` uses `heapq.nlargest`, the mirror function, with the count as key; it orders equal counts by the order in which they were first seen, not by our rule.
@@ -262,10 +262,10 @@ The classic of coding interviews: given a list of numbers and a target, find two
 **One pass with a dictionary:** walk through the list once. For each number, the partner it needs is *target − number*. If the partner was already seen, the pair is found; if not, remember this number and its position in a dictionary `seen`.
 
 ```python
-seen = {}                                   # number already passed -> its position
-for j, number in enumerate(numbers):        # enumerate gives the position j too
+seen = {}  # number already passed -> its position
+for j, number in enumerate(numbers):  # enumerate gives the position j too
     partner = target - number
-    if partner in seen:                     # O(1) on average
+    if partner in seen:  # O(1) on average
         return (seen[partner], j)
     seen[number] = j
 return None
@@ -749,12 +749,13 @@ Read these only after you have answered out loud. The words in **bold** are the 
 import heapq
 from collections import Counter
 
+
 def top_ips(path, k=10):
     counts = Counter()
-    with open(path) as f:                    # stream: one line at a time
+    with open(path) as f:  # stream: one line at a time
         for line in f:
             ip, _, rest = line.partition(" ")  # cut once, at the first space
-            if ip:                           # skip empty lines
+            if ip:  # skip empty lines
                 counts[ip] += 1
     # ties broken by the address, so the answer is always the same
     return heapq.nsmallest(k, counts.items(), key=lambda kv: (-kv[1], kv[0]))
@@ -866,4 +867,7 @@ Notes:
 ---
 
 <!-- nav:start -->
+**Previous:** [017 · CTEs, subqueries and views](017-ctes-subqueries-and-views.md) · **Next:** [019 · Review: SQL basics](019-review-sql-basics.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 4 iterations)
 <!-- nav:end -->

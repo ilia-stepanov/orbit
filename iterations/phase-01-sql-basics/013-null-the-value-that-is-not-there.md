@@ -758,7 +758,7 @@ WHERE c.customer_id NOT IN (SELECT o.customer_id FROM orders o);
 ---
 
 <!-- nav:start -->
-**Previous:** [012 · Joins and their traps](012-joins-and-their-traps.md) · **Next:** *Keys and normal forms* (planned) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [012 · Joins and their traps](012-joins-and-their-traps.md) · **Next:** [014 · Keys and normal forms](014-keys-and-normal-forms.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 9 iterations)
 <!-- nav:end -->

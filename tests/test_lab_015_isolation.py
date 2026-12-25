@@ -8,9 +8,10 @@ Most tests need no database: they check the small helpers of the lab script.
 
 The last test plays all seven scenes against the real database and checks what each one
 found. It is skipped when PostgreSQL cannot be reached. It works in a schema of its own,
-lab015_test, which it deletes at the end; the shop's tables are only read.
+lab015_test_<process id>, which it deletes at the end; the shop's tables are only read.
 """
 
+import os
 import sys
 from pathlib import Path
 
@@ -97,7 +98,8 @@ def database_reachable() -> bool:
 
 @pytest.mark.skipif(not database_reachable(), reason="PostgreSQL with the shop is not reachable")
 def test_the_seven_scenes_against_postgres():
-    results = lab.play(schema="lab015_test")
+    # One schema per test process, so two test runs at the same time do not collide.
+    results = lab.play(schema=f"lab015_test_{os.getpid()}")
     found = {(number, extra[0] if extra else None): f for number, _, extra, f in results}
     assert found[(1, None)]["dirty read"] is False
     assert found[(2, "READ COMMITTED")]["non-repeatable read"] is True

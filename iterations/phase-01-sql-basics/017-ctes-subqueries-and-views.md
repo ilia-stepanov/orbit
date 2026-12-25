@@ -809,7 +809,7 @@ SELECT level, name FROM team ORDER BY path;
 ---
 
 <!-- nav:start -->
-**Previous:** [016 · Indexes and query plans](016-indexes-and-query-plans.md) · **Next:** *Drill: count things with Python* (planned) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [016 · Indexes and query plans](016-indexes-and-query-plans.md) · **Next:** [018 · Drill: count things with Python](018-drill-count-things-with-python.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 5 iterations)
 <!-- nav:end -->

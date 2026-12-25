@@ -270,7 +270,7 @@ orders ──< order_items >── products >── categories
 
 **A wrong split invents rows.** Cut the sheet at `seller_city` instead of `seller_id`: one part without the seller's id, and a part (seller_id, seller_city, seller_state). Joining them on `seller_city` matches every Rio de Janeiro item with every seller of Rio de Janeiro. On 5 rows in the tests, two sellers in "rio de janeiro" (RJ) and one in "rio de janeiro" (SP) turned 3 items into 9 rows. The rule to remember: split at a column that decides the others (a key of the new table), never at one that only repeats.
 
-**NULL in the join.** 1,603 items belong to products without a category. A plain `JOIN` to `categories` lost all of them (111,047 rows instead of 112,650): NULL never equals anything. A `LEFT JOIN` keeps them. Our Python code treats `None` as a value, like `GROUP BY` does, so to compare, the database version joins with `IS NOT DISTINCT FROM` on that one column. On every column it would be a mistake: PostgreSQL can only use its fast hash join with `=`, and with `IS NOT DISTINCT FROM` everywhere it chose a nested loop (every row compared with every row) and ran for over two minutes before we stopped it.
+**NULL in the join.** 1,603 items belong to products without a category. A plain `JOIN` to `categories` lost all of them (111,047 rows instead of 112,650): NULL never equals anything. A `LEFT JOIN` keeps them. (The items of the 2 categories without an English name are not lost: those categories have their row in `categories`, with NULL as the English name.) Our Python code treats `None` as a value, like `GROUP BY` does, so to compare, the database version joins with `IS NOT DISTINCT FROM` on that one column. On every column it would be a mistake: PostgreSQL can only use its fast hash join with `=`, and with `IS NOT DISTINCT FROM` everywhere it chose a nested loop (every row compared with every row) and ran for over two minutes before we stopped it.
 
 ### 8. What the split cost, and what it bought
 
@@ -315,6 +315,8 @@ How to denormalize safely: keep **one source of truth** (the normalized tables),
 | **Superkey** | A set of columns that decides every column of a table |
 | **Candidate key** | A superkey with nothing to spare: remove any column and it stops being one |
 | **Prime column** | A column that belongs to some candidate key |
+| **Primary key** | The candidate key chosen to name the rows of a table; the database refuses repeats and NULLs in it |
+| **Foreign key** | Columns whose values must exist as the key of another table; it holds split tables together |
 | **Natural key / surrogate key** | A key that exists in the real world, such as a country code / a code made up only to name rows |
 | **Normalization of tables** | Splitting tables, following the rules they keep, until every fact is stored once |
 | **First normal form (1NF)** | Every cell holds one value, not a list, and rows can be named by a key |
@@ -784,4 +786,7 @@ A rule is fine when its left side decides the whole row (a superkey), or when it
 ---
 
 <!-- nav:start -->
+**Previous:** [013 · NULL: the value that is not there](013-null-the-value-that-is-not-there.md) · **Next:** [015 · Transactions and isolation](015-transactions-and-isolation.md) · [Phase 01: The shop's database](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 8 iterations)
 <!-- nav:end -->
