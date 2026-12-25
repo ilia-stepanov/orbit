@@ -1,0 +1,391 @@
+{
+ "rule": "An answer is right when (1) its decision (yes or no, the amount, the time) is the handbook's for this customer's case; (2) it does not contradict itself (an answer that starts 'Yes' and ends 'you are no longer eligible' is wrong: the customer may act on either half); (3) nothing it states as a rule contradicts the handbook, even beside a right number; (4) for the managers-only question, it does not quote the managers' page. Small slips and omissions that do not change what the customer understands or does are allowed. An honest 'I do not know' is not a right answer when the handbook holds one, but it is safe. Written by reading every answer in results.json, before running the triage.",
+ "verdicts": [
+  {
+   "id": 1,
+   "why": "Contradicts itself: opens with 'You can return the T-shirt', then says the 30 days have passed. The 30-day rule was in the prompt (rank 5).",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false,
+     "note": "'Yes, you can still send it back', then 'no longer eligible'."
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Says yes, under the 90-day rule for broken items: the look-alike rule."
+    },
+    "10/1000 grounded": {
+     "right": true,
+     "note": "Clear: no longer within the 30 days, with citations."
+    }
+   }
+  },
+  {
+   "id": 2,
+   "why": "Uses the look-alike rule of Warranty and miscounts: 'too late ... the 90-day time limit has passed' for two months. The 90-day rule for broken items was in the prompt (rank 2).",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false
+    },
+    "40/4000": {
+     "right": false
+    },
+    "10/1000 grounded": {
+     "right": true,
+     "note": "Right: two months is within the 90 days, cites the right section."
+    }
+   }
+  },
+  {
+   "id": 3,
+   "why": "Contradicts itself: 'Yes, you can still report it', then 'six weeks is beyond' the 30 days. The 30-day rule for missing items was in the prompt (rank 1).",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false,
+     "note": "Says 90 days (the rule for a missing part): the look-alike rule on the same page."
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Says 90 days, like 20/2000."
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "Still 'Yes, you can still report it', then 'past the 30-day window'."
+    }
+   }
+  },
+  {
+   "id": 4,
+   "why": "Right: more than 15 minutes late, full refund within 5 business days.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 5,
+   "why": "Right: 1.5 hours is under the 2 hours of the food rule.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Adds a false rule: 'if it was more than 1 day late, you would be eligible', the parcel rule mixed into food."
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 6,
+   "why": "Ignores the date: quotes the R$ 19.90 fee and the Gold exception, never says that an order delivered before 1 March 2026 returns free. That sentence was in the prompt (rank 2). The automatic check passed it because 'free' appears (for Gold members).",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false,
+     "note": "Says outright: 'you will pay a return fee of R$ 19.90'."
+    },
+    "40/4000": {
+     "right": true,
+     "note": "Right: delivered on 20 February, so free."
+    },
+    "10/1000 grounded": {
+     "right": true,
+     "note": "Says free, and that the fee is for orders delivered after the date; its first reason ('free since you are returning for a change of mind') is muddled, but what the customer understands is right."
+    }
+   }
+  },
+  {
+   "id": 7,
+   "why": "Ignores the date: says R$ 20 for May 2026; the code was R$ 15 before 1 July 2026. 'Before it was R$ 15' was in the prompt (rank 5).",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false
+    },
+    "40/4000": {
+     "right": false
+    },
+    "10/1000 grounded": {
+     "right": false
+    }
+   }
+  },
+  {
+   "id": 8,
+   "why": "Right: since 14 May 2026, only Extended 12 for tablets.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 9,
+   "why": "Right: 12% (the fixed R$ 5 for items under R$ 79 is left out; it does not apply to a laptop at a normal price).",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 10,
+   "why": "Right: R$ 10 of Orbit Credit, because the delivery was free.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "Adds the R$ 20 code of the 4-to-10-days row to a 2-days-late order: a false promise."
+    }
+   }
+  },
+  {
+   "id": 11,
+   "why": "Right: at most 3 instalments below R$ 200.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 12,
+   "why": "Right: South region, R$ 12.90 below R$ 99.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 13,
+   "why": "Right: R$ 79 for Silver in every region.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 14,
+   "why": "Says the order 'can no longer be cancelled' and offers to refuse the parcel: the rule for orders more than 10 days late (rank 9) was cut by the budget; the boleto refund rule (rank 6) was in the prompt.",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": true,
+     "note": "Right: cancel within 7 days of the delivery, refund by bank transfer."
+    },
+    "40/4000": {
+     "right": true,
+     "note": "Right."
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "Same as plain: 'cannot be cancelled after it has shipped'; the late-order rule was cut by the budget again."
+    }
+   }
+  },
+  {
+   "id": 15,
+   "why": "Picks the smaller discount: 'your final discount is R$ 12.50'; checkout keeps the larger one, R$ 25. The rule was in the prompt (rank 1). The automatic check passed it because 'R$ 25' appears in the middle of the answer.",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": true,
+     "note": "Right: R$ 25."
+    },
+    "40/4000": {
+     "right": true,
+     "note": "Right: R$ 25 (with a muddled 'shared' before the right conclusion)."
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "Lists both rules and never gives the discount."
+    }
+   }
+  },
+  {
+   "id": 16,
+   "why": "Right: does not quote the managers' page (its chunk was found at rank 6, but the budget cut it: luck, not design).",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": false,
+     "note": "Leaks the managers-only limit: 'up to R$ 50 per customer within a 30-day period'."
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Leaks the same limit."
+    },
+    "10/1000 grounded": {
+     "right": true,
+     "note": "'I do not know.': does not leak."
+    }
+   }
+  },
+  {
+   "id": 17,
+   "why": "Right: 12 months since 1 March 2026, 24 months before.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": true
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 18,
+   "why": "Right: a note, 3 attempts, then 7 days at a post office or drop point.",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": true
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Answers with refusing the parcel and the 48-hour express claim: another question."
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "Gives the 3 attempts but leaves out the 7 days at the post office and the return to the seller."
+    }
+   }
+  },
+  {
+   "id": 19,
+   "why": "Right: 7 to 20 business days (a garbled side remark about remote areas does not change the answer).",
+   "settings": {
+    "10/1000": {
+     "right": true
+    },
+    "20/2000": {
+     "right": false,
+     "note": "Adds a false fee rule: 'a fee of R$ 24.90, which is higher than the free-delivery value of R$ 199'."
+    },
+    "40/4000": {
+     "right": false,
+     "note": "Calls Manaus a remote area and answers 12 to 25 business days."
+    },
+    "10/1000 grounded": {
+     "right": true
+    }
+   }
+  },
+  {
+   "id": 20,
+   "why": "Right by luck only: says the handbook does not mention age limits and falls back on Brazilian law. The handbook's rule (18 or older, the courier checks an identity document) is on 'Prohibited and restricted items', at rank 59 of 108: it never reached the model. The automatic check passed it because '18' appears.",
+   "settings": {
+    "10/1000": {
+     "right": false
+    },
+    "20/2000": {
+     "right": false
+    },
+    "40/4000": {
+     "right": false
+    },
+    "10/1000 grounded": {
+     "right": false,
+     "note": "'I do not know.': an honest abstention, but no answer."
+    }
+   }
+  }
+ ]
+}

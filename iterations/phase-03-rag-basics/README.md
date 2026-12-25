@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 028 · What RAG is, and the simplest one ★
+### 028 · [What RAG is, and the simplest one](028-what-rag-is-and-the-simplest-one.md) ★
 
 `Build` · Ask the model about Orbit's refund rules: it invents an answer. Now paste the right handbook page into the prompt: it answers correctly. Then let a plain keyword search pick the page for you.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 476 (5%) · [AI](../../docs/coverage/ai.md) 1 (80%), 3 (35%), 266 (55%) · [ML](../../docs/coverage/ml.md) 251 (25%), 266 (30%), 279 (12%)
 
-### 029 · Embeddings: meaning as numbers ★
+### 029 · [Embeddings: meaning as numbers](029-embeddings-meaning-as-numbers.md) ★
 
 `Scratch` · Turn sentences into lists of numbers so that sentences with a similar meaning get similar numbers. Measure how close two sentences are by hand, and see that 'refund' lands near 'money back'.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 11 (25%), 69 (35%), 437 (20%) · [ML](../../docs/coverage/ml.md) 105 (10%), 179 (15%)
 
-### 030 · Search by meaning in NumPy ★
+### 030 · [Search by meaning in NumPy](030-search-by-meaning-in-numpy.md) ★
 
 `Build` · Write the smallest possible search engine with NumPy, the Python library for fast math on tables of numbers: compare the question with every stored piece of text and return the closest five. No database, about twenty lines.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbors](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 52 (25%), 436 (5%) · [ML](../../docs/coverage/ml.md) 84 (12%), 104 (12%), 468 (6%)
 
-### 031 · Chunking ★
+### 031 · [Chunking](031-chunking.md) ★
 
 `Build` · A whole handbook does not fit into one search result, so cut it into pieces. Try small pieces and large ones, with and without overlap, and see how each choice helps or hurts the search.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 498 (<5%) · [AI](../../docs/coverage/ai.md) 4 (55%), 54 (15%) · [ML](../../docs/coverage/ml.md) 267 (18%)
 
-### 032 · The whole RAG pipeline
+### 032 · [The whole RAG pipeline](032-the-whole-rag-pipeline.md)
 
 `Build` · Connect the parts into one program: load the documents, cut them up, turn them into vectors, find the best pieces for a question, and let the model answer from them.
 
@@ -62,7 +62,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 26 (25%), 51 (25%)
 
-### 033 · Grounded answers and citations ★
+### 033 · [Grounded answers and citations](033-grounded-answers-and-citations.md) ★
 
 `Build` · Make the assistant honest: it answers only from the pages it was given, it shows which page each claim came from, and it says 'I do not know' when the pages do not contain the answer.
 
@@ -71,7 +71,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 15 (35%), 16 (50%), 37 (25%), 41 (25%) · [ML](../../docs/coverage/ml.md) 276 (15%)
 
-### 034 · Keep the vectors in a database ★
+### 034 · [Keep the vectors in a database](034-keep-the-vectors-in-a-database.md) ★
 
 `Evolve` · The search data lives in a file that is loaded into memory on every start. Move it into PostgreSQL with the pgvector extension, so vectors sit next to ordinary data and you can filter by fields such as document type.
 
@@ -81,7 +81,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 13 (30%), 14 (35%)
 
-### 035 · Why RAG fails ★
+### 035 · [Why RAG fails](035-why-rag-fails.md) ★
 
 `Lab` · Ask the assistant twenty questions and read every answer. Sort the bad ones into two piles: 'the search did not find the page' and 'the page was found, the answer is still wrong'. Each pile needs a different fix.
 
@@ -90,7 +90,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 17 (50%), 18 (40%), 50 (35%)
 
-### 036 · Drill: build a RAG from an empty file ★
+### 036 · [Drill: build a RAG from an empty file](036-drill-build-a-rag-from-an-empty-file.md) ★
 
 `Drill` · Companies often send a take-home task: build a small RAG in a few hours, then defend it. Rebuild yours from an empty file against the clock, and practice explaining each choice you made.
 
@@ -99,7 +99,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 445 (35%), AI 446 (30%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 445 (35%), 446 (30%)
 
-### 037 · Review: RAG basics ★
+### 037 · [Review: RAG basics](037-review-rag-basics.md) ★
 
 `Review` · A quiz on the whole phase, then a design exercise on paper: a RAG system over a company's internal documents. Then tell the story of this project from start to finish in three minutes.
 

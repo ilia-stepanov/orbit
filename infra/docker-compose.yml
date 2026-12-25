@@ -22,10 +22,16 @@ name: orbit
 
 services:
   postgres:
-    # A pinned version: 19.0 on Debian "trixie" (the Linux inside the image). A pinned version
-    # means that every machine, today and next year, runs the same database. A bare
-    # "postgres:latest" could jump to a new major version and refuse to open our old files.
-    image: postgres:19.0-trixie
+    # A pinned version. A pinned version means that every machine, today and next year, runs
+    # the same database. A bare "postgres:latest" could jump to a new major version and
+    # refuse to open our old files.
+    # Until 'Keep the vectors in a database' this was the official image postgres:19.0-trixie.
+    # Now it is the image of pgvector (an extension that adds a type for vectors and a search
+    # by distance): the same PostgreSQL 19.0 on the same Debian "trixie", built FROM the
+    # official image, with pgvector 1.0.0 added. Same major version, same place for the data,
+    # so it opens the files in the volume below as they are. Each database that wants
+    # vectors runs `CREATE EXTENSION vector;` once (pg_pipeline.py's "setup" does it).
+    image: pgvector/pgvector:1.0.0-pg19-trixie
     container_name: orbit-postgres
     # The user name, the password and the name of the database come from the file .env in the
     # project folder. It is listed in .gitignore, so the password never goes into git.
