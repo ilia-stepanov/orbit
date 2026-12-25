@@ -668,7 +668,7 @@ About 1 minute 45 seconds out loud. Be ready for the follow-ups: "Why random wai
 ---
 
 <!-- nav:start -->
-**Previous:** [008 · Thinking models and choosing a model](008-thinking-models-and-choosing-a-model.md) · **Next:** *Meet the data: load the shop into Postgres* (planned) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [008 · Thinking models and choosing a model](008-thinking-models-and-choosing-a-model.md) · **Next:** [010 · Meet the data: load the shop into Postgres](../phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) · [Phase 00: Talk to a model](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first model predicts which orders will arrive late.* (The first model, end to end, in 13 iterations)
 <!-- nav:end -->

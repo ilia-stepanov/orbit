@@ -550,7 +550,7 @@ Questions 456–470. In one interview loop you can expect about 1.1 of them.
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 456 | Оконные функции SQL | 12% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
-| 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-), [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
+| 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md), [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
 | 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |

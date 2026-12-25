@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 010 · Meet the data: load the shop into Postgres
+### 010 · [Meet the data: load the shop into Postgres](010-meet-the-data-load-the-shop-into-postgres.md)
 
 `Build` · Start a PostgreSQL database in a container (a sealed box that holds a program and everything it needs). Download real orders from an online marketplace and load them into tables.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 184 (<5%), 334 (5%)
 
-### 011 · SELECT and the order of execution ★
+### 011 · [SELECT and the order of execution](011-select-and-the-order-of-execution.md) ★
 
 `Build` · Write your first queries: pick columns, filter rows, group them and count. Learn the order in which a database really runs the parts of a query, which explains most beginner errors.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 8 (30%), 17 (20%), 34 (10%), 69 (10%)
 
-### 012 · Joins and their traps ★
+### 012 · [Joins and their traps](012-joins-and-their-traps.md) ★
 
 `Build` · Combine tables: orders with customers, orders with their items. Then cause the two classic accidents on purpose: a join that returns more rows than expected, and revenue that doubles.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 7 (35%), 9 (30%), 25 (15%), 32 (15%) · [ML](../../docs/coverage/ml.md) 457 (10%)
 
-### 013 · NULL: the value that is not there ★
+### 013 · [NULL: the value that is not there](013-null-the-value-that-is-not-there.md) ★
 
 `Build` · A missing value behaves strangely: it is not equal to anything, not even to itself. See how it silently changes counts, joins and filters, and find rows with no match in three different ways.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 50 (10%)
 
-### 015 · Transactions and isolation
+### 015 · [Transactions and isolation](015-transactions-and-isolation.md)
 
 `Lab` · Open two connections to the database and make them step on each other: one reads while the other writes. See what can go wrong, and how the database's safety levels prevent it.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 49 (10%), 67 (<5%)
 
-### 016 · Indexes and query plans ★
+### 016 · [Indexes and query plans](016-indexes-and-query-plans.md) ★
 
 `Lab` · Make a slow query fast. Ask the database how it plans to run a query, add an index (like the index at the back of a book), and read the plan again to see what changed.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [DE](../../docs/coverage/de.md) 16 (25%), 36 (10%)
 
-### 017 · CTEs, subqueries and views ★
+### 017 · [CTEs, subqueries and views](017-ctes-subqueries-and-views.md) ★
 
 `Build` · Break one long query into named steps that read from top to bottom. Use a step that calls itself to walk a tree of product categories (you first add a small made-up table that says which category sits inside which, because the shop's categories are flat). Save a query as a view so others can reuse it.
 
