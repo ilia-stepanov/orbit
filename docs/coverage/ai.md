@@ -10,24 +10,24 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 1 | Explain RAG end-to-end; when to use it | 80% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
-| 2 | Design a RAG system over internal company docs | 55% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
-| 3 | Why RAG instead of stuffing a long context window? | 35% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
-| 4 | Chunking strategies and chunk-size trade-offs | 55% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
+| 1 | Explain RAG end-to-end; when to use it | 80% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
+| 2 | Design a RAG system over internal company docs | 55% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) |
+| 3 | Why RAG instead of stuffing a long context window? | 35% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
+| 4 | Chunking strategies and chunk-size trade-offs | 55% | [031](../../iterations/phase-03-rag-basics/031-chunking.md) |
 | 5 | Process huge PDFs with tables, scans, layout | 35% | [196](../../iterations/phase-17-retrieval/README.md#196--hard-documents-pdfs-with-tables) |
 | 6 | Keyword (BM25) vs vector search: when each | 45% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
 | 7 | Hybrid search; fusing scores (RRF) | 40% | [188](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) |
 | 8 | What a cross-encoder reranker adds, at what cost | 40% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
 | 9 | Bi-encoder vs cross-encoder | 25% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
 | 10 | How to choose an embedding model | 35% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
-| 11 | Cosine vs dot product vs L2; normalization | 25% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
+| 11 | Cosine vs dot product vs L2; normalization | 25% | [029](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) |
 | 12 | ANN indexes: HNSW, IVF, PQ | 30% | [191](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) |
-| 13 | Dedicated vector DB vs pgvector/Elastic | 30% | [034](../../iterations/phase-03-rag-basics/README.md#034--keep-the-vectors-in-a-database-) |
-| 14 | Metadata filters, multi-tenancy, ACL in retrieval | 35% | [034](../../iterations/phase-03-rag-basics/README.md#034--keep-the-vectors-in-a-database-) |
-| 15 | Citations and source attribution | 35% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
-| 16 | Model hallucinates when context lacks the answer | 50% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
-| 17 | Common RAG failure points and debugging | 50% | [035](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) |
-| 18 | Retriever or generator problem: how to tell | 40% | [035](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) |
+| 13 | Dedicated vector DB vs pgvector/Elastic | 30% | [034](../../iterations/phase-03-rag-basics/034-keep-the-vectors-in-a-database.md) |
+| 14 | Metadata filters, multi-tenancy, ACL in retrieval | 35% | [034](../../iterations/phase-03-rag-basics/034-keep-the-vectors-in-a-database.md) |
+| 15 | Citations and source attribution | 35% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
+| 16 | Model hallucinates when context lacks the answer | 50% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
+| 17 | Common RAG failure points and debugging | 50% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
+| 18 | Retriever or generator problem: how to tell | 40% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
 | 19 | Retrieval metrics: recall@k, MRR, nDCG | 45% | [061](../../iterations/phase-06-evals/README.md#061--search-scores) |
 | 20 | Faithfulness vs answer relevance vs context precision | 35% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
 | 21 | Query rewriting, HyDE, multi-query | 25% | [194](../../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) |
@@ -35,7 +35,7 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 23 | Index freshness: updates, deletes, re-embedding | 30% | [594](../../iterations/phase-48-data-for-ai/README.md#594--fresh-knowledge-updates-and-deletes) |
 | 24 | Embedding model migration without downtime | 15% | [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
 | 25 | Lost-in-the-middle and context ordering | 25% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
-| 26 | How many chunks; token budget for context | 25% | [032](../../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) |
+| 26 | How many chunks; token budget for context | 25% | [032](../../iterations/phase-03-rag-basics/032-the-whole-rag-pipeline.md) |
 | 27 | Semantic caching | 30% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
 | 28 | Agentic RAG: retrieval as a tool | 30% | [162](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) |
 | 29 | GraphRAG / knowledge graphs: when worth it | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
@@ -46,11 +46,11 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 34 | Structured data: text-to-SQL vs RAG | 20% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
 | 35 | RAG over code repositories | 12% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 36 | Conversational RAG: follow-ups, history condensation | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
-| 37 | Detecting unanswerable questions; abstention | 25% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
+| 37 | Detecting unanswerable questions; abstention | 25% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
 | 38 | Latency budget of a RAG request | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 39 | Cost per RAG query and how to cut it | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
-| 40 | Key trade-offs when designing RAG | 40% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
-| 41 | Prompt template for grounded answers | 25% | [033](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) |
+| 40 | Key trade-offs when designing RAG | 40% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) |
+| 41 | Prompt template for grounded answers | 25% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
 | 42 | Near-duplicate documents in the index | 10% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
 | 43 | PII/permission leakage via retrieval | 25% | [193](../../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions) |
 | 44 | Multilingual retrieval | 10% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
@@ -59,11 +59,11 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 47 | Sparse embeddings (SPLADE) vs BM25 | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
 | 48 | Building a golden Q&A set for RAG | 35% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) |
 | 49 | Synthetic questions for retrieval eval | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) |
-| 50 | RAG confidently wrong in prod: triage plan | 35% | [035](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) |
-| 51 | Live-code a minimal RAG pipeline | 25% | [032](../../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) |
-| 52 | Cosine kNN search in NumPy | 25% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) |
+| 50 | RAG confidently wrong in prod: triage plan | 35% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
+| 51 | Live-code a minimal RAG pipeline | 25% | [032](../../iterations/phase-03-rag-basics/032-the-whole-rag-pipeline.md) |
+| 52 | Cosine kNN search in NumPy | 25% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) |
 | 53 | BM25 scoring from scratch | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
-| 54 | Chunker with overlap | 15% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
+| 54 | Chunker with overlap | 15% | [031](../../iterations/phase-03-rag-basics/031-chunking.md) |
 | 55 | RAG over spreadsheets/tabular files | 8% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
 | 56 | Image/table retrieval (multimodal RAG) | 12% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 57 | Time-aware retrieval: recency, versioned docs | 12% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
@@ -85,7 +85,7 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 | 66 | Tokenization, BPE, why subwords | 40% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 67 | What does the model actually receive from a prompt? | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md), [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
 | 68 | Tokenizer quirks: letter counting, math, multilingual cost | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
-| 69 | What embeddings are and how they're learned | 35% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
+| 69 | What embeddings are and how they're learned | 35% | [029](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) |
 | 70 | Positional encodings: sinusoidal, learned, RoPE | 25% | [387](../../iterations/phase-32-tokens-and-attention/README.md#387--where-am-i-position-), [427](../../iterations/phase-36-inside-modern-llms/README.md#427--rotating-positions-rope) |
 | 71 | Temperature, top-k, top-p | 50% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 72 | Greedy vs beam search vs sampling | 25% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
@@ -131,7 +131,7 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 | 112 | Induction heads / interpretability basics | 5% | [438](../../iterations/phase-36-inside-modern-llms/README.md#438--looking-inside-what-the-layers-know) |
 | 113 | ViT / CLIP basics | 12% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 114 | How multimodal LLMs ingest images | 15% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
-| 115 | A recent AI paper/development you care about | 35% | [026](../../iterations/phase-02-first-model/README.md#026--how-to-read-a-paper) |
+| 115 | A recent AI paper/development you care about | 35% | [026](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) |
 
 ## AI P3: Agents, tools and MCP
 
@@ -310,7 +310,7 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 266 | When to fine-tune vs prompt vs RAG | 55% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
+| 266 | When to fine-tune vs prompt vs RAG | 55% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
 | 267 | A case where you would NOT fine-tune | 25% | [462](../../iterations/phase-38-post-training/README.md#462--four-ways-to-adapt-a-model-) |
 | 268 | Pretraining vs fine-tuning | 30% | [004](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) |
 | 269 | SFT data: format, size, quality | 25% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
@@ -476,10 +476,10 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 411 | LeetCode medium: arrays/hash maps | 60% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
+| 411 | LeetCode medium: arrays/hash maps | 60% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 412 | Graphs BFS/DFS (grid simulation) | 35% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
 | 413 | Trees and recursion | 30% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
-| 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
+| 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
 | 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) |
@@ -495,23 +495,23 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 427 | Generators, decorators, context managers | 15% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 428 | Type hints and pydantic validation | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 429 | Data manipulation (pandas group-by) | 20% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
-| 430 | Writing SQL queries | 20% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
+| 430 | Writing SQL queries | 20% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
 | 431 | AI-assisted round: direct, verify, explain | 35% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 432 | Multi-file codebase: fix, extend, optimize | 25% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 433 | Reviewing a (possibly AI-written) PR | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 434 | Testing non-deterministic LLM code | 15% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
 | 435 | Matrix prefix products / parallel scan | 5% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
-| 436 | Vectorized 1-NN rewritten as a linear layer | 5% | [030](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) |
-| 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) |
+| 436 | Vectorized 1-NN rewritten as a linear layer | 5% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) |
+| 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) |
 | 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
 | 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
 | 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
 | 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
 | 443 | OOP design for an extensible system | 20% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
-| 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
-| 445 | Take-home: build a small RAG/agent | 35% | [036](../../iterations/phase-03-rag-basics/README.md#036--drill-build-a-rag-from-an-empty-file-) |
-| 446 | Defending your take-home | 30% | [036](../../iterations/phase-03-rag-basics/README.md#036--drill-build-a-rag-from-an-empty-file-) |
+| 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
+| 445 | Take-home: build a small RAG/agent | 35% | [036](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) |
+| 446 | Defending your take-home | 30% | [036](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) |
 | 447 | Git workflows | 8% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
 | 448 | How you use AI coding tools (Cursor, Claude Code) | 25% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 449 | Debugging a flaky production issue live | 10% | [376](../../iterations/phase-31-llmops/README.md#376--promises-and-incidents) |
@@ -524,9 +524,9 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 451 | Tell me about yourself | 95% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
-| 452 | Why this company / why AI? | 90% | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) |
-| 453 | Walk me through an AI project end-to-end | 85% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) |
-| 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
+| 452 | Why this company / why AI? | 90% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
+| 453 | Walk me through an AI project end-to-end | 85% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) |
+| 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 455 | Your actual role; who made decisions | 50% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
 | 456 | Why that approach over alternatives | 55% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
 | 457 | What went wrong; what you'd change | 50% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
@@ -566,7 +566,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 491 | Working with PM, design, data science | 25% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 492 | Customer-facing technical conversation | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 493 | Raising an ethical concern about a product | 20% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
-| 494 | Deciding with incomplete data | 30% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) |
+| 494 | Deciding with incomplete data | 30% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |
 | 495 | Scaling AI practices across teams | 20% | [642](../../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) |
 | 496 | Going beyond your scope / ownership | 30% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
 | 497 | How you prioritize a roadmap | 20% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |

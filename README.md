@@ -16,7 +16,7 @@ Everything runs on our own server, on 8 NVIDIA V100 graphics cards (a graphics c
 **The course.** Every iteration is one page: a quiz, a short theory, something to build, a second quiz and interview questions. Everything is written in plain English, and every new word is explained where it first appears. A complete beginner can follow it, and an experienced engineer can use the quizzes to find gaps. The plan covers three lists of 500 interview questions each, for data engineers, AI engineers and machine learning engineers.
 
 <!-- status:start (written by scripts/build_roadmap.py, do not edit by hand) -->
-> **Status:** the plan is complete, and 17 of its 681 iterations are written so far. See the [roadmap](ROADMAP.md) and the [progress table](iterations/README.md#progress).
+> **Status:** the plan is complete, and 49 of its 681 iterations are written so far. See the [roadmap](ROADMAP.md) and the [progress table](iterations/README.md#progress).
 >
 > **Your progress:** 0 iterations finished. You have studied 0 of the 1,500 bank questions. In a typical interview loop, that is about 0% of the questions you can expect as a data engineer, 0% as an AI engineer and 0% as a machine learning engineer.
 >

@@ -11,12 +11,12 @@ These 40 iterations carry 34% of the questions you can expect there.
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.58 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.16 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.50 |
-| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 1.14 |
-| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | 02 · One model, end to end | 0.54 |
-| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 1.17 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.58 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 1.16 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.50 |
+| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | 02 · One model, end to end | 1.14 |
+| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.54 |
+| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 1.17 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.58 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.55 |
@@ -61,13 +61,13 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 1.34 |
 | 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.54 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.49 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.58 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.80 |
-| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.57 |
-| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 0.90 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 1.00 |
-| 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) | Scratch | 03 · Ask the documents | 0.40 |
-| 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) | Build | 03 · Ask the documents | 0.53 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 0.58 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.80 |
+| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | 02 · One model, end to end | 0.57 |
+| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.90 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 1.00 |
+| 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) | Scratch | 03 · Ask the documents | 0.40 |
+| 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.53 |
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) | Scratch | 07 · Lines and curves: linear models by hand | 0.44 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
@@ -106,13 +106,13 @@ These 40 iterations carry 31% of the questions you can expect there.
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.87 |
 | 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.33 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.78 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.41 |
-| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.67 |
-| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | 02 · One model, end to end | 0.36 |
-| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 0.81 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.80 |
-| 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) | Build | 04 · Questions in SQL | 0.32 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 0.78 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.41 |
+| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | 02 · One model, end to end | 0.67 |
+| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.36 |
+| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.81 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.80 |
+| 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) | Build | 04 · Questions in SQL | 0.32 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.46 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.30 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
@@ -154,11 +154,11 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.92 |
 | 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.36 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.32 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.07 |
-| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 1.04 |
-| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | 02 · One model, end to end | 0.50 |
-| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 0.63 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.89 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 1.07 |
+| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | 02 · One model, end to end | 1.04 |
+| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.50 |
+| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.63 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.89 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.64 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.35 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |

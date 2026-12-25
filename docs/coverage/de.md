@@ -10,76 +10,76 @@ Questions 1–70. In one interview loop you can expect about 11.1 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 1 | Top-N в группе: ROW_NUMBER/RANK, ties | 55% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
-| 2 | ROW_NUMBER vs RANK vs DENSE_RANK | 45% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
-| 3 | N-я по величине зарплата (всего и по отделу) | 40% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
-| 4 | Running total через SUM() OVER | 40% | [039](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) |
-| 5 | DoD/MoM через LAG/LEAD | 40% | [040](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) |
-| 6 | Dedup: последняя запись по ключу | 40% | [041](../../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) |
+| 1 | Top-N в группе: ROW_NUMBER/RANK, ties | 55% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
+| 2 | ROW_NUMBER vs RANK vs DENSE_RANK | 45% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
+| 3 | N-я по величине зарплата (всего и по отделу) | 40% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
+| 4 | Running total через SUM() OVER | 40% | [039](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) |
+| 5 | DoD/MoM через LAG/LEAD | 40% | [040](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) |
+| 6 | Dedup: последняя запись по ключу | 40% | [041](../../iterations/phase-04-analytics-sql/041-duplicates-and-upserts.md) |
 | 7 | Типы JOIN; почему LEFT JOIN вернул больше строк | 35% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) |
 | 8 | WHERE vs HAVING | 30% | [011](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) |
 | 9 | Revenue удвоилась после join (fanout) | 30% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) |
 | 10 | Anti-join тремя способами; NOT IN и NULL | 30% | [013](../../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) |
-| 11 | DAU/MAU, stickiness | 30% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
-| 12 | Retention D1/D7/D30 по когортам | 30% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
-| 13 | Gaps-and-islands: N дней подряд | 30% | [044](../../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) |
-| 14 | Rolling 7-day avg; ROWS vs RANGE | 25% | [039](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) |
-| 15 | Воронка через conditional aggregation | 25% | [043](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) |
+| 11 | DAU/MAU, stickiness | 30% | [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
+| 12 | Retention D1/D7/D30 по когортам | 30% | [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
+| 13 | Gaps-and-islands: N дней подряд | 30% | [044](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) |
+| 14 | Rolling 7-day avg; ROWS vs RANGE | 25% | [039](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) |
+| 15 | Воронка через conditional aggregation | 25% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
 | 16 | Медленный запрос: EXPLAIN, pruning, pushdown | 25% | [016](../../iterations/phase-01-sql-basics/016-indexes-and-query-plans.md), [522](../../iterations/phase-42-database-internals/README.md#522--pages-and-b-trees) |
 | 17 | COUNT(*) vs COUNT(col) vs COUNT(DISTINCT) | 20% | [011](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) |
 | 18 | NULL в joins, агрегатах, NOT IN | 20% | [013](../../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) |
 | 19 | CTE vs subquery vs temp table; recursive CTE | 20% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
-| 20 | Pivot через SUM(CASE WHEN) | 20% | [043](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) |
-| 21 | Доля от итога группы | 20% | [039](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) |
-| 22 | Sessionization по 30 минутам | 20% | [044](../../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) |
-| 23 | A, затем B за X минут без взрыва join | 15% | [045](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) |
-| 24 | Median/PERCENTILE_CONT | 15% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
+| 20 | Pivot через SUM(CASE WHEN) | 20% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
+| 21 | Доля от итога группы | 20% | [039](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) |
+| 22 | Sessionization по 30 минутам | 20% | [044](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) |
+| 23 | A, затем B за X минут без взрыва join | 15% | [045](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) |
+| 24 | Median/PERCENTILE_CONT | 15% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
 | 25 | Сотрудник получает больше менеджера (self-join) | 15% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) |
-| 26 | FIRST_VALUE/LAST_VALUE: ловушка frame | 15% | [039](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) |
-| 27 | YoY рост по месяцам | 15% | [040](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) |
-| 28 | Diff двух версий таблицы (FULL JOIN + hash) | 15% | [041](../../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) |
-| 29 | Mutual friends / рекомендации друзей | 15% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
-| 30 | Top-3 водителя по заработку в городе | 15% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
-| 31 | Cancellation rate по дням без забаненных | 15% | [043](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) |
+| 26 | FIRST_VALUE/LAST_VALUE: ловушка frame | 15% | [039](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) |
+| 27 | YoY рост по месяцам | 15% | [040](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) |
+| 28 | Diff двух версий таблицы (FULL JOIN + hash) | 15% | [041](../../iterations/phase-04-analytics-sql/041-duplicates-and-upserts.md) |
+| 29 | Mutual friends / рекомендации друзей | 15% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
+| 30 | Top-3 водителя по заработку в городе | 15% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
+| 31 | Cancellation rate по дням без забаненных | 15% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
 | 32 | UNION vs UNION ALL; INTERSECT/EXCEPT | 15% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) |
-| 33 | Date spine: пропущенные дни = 0 | 15% | [045](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) |
+| 33 | Date spine: пропущенные дни = 0 | 15% | [045](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) |
 | 34 | NULLIF, integer division | 10% | [011](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) |
-| 35 | MERGE/upsert: семантика | 10% | [041](../../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) |
+| 35 | MERGE/upsert: семантика | 10% | [041](../../iterations/phase-04-analytics-sql/041-duplicates-and-upserts.md) |
 | 36 | Индексы: B-tree, covering; OLAP | 10% | [016](../../iterations/phase-01-sql-basics/016-indexes-and-query-plans.md), [522](../../iterations/phase-42-database-internals/README.md#522--pages-and-b-trees), [526](../../iterations/phase-42-database-internals/README.md#526--the-query-optimizer) |
-| 37 | Default frame: подвохи | 10% | [039](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) |
-| 38 | Максимум одновременных сессий | 10% | [044](../../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) |
-| 39 | Гистограмма пользователей по числу заказов | 10% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
-| 40 | Correlated subquery vs window | 10% | [047](../../iterations/phase-04-analytics-sql/README.md#047--why-did-the-number-drop) |
-| 41 | Churn: активен в прошлом месяце, не в этом | 10% | [042](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) |
+| 37 | Default frame: подвохи | 10% | [039](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) |
+| 38 | Максимум одновременных сессий | 10% | [044](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) |
+| 39 | Гистограмма пользователей по числу заказов | 10% | [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
+| 40 | Correlated subquery vs window | 10% | [047](../../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) |
+| 41 | Churn: активен в прошлом месяце, не в этом | 10% | [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
 | 42 | Org chart через recursive CTE | 10% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
-| 43 | Merge пересекающихся интервалов | 10% | [044](../../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) |
-| 44 | Атрибуция first/last-touch | 10% | [045](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) |
-| 45 | Ранжирование без RANK() | 10% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
+| 43 | Merge пересекающихся интервалов | 10% | [044](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) |
+| 44 | Атрибуция first/last-touch | 10% | [045](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) |
+| 45 | Ранжирование без RANK() | 10% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
 | 46 | APPROX_COUNT_DISTINCT (HLL) | 10% | [528](../../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast) |
 | 47 | Почему не работает partition pruning | 10% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
 | 48 | OLTP vs OLAP, row vs columnar | 10% | [088](../../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store) |
 | 49 | Isolation levels | 10% | [015](../../iterations/phase-01-sql-basics/015-transactions-and-isolation.md), [524](../../iterations/phase-42-database-internals/README.md#524--the-write-ahead-log) |
-| 50 | 1NF–3NF; когда денормализовать | 10% | [014](../../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) |
-| 51 | N-я покупка; время между 1-й и 2-й | 10% | [040](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) |
-| 52 | Тот же день прошлой недели | 5% | [040](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) |
-| 53 | Аномалии > 3σ rolling window | 5% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
-| 54 | Regex: домен из email | 5% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
-| 55 | JSON/arrays: UNNEST, LATERAL | 5% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
-| 56 | UTC → локальный день | 5% | [045](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) |
-| 57 | As-of / range join | 5% | [045](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) |
+| 50 | 1NF–3NF; когда денормализовать | 10% | [014](../../iterations/phase-01-sql-basics/014-keys-and-normal-forms.md) |
+| 51 | N-я покупка; время между 1-й и 2-й | 10% | [040](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) |
+| 52 | Тот же день прошлой недели | 5% | [040](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) |
+| 53 | Аномалии > 3σ rolling window | 5% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
+| 54 | Regex: домен из email | 5% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
+| 55 | JSON/arrays: UNNEST, LATERAL | 5% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
+| 56 | UTC → локальный день | 5% | [045](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) |
+| 57 | As-of / range join | 5% | [045](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) |
 | 58 | Skew в distributed SQL join | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) |
-| 59 | QUALIFY и альтернативы | 5% | [038](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) |
+| 59 | QUALIFY и альтернативы | 5% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
 | 60 | Materialized view vs view vs table | 5% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
 | 61 | Clustering/sort keys (Snowflake/Redshift/BQ) | 5% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
-| 62 | Метрика упала на 10%: расследование SQL | 10% | [047](../../iterations/phase-04-analytics-sql/README.md#047--why-did-the-number-drop) |
+| 62 | Метрика упала на 10%: расследование SQL | 10% | [047](../../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) |
 | 63 | SCD2 из дневных snapshot через LAG | 5% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
-| 64 | Ratio of sums vs avg of ratios | 5% | [043](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) |
+| 64 | Ratio of sums vs avg of ratios | 5% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
 | 65 | Stored procedures/UDF | <5% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
-| 66 | GROUPING SETS/ROLLUP/CUBE | <5% | [043](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) |
+| 66 | GROUPING SETS/ROLLUP/CUBE | <5% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
 | 67 | Locks/deadlocks в OLTP-источнике | <5% | [015](../../iterations/phase-01-sql-basics/015-transactions-and-isolation.md), [524](../../iterations/phase-42-database-internals/README.md#524--the-write-ahead-log) |
 | 68 | Window в ClickHouse/Greenplum | <5% | [527](../../iterations/phase-42-database-internals/README.md#527--why-columnar-engines-are-fast) |
 | 69 | Логический порядок выполнения SELECT | 10% | [011](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) |
-| 70 | Воспроизводимый sampling | <5% | [046](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) |
+| 70 | Воспроизводимый sampling | <5% | [046](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) |
 
 ## DE P2: Python and small pipelines
 
@@ -87,11 +87,11 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 146 | Разбор логов, агрегация через dict | 35% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
-| 147 | Top-K частых (Counter, heap) | 25% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
+| 146 | Разбор логов, агрегация через dict | 35% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
+| 147 | Top-K частых (Counter, heap) | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 148 | Flatten вложенного JSON | 20% | [082](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) |
 | 149 | Merge intervals | 15% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
-| 150 | Two-sum / hash map | 15% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
+| 150 | Two-sum / hash map | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 151 | Файл больше памяти: генераторы | 20% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
 | 152 | Слить два отсортированных потока | 15% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
 | 153 | Mini-ETL: CSV→validate→write | 15% | [081](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) |
@@ -101,7 +101,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 157 | Moving average по потоку | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
 | 158 | Скобки, stack | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 159 | Сортировка по нескольким ключам | 10% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
-| 160 | Big-O; сложность dict/list | 15% | [018](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) |
+| 160 | Big-O; сложность dict/list | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 161 | Decorators, context managers | 10% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
 | 162 | Mutable defaults; deep copy | 5% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
 | 163 | GIL: threads vs processes vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
@@ -508,7 +508,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 476 | RAG-pipeline end-to-end | 5% | [028](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) |
+| 476 | RAG-pipeline end-to-end | 5% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
 | 477 | Feature store, point-in-time | 5% | [583](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) |
 | 478 | Leakage в training data | 5% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
 | 479 | pgvector vs dedicated; HNSW vs IVF | 5% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
@@ -530,7 +530,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 | 495 | Text-to-SQL: риски | <5% | [107](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) |
 | 496 | Как используете AI-инструменты в работе | 10% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 497 | Pipelines разметки | <5% | [598](../../iterations/phase-48-data-for-ai/README.md#598--labels-and-human-review) |
-| 498 | Chunking | <5% | [031](../../iterations/phase-03-rag-basics/README.md#031--chunking-) |
+| 498 | Chunking | <5% | [031](../../iterations/phase-03-rag-basics/031-chunking.md) |
 | 499 | Стоимость LLM API | <5% | [001](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) |
 | 500 | DQ для AI | <5% | [593](../../iterations/phase-48-data-for-ai/README.md#593--the-knowledge-pipeline) |
 
@@ -541,10 +541,10 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
 | 126 | Расскажите о себе | 90% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
-| 127 | Самый сложный проект (deep dive) | 70% | [037](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
+| 127 | Самый сложный проект (deep dive) | 70% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 128 | Инцидент в production | 50% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
 | 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
-| 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) |
+| 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 131 | Провал и выводы | 35% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 132 | Дедлайн, приоритизация | 30% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) |
 | 133 | Неясные требования | 30% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
@@ -552,7 +552,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 135 | Влияние без власти | 25% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
 | 136 | Менторство | 20% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) |
 | 137 | Customer obsession | 20% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
-| 138 | Dive deep: root cause | 20% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) |
+| 138 | Dive deep: root cause | 20% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |
 | 139 | Disagree and commit | 15% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
 | 140 | Подняли стандарты | 15% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
 | 141 | Отказ стейкхолдеру | 10% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
@@ -561,7 +561,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 144 | Зарплата, notice period | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 145 | Объяснить нетехническому человеку | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 241 | Самая крупная система: объёмы, SLA | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
-| 242 | Решение при неполной информации | 20% | [048](../../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) |
+| 242 | Решение при неполной информации | 20% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |
 | 243 | Техдолг vs фичи | 15% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |
 | 244 | Ревью и стандарты | 15% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
 | 245 | Ownership чужой проблемы | 15% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |

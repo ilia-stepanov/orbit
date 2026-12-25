@@ -21,9 +21,9 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | In interviews | What you lose |
 |---|---|---|---|---|
-| 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) | Scratch | low | DE 50 (10%) |
-| 021 | [Look before you model](../iterations/phase-02-first-model/README.md#021--look-before-you-model) | Lab | none | nothing |
-| 024 | [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code) | Scratch | none | nothing |
+| 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/014-keys-and-normal-forms.md) | Scratch | low | DE 50 (10%) |
+| 021 | [Look before you model](../iterations/phase-02-first-model/021-look-before-you-model.md) | Lab | none | nothing |
+| 024 | [How fast is your code?](../iterations/phase-02-first-model/024-how-fast-is-your-code.md) | Scratch | none | nothing |
 | 049 | [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction) | Scratch | none | nothing |
 | 050 | [Matrices: tables that transform](../iterations/phase-05-numbers-and-gradients/README.md#050--matrices-tables-that-transform) | Scratch | none | nothing |
 | 051 | [Broadcasting: math without loops](../iterations/phase-05-numbers-and-gradients/README.md#051--broadcasting-math-without-loops) | Scratch | none | nothing |
@@ -254,56 +254,56 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 011 | [SELECT and the order of execution](../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 012 | [Joins and their traps](../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 013 | [NULL: the value that is not there](../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) | Scratch | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%). |
+| 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/014-keys-and-normal-forms.md) | Scratch | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%). |
 | 015 | [Transactions and isolation](../iterations/phase-01-sql-basics/015-transactions-and-isolation.md) | Lab | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
 | 016 | [Indexes and query plans](../iterations/phase-01-sql-basics/016-indexes-and-query-plans.md) | Lab | DE | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
 | 017 | [CTEs, subqueries and views](../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies). |
-| 018 | [Drill: count things with Python](../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-). |
-| 019 | [Review: SQL basics](../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 452 (90%), DE 130 (50%). |
+| 018 | [Drill: count things with Python](../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [How fast is your code?](../iterations/phase-02-first-model/024-how-fast-is-your-code.md), [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-). |
+| 019 | [Review: SQL basics](../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 452 (90%), DE 130 (50%). |
 
 #### [Phase 02: One model, end to end](../iterations/phase-02-first-model/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 020 | [The first prediction](../iterations/phase-02-first-model/README.md#020--the-first-prediction) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 021 | [Look before you model](../iterations/phase-02-first-model/README.md#021--look-before-you-model) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 022 | [The first model, end to end](../iterations/phase-02-first-model/README.md#022--the-first-model-end-to-end) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 023 | [From a business goal to an ML task](../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 394 (60%), ML 395 (35%). |
-| 024 | [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
-| 025 | [Drill: two numbers that add up](../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | ML | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
-| 026 | [How to read a paper](../iterations/phase-02-first-model/README.md#026--how-to-read-a-paper) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 115 (35%), ML 491 (10%). |
-| 027 | [Review: the whole loop, small](../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 482 (15%). |
+| 020 | [The first prediction](../iterations/phase-02-first-model/020-the-first-prediction.md) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 021 | [Look before you model](../iterations/phase-02-first-model/021-look-before-you-model.md) | Lab | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 022 | [The first model, end to end](../iterations/phase-02-first-model/022-the-first-model-end-to-end.md) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 023 | [From a business goal to an ML task](../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 394 (60%), ML 395 (35%). |
+| 024 | [How fast is your code?](../iterations/phase-02-first-model/024-how-fast-is-your-code.md) | Scratch | ML | none | **Yes**. No question is lost: other iterations teach its questions too. |
+| 025 | [Drill: two numbers that add up](../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | ML | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
+| 026 | [How to read a paper](../iterations/phase-02-first-model/026-how-to-read-a-paper.md) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 115 (35%), ML 491 (10%). |
+| 027 | [Review: the whole loop, small](../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 482 (15%). |
 
 #### [Phase 03: Ask the documents](../iterations/phase-03-rag-basics/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 028 | [What RAG is, and the simplest one](../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 029 | [Embeddings: meaning as numbers](../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) | Scratch | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction). |
-| 030 | [Search by meaning in NumPy](../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbors](../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors). |
-| 031 | [Chunking](../iterations/phase-03-rag-basics/README.md#031--chunking-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 032 | [The whole RAG pipeline](../iterations/phase-03-rag-basics/README.md#032--the-whole-rag-pipeline) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 033 | [Grounded answers and citations](../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-). |
-| 034 | [Keep the vectors in a database](../iterations/phase-03-rag-basics/README.md#034--keep-the-vectors-in-a-database-) | Evolve | AI | high ★ | **No**. It changes the product, and the iterations after it use the new version. |
-| 035 | [Why RAG fails](../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) | Lab | AI | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-). |
-| 036 | [Drill: build a RAG from an empty file](../iterations/phase-03-rag-basics/README.md#036--drill-build-a-rag-from-an-empty-file-) | Drill | AI | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 445 (35%), AI 446 (30%). |
-| 037 | [Review: RAG basics](../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 453 (85%), AI 2 (55%), AI 40 (40%). |
+| 028 | [What RAG is, and the simplest one](../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 029 | [Embeddings: meaning as numbers](../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) | Scratch | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction). |
+| 030 | [Search by meaning in NumPy](../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Nearest neighbors](../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors). |
+| 031 | [Chunking](../iterations/phase-03-rag-basics/031-chunking.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 032 | [The whole RAG pipeline](../iterations/phase-03-rag-basics/032-the-whole-rag-pipeline.md) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 033 | [Grounded answers and citations](../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-). |
+| 034 | [Keep the vectors in a database](../iterations/phase-03-rag-basics/034-keep-the-vectors-in-a-database.md) | Evolve | AI | high ★ | **No**. It changes the product, and the iterations after it use the new version. |
+| 035 | [Why RAG fails](../iterations/phase-03-rag-basics/035-why-rag-fails.md) | Lab | AI | high ★ | **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-). |
+| 036 | [Drill: build a RAG from an empty file](../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) | Drill | AI | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 445 (35%), AI 446 (30%). |
+| 037 | [Review: RAG basics](../iterations/phase-03-rag-basics/037-review-rag-basics.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 453 (85%), AI 2 (55%), AI 40 (40%). |
 
 #### [Phase 04: Questions in SQL](../iterations/phase-04-analytics-sql/README.md)
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 038 | [Window functions: ranking](../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 039 | [Window functions: running totals](../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 040 | [Window functions: comparing rows in time](../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 041 | [Duplicates and upserts](../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 042 | [Product metrics: active users, retention, churn](../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score). |
-| 043 | [Funnels and pivots](../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 044 | [Sessions, streaks and overlaps](../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 045 | [Time, dates and missing days](../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 046 | [Messy data in SQL](../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 047 | [Why did the number drop?](../iterations/phase-04-analytics-sql/README.md#047--why-did-the-number-drop) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 40 (10%), DE 62 (10%). |
-| 048 | [Review: the SQL round](../iterations/phase-04-analytics-sql/README.md#048--review-the-sql-round-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 494 (30%), DE 138 (20%), DE 242 (20%). |
+| 038 | [Window functions: ranking](../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 039 | [Window functions: running totals](../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 040 | [Window functions: comparing rows in time](../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 041 | [Duplicates and upserts](../iterations/phase-04-analytics-sql/041-duplicates-and-upserts.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 042 | [Product metrics: active users, retention, churn](../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score). |
+| 043 | [Funnels and pivots](../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 044 | [Sessions, streaks and overlaps](../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 045 | [Time, dates and missing days](../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 046 | [Messy data in SQL](../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 047 | [Why did the number drop?](../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) | Lab | DE | medium | **Yes**. You lose 2 questions that no other iteration teaches: DE 40 (10%), DE 62 (10%). |
+| 048 | [Review: the SQL round](../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 494 (30%), DE 138 (20%), DE 242 (20%). |
 
 #### [Phase 05: Numbers, vectors and gradients](../iterations/phase-05-numbers-and-gradients/README.md)
 

@@ -63,18 +63,18 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 | 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) | Build | 01 · The shop's database | 0.70 |
 | 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) | Build | 01 · The shop's database | 0.95 |
 | 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) | Build | 01 · The shop's database | 0.50 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.90 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.50 |
-| 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) | Review | 03 · Ask the documents | 0.70 |
-| 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) | Build | 04 · Questions in SQL | 1.70 |
-| 039 | [Window functions: running totals](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) | Build | 04 · Questions in SQL | 1.10 |
-| 040 | [Window functions: comparing rows in time](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) | Build | 04 · Questions in SQL | 0.70 |
-| 041 | [Duplicates and upserts](../../iterations/phase-04-analytics-sql/README.md#041--duplicates-and-upserts-) | Build | 04 · Questions in SQL | 0.65 |
-| 042 | [Product metrics: active users, retention, churn](../../iterations/phase-04-analytics-sql/README.md#042--product-metrics-active-users-retention-churn-) | Build | 04 · Questions in SQL | 0.80 |
-| 043 | [Funnels and pivots](../../iterations/phase-04-analytics-sql/README.md#043--funnels-and-pivots-) | Build | 04 · Questions in SQL | 0.68 |
-| 044 | [Sessions, streaks and overlaps](../../iterations/phase-04-analytics-sql/README.md#044--sessions-streaks-and-overlaps-) | Build | 04 · Questions in SQL | 0.70 |
-| 045 | [Time, dates and missing days](../../iterations/phase-04-analytics-sql/README.md#045--time-dates-and-missing-days-) | Build | 04 · Questions in SQL | 0.50 |
-| 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/README.md#046--messy-data-in-sql-) | Build | 04 · Questions in SQL | 0.48 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 0.90 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.50 |
+| 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) | Review | 03 · Ask the documents | 0.70 |
+| 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) | Build | 04 · Questions in SQL | 1.70 |
+| 039 | [Window functions: running totals](../../iterations/phase-04-analytics-sql/039-window-functions-running-totals.md) | Build | 04 · Questions in SQL | 1.10 |
+| 040 | [Window functions: comparing rows in time](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) | Build | 04 · Questions in SQL | 0.70 |
+| 041 | [Duplicates and upserts](../../iterations/phase-04-analytics-sql/041-duplicates-and-upserts.md) | Build | 04 · Questions in SQL | 0.65 |
+| 042 | [Product metrics: active users, retention, churn](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) | Build | 04 · Questions in SQL | 0.80 |
+| 043 | [Funnels and pivots](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) | Build | 04 · Questions in SQL | 0.68 |
+| 044 | [Sessions, streaks and overlaps](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) | Build | 04 · Questions in SQL | 0.70 |
+| 045 | [Time, dates and missing days](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) | Build | 04 · Questions in SQL | 0.50 |
+| 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) | Build | 04 · Questions in SQL | 0.48 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.60 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 1.35 |
 | 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) | Scratch | 12 · Tables built for questions | 0.80 |
@@ -172,13 +172,13 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) | Build | 00 · Talk to a model | 1.05 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | 00 · Talk to a model | 0.85 |
 | 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | 00 · Talk to a model | 1.15 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 1.25 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.90 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 1.70 |
-| 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/README.md#029--embeddings-meaning-as-numbers-) | Scratch | 03 · Ask the documents | 0.80 |
-| 033 | [Grounded answers and citations](../../iterations/phase-03-rag-basics/README.md#033--grounded-answers-and-citations-) | Build | 03 · Ask the documents | 1.35 |
-| 035 | [Why RAG fails](../../iterations/phase-03-rag-basics/README.md#035--why-rag-fails-) | Lab | 03 · Ask the documents | 1.25 |
-| 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) | Review | 03 · Ask the documents | 2.40 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 1.25 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.90 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 1.70 |
+| 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) | Scratch | 03 · Ask the documents | 0.80 |
+| 033 | [Grounded answers and citations](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) | Build | 03 · Ask the documents | 1.35 |
+| 035 | [Why RAG fails](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) | Lab | 03 · Ask the documents | 1.25 |
+| 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) | Review | 03 · Ask the documents | 2.40 |
 | 059 | [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) | Lab | 06 · Prove it works | 1.15 |
 | 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) | Build | 06 · Prove it works | 0.75 |
 | 062 | [Answer scores](../../iterations/phase-06-evals/README.md#062--answer-scores-) | Build | 06 · Prove it works | 1.25 |
@@ -276,13 +276,13 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 |---|---|---|---|---|
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) | Lab | 00 · Talk to a model | 0.73 |
 | 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) | Lab | 00 · Talk to a model | 0.30 |
-| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.97 |
-| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.45 |
-| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/README.md#023--from-a-business-goal-to-an-ml-task-) | Review | 02 · One model, end to end | 0.95 |
-| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/README.md#025--drill-two-numbers-that-add-up-) | Drill | 02 · One model, end to end | 0.45 |
-| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/README.md#027--review-the-whole-loop-small-) | Review | 02 · One model, end to end | 0.90 |
-| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/README.md#028--what-rag-is-and-the-simplest-one-) | Build | 03 · Ask the documents | 0.67 |
-| 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) | Build | 03 · Ask the documents | 0.30 |
+| 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) | Drill | 01 · The shop's database | 0.97 |
+| 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) | Review | 01 · The shop's database | 0.45 |
+| 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) | Review | 02 · One model, end to end | 0.95 |
+| 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.45 |
+| 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.90 |
+| 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.67 |
+| 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.30 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.58 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.34 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.29 |
