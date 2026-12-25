@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 038 · Window functions: ranking ★
+### 038 · [Window functions: ranking](038-window-functions-ranking.md) ★
 
 `Build` · Rank sellers inside each city and keep the top three. A window function looks at a group of rows without squashing them into one, and this task is the most common one in SQL interviews.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 1 (55%), 2 (45%), 3 (40%), 30 (15%), 45 (10%), 59 (5%) · [AI](../../docs/coverage/ai.md) 430 (20%) · [ML](../../docs/coverage/ml.md) 456 (12%), 458 (8%)
 
-### 039 · Window functions: running totals ★
+### 039 · [Window functions: running totals](039-window-functions-running-totals.md) ★
 
 `Build` · Add up revenue day after day, and smooth a jumpy chart with a seven-day average. Learn which rows a window function really looks at, because the default choice surprises almost everyone.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 4 (40%), 14 (25%), 21 (20%), 26 (15%), 37 (10%)
 
-### 040 · Window functions: comparing rows in time ★
+### 040 · [Window functions: comparing rows in time](040-window-functions-comparing-rows-in-time.md) ★
 
 `Build` · Compare each day with the day before and each month with the same month a year ago. Find every customer's second order and how long they waited before placing it.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 5 (40%), 27 (15%), 51 (10%), 52 (5%)
 
-### 041 · Duplicates and upserts ★
+### 041 · [Duplicates and upserts](041-duplicates-and-upserts.md) ★
 
 `Build` · The same order arrived twice. Keep only the newest version of each row. Then load new data so that existing rows are updated and new ones are added, and list what changed between two versions of a table.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 6 (40%), 28 (15%), 35 (10%)
 
-### 042 · Product metrics: active users, retention, churn ★
+### 042 · [Product metrics: active users, retention, churn](042-product-metrics-active-users-retention-churn.md) ★
 
 `Build` · The orders say who bought, not who visited the shop. So first run a script that makes up a few months of visits: page views, baskets and payments, each with a visitor, a device and a time. Then count how many people use the shop each day and each month, how many return a week after their first visit, and how many stopped coming. These numbers are asked for in almost every product company.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Most popular, and how to keep score](../../iterations/phase-41-candidates/README.md#508--most-popular-and-how-to-keep-score).
 - **Question bank:** [DE](../../docs/coverage/de.md) 11 (30%), 12 (30%), 39 (10%), 41 (10%) · [ML](../../docs/coverage/ml.md) 452 (8%), 457 (10%)
 
-### 043 · Funnels and pivots ★
+### 043 · [Funnels and pivots](043-funnels-and-pivots.md) ★
 
 `Build` · Follow shoppers through the steps to a purchase and see where they give up. Turn rows into columns to build a report. Learn why the average of percentages is not the percentage of the totals.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 15 (25%), 20 (20%), 31 (15%), 64 (5%), 66 (<5%)
 
-### 044 · Sessions, streaks and overlaps ★
+### 044 · [Sessions, streaks and overlaps](044-sessions-streaks-and-overlaps.md) ★
 
 `Build` · Group clicks into visits: a new visit starts after thirty quiet minutes. Find the visitors who came three days in a row. Find the largest number of people online at the same moment.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 13 (30%), 22 (20%), 38 (10%), 43 (10%)
 
-### 045 · Time, dates and missing days ★
+### 045 · [Time, dates and missing days](045-time-dates-and-missing-days.md) ★
 
 `Build` · A chart must show zero on a day with no orders, not skip the day. A day starts at a different moment in Manaus and in Sao Paulo, two cities of Brazil. And 'did the customer buy within ten minutes of the click?' needs a careful join.
 
@@ -88,7 +88,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 23 (15%), 33 (15%), 44 (10%), 56 (5%), 57 (5%)
 
-### 046 · Messy data in SQL ★
+### 046 · [Messy data in SQL](046-messy-data-in-sql.md) ★
 
 `Build` · Real data is untidy. The shop's data is clean in some of these places, so a script first adds a small made-up table of customer contacts, with e-mail addresses and lists of interests packed into one cell. The usual problems: text that needs cutting up, lists packed into one cell, extreme values. Pull the mail provider out of e-mail addresses, unpack lists, find the middle value, and flag unusual days.
 
@@ -97,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 24 (15%), 29 (15%), 53 (5%), 54 (5%), 55 (5%), 70 (<5%)
 
-### 047 · Why did the number drop?
+### 047 · [Why did the number drop?](047-why-did-the-number-drop.md)
 
 `Lab` · Yesterday's revenue is ten percent lower than usual. Investigate like a detective: split the number by state, product and seller until you find where the drop comes from, or find that the data itself is wrong.
 
@@ -106,7 +106,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 40 (10%), DE 62 (10%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 40 (10%), 62 (10%)
 
-### 048 · Review: the SQL round ★
+### 048 · [Review: the SQL round](048-review-the-sql-round.md) ★
 
 `Review` · A quiz on the whole phase and a short mock SQL round: one task against the clock, with your reasoning said out loud. Then tell one story about finding the real cause of a problem.
 
