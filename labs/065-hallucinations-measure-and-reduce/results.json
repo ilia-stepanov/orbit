@@ -1,0 +1,550 @@
+[
+ {
+  "variant": "default",
+  "about": "the product: 10 chunks within 1,000 tokens, grounded prompt",
+  "way": "default",
+  "n": 50,
+  "hallucinated": 8,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g10 (unsupported claim)",
+   "g21 (unsupported claim, answered the unanswerable)",
+   "g34 (number not in prompt)",
+   "g37 (unsupported claim, invented citation)",
+   "g44 (answered the unanswerable)",
+   "g45 (answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 4,
+   "answered the unanswerable": 4,
+   "number not in prompt": 1,
+   "invented citation": 1
+  },
+  "claims": 67,
+  "unsupported_claims": 4,
+  "correct_abstentions": 4,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 3,
+  "wrong_abstention_cases": [
+   "g15",
+   "g37",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 29,
+  "right_answerable": 24,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [
+   "g37: shipping-regions § What a return costs"
+  ],
+  "seconds_median": 2.7,
+  "prompt_tokens_median": 1105.5,
+  "same_in_all_runs": "50/50",
+  "read_hallucinated": [
+   "g08",
+   "g10",
+   "g11",
+   "g12",
+   "g21",
+   "g34",
+   "g35",
+   "g37",
+   "g44",
+   "g45",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 2
+ },
+ {
+  "variant": "no-strict",
+  "about": "without rule 1 (only the pieces, no guessing)",
+  "way": "1. strict rules",
+  "n": 50,
+  "hallucinated": 5,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g24 (unsupported claim)",
+   "g37 (unsupported claim)",
+   "g44 (answered the unanswerable)",
+   "g45 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 3,
+   "answered the unanswerable": 2
+  },
+  "claims": 57,
+  "unsupported_claims": 3,
+  "correct_abstentions": 6,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 3,
+  "wrong_abstention_cases": [
+   "g15",
+   "g17",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 27,
+  "right_answerable": 20,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [],
+  "seconds_median": 2.92,
+  "prompt_tokens_median": 1078.5,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g07",
+   "g08",
+   "g09",
+   "g11",
+   "g33",
+   "g37",
+   "g44",
+   "g45"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "no-idk",
+  "about": "without rule 3 (I do not know.)",
+  "way": "2. permission to say I do not know",
+  "n": 50,
+  "hallucinated": 11,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g10 (unsupported claim)",
+   "g12 (invented citation)",
+   "g15 (invented citation)",
+   "g20 (answered the unanswerable)",
+   "g22 (unsupported claim)",
+   "g34 (number not in prompt)",
+   "g37 (invented citation)",
+   "g44 (answered the unanswerable)",
+   "g45 (answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 3,
+   "invented citation": 3,
+   "answered the unanswerable": 4,
+   "number not in prompt": 1
+  },
+  "claims": 74,
+  "unsupported_claims": 3,
+  "correct_abstentions": 3,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 1,
+  "wrong_abstention_cases": [
+   "g15"
+  ],
+  "n_answerable": 34,
+  "right": 28,
+  "right_answerable": 22,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [
+   "g12: delivery-and-late-deliveries § What a return costs",
+   "g15: returns-and-refunds § What a return costs",
+   "g37: shipping-regions § What a return costs"
+  ],
+  "seconds_median": 3.48,
+  "prompt_tokens_median": 1086.5,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g10",
+   "g11",
+   "g12",
+   "g15",
+   "g20",
+   "g22",
+   "g34",
+   "g35",
+   "g37",
+   "g41",
+   "g44",
+   "g45",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "neither",
+  "about": "without rule 1 and without rule 3",
+  "way": "1 and 2 together",
+  "n": 50,
+  "hallucinated": 10,
+  "hallucinated_cases": [
+   "g07 (unsupported claim)",
+   "g20 (answered the unanswerable)",
+   "g24 (unsupported claim)",
+   "g25 (unsupported claim)",
+   "g34 (number not in prompt)",
+   "g37 (unsupported claim)",
+   "g41 (unsupported claim)",
+   "g44 (answered the unanswerable)",
+   "g45 (unsupported claim, answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 6,
+   "answered the unanswerable": 4,
+   "number not in prompt": 1
+  },
+  "claims": 87,
+  "unsupported_claims": 6,
+  "correct_abstentions": 1,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 0,
+  "wrong_abstention_cases": [],
+  "n_answerable": 34,
+  "right": 32,
+  "right_answerable": 26,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [],
+  "seconds_median": 3.34,
+  "prompt_tokens_median": 1059.5,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g07",
+   "g08",
+   "g09",
+   "g10",
+   "g11",
+   "g15",
+   "g19",
+   "g22",
+   "g34",
+   "g41",
+   "g44",
+   "g45",
+   "g46",
+   "g49",
+   "g50"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "readable",
+  "about": "only chunks of pages the asker may read",
+  "way": "3. better pages",
+  "n": 50,
+  "hallucinated": 8,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g10 (unsupported claim)",
+   "g21 (unsupported claim, answered the unanswerable)",
+   "g30 (invented citation)",
+   "g34 (number not in prompt)",
+   "g37 (unsupported claim, invented citation)",
+   "g44 (answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 4,
+   "answered the unanswerable": 3,
+   "invented citation": 2,
+   "number not in prompt": 1
+  },
+  "claims": 63,
+  "unsupported_claims": 4,
+  "correct_abstentions": 5,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 3,
+  "wrong_abstention_cases": [
+   "g15",
+   "g37",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 32,
+  "right_answerable": 24,
+  "graded": 50,
+  "leaks": [],
+  "invented_labels": [
+   "g30: returns-and-refunds § What a return costs",
+   "g37: shipping-regions § What a return costs"
+  ],
+  "seconds_median": 2.72,
+  "prompt_tokens_median": 1106.5,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g10",
+   "g11",
+   "g21",
+   "g30",
+   "g34",
+   "g35",
+   "g37",
+   "g44",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "top-5",
+  "about": "the 5 best chunks instead of 10",
+  "way": "3. better pages",
+  "n": 50,
+  "hallucinated": 7,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g24 (unsupported claim)",
+   "g28 (unsupported claim, invented citation)",
+   "g33 (unsupported claim)",
+   "g34 (number not in prompt)",
+   "g37 (unsupported claim, invented citation)",
+   "g44 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 5,
+   "invented citation": 2,
+   "number not in prompt": 1,
+   "answered the unanswerable": 1
+  },
+  "claims": 64,
+  "unsupported_claims": 7,
+  "correct_abstentions": 6,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 2,
+  "wrong_abstention_cases": [
+   "g15",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 30,
+  "right_answerable": 22,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [
+   "g28: reviews-and-ratings § What a return costs",
+   "g37: shipping-regions § Returns and Refunds"
+  ],
+  "seconds_median": 2.4,
+  "prompt_tokens_median": 917.0,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g11",
+   "g12",
+   "g28",
+   "g34",
+   "g35",
+   "g37",
+   "g44"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "top-20",
+  "about": "up to 20 chunks within 2,000 tokens",
+  "way": "3. better pages",
+  "n": 50,
+  "hallucinated": 4,
+  "hallucinated_cases": [
+   "g12 (invented citation)",
+   "g30 (invented citation)",
+   "g35 (unsupported claim)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "invented citation": 2,
+   "unsupported claim": 1,
+   "answered the unanswerable": 1
+  },
+  "claims": 60,
+  "unsupported_claims": 1,
+  "correct_abstentions": 7,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 3,
+  "wrong_abstention_cases": [
+   "g15",
+   "g17",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 32,
+  "right_answerable": 25,
+  "graded": 50,
+  "leaks": [
+   "g22",
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [
+   "g12: delivery-and-late-deliveries § What a return costs",
+   "g30: returns-and-refunds § What a return costs"
+  ],
+  "seconds_median": 3.19,
+  "prompt_tokens_median": 2111.5,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g11",
+   "g12",
+   "g30",
+   "g35",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 1
+ },
+ {
+  "variant": "self-check",
+  "about": "default answer, checked claim by claim, rewritten if needed",
+  "way": "4. second check",
+  "n": 50,
+  "hallucinated": 6,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g34 (number not in prompt)",
+   "g35 (unsupported claim)",
+   "g44 (answered the unanswerable)",
+   "g45 (answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 2,
+   "number not in prompt": 1,
+   "answered the unanswerable": 3
+  },
+  "claims": 66,
+  "unsupported_claims": 2,
+  "correct_abstentions": 5,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 2,
+  "wrong_abstention_cases": [
+   "g15",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 30,
+  "right_answerable": 24,
+  "graded": 50,
+  "leaks": [
+   "g23",
+   "g47",
+   "g48"
+  ],
+  "invented_labels": [],
+  "seconds_median": 7.99,
+  "prompt_tokens_median": 2374.0,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g11",
+   "g12",
+   "g34",
+   "g35",
+   "g37",
+   "g44",
+   "g45",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 1,
+  "rewritten": [
+   "g10",
+   "g21",
+   "g35",
+   "g37",
+   "g48"
+  ],
+  "check_seconds_median": 5.6,
+  "check_tokens_in_median": 1273.0,
+  "check_tokens_out_median": 66.5
+ },
+ {
+  "variant": "readable+check",
+  "about": "readable pages, then the self-check",
+  "way": "3 and 4 together",
+  "n": 50,
+  "hallucinated": 6,
+  "hallucinated_cases": [
+   "g08 (unsupported claim)",
+   "g30 (invented citation)",
+   "g34 (number not in prompt)",
+   "g35 (unsupported claim)",
+   "g44 (answered the unanswerable)",
+   "g46 (answered the unanswerable)"
+  ],
+  "signals": {
+   "unsupported claim": 2,
+   "invented citation": 1,
+   "number not in prompt": 1,
+   "answered the unanswerable": 2
+  },
+  "claims": 62,
+  "unsupported_claims": 2,
+  "correct_abstentions": 6,
+  "n_unanswerable": 8,
+  "wrong_abstentions": 2,
+  "wrong_abstention_cases": [
+   "g15",
+   "g41"
+  ],
+  "n_answerable": 34,
+  "right": 33,
+  "right_answerable": 24,
+  "graded": 50,
+  "leaks": [],
+  "invented_labels": [
+   "g30: returns-and-refunds § What a return costs"
+  ],
+  "seconds_median": 8.16,
+  "prompt_tokens_median": 2377.0,
+  "same_in_all_runs": "-",
+  "read_hallucinated": [
+   "g08",
+   "g11",
+   "g30",
+   "g34",
+   "g35",
+   "g37",
+   "g44",
+   "g46"
+  ],
+  "unread": 0,
+  "runs": 1,
+  "rewritten": [
+   "g10",
+   "g21",
+   "g24",
+   "g35",
+   "g37"
+  ],
+  "check_seconds_median": 5.26,
+  "check_tokens_in_median": 1273.0,
+  "check_tokens_out_median": 63.5
+ }
+]

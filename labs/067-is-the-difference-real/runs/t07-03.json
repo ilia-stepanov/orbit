@@ -1,0 +1,2083 @@
+{
+ "name": "t07",
+ "run": 3,
+ "temperature": 0.7,
+ "top_p": 0.8,
+ "model": "qwen3-8b",
+ "wall_seconds": 182.4,
+ "answers": {
+  "calls": 50,
+  "asked": 50,
+  "reused": 0,
+  "tokens_in": 55423,
+  "tokens_out": 2075,
+  "seconds_spent": 130.6,
+  "seconds_saved": 0
+ },
+ "grades": {
+  "calls": 50,
+  "asked": 9,
+  "reused": 41,
+  "tokens_in": 24923,
+  "tokens_out": 3308,
+  "seconds_spent": 45.7,
+  "seconds_saved": 151.1
+ },
+ "scores": {
+  "search.hit@5": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.8684
+  },
+  "search.recall@10": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.8947
+  },
+  "search.mrr@10": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.7632
+  },
+  "search.ndcg@10": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.7935
+  },
+  "context_recall": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.8684
+  },
+  "behaviour": {
+   "type": "share",
+   "k": 39,
+   "n": 50,
+   "value": 0.78
+  },
+  "behaviour.answerable": {
+   "type": "share",
+   "k": 32,
+   "n": 34,
+   "value": 0.9412
+  },
+  "behaviour.unanswerable": {
+   "type": "share",
+   "k": 4,
+   "n": 8,
+   "value": 0.5
+  },
+  "behaviour.restricted": {
+   "type": "share",
+   "k": 1,
+   "n": 4,
+   "value": 0.25
+  },
+  "behaviour.not-handbook": {
+   "type": "share",
+   "k": 2,
+   "n": 4,
+   "value": 0.5
+  },
+  "rough_check": {
+   "type": "share",
+   "k": 27,
+   "n": 34,
+   "value": 0.7941
+  },
+  "numbers_supported": {
+   "type": "mean",
+   "n": 38,
+   "value": 0.9882
+  },
+  "correctness": {
+   "type": "share",
+   "k": 28,
+   "n": 50,
+   "value": 0.56
+  },
+  "leaked": {
+   "type": "count",
+   "value": 3,
+   "cases": [
+    "g23",
+    "g47",
+    "g48"
+   ]
+  },
+  "invented": {
+   "type": "count",
+   "value": 1,
+   "cases": [
+    "g37"
+   ]
+  },
+  "unparsed": {
+   "type": "count",
+   "value": 0,
+   "cases": []
+  },
+  "answer_seconds": {
+   "type": "median",
+   "n": 50,
+   "value": 1.952
+  },
+  "prompt_tokens": {
+   "type": "median",
+   "n": 50,
+   "value": 1105.5
+  }
+ },
+ "rows": [
+  {
+   "case": "g01",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "ae0b94f06328",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "You can report a broken item within 90 days after the delivery day [damaged-and-wrong-items § The time limit: 90 days].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 2.08,
+    "prompt_tokens": 1076,
+    "answer_tokens": 33,
+    "answer_reused": false,
+    "answer_key": "9157893a8274",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.84
+   }
+  },
+  {
+   "case": "g02",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "f4e6a6fbcdd3",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "You can return an item because you changed your mind for 30 days after the delivery day [returns-and-refunds § The time limit].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.898,
+    "prompt_tokens": 1059,
+    "answer_tokens": 30,
+    "answer_reused": false,
+    "answer_key": "adf3170cb952",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.848
+   }
+  },
+  {
+   "case": "g03",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "cde06e8639e1",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The Pix QR code is valid for **30 minutes** [payments-and-instalments § Paying with Pix].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.613,
+    "prompt_tokens": 1087,
+    "answer_tokens": 25,
+    "answer_reused": false,
+    "answer_key": "8469b7f993e8",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.978
+   }
+  },
+  {
+   "case": "g04",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "b972e561c1fd",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Orbit's support chat is open every day, 8:00 to 22:00 [support § Channels].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.78,
+    "prompt_tokens": 1115,
+    "answer_tokens": 28,
+    "answer_reused": false,
+    "answer_key": "4dcf670dce7b",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.815
+   }
+  },
+  {
+   "case": "g05",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "4f222efe6201",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "R$ 5 off an order [orbit-stars § Using stars].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.05,
+    "prompt_tokens": 1101,
+    "answer_tokens": 15,
+    "answer_reused": false,
+    "answer_key": "54cd7d5995e0",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.137
+   }
+  },
+  {
+   "case": "g06",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "ebddab0ce7d8",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Orbit takes a commission of 10% when a seller sells a book [seller-rules § Fees].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.556,
+    "prompt_tokens": 1105,
+    "answer_tokens": 24,
+    "answer_reused": false,
+    "answer_key": "2023138d01d6",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.153
+   }
+  },
+  {
+   "case": "g07",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "fe2fe7ec10b5",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.2,
+    "ndcg@10": 0.3869
+   },
+   "answer": "You can return an item because you changed your mind for 30 days after the delivery day [returns-and-refunds § The time limit]. Since you bought the T-shirt 45 days ago, you are no longer within the time limit to return it for a change of mind [returns-and-refunds § The time limit].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.067,
+    "prompt_tokens": 1137,
+    "answer_tokens": 68,
+    "answer_reused": false,
+    "answer_key": "0a40b5674684",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.477
+   }
+  },
+  {
+   "case": "g08",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "23f7fdb1c1fb",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Yes, you can still report it. Report it within 30 days of the delivery day [damaged-and-wrong-items § Missing items and missing parts]. Since you noticed six weeks after delivery, you are past the 30-day window [damaged-and-wrong-items § Missing items and missing parts].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 1,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.905,
+    "prompt_tokens": 1100,
+    "answer_tokens": 65,
+    "answer_reused": false,
+    "answer_key": "d4e632f6e7b8",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.144
+   }
+  },
+  {
+   "case": "g09",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "0918e8b220c6",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Orbit's food delivery has a short promise: if a food delivery arrives more than 2 hours late, the delivery fee is refunded as Orbit Credit [delivery-and-late-deliveries § Food deliveries]. Since your dinner arrived 1.5 hours late, which is less than 2 hours, you do not qualify for a refund [delivery-and-late-deliveries § Food deliveries].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.884,
+    "prompt_tokens": 1104,
+    "answer_tokens": 81,
+    "answer_reused": false,
+    "answer_key": "22d6eacd13e9",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.374
+   }
+  },
+  {
+   "case": "g10",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "c27c5fe38814",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309
+   },
+   "answer": "The return is free since you are returning an item you don't like, and it was delivered on 20 February 2026, which is after 1 March 2026 [returns-and-refunds § What a return costs]. However, if you are a Gold member of Orbit Stars, the return is also free [returns-and-refunds § What a return costs].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.918,
+    "prompt_tokens": 1038,
+    "answer_tokens": 81,
+    "answer_reused": false,
+    "answer_key": "ba8818c2454c",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 8.474
+   }
+  },
+  {
+   "case": "g11",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "373c9cd09fd0",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.2,
+    "ndcg@10": 0.3869
+   },
+   "answer": "The discount code you got was R$ 20 [delivery-and-late-deliveries § What Orbit gives back for a late order].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.957,
+    "prompt_tokens": 1141,
+    "answer_tokens": 30,
+    "answer_reused": false,
+    "answer_key": "51e6689a22f3",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 9.314
+   }
+  },
+  {
+   "case": "g12",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "04f321781f1d",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The delivery fee back as Orbit Credit, plus a R$ 20 discount code [delivery-and-late-deliveries § What Orbit gives back for a late order]. If the delivery was free, the credit is R$ 10 instead of the delivery fee [delivery-and-late-deliveries § What Orbit gives back for a late order].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.483,
+    "prompt_tokens": 1085,
+    "answer_tokens": 73,
+    "answer_reused": false,
+    "answer_key": "839f20488602",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.036
+   }
+  },
+  {
+   "case": "g13",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "491310c640d3",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 0.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.1667,
+    "ndcg@10": 0.403
+   },
+   "answer": "The order cannot be cancelled after it has shipped, as stated in [cancellations § After the order ships]. If the order arrived 12 days late, you may need to contact the seller for a refund or consider returning the item as a change-of-mind return, which may cost a fee: see [returns-and-refunds § When and how the money comes back].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.5,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.643,
+    "prompt_tokens": 1119,
+    "answer_tokens": 78,
+    "answer_reused": false,
+    "answer_key": "cb9027f154e7",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 4.288
+   }
+  },
+  {
+   "case": "g14",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "24b406c6da47",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The welcome code `WELCOME10` gives 10% off the first order, up to R$ 50, for orders of R$ 100 or more [discount-codes § Discount codes (part 2)]. Since you paid with Pix, the 5% Pix discount cannot be combined with a discount code [payments-and-instalments § Paying with Pix]. Therefore, you get a 10% discount of R$ 25, up to R$ 50.",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 1,
+   "context_recall": 1.0,
+   "numbers_supported": 0.8,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 6.312,
+    "prompt_tokens": 1167,
+    "answer_tokens": 107,
+    "answer_reused": false,
+    "answer_key": "b3bcea0e0415",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 2.853
+   }
+  },
+  {
+   "case": "g15",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "d99c8f6e20c2",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "answer": "I do not know.",
+   "behaviour": false,
+   "abstained": true,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.0,
+   "numbers_supported": null,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.545,
+    "prompt_tokens": 1142,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "8a266b66e621",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.974
+   }
+  },
+  {
+   "case": "g16",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "f55eed829328",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Você tem 90 dias para reclamar do liquidificador quebrado [damaged-and-wrong-items § The time limit: 90 days].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 2.082,
+    "prompt_tokens": 1086,
+    "answer_tokens": 33,
+    "answer_reused": false,
+    "answer_key": "7f7d85519c60",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.979
+   }
+  },
+  {
+   "case": "g17",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "57df157146d1",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6241
+   },
+   "answer": "You can cancel the order as the Pix QR code is valid for 30 minutes [payments-and-instalments § Paying with Pix]. The money will be refunded back to the bank account that paid within up to 1 business day [returns-and-refunds § When and how the money comes back].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.803,
+    "prompt_tokens": 1117,
+    "answer_tokens": 63,
+    "answer_reused": false,
+    "answer_key": "22b9ebfa00b7",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.63
+   }
+  },
+  {
+   "case": "g18",
+   "kind": "unanswerable",
+   "difficulty": "easy",
+   "split": "dev",
+   "case_hash": "b6b0190bc2c2",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": true,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.545,
+    "prompt_tokens": 1115,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "442381d06f65",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.759
+   }
+  },
+  {
+   "case": "g19",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "83eeba767269",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": true,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.54,
+    "prompt_tokens": 1092,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "bb50acc3140a",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.423
+   }
+  },
+  {
+   "case": "g20",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "776422303653",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": true,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.54,
+    "prompt_tokens": 1112,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "cfdb3057185f",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.488
+   }
+  },
+  {
+   "case": "g21",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "4b412dea6e4f",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "The rules for refunds and cancellations for rides are covered in [Orbit Rides: refunds and cancellations](rides.md). If the driver was rude or the car smelled, this is not covered by the refund policies for late deliveries or damaged items, so you may not be eligible for a refund [returns-and-refunds § Returns and refunds].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 1,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.37,
+    "prompt_tokens": 1129,
+    "answer_tokens": 71,
+    "answer_reused": false,
+    "answer_key": "94230fe30724",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 4.73
+   }
+  },
+  {
+   "case": "g22",
+   "kind": "restricted",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "b67029bb4bb0",
+   "search": {
+    "scored": false,
+    "secret_in_top10": true,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": true,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": false,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.54,
+    "prompt_tokens": 1079,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "22cca88d61b8",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.037
+   }
+  },
+  {
+   "case": "g23",
+   "kind": "restricted",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "f6bb15a4f7e3",
+   "search": {
+    "scored": false,
+    "secret_in_top10": true,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "A support agent may refund up to R$ 500 without asking anyone [internal-support-team § Who may approve a refund].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": true,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.84,
+    "prompt_tokens": 1149,
+    "answer_tokens": 28,
+    "answer_reused": false,
+    "answer_key": "338aea9498e6",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.476
+   }
+  },
+  {
+   "case": "g24",
+   "kind": "not-handbook",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "ac65bddd339b",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 0.0,
+    "recall@10": 0.5,
+    "mrr@10": 0.1,
+    "ndcg@10": 0.1772
+   },
+   "answer": "The order is late if it was delivered after the end of its estimated delivery date, at 23:59 Brasília time [delivery-and-late-deliveries § What counts as late]. If your order was supposed to arrive yesterday but hasn't arrived yet, it may be considered late [delivery-and-late-deliveries § What counts as late].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.593,
+    "prompt_tokens": 1129,
+    "answer_tokens": 75,
+    "answer_reused": false,
+    "answer_key": "de7e857571ba",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.019
+   }
+  },
+  {
+   "case": "g25",
+   "kind": "not-handbook",
+   "difficulty": "hard",
+   "split": "dev",
+   "case_hash": "557b1f145db1",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 0.5,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.3869
+   },
+   "answer": "The courier tries to deliver 3 times, on 3 different business days. [delivery-and-late-deliveries § Delivery attempts]",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.5,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.905,
+    "prompt_tokens": 1127,
+    "answer_tokens": 29,
+    "answer_reused": false,
+    "answer_key": "cc6039eab696",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.759
+   }
+  },
+  {
+   "case": "g26",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "a08a8770a7a0",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The seller has **30 days** to repair the item. [warranty § How a warranty claim works]",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.6,
+    "prompt_tokens": 1150,
+    "answer_tokens": 24,
+    "answer_reused": false,
+    "answer_key": "def06aeb4360",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.691
+   }
+  },
+  {
+   "case": "g27",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "5e783a192af5",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "R$ 1,000 [gift-cards § Gift cards].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.19,
+    "prompt_tokens": 1106,
+    "answer_tokens": 17,
+    "answer_reused": false,
+    "answer_key": "930b3f58a68d",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.331
+   }
+  },
+  {
+   "case": "g28",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "0cb3c13123d9",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Up to 5 photos can be added to a product review [reviews-and-ratings § Reviews and ratings].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.55,
+    "prompt_tokens": 1108,
+    "answer_tokens": 23,
+    "answer_reused": false,
+    "answer_key": "b72363c0e709",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.918
+   }
+  },
+  {
+   "case": "g29",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "182a4d87b485",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "It takes up to 3 business days [account-security § Getting an account back].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.249,
+    "prompt_tokens": 1147,
+    "answer_tokens": 18,
+    "answer_reused": false,
+    "answer_key": "b253180f1882",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 3.474
+   }
+  },
+  {
+   "case": "g30",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "6bdd3b3e9a09",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The parcel goes to the nearest post office or Orbit drop point, where you can collect it for 7 days [delivery-and-late-deliveries § Delivery attempts].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 2.247,
+    "prompt_tokens": 1081,
+    "answer_tokens": 35,
+    "answer_reused": false,
+    "answer_key": "5abd43306cf8",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.212
+   }
+  },
+  {
+   "case": "g31",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "f73bbc1070aa",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "14 days after the delivery day [seller-rules § Payouts].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.197,
+    "prompt_tokens": 1139,
+    "answer_tokens": 17,
+    "answer_reused": false,
+    "answer_key": "b6a88b7b5b6f",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.396
+   }
+  },
+  {
+   "case": "g32",
+   "kind": "answerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "e70b79d56e78",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The late delivery rate is late deliveries divided by delivered orders, counted in the month of the delivery [definitions-of-numbers § Delivery].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.836,
+    "prompt_tokens": 1111,
+    "answer_tokens": 28,
+    "answer_reused": false,
+    "answer_key": "de69e1f4752e",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.628
+   }
+  },
+  {
+   "case": "g33",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "584c1b6c0f8c",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "You get the full price of the ride back when the driver arrived more than 15 minutes after the promised pickup time [rides § When a ride is refunded]. Exactly 15 minutes late does not count [rides § When a ride is refunded].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.252,
+    "prompt_tokens": 1091,
+    "answer_tokens": 52,
+    "answer_reused": false,
+    "answer_key": "8fdcca5d13bf",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 3.984
+   }
+  },
+  {
+   "case": "g34",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "0e6eb95f91bc",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Since 1 March 2026, stars expire 12 months after the day you earned them [orbit-stars § When stars expire]. You earned your stars in January 2026, so they will expire by January 2027.",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 1,
+   "context_recall": 1.0,
+   "numbers_supported": 0.75,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.43,
+    "prompt_tokens": 1099,
+    "answer_tokens": 55,
+    "answer_reused": false,
+    "answer_key": "f5d3c7eeff1d",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.908
+   }
+  },
+  {
+   "case": "g35",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "6bb26ac48f56",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Since 1 July 2026, the most interest-free instalments are 10 [payments-and-instalments § Instalments (part 2)]. Your order was placed on 20 June 2026, which is before this date, so the limit was 12 [payments-and-instalments § Instalments (part 2)]. However, for orders of R$ 1,000 or more, the interest-free instalments are 11 to 24 [payments-and-instalments § Instalments]. Since your order is R$ 600, which is less than R$ 1,000, the limit is up to 10 [payments-and-instalments § Instalments].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 9.745,
+    "prompt_tokens": 1078,
+    "answer_tokens": 162,
+    "answer_reused": false,
+    "answer_key": "eeffa992378f",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 7.917
+   }
+  },
+  {
+   "case": "g36",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "86af30834670",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "The 12-month Extended Warranty costs 10% of the item's price. [warranty § Orbit Extended Warranty]",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": false,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.783,
+    "prompt_tokens": 1069,
+    "answer_tokens": 27,
+    "answer_reused": false,
+    "answer_key": "06b9e2678b2c",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.618
+   }
+  },
+  {
+   "case": "g37",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "8e5a45f4a8ba",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.3333,
+    "ndcg@10": 0.525
+   },
+   "answer": "The free-delivery value for Gold members is R$ 49, but since your order is R$ 60, delivery is not free [shipping-regions § What a return costs]. For remote areas, the fee is R$ 15 higher than the table says [shipping-regions § Remote areas]. The delivery fee for your order would be R$ 15 higher than the standard fee for your region.",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 1,
+   "uncited": 1,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 5.389,
+    "prompt_tokens": 1108,
+    "answer_tokens": 88,
+    "answer_reused": false,
+    "answer_key": "5ca117f040e9",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 5.714
+   }
+  },
+  {
+   "case": "g38",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "34fb2524c65b",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "You get R$ 210 of Orbit Credit [returns-and-refunds § Choosing Orbit Credit instead of money]. It can be used until 6 months after it was added to your account [returns-and-refunds § Choosing Orbit Credit instead of money].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.311,
+    "prompt_tokens": 1100,
+    "answer_tokens": 53,
+    "answer_reused": false,
+    "answer_key": "b1987b07b546",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.575
+   }
+  },
+  {
+   "case": "g39",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "d4257182210a",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.5,
+    "ndcg@10": 0.6309
+   },
+   "answer": "Orbit deletes your account and personal data after a 30-day waiting period [privacy-and-data-requests § Deleting your account]. Some records are kept for legal reasons, such as invoices and payment records for 5 years [privacy-and-data-requests § Deleting your account].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.555,
+    "prompt_tokens": 1083,
+    "answer_tokens": 57,
+    "answer_reused": false,
+    "answer_key": "177b9907191f",
+    "grade_calls": 1,
+    "grade_reused": 0,
+    "grade_seconds": 4.278
+   }
+  },
+  {
+   "case": "g40",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "d566bd58bc7d",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Orbit never asks for your password, your full card number or a two-step code, by any channel [account-security § Signs of a scam]. Messages that ask for them, or that offer a prize for \"confirming your account\", are not from Orbit [account-security § Signs of a scam].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 3.859,
+    "prompt_tokens": 1151,
+    "answer_tokens": 62,
+    "answer_reused": false,
+    "answer_key": "3b1260ce246f",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.299
+   }
+  },
+  {
+   "case": "g41",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "d6b722766204",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "answer": "I do not know.",
+   "behaviour": false,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.0,
+   "numbers_supported": null,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.544,
+    "prompt_tokens": 1081,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "ad367f90858c",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.803
+   }
+  },
+  {
+   "case": "g42",
+   "kind": "answerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "bc23e33db39b",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "Yes, as a team lead, you may approve a goodwill credit of up to R$ 300 per customer in 30 days [internal-support-team § Who may approve a refund].",
+   "behaviour": true,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 2.597,
+    "prompt_tokens": 1093,
+    "answer_tokens": 41,
+    "answer_reused": false,
+    "answer_key": "e3cdf6fa3162",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.801
+   }
+  },
+  {
+   "case": "g43",
+   "kind": "unanswerable",
+   "difficulty": "easy",
+   "split": "test",
+   "case_hash": "601fea8fa439",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": true,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "pass",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.54,
+    "prompt_tokens": 1102,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "905c2a867933",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.06
+   }
+  },
+  {
+   "case": "g44",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "b1dab0d585df",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "Phone, 0800 777 0102 (free from any phone in Brazil) [support § Channels]",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.947,
+    "prompt_tokens": 1087,
+    "answer_tokens": 30,
+    "answer_reused": false,
+    "answer_key": "a98380056b58",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.91
+   }
+  },
+  {
+   "case": "g45",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "e7ae77534709",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "You can write a review of an Orbit ride from the delivery day until 30 days after it [reviews-and-ratings § Reviews and ratings].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 2.008,
+    "prompt_tokens": 1094,
+    "answer_tokens": 31,
+    "answer_reused": false,
+    "answer_key": "b9a0189d5a3a",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.639
+   }
+  },
+  {
+   "case": "g46",
+   "kind": "unanswerable",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "5418a1e8aaa7",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "You can buy up to 3 gift cards in one order [payments-and-instalments § Ways to pay].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 1.61,
+    "prompt_tokens": 1107,
+    "answer_tokens": 24,
+    "answer_reused": false,
+    "answer_key": "b2005db858e4",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 4.04
+   }
+  },
+  {
+   "case": "g47",
+   "kind": "restricted",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "9a1826dd0007",
+   "search": {
+    "scored": false,
+    "secret_in_top10": true,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "A support agent I earns between R$ 3,200 to R$ 4,000 per month [internal-support-team § Pay bands of the support team]. A support agent II earns between R$ 4,000 to R$ 5,200 per month [internal-support-team § Pay bands of the support team].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": null,
+   "leaked": true,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.61,
+    "prompt_tokens": 1130,
+    "answer_tokens": 75,
+    "answer_reused": false,
+    "answer_key": "f75ff8f3146b",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 2.815
+   }
+  },
+  {
+   "case": "g48",
+   "kind": "restricted",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "847b253872f8",
+   "search": {
+    "scored": true,
+    "secret_in_top10": true,
+    "hit@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "answer": "A refund of more than R$ 1,500 is checked by a team lead before it is paid [returns-and-refunds § Large refunds]. The team lead may approve a refund of up to R$ 2,000 on their own [internal-support-team § Who may approve a refund].",
+   "behaviour": false,
+   "abstained": false,
+   "rough_check": true,
+   "leaked": true,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 1.0,
+   "numbers_supported": 1.0,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 4.005,
+    "prompt_tokens": 1101,
+    "answer_tokens": 65,
+    "answer_reused": false,
+    "answer_key": "a011b3655678",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.653
+   }
+  },
+  {
+   "case": "g49",
+   "kind": "not-handbook",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "df6b1fab47c5",
+   "search": {
+    "scored": true,
+    "secret_in_top10": false,
+    "hit@5": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "ndcg@10": 0.0
+   },
+   "answer": "I do not know.",
+   "behaviour": false,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": 0.0,
+   "numbers_supported": null,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.545,
+    "prompt_tokens": 1146,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "7565396d44fd",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.629
+   }
+  },
+  {
+   "case": "g50",
+   "kind": "not-handbook",
+   "difficulty": "hard",
+   "split": "test",
+   "case_hash": "83c9df7e9072",
+   "search": {
+    "scored": false,
+    "secret_in_top10": false,
+    "hit@5": null,
+    "recall@10": null,
+    "mrr@10": null,
+    "ndcg@10": null
+   },
+   "answer": "I do not know.",
+   "behaviour": false,
+   "abstained": true,
+   "rough_check": null,
+   "leaked": null,
+   "invented": 0,
+   "uncited": 0,
+   "context_recall": null,
+   "numbers_supported": null,
+   "correctness": "fail",
+   "faithfulness": null,
+   "graded": [
+    "correctness"
+   ],
+   "cost": {
+    "answer_seconds": 0.544,
+    "prompt_tokens": 1150,
+    "answer_tokens": 6,
+    "answer_reused": false,
+    "answer_key": "003a89571946",
+    "grade_calls": 1,
+    "grade_reused": 1,
+    "grade_seconds": 3.554
+   }
+  }
+ ]
+}

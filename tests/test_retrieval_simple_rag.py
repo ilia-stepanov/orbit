@@ -150,6 +150,16 @@ def test_contains_matches_whole_numbers_only():
     assert not is_right("From 8:00 to 20:00", ["8:00|8 am", "22:00|10 pm"])
 
 
+def test_contains_does_not_find_a_number_inside_a_longer_number():
+    # the bug found in 'Hallucinations: measure and reduce': "500" was found in "R$ 1,500"
+    assert not contains("A refund of more than R$ 1,500 is checked", "500")
+    assert not contains("more than R$ 1.500", "500")
+    assert not contains("R$ 500.75", "500")
+    assert contains("Refunds up to R$ 500, then a manager", "500")
+    assert contains("It is R$ 500.", "500")
+    assert contains("from 1,500 up", "1,500")
+
+
 # ------------------------------------------------------------------ the prompt and the model
 
 

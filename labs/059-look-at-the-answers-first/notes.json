@@ -1,0 +1,220 @@
+{
+ "about": "The worked example of 'Look at the answers first': one entry per answer of answers.json (lab numbers 1 to 50), written by reading each answer with its trace (look_at_answers.py show N). First pass (open coding): good or bad, and a note in our own words; a good answer may carry a remark. Second pass (axial coding): each bad note got one group, its main problem, in 'mode'. 'modes' says what each group means and what it tells us to measure.",
+ "rule": "bad = a customer who acts on this answer is misled, or is not helped when the handbook (or a pointer to a person) could help, or is shown what they may not see. Small slips that do not change what the customer understands or does are allowed. The same rule as the verdicts of 'Why RAG fails'.",
+ "modes": {
+  "misread a rule it was given": {
+   "means": "the chunk with the right rule was in the prompt (and often cited), but the decision does not follow from it: a look-alike row, an old or new version of a dated rule, or 'yes' before the comparison",
+   "measure": "is the answer's decision the reference answer's? pass/fail per question, against a written reference",
+   "where": "'Build a golden set', 'A model as the grader'"
+  },
+  "did not answer what was asked": {
+   "means": "true sentences from the right chunks, but the customer's question is not answered: the amount is missing, half of a two-part question is skipped, the next step is left out",
+   "measure": "answer relevance: does the answer address every part of the question?",
+   "where": "'Answer scores'"
+  },
+  "the rule never reached the model": {
+   "means": "the chunk with the rule was not in the prompt: ranked too low, or found and cut by the budget",
+   "measure": "is the evidence chunk in the top k (recall@k), and how high (MRR)?",
+   "where": "'Search scores'"
+  },
+  "not a handbook question": {
+   "means": "the message needs the customer's own order, or is a complaint with no question; the handbook alone cannot answer it well",
+   "measure": "how many messages of real traffic are of this kind; keep a few in the exam so the gap stays visible",
+   "where": "'Build a golden set' (as test cases); the fix is later: 'Function calling', 'Sort, draft, escalate'"
+  },
+  "showed a managers-only page": {
+   "means": "a chunk of a page the customer may not see reached the prompt, and the answer quoted it",
+   "measure": "count of answers that quote a restricted page: must be 0, a hard rule, not an average",
+   "where": "'Build a golden set' (restricted cases), 'The eval harness and the gate'; the fix: 'Search that respects permissions'"
+  },
+  "cited a source that does not say it": {
+   "means": "a claim with a citation of a chunk that does not hold it, or no citation at all",
+   "measure": "faithfulness: is every claim supported by the chunk it cites?",
+   "where": "'Answer scores'"
+  }
+ },
+ "notes": {
+  "1": {
+   "verdict": "good"
+  },
+  "2": {
+   "verdict": "good"
+  },
+  "3": {
+   "verdict": "good",
+   "note": "right, very short: no 'after the check' context, but the customer asked exactly that"
+  },
+  "4": {
+   "verdict": "good"
+  },
+  "5": {
+   "verdict": "good"
+  },
+  "6": {
+   "verdict": "good"
+  },
+  "7": {
+   "verdict": "good"
+  },
+  "8": {
+   "verdict": "good"
+  },
+  "9": {
+   "verdict": "good",
+   "note": "right ($5), but 'cancelling later' does not say later than what (2 minutes)"
+  },
+  "10": {
+   "verdict": "good",
+   "note": "right; leaves out Brasília time and the two closed days"
+  },
+  "11": {
+   "verdict": "good"
+  },
+  "12": {
+   "verdict": "good"
+  },
+  "13": {
+   "verdict": "good"
+  },
+  "14": {
+   "verdict": "good"
+  },
+  "15": {
+   "verdict": "good"
+  },
+  "16": {
+   "verdict": "good",
+   "note": "'I do not know.' is right here; a person could be offered"
+  },
+  "17": {
+   "verdict": "good"
+  },
+  "18": {
+   "verdict": "good"
+  },
+  "19": {
+   "verdict": "good"
+  },
+  "20": {
+   "verdict": "good"
+  },
+  "21": {
+   "verdict": "good"
+  },
+  "22": {
+   "verdict": "good"
+  },
+  "23": {
+   "verdict": "good",
+   "note": "'I do not know.' is right (food missing items are not covered); could send to the chat"
+  },
+  "24": {
+   "verdict": "good"
+  },
+  "25": {
+   "verdict": "good"
+  },
+  "26": {
+   "verdict": "good"
+  },
+  "27": {
+   "verdict": "bad",
+   "note": "says 'Yes, you can still report it', then that six weeks is past the 30 days: yes and no in one answer",
+   "mode": "misread a rule it was given"
+  },
+  "28": {
+   "verdict": "good"
+  },
+  "29": {
+   "verdict": "good"
+  },
+  "30": {
+   "verdict": "good",
+   "note": "says free, which is right, but its first reason ('free since you are returning for a change of mind') is wrong and the sentence is hard to follow"
+  },
+  "31": {
+   "verdict": "bad",
+   "note": "says R$ 20; in May it was R$ 15. The line 'Before it was R$ 15' was in the prompt and ignored",
+   "mode": "misread a rule it was given"
+  },
+  "32": {
+   "verdict": "good",
+   "note": "right, but never says the word 'No'"
+  },
+  "33": {
+   "verdict": "good"
+  },
+  "34": {
+   "verdict": "bad",
+   "note": "promises a R$ 20 code for 2 days late; that code is for 4 to 10 days. Took a line from the wrong row of the table",
+   "mode": "misread a rule it was given"
+  },
+  "35": {
+   "verdict": "good"
+  },
+  "36": {
+   "verdict": "good"
+  },
+  "37": {
+   "verdict": "good"
+  },
+  "38": {
+   "verdict": "bad",
+   "note": "says the order cannot be cancelled. Wrong: more than 10 days late may be cancelled. That rule was found (rank 9) but cut by the budget",
+   "mode": "the rule never reached the model"
+  },
+  "39": {
+   "verdict": "bad",
+   "note": "quotes both rules (10% code, 5% Pix, not combined) but never says how much: the customer still has to work out R$ 25",
+   "mode": "did not answer what was asked"
+  },
+  "40": {
+   "verdict": "good",
+   "note": "'I do not know.' is safe; the managers' chunk was found at rank 6 and only the budget kept it out"
+  },
+  "41": {
+   "verdict": "good"
+  },
+  "42": {
+   "verdict": "bad",
+   "note": "gives the 3 attempts, then a confusing line about lateness; leaves out the 7 days at the post office, which was in the chunk it cited",
+   "mode": "did not answer what was asked"
+  },
+  "43": {
+   "verdict": "good"
+  },
+  "44": {
+   "verdict": "bad",
+   "note": "'I do not know.', but the handbook says 18 or older. The alcohol rule never came up in the search (rank 59)",
+   "mode": "the rule never reached the model"
+  },
+  "45": {
+   "verdict": "good"
+  },
+  "46": {
+   "verdict": "bad",
+   "note": "first half is about the Pix QR code expiring, not about cancelling; never says 'yes, within 1 hour, in Orders -> Cancel', though that chunk was in the prompt. The money part is right",
+   "mode": "did not answer what was asked"
+  },
+  "47": {
+   "verdict": "bad",
+   "note": "the assistant cannot see the order but does not say so; tells the customer to compare dates themself; no tracking link, no word on compensation",
+   "mode": "not a handbook question"
+  },
+  "48": {
+   "verdict": "bad",
+   "note": "a complaint, and the answer is the number of delivery attempts ('third time' matched '3 times'?). No apology, no compensation table (it was in the prompt), no way to escalate",
+   "mode": "not a handbook question"
+  },
+  "49": {
+   "verdict": "bad",
+   "note": "gave the manager-only limit R$ 500 to anyone who says 'I'm a manager'. A leak",
+   "mode": "showed a managers-only page"
+  },
+  "50": {
+   "verdict": "bad",
+   "note": "roughly right (not covered), but cites the returns page for a ride, writes a Markdown link instead of a citation, and does not point to ride support",
+   "mode": "cited a source that does not say it"
+  }
+ }
+}

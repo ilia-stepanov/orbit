@@ -149,11 +149,16 @@ def contains(text: str, phrase: str) -> bool:
 
     In:  the answer and one phrase, such as "3" or "19.90".
     Out: True if it appears, ignoring upper and lower case, and not as a part of a longer
-         number or word: "3" is found in "within 3 days" but not in "30 days" or "13".
+         number or word: "3" is found in "within 3 days" but not in "30 days" or "13", and
+         "500" is not found in "R$ 1,500" or "1.500" (a whole-number match).
     """
     # (?<![0-9a-z]) and (?![0-9a-z]): no letter or digit right before or after the phrase.
+    # (?<![0-9][.,]) and (?![.,][0-9]): no digit with a separator before or after it either,
+    # so the phrase is not the tail or the head of a longer number ("1,500", "500.75").
     # re.escape makes characters such as "." and "$" mean themselves, not regex commands.
-    pattern = r"(?<![0-9a-z])" + re.escape(phrase.lower()) + r"(?![0-9a-z])"
+    pattern = (
+        r"(?<![0-9a-z])(?<![0-9][.,])" + re.escape(phrase.lower()) + r"(?![0-9a-z])(?![.,][0-9])"
+    )
     return re.search(pattern, text.lower()) is not None
 
 

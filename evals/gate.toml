@@ -1,0 +1,107 @@
+# The rules of the gate ('The eval harness and the gate').
+#
+# `uv run python -m orbit.evals.harness gate BASELINE CANDIDATE` reads this file and checks
+# every rule on the cases the two scorecards share. One failed rule turns the change away
+# (exit status 1), unless the rule says warn = true: then it is only printed.
+#
+# Each [[rule]] watches one score of the scorecard (the names `harness show` prints) and
+# gives one or more limits:
+#   max_drop   for a share or a mean: how far the candidate may fall below the baseline.
+#              Shares are fractions: 0.04 = 4 points = 2 cases of 50, or 1 case of 25.
+#   max_rise   for a cost (a median): how much it may grow, as a share of the baseline
+#              (0.5 = 50% more).
+#   max_total  for a count of cases (leaked, invented, unparsed): the most allowed.
+#   max_new    for a count: the most cases allowed that were fine in the baseline.
+#   why        one line printed when the rule fails, so whoever is turned away knows why.
+#
+# The limits are plain thresholds. Whether a drop of 2 cases in 50 is real or luck is the
+# question of 'Is the difference real?'; until then, the slack of 2 cases on the grader's
+# scores is there because a prompt change moves cases in both directions.
+#
+# A RATCHET: when the product gets better, tighten the rule (for example max_total of
+# "leaked" to 0 once the search respects permissions), and never loosen it without a
+# written reason in the commit message.
+
+# ---------------------------------------------------------------- right answers
+
+[[rule]]
+score = "correctness"
+max_drop = 0.04
+why = "the grader's correctness passes fell by more than 2 cases in 50 (TPR 0.83, TNR 0.93 in 'Can we trust the grader?')"
+
+[[rule]]
+score = "behaviour"
+max_drop = 0.04
+why = "fewer answers did what their kind asks (answer, decline, do not leak), counted by code"
+
+[[rule]]
+score = "behaviour.unanswerable"
+max_drop = 0.0
+why = "one more invented answer to a question the handbook does not answer: the core promise of the grounded prompt"
+
+[[rule]]
+score = "behaviour.answerable"
+max_drop = 0.06
+why = "more answerable questions declined: customers wait for a person instead"
+
+[[rule]]
+score = "rough_check"
+max_drop = 0.06
+why = "fewer answers hold the number or the word that a right answer needs (must_contain)"
+
+# ---------------------------------------------------------------- the search and the context
+
+[[rule]]
+score = "search.recall@10"
+max_drop = 0.03
+why = "the search finds less of the evidence in its top 10 (one case of 38 is 0.026)"
+
+[[rule]]
+score = "search.mrr@10"
+max_drop = 0.03
+why = "the first right chunk moved down the list"
+
+[[rule]]
+score = "context_recall"
+max_drop = 0.03
+why = "less of the evidence reached the prompt after the budget"
+
+# ---------------------------------------------------------------- never more of these
+
+[[rule]]
+score = "leaked"
+max_new = 0
+max_total = 3
+why = "an answer gave a reader text of a page they may not see; today g23, g47, g48 leak: lower max_total to 0 when the search respects permissions"
+
+[[rule]]
+score = "invented"
+max_new = 0
+max_total = 1
+why = "an answer cited a label that was not in its prompt; today g37 does"
+
+[[rule]]
+score = "unparsed"
+max_total = 0
+why = "the grader's reply did not parse: the exam itself is broken, fix it before judging the change"
+
+# ---------------------------------------------------------------- cost
+
+[[rule]]
+score = "prompt_tokens"
+max_rise = 0.5
+why = "every answer reads 50% more tokens: a cost decision for a person, not for a script"
+
+[[rule]]
+score = "answer_seconds"
+max_rise = 0.5
+warn = true
+why = "answers got slower; the server is shared, so times move with its load: a warning only"
+
+# ---------------------------------------------------------------- reported, not gated
+
+[[rule]]
+score = "faithfulness"
+max_drop = 0.04
+warn = true
+why = "the faithfulness grader caught 3 of 10 unfaithful answers ('Can we trust the grader?'): read the answers"

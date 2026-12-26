@@ -1,0 +1,39 @@
+# Scorecard: no-idk
+
+Made 2026-12-26T08:35:30+00:00 in 445.4 s by `harness --server http://127.0.0.1:8066 run --name no-idk --system data/evals/no-idk.txt`.
+
+| Part of the version | Value |
+|---|---|
+| code | commit fefba58 + uncommitted changes (dirty), src e4f8d9cc22b5 |
+| prompt | no-idk.txt, hash a8edeef77a62 |
+| setting | 10/1000, longest answer 200 tokens, temperature 0 |
+| model | qwen3-8b (answers and grader) at http://127.0.0.1:8066 |
+| rubrics | correctness-v1 (b34017f36e18), faithfulness-v1 (d974c933ebd6) |
+| index | Qwen3-Embedding-0.6B, sections 256, 108 chunks, handbook be591142084a2147 |
+| golden set | 50 cases (all), hash 0d2cc207d43a |
+
+| Score | Value |
+|---|---|
+| search.hit@5 | 0.868 |
+| search.recall@10 | 0.895 |
+| search.mrr@10 | 0.763 |
+| search.ndcg@10 | 0.793 |
+| context_recall | 0.868 |
+| behaviour | 40/50 (0.80) |
+| behaviour.answerable | 34/34 (1.00) |
+| behaviour.unanswerable | 1/8 (0.12) |
+| behaviour.restricted | 1/4 (0.25) |
+| behaviour.not-handbook | 4/4 (1.00) |
+| rough_check | 24/34 (0.71) |
+| numbers_supported | 0.992 |
+| correctness | 28/50 (0.56) |
+| faithfulness | 47/50 (0.94) |
+| leaked | 3: g23 g47 g48 |
+| invented | 3: g12 g15 g37 |
+| unparsed | 0 |
+| answer_seconds | 2.231 |
+| prompt_tokens | 1086.5 |
+
+Faithfulness is reported, not gated: in 'Can we trust the grader?' this grader failed only 3 of the 10 answers a careful reader found unfaithful (TPR 0.30), so a pass is weak evidence.
+
+Cost: answers 50 calls (50 asked, 0 reused), 54,473 tokens in, 2,211 out, 135.2 s of model time spent, 0 s saved by the cache; grades 100 calls (66 asked, 34 reused), 90,645 tokens in, 7,285 out, 291.1 s of model time spent, 145.0 s saved by the cache.

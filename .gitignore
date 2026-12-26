@@ -11,6 +11,8 @@ __pycache__/
 /data/
 /models/
 runs/
+# ...except the small saved answers of a lab, which reproduce the numbers on its page.
+!labs/*/runs/
 mlruns/
 checkpoints/
 *.parquet

@@ -1,0 +1,244 @@
+{
+ "intervals": {
+  "baseline.correctness": {
+   "k": 29,
+   "n": 50,
+   "se": 0.0698,
+   "normal": [
+    0.4432,
+    0.7168
+   ],
+   "bootstrap": [
+    0.44,
+    0.72
+   ]
+  },
+  "baseline.behaviour": {
+   "k": 38,
+   "n": 50,
+   "se": 0.0604,
+   "normal": [
+    0.6416,
+    0.8784
+   ],
+   "bootstrap": [
+    0.64,
+    0.88
+   ]
+  },
+  "example-label.correctness": {
+   "k": 29,
+   "n": 50,
+   "se": 0.0698,
+   "normal": [
+    0.4432,
+    0.7168
+   ],
+   "bootstrap": [
+    0.44,
+    0.72
+   ]
+  },
+  "example-label.behaviour": {
+   "k": 40,
+   "n": 50,
+   "se": 0.0566,
+   "normal": [
+    0.6891,
+    0.9109
+   ],
+   "bootstrap": [
+    0.68,
+    0.9
+   ]
+  },
+  "neither.correctness": {
+   "k": 32,
+   "n": 50,
+   "se": 0.0679,
+   "normal": [
+    0.507,
+    0.773
+   ],
+   "bootstrap": [
+    0.5,
+    0.76
+   ]
+  },
+  "neither.behaviour": {
+   "k": 40,
+   "n": 50,
+   "se": 0.0566,
+   "normal": [
+    0.6891,
+    0.9109
+   ],
+   "bootstrap": [
+    0.68,
+    0.9
+   ]
+  },
+  "no-idk.correctness": {
+   "k": 28,
+   "n": 50,
+   "se": 0.0702,
+   "normal": [
+    0.4224,
+    0.6976
+   ],
+   "bootstrap": [
+    0.42,
+    0.7
+   ]
+  },
+  "no-idk.behaviour": {
+   "k": 40,
+   "n": 50,
+   "se": 0.0566,
+   "normal": [
+    0.6891,
+    0.9109
+   ],
+   "bootstrap": [
+    0.68,
+    0.9
+   ]
+  }
+ },
+ "differences": {
+  "example-label": {
+   "baseline": [
+    29,
+    50
+   ],
+   "candidate": [
+    29,
+    50
+   ],
+   "difference": 0.0,
+   "paired": [
+    -0.08,
+    0.08
+   ],
+   "unpaired": [
+    -0.2,
+    0.2
+   ],
+   "worse": 2,
+   "better": 2,
+   "sign_test_p": 1.0
+  },
+  "neither": {
+   "baseline": [
+    29,
+    50
+   ],
+   "candidate": [
+    32,
+    50
+   ],
+   "difference": 0.06,
+   "paired": [
+    -0.06,
+    0.18
+   ],
+   "unpaired": [
+    -0.12,
+    0.26
+   ],
+   "worse": 3,
+   "better": 6,
+   "sign_test_p": 0.5078
+  },
+  "no-idk": {
+   "baseline": [
+    29,
+    50
+   ],
+   "candidate": [
+    28,
+    50
+   ],
+   "difference": -0.02,
+   "paired": [
+    -0.14,
+    0.1
+   ],
+   "unpaired": [
+    -0.22,
+    0.1605
+   ],
+   "worse": 5,
+   "better": 4,
+   "sign_test_p": 1.0
+  }
+ },
+ "cases_needed": [
+  {
+   "gap": 0.02,
+   "how": "two separate sets of cases",
+   "cases": 9490
+  },
+  {
+   "gap": 0.05,
+   "how": "two separate sets of cases",
+   "cases": 1497
+  },
+  {
+   "gap": 0.1,
+   "how": "two separate sets of cases",
+   "cases": 362
+  },
+  {
+   "gap": 0.02,
+   "how": "paired, 8% of cases flip",
+   "cases": 1562
+  },
+  {
+   "gap": 0.06,
+   "how": "paired, 18% of cases flip",
+   "cases": 385
+  },
+  {
+   "cases": 50,
+   "flip_rate": 0.08,
+   "smallest_gap": 0.1121
+  },
+  {
+   "cases": 50,
+   "flip_rate": 0.18,
+   "smallest_gap": 0.1681
+  },
+  {
+   "cases": 60,
+   "flip_rate": 0.08,
+   "smallest_gap": 0.1023
+  },
+  {
+   "cases": 60,
+   "flip_rate": 0.18,
+   "smallest_gap": 0.1534
+  },
+  {
+   "cases": 200,
+   "flip_rate": 0.08,
+   "smallest_gap": 0.056
+  },
+  {
+   "cases": 200,
+   "flip_rate": 0.18,
+   "smallest_gap": 0.084
+  },
+  {
+   "cases": 1000,
+   "flip_rate": 0.08,
+   "smallest_gap": 0.0251
+  },
+  {
+   "cases": 1000,
+   "flip_rate": 0.18,
+   "smallest_gap": 0.0376
+  }
+ ],
+ "one_score_margin_0.02": 2340
+}
