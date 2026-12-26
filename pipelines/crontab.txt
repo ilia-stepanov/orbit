@@ -1,0 +1,20 @@
+# Orbit's nightly job, for cron ('Run it every night: cron').
+#
+# Install it (adds these lines to your crontab, keeps what is already there):
+#     ( crontab -l 2>/dev/null; cat ~/orbit/pipelines/crontab.txt ) | crontab -
+# Look:      crontab -l
+# Remove it (only these lines):
+#     crontab -l | grep -v -x -F -f ~/orbit/pipelines/crontab.txt | crontab -
+# Never `crontab -r`: it removes your WHOLE crontab, without asking.
+#
+# A line is five time fields and a command. The fields, from left to right:
+#   minute (0-59)  hour (0-23)  day of month (1-31)  month (1-12)  day of week (0-7, 0 or 7 = Sunday)
+# A * means "every". 5,7,9 is a list. The times are on the SERVER's clock: this server runs on
+# UTC, and 05:00 UTC is 02:00 in Sao Paulo, the shop's clock (no summer time there since 2019).
+#
+# Every night at 02:00, 04:00 and 06:00 shop time. The first run does the work; the later two
+# find the day's marker _SUCCESS and stop at once, unless the first one failed (a late file):
+# then they try again. The script sets its own PATH and folder and writes its own logs, and
+# prints one line only when a run fails: cron mails that line to you if the server can send
+# mail (this one has no mail program, so cron throws it away; read data/logs/nightly.log).
+0 5,7,9 * * * $HOME/orbit/pipelines/nightly.sh

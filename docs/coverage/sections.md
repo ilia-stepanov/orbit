@@ -45,7 +45,7 @@ Questions 1–70. 23 iterations.
 | 045 | [Time, dates and missing days](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) ★ | Build | 04 · Questions in SQL | 5 |
 | 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) ★ | Build | 04 · Questions in SQL | 6 |
 | 047 | [Why did the number drop?](../../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) | Lab | 04 · Questions in SQL | 2 |
-| 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store) | Evolve | 08 · The first pipeline | 1 |
+| 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md) | Evolve | 08 · The first pipeline | 1 |
 | 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) ★ | Build | 12 · Tables built for questions | 1 |
 | 219 | [Partitioning and clustering](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) ★ | Lab | 19 · The lakehouse | 2 |
 | 268 | [Skew: a few giant keys](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) ★ | Lab | 23 · Big data: Spark | 1 |
@@ -62,15 +62,15 @@ Questions 146–185. 23 iterations.
 | 006 | [Structured output](../../iterations/phase-00-llm-basics/006-structured-output.md) ★ | Build | 00 · Talk to a model | 1 |
 | 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 1 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) ★ | Drill | 01 · The shop's database | 4 |
-| 081 | [A small pipeline: read, check, write](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) | Build | 08 · The first pipeline | 2 |
-| 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) ★ | Build | 08 · The first pipeline | 2 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) ★ | Build | 08 · The first pipeline | 4 |
-| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | 08 · The first pipeline | 1 |
-| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) | Scratch | 08 · The first pipeline | 1 |
-| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | 08 · The first pipeline | 4 |
-| 090 | [Python traps that interviewers love](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) | Scratch | 08 · The first pipeline | 2 |
-| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) | Scratch | 08 · The first pipeline | 1 |
-| 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/README.md#092--run-it-every-night-cron) | Build | 08 · The first pipeline | 1 |
+| 081 | [A small pipeline: read, check, write](../../iterations/phase-08-python-pipelines/081-a-small-pipeline-read-check-write.md) | Build | 08 · The first pipeline | 2 |
+| 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) ★ | Build | 08 · The first pipeline | 2 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 4 |
+| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) | Build | 08 · The first pipeline | 1 |
+| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) | Scratch | 08 · The first pipeline | 1 |
+| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) | Lab | 08 · The first pipeline | 4 |
+| 090 | [Python traps that interviewers love](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) | Scratch | 08 · The first pipeline | 2 |
+| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
+| 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 5 |
@@ -116,8 +116,8 @@ Questions 186–240. 19 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 086 | [File formats](../../iterations/phase-08-python-pipelines/README.md#086--file-formats) | Lab | 08 · The first pipeline | 2 |
-| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) | Scratch | 08 · The first pipeline | 1 |
+| 086 | [File formats](../../iterations/phase-08-python-pipelines/086-file-formats.md) | Lab | 08 · The first pipeline | 2 |
+| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) | Scratch | 08 · The first pipeline | 1 |
 | 213 | [Rides arrive: a data lake](../../iterations/phase-19-lakehouse/README.md#213--rides-arrive-a-data-lake-) ★ | Build | 19 · The lakehouse | 1 |
 | 220 | [Housekeeping: small files and old versions](../../iterations/phase-19-lakehouse/README.md#220--housekeeping-small-files-and-old-versions) | Build | 19 · The lakehouse | 1 |
 | 263 | [MapReduce from scratch](../../iterations/phase-23-spark/README.md#263--mapreduce-from-scratch) | Scratch | 23 · Big data: Spark | 2 |
@@ -170,7 +170,7 @@ Questions 426–465. 16 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) | Scratch | 08 · The first pipeline | 1 |
+| 087 | [Inside a Parquet file](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) | Scratch | 08 · The first pipeline | 1 |
 | 213 | [Rides arrive: a data lake](../../iterations/phase-19-lakehouse/README.md#213--rides-arrive-a-data-lake-) ★ | Build | 19 · The lakehouse | 4 |
 | 214 | [Why a folder of files is not a table](../../iterations/phase-19-lakehouse/README.md#214--why-a-folder-of-files-is-not-a-table) | Lab | 19 · The lakehouse | 2 |
 | 215 | [Iceberg tables: safe changes on plain files](../../iterations/phase-19-lakehouse/README.md#215--iceberg-tables-safe-changes-on-plain-files) | Evolve | 19 · The lakehouse | 2 |
@@ -194,8 +194,8 @@ Questions 296–335. 15 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 010 | [Meet the data: load the shop into Postgres](../../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) | Build | 01 · The shop's database | 1 |
-| 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) ★ | Build | 08 · The first pipeline | 1 |
-| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | 08 · The first pipeline | 1 |
+| 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) ★ | Build | 08 · The first pipeline | 1 |
+| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) | Build | 08 · The first pipeline | 1 |
 | 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | 15 · Pipelines on a schedule | 3 |
 | 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) ★ | Build | 15 · Pipelines on a schedule | 3 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 5 |
@@ -241,10 +241,10 @@ Questions 251–295. 35 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 085 | [Idempotency: safe to run twice](../../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) | Build | 08 · The first pipeline | 1 |
-| 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store) | Evolve | 08 · The first pipeline | 1 |
-| 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/README.md#092--run-it-every-night-cron) | Build | 08 · The first pipeline | 1 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
+| 085 | [Idempotency: safe to run twice](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) | Build | 08 · The first pipeline | 1 |
+| 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md) | Evolve | 08 · The first pipeline | 1 |
+| 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) ★ | Build | 15 · Pipelines on a schedule | 2 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
 | 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) ★ | Lab | 15 · Pipelines on a schedule | 1 |
@@ -320,7 +320,7 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) ★ | Review | 03 · Ask the documents | 1 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 2 |
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
@@ -680,8 +680,8 @@ Questions 411–450. 31 iterations.
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) ★ | Drill | 05 · Numbers, vectors and gradients | 1 |
 | 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) | Drill | 05 · Numbers, vectors and gradients | 1 |
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) ★ | Build | 06 · Prove it works | 1 |
-| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | 08 · The first pipeline | 1 |
-| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) | Scratch | 08 · The first pipeline | 1 |
+| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) | Lab | 08 · The first pipeline | 1 |
+| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 1 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
@@ -713,7 +713,7 @@ Questions 451–500. 32 iterations.
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) ★ | Review | 03 · Ask the documents | 2 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) ★ | Review | 10 · Ask the data | 3 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
@@ -773,7 +773,7 @@ Questions 1–70. 39 iterations.
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) ★ | Drill | 05 · Numbers, vectors and gradients | 3 |
 | 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) | Drill | 05 · Numbers, vectors and gradients | 1 |
 | 078 | [Drill: two pointers on text](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md) ★ | Drill | 07 · Lines and curves: linear models by hand | 2 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) ★ | Build | 08 · The first pipeline | 1 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 3 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 3 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
@@ -1235,12 +1235,12 @@ Questions 456–470. 12 iterations.
 | 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) ★ | Build | 01 · The shop's database | 1 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) ★ | Build | 03 · Ask the documents | 1 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) ★ | Build | 04 · Questions in SQL | 2 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) ★ | Build | 08 · The first pipeline | 3 |
-| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | 08 · The first pipeline | 1 |
-| 085 | [Idempotency: safe to run twice](../../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) | Build | 08 · The first pipeline | 1 |
-| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | 08 · The first pipeline | 1 |
-| 090 | [Python traps that interviewers love](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) | Scratch | 08 · The first pipeline | 1 |
-| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) | Scratch | 08 · The first pipeline | 1 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 3 |
+| 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) | Build | 08 · The first pipeline | 1 |
+| 085 | [Idempotency: safe to run twice](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) | Build | 08 · The first pipeline | 1 |
+| 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) | Lab | 08 · The first pipeline | 1 |
+| 090 | [Python traps that interviewers love](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) | Scratch | 08 · The first pipeline | 1 |
+| 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 183 | [Duplicates at scale](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale) | Scratch | 16 · Features and data | 1 |
 | 268 | [Skew: a few giant keys](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) ★ | Lab | 23 · Big data: Spark | 1 |
 
@@ -1254,7 +1254,7 @@ Questions 471–500. 24 iterations.
 | 026 | [How to read a paper](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) | Review | 02 · One model, end to end | 1 |
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) ★ | Review | 02 · One model, end to end | 2 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) ★ | Review | 10 · Ask the data | 1 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 1 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |

@@ -19,7 +19,7 @@ These 40 iterations carry 34% of the questions you can expect there.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.58 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.55 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.55 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.37 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.32 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.68 |
@@ -70,7 +70,7 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.53 |
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.44 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.39 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |
@@ -116,8 +116,8 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.46 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) | Lab | 07 · Lines and curves: linear models by hand | 0.30 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.42 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.45 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.42 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.45 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.43 |
 | 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) | Lab | 09 · Is the model any good? | 0.30 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.42 |
@@ -162,8 +162,8 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.64 |
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) | Lab | 07 · Lines and curves: linear models by hand | 0.35 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.47 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.35 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.47 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.35 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.53 |
 | 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) | Lab | 09 · Is the model any good? | 0.35 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.49 |

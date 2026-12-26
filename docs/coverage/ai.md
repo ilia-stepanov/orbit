@@ -492,9 +492,9 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 424 | Python asyncio and the event loop | 25% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 425 | Threads vs processes vs asyncio; GIL | 20% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 426 | Concurrent LLM calls with semaphore/backoff | 15% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
-| 427 | Generators, decorators, context managers | 15% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
+| 427 | Generators, decorators, context managers | 15% | [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
 | 428 | Type hints and pydantic validation | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
-| 429 | Data manipulation (pandas group-by) | 20% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
+| 429 | Data manipulation (pandas group-by) | 20% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
 | 430 | Writing SQL queries | 20% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
 | 431 | AI-assisted round: direct, verify, explain | 35% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 432 | Multi-file codebase: fix, extend, optimize | 25% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
@@ -536,7 +536,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 461 | A failure and what you learned | 60% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 462 | Disagree and commit; pushing back | 45% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
 | 463 | Handling an ambiguous problem | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
-| 464 | Deadline: quality vs speed trade-off | 40% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) |
+| 464 | Deadline: quality vs speed trade-off | 40% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |
 | 465 | Mentoring others | 40% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) |
 | 466 | Influence without authority across teams | 55% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
 | 467 | Setting multi-quarter technical direction | 45% | [632](../../iterations/phase-51-platform-at-scale/README.md#632--review-the-staff-round-) |
@@ -558,7 +558,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 483 | Side projects built with AI | 25% | [677](../../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) |
 | 484 | Where you see yourself in 3–5 years | 35% | [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 485 | How you evaluate a new AI tool before adopting | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
-| 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 487 | Compensation expectations | 80% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 488 | Making the ROI case for an AI investment | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 | 489 | Getting a team to adopt evals/new practice | 30% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |

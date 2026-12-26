@@ -582,6 +582,7 @@ orbit/
 │   └── autograd/, nn/, text/, transformer/, tuning/, search/, recsys/, systems/, db/
 ├── src/orbit/            # the product's Python code
 │   ├── data/             # loading, checks, the simulator that replays events
+│   ├── pipelines/        # the code of the batch pipelines: checks, fetching, partitions, reports
 │   ├── llm/              # the model client, exact output formats, the gateway
 │   ├── retrieval/        # chunking, hybrid search, reranking
 │   ├── agent/            # the agent loop, state, memory, safety checks
@@ -594,7 +595,7 @@ orbit/
 │   ├── serving/          # the model services, batching, the release pipeline
 │   ├── observability/    # traces, the numbers we watch, drift, alarms
 │   └── experiments/      # assignment of users, health checks, reading a result
-├── pipelines/            # ingestion, stream consumers, Airflow DAGs, the knowledge and the training pipelines
+├── pipelines/            # the nightly cron job (until Airflow), ingestion, stream consumers, Airflow DAGs, the knowledge and the training pipelines
 ├── warehouse/            # the dbt project: models, tests, definitions of numbers
 ├── evals/                # golden sets, graders, the eval harness, reports
 ├── gym/                  # the tasks you solve yourself: files with gaps, and their tests

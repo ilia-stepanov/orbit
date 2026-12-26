@@ -1,0 +1,15 @@
+{"way": "pandas_parquet", "runs": 5, "baseline_mb": 97, "peak_mb": 2459, "peak_range_mb": [2441, 2461], "seconds": 0.44, "seconds_range": [0.42, 0.47], "answer": {"trips": 7696617, "fare": 96436123.29}}
+{"way": "pandas_parquet_four", "runs": 5, "baseline_mb": 97, "peak_mb": 672, "peak_range_mb": [672, 675], "seconds": 0.33, "seconds_range": [0.31, 0.33], "answer": {"trips": 7696617, "fare": 96436123.29}}
+{"way": "pandas_csv", "runs": 5, "baseline_mb": 97, "peak_mb": 2800, "peak_range_mb": [2729, 2950], "seconds": 5.82, "seconds_range": [5.75, 6.33], "answer": {"trips": 7696617, "fare": 96436123.29}}
+{"way": "pandas_csv_sort", "runs": 3, "baseline_mb": 97, "peak_mb": 4605, "peak_range_mb": [4334, 4666], "seconds": 11.63, "seconds_range": [11.13, 12.22], "answer": {"trips": 7696617, "first": "2001-02-02 14:55:07"}}
+{"way": "arrow_batches", "runs": 5, "baseline_mb": 74, "peak_mb": 422, "peak_range_mb": [410, 428], "seconds": 1.07, "seconds_range": [1.05, 1.07], "answer": {"trips": 7696617, "fare": 96436123.29}}
+{"way": "arrow_batches_four", "runs": 5, "baseline_mb": 74, "peak_mb": 155, "peak_range_mb": [154, 158], "seconds": 0.77, "seconds_range": [0.73, 0.77], "answer": {"trips": 7696617, "fare": 96436123.29}}
+{"way": "pandas_chunks", "runs": 3, "baseline_mb": 97, "peak_mb": 156, "peak_range_mb": [155, 156], "seconds": 3.58, "seconds_range": [3.52, 3.8], "answer": {"trips": 7688947, "fare": 96499088.83, "top": 237}}
+{"way": "csv_stream", "runs": 3, "baseline_mb": 18, "peak_mb": 19, "peak_range_mb": [18, 19], "seconds": 32.67, "seconds_range": [31.56, 33.35], "answer": {"trips": 7688947, "fare": 96499088.83, "rejected": 7670}}
+{"way": "job", "runs": 3, "baseline_mb": 18, "peak_mb": 95, "peak_range_mb": [95, 95], "seconds": 102.8, "seconds_range": [102.35, 108.93], "answer": {"trips": 7688947, "fare": 96499088.83, "runs": 77}}
+{"way": "job_small_runs", "runs": 1, "baseline_mb": 18, "peak_mb": 41, "peak_range_mb": [41, 41], "seconds": 96.78, "seconds_range": [96.78, 96.78], "answer": {"trips": 7688947, "fare": 96499088.83, "runs": 385}}
+{"way": "job_big_runs", "runs": 1, "baseline_mb": 18, "peak_mb": 389, "peak_range_mb": [389, 389], "seconds": 102.84, "seconds_range": [102.84, 102.84], "answer": {"trips": 7688947, "fare": 96499088.83, "runs": 16}}
+{"way": "python_sort", "runs": 1, "baseline_mb": 18, "peak_mb": 5715, "peak_range_mb": [5715, 5715], "seconds": 30.82, "seconds_range": [30.82, 30.82], "answer": {"trips": 7696617, "first": "2001-02-02 14:55:07"}}
+{"way": "list_sum", "runs": 3, "baseline_mb": 20, "peak_mb": 315, "peak_range_mb": [315, 315], "seconds": 10.59, "seconds_range": [10.41, 12.05], "answer": {"fare": 96436123.29}}
+{"way": "gen_sum", "runs": 3, "baseline_mb": 19, "peak_mb": 19, "peak_range_mb": [19, 20], "seconds": 10.13, "seconds_range": [10.11, 10.34], "answer": {"fare": 96436123.29}}
+{"way": "arrow_batches_tuned", "runs": 5, "baseline_mb": 74, "peak_mb": 133, "peak_range_mb": [131, 134], "seconds": 1.96, "seconds_range": [1.93, 2.0], "answer": {"trips": 7696617, "fare": 96436123.29}}

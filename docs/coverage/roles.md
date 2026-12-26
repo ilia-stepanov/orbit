@@ -75,8 +75,8 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 | 044 | [Sessions, streaks and overlaps](../../iterations/phase-04-analytics-sql/044-sessions-streaks-and-overlaps.md) | Build | 04 · Questions in SQL | 0.70 |
 | 045 | [Time, dates and missing days](../../iterations/phase-04-analytics-sql/045-time-dates-and-missing-days.md) | Build | 04 · Questions in SQL | 0.50 |
 | 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) | Build | 04 · Questions in SQL | 0.48 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.60 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 1.35 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.60 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 1.35 |
 | 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) | Scratch | 12 · Tables built for questions | 0.80 |
 | 129 | [A star schema for the shop](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) | Build | 12 · Tables built for questions | 0.85 |
 | 131 | [One big table or a star?](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) | Lab | 12 · Tables built for questions | 0.45 |
@@ -186,7 +186,7 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 064 | [Can we trust the grader?](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) | Lab | 06 · Prove it works | 1.00 |
 | 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) | Lab | 06 · Prove it works | 0.90 |
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) | Build | 06 · Prove it works | 1.45 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 1.30 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 1.30 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 1.25 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 1.30 |
 | 155 | [Function calling](../../iterations/phase-14-agents/README.md#155--function-calling-) | Build | 14 · From chat to agent | 0.75 |
@@ -285,8 +285,8 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.30 |
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.58 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.34 |
-| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.29 |
-| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
+| 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.29 |
+| 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.42 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.35 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.75 |

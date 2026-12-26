@@ -66,7 +66,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 54 | Dot Product of Two Sparse Vectors | 8% | [520](../../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) |
 | 55 | Reservoir sampling | 8% | [209](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) |
 | 56 | Heavy hitters в потоке (count-min sketch) | 6% | [528](../../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
-| 57 | Лог 10 ГБ: топ-10 URL при ограниченной памяти | 6% (RU 12%) | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
+| 57 | Лог 10 ГБ: топ-10 URL при ограниченной памяти | 6% (RU 12%) | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
 | 58 | Скользящие статистики по потоку | 6% | [208](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) |
 | 59 | Interval List Intersections | 6% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 60 | Alien Dictionary | 4% | [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
@@ -75,7 +75,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 63 | Битовые операции (single number, count bits) | 4% | [520](../../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) |
 | 64 | Корректный binary search с граничными случаями | 6% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
 | 65 | Оцените time/space сложность решения | 70% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md), [024](../../iterations/phase-02-first-model/024-how-fast-is-your-code.md) |
-| 66 | Напишите тесты и edge cases к своему коду | 45% | [025](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md), [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) |
+| 66 | Напишите тесты и edge cases к своему коду | 45% | [025](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md), [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 67 | AI-assisted: починить падающие тесты в незнакомом многофайловом репо | 20% (Meta 50%) | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 68 | AI-assisted: добавить фичу в существующий код с ассистентом | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 69 | Code review: найти баги в данном коде | 15% | [126](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) |
@@ -552,18 +552,18 @@ Questions 456–470. In one interview loop you can expect about 1.1 of them.
 | 456 | Оконные функции SQL | 12% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md), [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
 | 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
-| 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-), [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
+| 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md), [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
 | 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |
-| 461 | Мутабельные дефолты, ссылки, copy | 8% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
-| 462 | Декораторы, контекст-менеджеры | 6% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
-| 463 | Производительность pandas groupby/merge | 6% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
-| 464 | Структуры данных для больших объёмов в памяти | 5% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
-| 465 | Данные не влезают в память | 8% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
+| 461 | Мутабельные дефолты, ссылки, copy | 8% | [090](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) |
+| 462 | Декораторы, контекст-менеджеры | 6% | [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
+| 463 | Производительность pandas groupby/merge | 6% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
+| 464 | Структуры данных для больших объёмов в памяти | 5% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
+| 465 | Данные не влезают в память | 8% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 466 | Дедупликация в масштабе | 5% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [317](../../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) |
-| 467 | Чистый, типизированный, протестированный Python | 6% | [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline), [116](../../iterations/phase-11-ship-the-first-model/README.md#116--python-that-other-people-can-read) |
+| 467 | Чистый, типизированный, протестированный Python | 6% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md), [116](../../iterations/phase-11-ship-the-first-model/README.md#116--python-that-other-people-can-read) |
 | 468 | NumPy: broadcasting, views | 6% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md), [051](../../iterations/phase-05-numbers-and-gradients/051-broadcasting-math-without-loops.md) |
 | 469 | Spark vs pandas, партиции, перекос | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-), [589](../../iterations/phase-47-feature-platform/README.md#589--features-with-spark) |
-| 470 | Идемпотентный пайплайн без дублей | 5% | [085](../../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) |
+| 470 | Идемпотентный пайплайн без дублей | 5% | [085](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) |
 
 ## ML P14: Behavioral questions, leadership and the project deep dive
 
@@ -579,7 +579,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
 | 477 | Как вы сузили неопределённую задачу | 25% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 478 | Менторинг | 25% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
-| 479 | Приоритизация при жёстком дедлайне | 20% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 479 | Приоритизация при жёстком дедлайне | 20% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 480 | Решение при неполных данных | 15% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |
 | 481 | Почему наша компания/миссия | 45% (Labs 80%) | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
 | 482 | Как вы используете AI-инструменты | 15% (Meta 35%) | [027](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) |
@@ -600,4 +600,4 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 497 | Технический долг / миграция, которую вели | 10% | [629](../../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-), [641](../../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration) |
 | 498 | Платформа/абстракция, которой пользуются другие команды | 8% (staff 25%) | [642](../../iterations/phase-52-scale/README.md#642--a-platform-that-others-use) |
 | 499 | Найм и интервьюирование | 6% | [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
-| 500 | Ваши вопросы интервьюеру, карьерные цели | 30% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [666](../../iterations/phase-55-stories/README.md#666--why-us), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 500 | Ваши вопросы интервьюеру, карьерные цели | 30% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [666](../../iterations/phase-55-stories/README.md#666--why-us), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |

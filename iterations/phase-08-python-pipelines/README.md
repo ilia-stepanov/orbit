@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 081 · A small pipeline: read, check, write
+### 081 · [A small pipeline: read, check, write](081-a-small-pipeline-read-check-write.md)
 
 `Build` · Write the smallest useful pipeline: read a file of orders, reject the rows that break the rules (a negative price, a missing date), write the good rows, and keep a log of what happened.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 153 (15%), 165 (10%)
 
-### 082 · Get data from an API ★
+### 082 · [Get data from an API](082-get-data-from-an-api.md) ★
 
 `Build` · Much data comes from other companies' services, page by page. A small service on your own server plays that part and hands out the newest orders. Fetch all the pages, slow down when the service says 'too many requests', keep the password out of the code, and flatten the nested answer into a table.
 
@@ -34,16 +34,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 148 (20%), 156 (15%), 314 (5%)
 
-### 083 · Files bigger than memory ★
+### 083 · [Files bigger than memory](083-files-bigger-than-memory.md) ★
 
 `Build` · Orbit starts a taxi service, and its first month of rides arrives as one file (real taxi trips from New York stand in for Orbit's rides). The file is larger than the memory you allow yourself. Read it piece by piece instead of all at once, and still compute a total, a moving average and a top ten.
 
 - **New words:** Python generator, iterator, lazy evaluation, streaming, chunk, memory footprint, external sort, merge of sorted streams
 - **Interview question:** How do you process a file that does not fit in memory?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md).
 - **Question bank:** [DE](../../docs/coverage/de.md) 151 (20%), 152 (15%), 155 (15%), 157 (10%) · [ML](../../docs/coverage/ml.md) 57 (6%), 459 (10%), 464 (5%), 465 (8%)
 
-### 084 · Test the pipeline
+### 084 · [Test the pipeline](084-test-the-pipeline.md)
 
 `Build` · A test is a small program that checks another program. Write tests for the pipeline's rules, including the strange inputs: an empty file, a repeated row, a date in the wrong format.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it).
 - **Question bank:** [DE](../../docs/coverage/de.md) 164 (10%), 312 (15%) · [ML](../../docs/coverage/ml.md) 66 (45%), 467 (6%)
 
-### 085 · Idempotency: safe to run twice
+### 085 · [Idempotency: safe to run twice](085-idempotency-safe-to-run-twice.md)
 
 `Build` · The job crashed halfway and somebody ran it again. Now some orders are in the table twice. Rebuild the job so that running it two, three or ten times leaves exactly the same result as running it once.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 253 (25%) · [ML](../../docs/coverage/ml.md) 470 (5%)
 
-### 086 · File formats
+### 086 · [File formats](086-file-formats.md)
 
 `Lab` · Save the same table as CSV, JSON, Avro and Parquet. Compare the size of each file and the time it takes to read one column. Find out which formats can be cut into pieces and read in parallel.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: DE 232 (20%), DE 233 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 232 (20%), 233 (5%)
 
-### 087 · Inside a Parquet file
+### 087 · [Inside a Parquet file](087-inside-a-parquet-file.md)
 
 `Scratch` · Open a Parquet file and look at its parts. It stores a small summary next to every block of data, and that is how a query can skip most of the file without reading it.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 202 (10%), DE 436 (10%), DE 176 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 176 (5%), 202 (10%), 436 (10%)
 
-### 088 · Row store or column store?
+### 088 · [Row store or column store?](088-row-store-or-column-store.md)
 
 `Evolve` · Ask PostgreSQL to add up a year of orders: it reads every whole row. Ask DuckDB to do the same on a Parquet file: it reads one column. Measure both, then let the nightly pipeline answer its heavy reporting questions in the faster place, and leave the shop's live data where it is.
 
@@ -89,7 +89,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 48 (10%), 288 (10%)
 
-### 089 · pandas, Polars and DuckDB
+### 089 · [pandas, Polars and DuckDB](089-pandas-polars-and-duckdb.md)
 
 `Lab` · Solve the same task with three popular tools for tables in Python, and compare the time and the memory each one needs. Make a slow pandas version fast: drop the loop over rows and choose better column types. Then write a join of two small tables by hand, to see what the tools do for you.
 
@@ -98,7 +98,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Join algorithms by hand](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand).
 - **Question bank:** [DE](../../docs/coverage/de.md) 154 (15%), 174 (10%), 175 (5%), 178 (<5%) · [AI](../../docs/coverage/ai.md) 429 (20%) · [ML](../../docs/coverage/ml.md) 463 (6%)
 
-### 090 · Python traps that interviewers love
+### 090 · [Python traps that interviewers love](090-python-traps-that-interviewers-love.md)
 
 `Scratch` · Four short programs that print something surprising: a list used as a default value, two names for one object, a copy that is not a copy, and a sort by two fields at once that comes out in the wrong order. Predict each result before you run it, then explain it.
 
@@ -107,7 +107,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 159 (10%), ML 461 (8%), DE 162 (5%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 159 (10%), 162 (5%) · [ML](../../docs/coverage/ml.md) 461 (8%)
 
-### 091 · Generators, decorators and context managers
+### 091 · [Generators, decorators and context managers](091-generators-decorators-and-context-managers.md)
 
 `Scratch` · Three Python tools that data and machine learning code use all the time. You used the first one, a generator, in 'Files bigger than memory': now look at how it works inside, and write one that feeds data in batches. Then write a decorator that times any function, and a context manager that always cleans up after itself.
 
@@ -116,7 +116,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 427 (15%), DE 161 (10%), ML 462 (6%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 161 (10%) · [AI](../../docs/coverage/ai.md) 427 (15%) · [ML](../../docs/coverage/ml.md) 459 (10%), 462 (6%)
 
-### 092 · Run it every night: cron
+### 092 · [Run it every night: cron](092-run-it-every-night-cron.md)
 
 `Build` · Tell the server to run the pipeline at two o'clock every night using cron, the oldest scheduler there is. Then write down everything that goes wrong: nobody is told about a failure, a late file is missed, and two runs can overlap.
 
@@ -126,7 +126,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 185 (5%), 263 (10%)
 
-### 093 · Review: a daily batch pipeline ★
+### 093 · [Review: a daily batch pipeline](093-review-a-daily-batch-pipeline.md) ★
 
 `Review` · A quiz on the whole phase, then a design exercise on paper: a pipeline that copies data from an API and a database into storage every day. Practice the first five questions to ask before designing anything. Then two interview habits: a story about a tight deadline, and your own questions for the interviewer.
 

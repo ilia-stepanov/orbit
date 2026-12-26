@@ -57,7 +57,7 @@ Questions 1–70. In one interview loop you can expect about 11.1 of them.
 | 45 | Ранжирование без RANK() | 10% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) |
 | 46 | APPROX_COUNT_DISTINCT (HLL) | 10% | [528](../../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast) |
 | 47 | Почему не работает partition pruning | 10% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
-| 48 | OLTP vs OLAP, row vs columnar | 10% | [088](../../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store) |
+| 48 | OLTP vs OLAP, row vs columnar | 10% | [088](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md) |
 | 49 | Isolation levels | 10% | [015](../../iterations/phase-01-sql-basics/015-transactions-and-isolation.md), [524](../../iterations/phase-42-database-internals/README.md#524--the-write-ahead-log) |
 | 50 | 1NF–3NF; когда денормализовать | 10% | [014](../../iterations/phase-01-sql-basics/014-keys-and-normal-forms.md) |
 | 51 | N-я покупка; время между 1-й и 2-й | 10% | [040](../../iterations/phase-04-analytics-sql/040-window-functions-comparing-rows-in-time.md) |
@@ -89,24 +89,24 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 |---|---|---|---|
 | 146 | Разбор логов, агрегация через dict | 35% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 147 | Top-K частых (Counter, heap) | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
-| 148 | Flatten вложенного JSON | 20% | [082](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) |
+| 148 | Flatten вложенного JSON | 20% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
 | 149 | Merge intervals | 15% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 150 | Two-sum / hash map | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
-| 151 | Файл больше памяти: генераторы | 20% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
-| 152 | Слить два отсортированных потока | 15% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
-| 153 | Mini-ETL: CSV→validate→write | 15% | [081](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) |
-| 154 | pandas: groupby/merge/pivot | 15% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
-| 155 | Генераторы vs списки | 15% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
-| 156 | API: пагинация, retries, backoff | 15% | [082](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) |
-| 157 | Moving average по потоку | 10% | [083](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) |
+| 151 | Файл больше памяти: генераторы | 20% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
+| 152 | Слить два отсортированных потока | 15% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
+| 153 | Mini-ETL: CSV→validate→write | 15% | [081](../../iterations/phase-08-python-pipelines/081-a-small-pipeline-read-check-write.md) |
+| 154 | pandas: groupby/merge/pivot | 15% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
+| 155 | Генераторы vs списки | 15% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
+| 156 | API: пагинация, retries, backoff | 15% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
+| 157 | Moving average по потоку | 10% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 158 | Скобки, stack | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
-| 159 | Сортировка по нескольким ключам | 10% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
+| 159 | Сортировка по нескольким ключам | 10% | [090](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) |
 | 160 | Big-O; сложность dict/list | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
-| 161 | Decorators, context managers | 10% | [091](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) |
-| 162 | Mutable defaults; deep copy | 5% | [090](../../iterations/phase-08-python-pipelines/README.md#090--python-traps-that-interviewers-love) |
+| 161 | Decorators, context managers | 10% | [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
+| 162 | Mutable defaults; deep copy | 5% | [090](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) |
 | 163 | GIL: threads vs processes vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
-| 164 | pytest для трансформации | 10% | [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) |
-| 165 | Исключения и логирование | 10% | [081](../../iterations/phase-08-python-pipelines/README.md#081--a-small-pipeline-read-check-write) |
+| 164 | pytest для трансформации | 10% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
+| 165 | Исключения и логирование | 10% | [081](../../iterations/phase-08-python-pipelines/081-a-small-pipeline-read-check-write.md) |
 | 166 | Sessionize на Python | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 167 | LRU cache | 5% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
 | 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
@@ -115,18 +115,18 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 171 | Binary search | 5% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
 | 172 | Top-K на потоке | 5% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 173 | Token bucket | <5% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
-| 174 | Hash join списков dict | 10% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb), [525](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) |
-| 175 | GROUP BY без pandas | 5% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
-| 176 | pyarrow/Parquet, dtypes | 5% | [087](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) |
+| 174 | Hash join списков dict | 10% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md), [525](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) |
+| 175 | GROUP BY без pandas | 5% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
+| 176 | pyarrow/Parquet, dtypes | 5% | [087](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) |
 | 177 | pydantic/dataclasses для схем | 5% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
-| 178 | Память pandas; polars | <5% | [089](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) |
+| 178 | Память pandas; polars | <5% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
 | 179 | Простой DAG executor | 5% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
 | 180 | Обход дерева (наследование) | <5% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
 | 181 | Consistent hashing | <5% | [573](../../iterations/phase-46-backend-systems/README.md#573--from-our-own-store-to-redis) |
 | 182 | AI-раунд: multi-file код с ассистентом | 5% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 183 | Scala для Spark | <5% | [264](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) |
 | 184 | uv/poetry, Docker | <5% | [000](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md), [010](../../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) |
-| 185 | Bash: grep, cron | 5% | [092](../../iterations/phase-08-python-pipelines/README.md#092--run-it-every-night-cron) |
+| 185 | Bash: grep, cron | 5% | [092](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) |
 
 ## DE P3: Data modeling
 
@@ -212,7 +212,7 @@ Questions 186–240. In one interview loop you can expect about 5.6 of them.
 | 199 | Память executor; OOM | 15% | [270](../../iterations/phase-23-spark/README.md#270--memory-spills-and-crashes-) |
 | 200 | shuffle.partitions | 10% | [266](../../iterations/phase-23-spark/README.md#266--the-shuffle-) |
 | 201 | Driver vs executor, deploy modes | 10% | [264](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) |
-| 202 | Pushdown и pruning в Parquet | 10% | [087](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) |
+| 202 | Pushdown и pruning в Parquet | 10% | [087](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) |
 | 203 | Join 1TB × 1TB | 10% | [267](../../iterations/phase-23-spark/README.md#267--joins-in-spark-) |
 | 204 | UDF vs built-in; pandas UDF | 10% | [269](../../iterations/phase-23-spark/README.md#269--the-optimizer-and-why-your-own-functions-are-slow-) |
 | 205 | Window в PySpark | 10% | [269](../../iterations/phase-23-spark/README.md#269--the-optimizer-and-why-your-own-functions-are-slow-) |
@@ -242,8 +242,8 @@ Questions 186–240. In one interview loop you can expect about 5.6 of them.
 | 229 | FetchFailed: причины | 5% | [266](../../iterations/phase-23-spark/README.md#266--the-shuffle-) |
 | 230 | GC tuning | <5% | [270](../../iterations/phase-23-spark/README.md#270--memory-spills-and-crashes-) |
 | 231 | Data locality | <5% | [271](../../iterations/phase-23-spark/README.md#271--caching-and-recovering-from-failure) |
-| 232 | Parquet vs ORC vs Avro vs JSON vs CSV | 20% | [086](../../iterations/phase-08-python-pipelines/README.md#086--file-formats) |
-| 233 | Кодеки, splittability | 5% | [086](../../iterations/phase-08-python-pipelines/README.md#086--file-formats) |
+| 232 | Parquet vs ORC vs Avro vs JSON vs CSV | 20% | [086](../../iterations/phase-08-python-pipelines/086-file-formats.md) |
+| 233 | Кодеки, splittability | 5% | [086](../../iterations/phase-08-python-pipelines/086-file-formats.md) |
 | 234 | Spark vs Trino vs Flink batch | 5% | [275](../../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all) |
 | 235 | DuckDB/Polars vs Spark | 5% | [275](../../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all) |
 | 236 | MapReduce | <5% | [263](../../iterations/phase-23-spark/README.md#263--mapreduce-from-scratch) |
@@ -320,7 +320,7 @@ Questions 426–465. In one interview loop you can expect about 2.3 of them.
 | 433 | MoR vs CoW | 5% | [221](../../iterations/phase-19-lakehouse/README.md#221--updates-and-deletes-two-strategies) |
 | 434 | Optimistic concurrency | 5% | [215](../../iterations/phase-19-lakehouse/README.md#215--iceberg-tables-safe-changes-on-plain-files) |
 | 435 | Z-order, liquid clustering | 5% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
-| 436 | Внутри Parquet | 10% | [087](../../iterations/phase-08-python-pipelines/README.md#087--inside-a-parquet-file) |
+| 436 | Внутри Parquet | 10% | [087](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) |
 | 437 | Каталоги: HMS, REST, Polaris | 5% | [215](../../iterations/phase-19-lakehouse/README.md#215--iceberg-tables-safe-changes-on-plain-files) |
 | 438 | Hive → Iceberg | 5% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
 | 439 | Deletion vectors v3 | <5% | [221](../../iterations/phase-19-lakehouse/README.md#221--updates-and-deletes-two-strategies) |
@@ -373,9 +373,9 @@ Questions 296–335. In one interview loop you can expect about 3.2 of them.
 | 309 | dbt tests, contracts | 10% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
 | 310 | dbt snapshots | 10% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
 | 311 | CI/CD для данных, slim CI | 15% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
-| 312 | Unit/integration/data тесты | 15% | [084](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) |
+| 312 | Unit/integration/data тесты | 15% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 313 | Airflow vs Dagster vs Prefect | 10% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) |
-| 314 | Секреты | 5% | [082](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) |
+| 314 | Секреты | 5% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
 | 315 | Pools, concurrency | 5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
 | 316 | Trigger rules | 5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
 | 317 | Падение в 3 ночи: runbook | 10% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
@@ -456,9 +456,9 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 251 | Daily batch ETL из API/DB в lake | 25% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
+| 251 | Daily batch ETL из API/DB в lake | 25% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
 | 252 | Clickstream 100K ev/s, доступно через 5 мин | 25% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
-| 253 | Идемпотентность pipelines | 25% | [085](../../iterations/phase-08-python-pipelines/README.md#085--idempotency-safe-to-run-twice) |
+| 253 | Идемпотентность pipelines | 25% | [085](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) |
 | 254 | Backfill за 90 дней без дублей | 20% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
 | 255 | Batch vs streaming; Lambda vs Kappa | 20% | [454](../../iterations/phase-37-stream-processing-cdc/README.md#454--lambda-then-kappa) |
 | 256 | Late data в incremental batch | 20% | [172](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) |
@@ -468,7 +468,7 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 | 260 | Data platform v1 за 90 дней | 10% | [630](../../iterations/phase-51-platform-at-scale/README.md#630--a-platform-in-ninety-days) |
 | 261 | Ride-sharing события, surge | 10% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
 | 262 | Атрибуция рекламы | 10% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
-| 263 | Нерегулярные CSV по SFTP | 10% | [092](../../iterations/phase-08-python-pipelines/README.md#092--run-it-every-night-cron) |
+| 263 | Нерегулярные CSV по SFTP | 10% | [092](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) |
 | 264 | Upstream сменил схему без предупреждения | 15% | [315](../../iterations/phase-27-data-quality-governance/README.md#315--data-contracts-) |
 | 265 | Dedup событий на масштабе | 10% | [447](../../iterations/phase-37-stream-processing-cdc/README.md#447--remove-duplicates-from-a-stream) |
 | 266 | 10B событий в день: оценки | 10% | [622](../../iterations/phase-51-platform-at-scale/README.md#622--drill-estimates-on-paper) |
@@ -491,9 +491,9 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 | 283 | Счётчики на пользователя | 5% | [455](../../iterations/phase-37-stream-processing-cdc/README.md#455--answers-in-under-a-second-a-serving-store) |
 | 284 | Сверка заказов и платежей | 5% | [317](../../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) |
 | 285 | Geo-pipeline ETA | <5% | [628](../../iterations/phase-51-platform-at-scale/README.md#628--places-on-a-map) |
-| 286 | Первые вопросы: SLA, freshness, volume | 20% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) |
+| 286 | Первые вопросы: SLA, freshness, volume | 20% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |
 | 287 | Exactly-once: replay + idempotent sink | 15% | [395](../../iterations/phase-33-kafka/README.md#395--delivered-once-twice-or-never-) |
-| 288 | Row vs columnar vs KV vs OLAP | 10% | [088](../../iterations/phase-08-python-pipelines/README.md#088--row-store-or-column-store), [523](../../iterations/phase-42-database-internals/README.md#523--lsm-trees-built-for-writing) |
+| 288 | Row vs columnar vs KV vs OLAP | 10% | [088](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md), [523](../../iterations/phase-42-database-internals/README.md#523--lsm-trees-built-for-writing) |
 | 289 | Партиции таблиц на несколько TB | 10% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
 | 290 | Hot keys/partitions | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) |
 | 291 | DR, replay из raw-слоя | 10% | [623](../../iterations/phase-51-platform-at-scale/README.md#623--recovering-from-disaster) |
@@ -546,7 +546,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
 | 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 131 | Провал и выводы | 35% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
-| 132 | Дедлайн, приоритизация | 30% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) |
+| 132 | Дедлайн, приоритизация | 30% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |
 | 133 | Неясные требования | 30% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
 | 134 | DQ-проблема дошла до бизнеса | 25% | [318](../../iterations/phase-27-data-quality-governance/README.md#318--freshness-promises-and-unusual-numbers-) |
 | 135 | Влияние без власти | 25% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
@@ -557,7 +557,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 140 | Подняли стандарты | 15% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 141 | Отказ стейкхолдеру | 10% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 142 | Результат при малых ресурсах | 10% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
-| 143 | Ваши вопросы к нам | 60% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 143 | Ваши вопросы к нам | 60% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 144 | Зарплата, notice period | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 145 | Объяснить нетехническому человеку | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 241 | Самая крупная система: объёмы, SLA | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
