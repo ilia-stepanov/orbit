@@ -30,7 +30,7 @@ ask = "What are the shapes of the result when you multiply two matrices, and wha
 [[iteration]]
 title = "Broadcasting: math without loops"
 type = "Scratch"
-do = "Compute the distance between every pair of 5,000 points. The loop takes a minute, the NumPy version a fraction of a second. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory."
+do = "Compute the distance between every pair of 5,000 points. The double loop takes many seconds, the NumPy version a small part of that. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory."
 terms = "vectorization, broadcasting, axis, view and copy, pairwise distance, memory layout"
 ask = "Rewrite this double loop as one NumPy expression."
 bank = "ML 104 468"

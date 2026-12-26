@@ -1,0 +1,56 @@
+Products with all three sizes: 32,949 (left out for a missing size: 2)
+Different size vectors among them: 10,476
+
+The product: 3fd04b238d42b022434a07519d30a354 (furniture_decor), row 8314
+  sizes [length, height, width] = [30, 10, 27] cm
+  other products with exactly these sizes: 0
+  L1 norm (sum of the sides):   67.0 cm
+  L2 norm (the diagonal):       41.6 cm
+  max norm (the longest side):  30.0 cm
+Over all products (smallest / median / largest):
+  L1     20.0 /   62.0 /  234.0 cm
+  L2     11.7 /   37.9 /  152.0 cm
+  max     8.0 /   28.0 /  118.0 cm
+Angle from the product to every other product: smallest 0.35, median 14.2, largest 65.7 degrees
+
+Top 10 by cosine (same proportions); the loop of scratch gives the same ten rows:
+  row  6770   45x15x41 cm  angle  0.35 deg  distance  21.1 cm  cosine 0.999982  bed_bath_table
+  row  1423   45x15x40 cm  angle  0.35 deg  distance  20.5 cm  cosine 0.999981  baby
+  row  6580    18x6x16 cm  angle  0.35 deg  distance  16.8 cm  cosine 0.999981  auto
+  row  8372   90x30x80 cm  angle  0.35 deg  distance  82.5 cm  cosine 0.999981  housewares
+  row 18868    18x6x16 cm  angle  0.35 deg  distance  16.8 cm  cosine 0.999981  audio
+  row 20421   45x15x40 cm  angle  0.35 deg  distance  20.5 cm  cosine 0.999981  toys
+  row 22410    18x6x16 cm  angle  0.35 deg  distance  16.8 cm  cosine 0.999981  computers_accessories
+  row 23907   45x15x40 cm  angle  0.35 deg  distance  20.5 cm  cosine 0.999981  agro_industry_and_commerce
+  row 30932    18x6x16 cm  angle  0.35 deg  distance  16.8 cm  cosine 0.999981  perfumery
+  row 25357   43x14x39 cm  angle  0.42 deg  distance  18.1 cm  cosine 0.999974  garden_tools
+  products left out with exactly the 10th score: 0
+
+Top 10 by euclidean (same size); the loop of scratch gives the same ten rows:
+  row 11934   30x10x26 cm  angle  1.06 deg  distance   1.0 cm  cosine 0.999827  telephony
+  row 18010   30x10x28 cm  angle  1.03 deg  distance   1.0 cm  cosine 0.999838  baby
+  row 20976    30x9x27 cm  angle  1.35 deg  distance   1.0 cm  cosine 0.999724  garden_tools
+  row 28501   30x10x28 cm  angle  1.03 deg  distance   1.0 cm  cosine 0.999838  fashion_male_clothing
+  row   777    30x9x28 cm  angle  1.85 deg  distance   1.4 cm  cosine 0.999481  bed_bath_table
+  row 14121   30x11x26 cm  angle  1.88 deg  distance   1.4 cm  cosine 0.999460  fixed_telephony
+  row 22856   31x10x26 cm  angle  1.94 deg  distance   1.4 cm  cosine 0.999426  toys
+  row 30979    30x9x28 cm  angle  1.85 deg  distance   1.4 cm  cosine 0.999481  bed_bath_table
+  row   849   31x11x26 cm  angle  2.33 deg  distance   1.7 cm  cosine 0.999174  furniture_decor
+  row  2622   31x11x26 cm  angle  2.33 deg  distance   1.7 cm  cosine 0.999174  furniture_decor
+  products left out with exactly the 10th score: 25
+
+Timing the ten best by cosine among 32,949 products (median of repeats):
+  the product itself comes first: True
+  plain loop and argsort, same rows in the same order: True
+  scratch top_k and argsort, same order: True
+  argpartition and argsort: same rows True, same order False, same scores in order True
+  plain Python loop on lists              44.9 ms   (7 repeats)
+  scratch top_k_loop (NumPy per row)       333 ms   (3 repeats)
+  NumPy, one line with argsort            3.29 ms   (21 repeats)
+  NumPy with argpartition                 1.21 ms   (21 repeats)
+  scratch top_k                           1.25 ms   (21 repeats)
+  the plain loop takes 37 times as long as NumPy with argpartition
+
+One million random scores (seed 49), the ten best (median of 11):
+  np.argsort, then the first ten:      50.7 ms
+  np.argpartition, then the first ten: 7.34 ms
