@@ -726,7 +726,7 @@ The two sources with their own extract rules; raw kept per day; checks with the 
 ---
 
 <!-- nav:start -->
-**Previous:** [092 · Run it every night: cron](092-run-it-every-night-cron.md) · **Next:** *Precision and recall* (planned) · [Phase 08: The first pipeline](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [092 · Run it every night: cron](092-run-it-every-night-cron.md) · **Next:** [094 · Precision and recall](../phase-09-measuring-models/094-precision-and-recall.md) · [Phase 08: The first pipeline](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *You ask a question in plain English and get back a table.* (Text-to-SQL, version one, in 15 iterations)
 <!-- nav:end -->

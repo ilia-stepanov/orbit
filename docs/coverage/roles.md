@@ -287,9 +287,9 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.34 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.29 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.50 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.42 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.35 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.75 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.42 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.35 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.75 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.29 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.30 |

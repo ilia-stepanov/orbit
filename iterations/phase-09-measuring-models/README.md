@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 094 · Precision and recall ★
+### 094 · [Precision and recall](094-precision-and-recall.md) ★
 
 `Scratch` · Sort every prediction into one of four boxes: caught, missed, false alarm, correctly ignored. From the four counts build the scores that matter when one class is rare, and see why a single number hides which kind of mistake the model makes.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 120 (30%), AI 295 (25%), ML 94 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 295 (25%) · [ML](../../docs/coverage/ml.md) 94 (12%), 120 (30%)
 
-### 095 · The threshold is a business decision
+### 095 · [The threshold is a business decision](095-the-threshold-is-a-business-decision.md)
 
 `Lab` · A model gives a probability, and somebody must choose the line above which you act. Take the late-delivery model: a late parcel that nobody warned about costs far more than a warning that was not needed. Put prices on the four boxes and find the threshold that costs least.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 164 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 164 (8%)
 
-### 096 · ROC-AUC by hand
+### 096 · [ROC-AUC by hand](096-roc-auc-by-hand.md)
 
 `Scratch` · One number that judges the model at every threshold at once. Compute it from a list of scores without any library, in two ways, and learn its plain meaning: the chance that a random late order gets a higher score than a random on-time one.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 93 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 93 (12%)
 
-### 097 · ROC or precision-recall? ★
+### 097 · [ROC or precision-recall?](097-roc-or-precision-recall.md) ★
 
 `Lab` · Orbit Pay handles card payments, and only about one in six hundred is a fraud. Load the public set of card payments that plays this part and train one plain model on it. Watch ROC-AUC look close to perfect, and see how much lower the precision-recall curve is: it tells the truth about the rare frauds.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 121 (25%), AI 309 (10%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 309 (10%) · [ML](../../docs/coverage/ml.md) 121 (25%)
 
-### 098 · Rare classes ★
+### 098 · [Rare classes](098-rare-classes.md) ★
 
 `Lab` · Train on the fraud data three ways: as it is, with the rare class weighted up, and with the data resampled. Compare what each does to the scores and to the probabilities, and find out that moving the threshold is often all you needed.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 119 (35%), AI 301 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 301 (12%) · [ML](../../docs/coverage/ml.md) 119 (35%)
 
-### 099 · Is 70% really 70%? Calibration
+### 099 · [Is 70% really 70%? Calibration](099-is-70-really-70-calibration.md)
 
 `Scratch` · Take all orders that the model gave a 70% chance of being late: were seven in ten really late? Draw the picture that shows it, repair a model that is too sure of itself in two ways, and see why money depends on this in advertising.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 139 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 139 (15%)
 
-### 100 · An honest exam: validation ★
+### 100 · [An honest exam: validation](100-an-honest-exam-validation.md) ★
 
 `Lab` · How you split the data decides whether your score means anything. Compare a random split, a split by time and a split by seller on the same model, and watch the 'best' score turn out to be the one that cheats.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 123 (25%), AI 300 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 300 (12%) · [ML](../../docs/coverage/ml.md) 123 (25%)
 
-### 101 · Leakage: when the answer hides in the data ★
+### 101 · [Leakage: when the answer hides in the data](101-leakage-when-the-answer-hides-in-the-data.md) ★
 
 `Lab` · Three leaks are planted in a dataset: a column filled in after the event, statistics computed before the split, and the same customer on both sides. The scores look wonderful. Find all three with a fixed set of checks.
 
@@ -88,7 +88,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 122 (25%), AI 297 (12%), DE 478 (5%).
 - **Question bank:** [DE](../../docs/coverage/de.md) 478 (5%) · [AI](../../docs/coverage/ai.md) 297 (12%) · [ML](../../docs/coverage/ml.md) 122 (25%)
 
-### 102 · Overfitting, bias and variance ★
+### 102 · [Overfitting, bias and variance](102-overfitting-bias-and-variance.md) ★
 
 `Lab` · Make a model too simple, then too flexible, and draw both learning curves. Learn to read from two numbers, the training score and the validation score, what is wrong and what to try next.
 
@@ -97,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: ML 116 (40%), ML 117 (35%), AI 294 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 294 (20%) · [ML](../../docs/coverage/ml.md) 116 (40%), 117 (35%)
 
-### 103 · Drill: binary search without mistakes ★
+### 103 · [Drill: binary search without mistakes](103-drill-binary-search-without-mistakes.md) ★
 
 `Drill` · Everybody knows binary search and most people get the edges wrong. Write it so that it is correct by construction, then use the same idea where nothing looks sorted: a peak in a list, a rotated list, the smallest threshold that meets a target.
 
@@ -106,7 +106,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 441 (15%), ML 30 (8%), ML 31 (7%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 171 (5%) · [AI](../../docs/coverage/ai.md) 441 (15%) · [ML](../../docs/coverage/ml.md) 30 (8%), 31 (7%), 64 (6%)
 
-### 104 · Drill: metrics from a blank file
+### 104 · [Drill: metrics from a blank file](104-drill-metrics-from-a-blank-file.md)
 
 `Drill` · Against the clock and without notes: precision, recall and F1 at a threshold, the best threshold for a cost, and ROC-AUC from scores. Then the follow-up question: how does each behave when the classes are very unequal?
 
@@ -114,7 +114,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Write a function that returns precision, recall and F1 for a given threshold.
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
-### 105 · Review: measuring models
+### 105 · [Review: measuring models](105-review-measuring-models.md)
 
 `Review` · A quiz on the whole phase and a mock round of rapid questions on metrics. Then look past the score: does the model still work on slightly different data, and does it know when it does not know?
 

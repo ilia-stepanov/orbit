@@ -36,10 +36,10 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 076 | [Likelihood and priors](../iterations/phase-07-linear-models/076-likelihood-and-priors.md) | Scratch | low | ML 143 (8%) |
 | 079 | [Drill: logistic regression from a blank file](../iterations/phase-07-linear-models/079-drill-logistic-regression-from-a-blank-file.md) | Drill | none | nothing |
 | 080 | [Review: linear models](../iterations/phase-07-linear-models/080-review-linear-models.md) | Review | none | nothing |
-| 095 | [The threshold is a business decision](../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) | Lab | low | ML 164 (8%) |
-| 096 | [ROC-AUC by hand](../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) | Scratch | low | ML 93 (12%) |
-| 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/README.md#104--drill-metrics-from-a-blank-file) | Drill | none | nothing |
-| 105 | [Review: measuring models](../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) | Review | low | ML 200 (8%) |
+| 095 | [The threshold is a business decision](../iterations/phase-09-measuring-models/095-the-threshold-is-a-business-decision.md) | Lab | low | ML 164 (8%) |
+| 096 | [ROC-AUC by hand](../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) | Scratch | low | ML 93 (12%) |
+| 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/104-drill-metrics-from-a-blank-file.md) | Drill | none | nothing |
+| 105 | [Review: measuring models](../iterations/phase-09-measuring-models/105-review-measuring-models.md) | Review | low | ML 200 (8%) |
 | 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | low | AI 207 (12%) |
 | 124 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) | Lab | none | nothing |
 | 127 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#127--review-ship-the-first-model) | Review | none | nothing |
@@ -376,18 +376,18 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 094 | [Precision and recall](../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 120 (30%), AI 295 (25%), ML 94 (12%). The next hand-written piece of this phase may use what it writes. |
-| 095 | [The threshold is a business decision](../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 164 (8%). |
-| 096 | [ROC-AUC by hand](../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 93 (12%). The next hand-written piece of this phase may use what it writes. |
-| 097 | [ROC or precision-recall?](../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) | Lab | AI, ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 121 (25%), AI 309 (10%). |
-| 098 | [Rare classes](../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 119 (35%), AI 301 (12%). |
-| 099 | [Is 70% really 70%? Calibration](../iterations/phase-09-measuring-models/README.md#099--is-70-really-70-calibration) | Scratch | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 139 (15%). |
-| 100 | [An honest exam: validation](../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) | Lab | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 123 (25%), AI 300 (12%). |
-| 101 | [Leakage: when the answer hides in the data](../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) | Lab | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 122 (25%), AI 297 (12%), DE 478 (5%). |
-| 102 | [Overfitting, bias and variance](../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 116 (40%), ML 117 (35%), AI 294 (20%). |
-| 103 | [Drill: binary search without mistakes](../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 441 (15%), ML 30 (8%), ML 31 (7%) and 2 more. |
-| 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/README.md#104--drill-metrics-from-a-blank-file) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
-| 105 | [Review: measuring models](../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 200 (8%). |
+| 094 | [Precision and recall](../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 120 (30%), AI 295 (25%), ML 94 (12%). The next hand-written piece of this phase may use what it writes. |
+| 095 | [The threshold is a business decision](../iterations/phase-09-measuring-models/095-the-threshold-is-a-business-decision.md) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 164 (8%). |
+| 096 | [ROC-AUC by hand](../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 93 (12%). The next hand-written piece of this phase may use what it writes. |
+| 097 | [ROC or precision-recall?](../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) | Lab | AI, ML | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 121 (25%), AI 309 (10%). |
+| 098 | [Rare classes](../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 119 (35%), AI 301 (12%). |
+| 099 | [Is 70% really 70%? Calibration](../iterations/phase-09-measuring-models/099-is-70-really-70-calibration.md) | Scratch | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 139 (15%). |
+| 100 | [An honest exam: validation](../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) | Lab | AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: ML 123 (25%), AI 300 (12%). |
+| 101 | [Leakage: when the answer hides in the data](../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) | Lab | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 122 (25%), AI 297 (12%), DE 478 (5%). |
+| 102 | [Overfitting, bias and variance](../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: ML 116 (40%), ML 117 (35%), AI 294 (20%). |
+| 103 | [Drill: binary search without mistakes](../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 441 (15%), ML 30 (8%), ML 31 (7%) and 2 more. |
+| 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/104-drill-metrics-from-a-blank-file.md) | Drill | — | none | **Yes**. It is there for understanding: no question of the banks needs it. |
+| 105 | [Review: measuring models](../iterations/phase-09-measuring-models/105-review-measuring-models.md) | Review | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 200 (8%). |
 
 #### [Phase 10: Ask the data](../iterations/phase-10-text-to-sql/README.md)
 

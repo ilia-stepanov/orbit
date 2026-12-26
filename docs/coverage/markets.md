@@ -20,9 +20,9 @@ These 40 iterations carry 34% of the questions you can expect there.
 | 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.55 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.37 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.32 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.68 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.37 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.32 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.68 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.44 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.35 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 0.28 |
@@ -71,7 +71,7 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.44 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.50 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.39 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.39 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
@@ -118,12 +118,12 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.42 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.45 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.43 |
-| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) | Lab | 09 · Is the model any good? | 0.30 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.42 |
-| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) | Lab | 09 · Is the model any good? | 0.30 |
-| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) | Lab | 09 · Is the model any good? | 0.30 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 0.90 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.43 |
+| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) | Lab | 09 · Is the model any good? | 0.30 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.42 |
+| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) | Lab | 09 · Is the model any good? | 0.30 |
+| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) | Lab | 09 · Is the model any good? | 0.30 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.90 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.36 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.36 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.36 |
@@ -164,12 +164,12 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.47 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.35 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.53 |
-| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) | Lab | 09 · Is the model any good? | 0.35 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.49 |
-| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) | Lab | 09 · Is the model any good? | 0.35 |
-| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) | Lab | 09 · Is the model any good? | 0.35 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) | Lab | 09 · Is the model any good? | 1.05 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.53 |
+| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) | Lab | 09 · Is the model any good? | 0.35 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.49 |
+| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) | Lab | 09 · Is the model any good? | 0.35 |
+| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) | Lab | 09 · Is the model any good? | 0.35 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 1.05 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.32 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.50 |
 | 147 | [XGBoost, LightGBM and CatBoost](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) | Lab | 13 · Trees, forests and boosting | 0.35 |

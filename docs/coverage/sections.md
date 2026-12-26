@@ -71,7 +71,7 @@ Questions 146–185. 23 iterations.
 | 090 | [Python traps that interviewers love](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) | Scratch | 08 · The first pipeline | 2 |
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
-| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 1 |
+| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 5 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
@@ -287,7 +287,7 @@ Questions 476–500. 25 iterations.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) ★ | Build | 03 · Ask the documents | 1 |
 | 031 | [Chunking](../../iterations/phase-03-rag-basics/031-chunking.md) ★ | Build | 03 · Ask the documents | 1 |
 | 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
-| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) ★ | Lab | 09 · Is the model any good? | 1 |
+| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | 10 · Ask the data | 1 |
 | 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | 11 · Ship the first model | 1 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
@@ -558,12 +558,12 @@ Questions 266–315. 41 iterations.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) ★ | Build | 03 · Ask the documents | 1 |
 | 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 1 |
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
-| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) ★ | Lab | 09 · Is the model any good? | 1 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) ★ | Scratch | 09 · Is the model any good? | 1 |
+| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 154 | [Review: trees and boosting](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) | Review | 13 · Trees, forests and boosting | 1 |
 | 185 | [Wrong labels](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | 16 · Features and data | 1 |
 | 201 | [Bayes' rule: the medical test](../../iterations/phase-18-statistics/README.md#201--bayes-rule-the-medical-test) | Scratch | 18 · Chance, statistics and the first experiment | 1 |
@@ -682,7 +682,7 @@ Questions 411–450. 31 iterations.
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) ★ | Build | 06 · Prove it works | 1 |
 | 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) | Lab | 08 · The first pipeline | 1 |
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
-| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 1 |
+| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 1 |
@@ -774,7 +774,7 @@ Questions 1–70. 39 iterations.
 | 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) | Drill | 05 · Numbers, vectors and gradients | 1 |
 | 078 | [Drill: two pointers on text](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md) ★ | Drill | 07 · Lines and curves: linear models by hand | 2 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 1 |
-| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 3 |
+| 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 3 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 3 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
 | 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) | Drill | 11 · Ship the first model | 1 |
@@ -821,8 +821,8 @@ Questions 71–115. 44 iterations.
 | 069 | [Linear regression in one formula](../../iterations/phase-07-linear-models/069-linear-regression-in-one-formula.md) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
-| 096 | [ROC-AUC by hand](../../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) | Scratch | 09 · Is the model any good? | 1 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) ★ | Scratch | 09 · Is the model any good? | 1 |
+| 096 | [ROC-AUC by hand](../../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) | Scratch | 09 · Is the model any good? | 1 |
 | 141 | [A decision tree: the best question](../../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | 13 · Trees, forests and boosting | 1 |
 | 145 | [Boosting on stumps](../../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | 13 · Trees, forests and boosting | 1 |
 | 191 | [How vector indexes work](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) ★ | Scratch | 17 · Better search | 1 |
@@ -874,14 +874,14 @@ Questions 116–165. 45 iterations.
 | 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) ★ | Lab | 07 · Lines and curves: linear models by hand | 1 |
 | 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 2 |
 | 076 | [Likelihood and priors](../../iterations/phase-07-linear-models/076-likelihood-and-priors.md) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
-| 095 | [The threshold is a business decision](../../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) | Lab | 09 · Is the model any good? | 1 |
-| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 099 | [Is 70% really 70%? Calibration](../../iterations/phase-09-measuring-models/README.md#099--is-70-really-70-calibration) | Scratch | 09 · Is the model any good? | 1 |
-| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) ★ | Lab | 09 · Is the model any good? | 1 |
-| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) ★ | Lab | 09 · Is the model any good? | 2 |
+| 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) ★ | Scratch | 09 · Is the model any good? | 1 |
+| 095 | [The threshold is a business decision](../../iterations/phase-09-measuring-models/095-the-threshold-is-a-business-decision.md) | Lab | 09 · Is the model any good? | 1 |
+| 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 099 | [Is 70% really 70%? Calibration](../../iterations/phase-09-measuring-models/099-is-70-really-70-calibration.md) | Scratch | 09 · Is the model any good? | 1 |
+| 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
+| 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) ★ | Lab | 09 · Is the model any good? | 2 |
 | 142 | [Grow the tree, then stop it](../../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | 13 · Trees, forests and boosting | 1 |
 | 144 | [A forest of random trees](../../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
@@ -919,7 +919,7 @@ Questions 166–200. 30 iterations.
 |---|---|---|---|---|
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 1 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) ★ | Scratch | 03 · Ask the documents | 1 |
-| 105 | [Review: measuring models](../../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) | Review | 09 · Is the model any good? | 1 |
+| 105 | [Review: measuring models](../../iterations/phase-09-measuring-models/105-review-measuring-models.md) | Review | 09 · Is the model any good? | 1 |
 | 252 | [Backpropagation with pen and paper](../../iterations/phase-22-backprop-and-autograd/README.md#252--backpropagation-with-pen-and-paper-) ★ | Scratch | 22 · Backpropagation and our own autograd | 1 |
 | 254 | [Gradients of matrix multiply and softmax](../../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) | Scratch | 22 · Backpropagation and our own autograd | 1 |
 | 279 | [Optimizers by hand: momentum and Adam](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) ★ | Scratch | 24 · Making deep networks train | 1 |

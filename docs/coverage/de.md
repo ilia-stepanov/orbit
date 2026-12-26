@@ -112,7 +112,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 169 | Пропуски в последовательности | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 170 | Topological sort | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
-| 171 | Binary search | 5% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
+| 171 | Binary search | 5% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 172 | Top-K на потоке | 5% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 173 | Token bucket | <5% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
 | 174 | Hash join списков dict | 10% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md), [525](../../iterations/phase-42-database-internals/README.md#525--join-algorithms-by-hand) |
@@ -510,7 +510,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 |---|---|---|---|
 | 476 | RAG-pipeline end-to-end | 5% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
 | 477 | Feature store, point-in-time | 5% | [583](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) |
-| 478 | Leakage в training data | 5% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
+| 478 | Leakage в training data | 5% | [101](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) |
 | 479 | pgvector vs dedicated; HNSW vs IVF | 5% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
 | 480 | Re-embedding при смене модели | 5% | [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
 | 481 | Поддержка DS: features, данные | 10% | [584](../../iterations/phase-47-feature-platform/README.md#584--the-offline-store) |

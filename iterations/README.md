@@ -94,7 +94,7 @@ Open a phase to see each of its iterations in detail. An iteration whose title i
 | 1 · First steps | [06 · Prove it works](phase-06-evals/README.md) | AI | 059–068 | 10 of 10 |
 | 1 · First steps | [07 · Lines and curves: linear models by hand](phase-07-linear-models/README.md) | ML | 069–080 | 12 of 12 |
 | 2 · First products | [08 · The first pipeline](phase-08-python-pipelines/README.md) | DE | 081–093 | 13 of 13 |
-| 2 · First products | [09 · Is the model any good?](phase-09-measuring-models/README.md) | ML | 094–105 | 0 of 12 |
+| 2 · First products | [09 · Is the model any good?](phase-09-measuring-models/README.md) | ML | 094–105 | 12 of 12 |
 | 2 · First products | [10 · Ask the data](phase-10-text-to-sql/README.md) | AI | 106–115 | 0 of 10 |
 | 2 · First products | [11 · Ship the first model](phase-11-ship-the-first-model/README.md) | Platform | 116–127 | 0 of 12 |
 | 2 · First products | [12 · Tables built for questions](phase-12-data-modeling/README.md) | DE | 128–140 | 0 of 13 |

@@ -39,8 +39,8 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 27 | Basic Calculator II | 8% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) |
 | 28 | Simplify Path | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
 | 29 | Nested List Weight Sum | 5% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) |
-| 30 | Find Peak Element / binary search по ответу | 8% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
-| 31 | Search in Rotated Sorted Array | 7% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
+| 30 | Find Peak Element / binary search по ответу | 8% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
+| 31 | Search in Rotated Sorted Array | 7% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 32 | Find Median from Data Stream | 8% | [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
 | 33 | Sliding Window Maximum/Median | 6% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-), [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
 | 34 | Max Consecutive Ones III | 6% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
@@ -73,7 +73,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 61 | Union-Find: Accounts Merge / компоненты | 6% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [627](../../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution) |
 | 62 | Rotate/Spiral Matrix | 5% | [057](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) |
 | 63 | Битовые операции (single number, count bits) | 4% | [520](../../iterations/phase-41-candidates/README.md#520--drill-sparse-vectors-and-bits) |
-| 64 | Корректный binary search с граничными случаями | 6% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
+| 64 | Корректный binary search с граничными случаями | 6% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 65 | Оцените time/space сложность решения | 70% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md), [024](../../iterations/phase-02-first-model/024-how-fast-is-your-code.md) |
 | 66 | Напишите тесты и edge cases к своему коду | 45% | [025](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md), [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 67 | AI-assisted: починить падающие тесты в незнакомом многофайловом репо | 20% (Meta 50%) | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
@@ -109,8 +109,8 @@ Questions 71–115. In one interview loop you can expect about 4.3 of them.
 | 90 | LayerNorm/BatchNorm forward (+backward) | 8% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
 | 91 | Inverted dropout | 6% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 92 | Наивный Conv2d | 4% | [329](../../iterations/phase-28-vision-sequences-embeddings/README.md#329--convolution-by-hand) |
-| 93 | ROC-AUC по скорам | 12% | [096](../../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) |
-| 94 | Precision/recall/F1 и выбор порога | 12% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
+| 93 | ROC-AUC по скорам | 12% | [096](../../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) |
+| 94 | Precision/recall/F1 и выбор порога | 12% | [094](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) |
 | 95 | NDCG@k / MRR / MAP@k | 10% (RecSys 25%) | [061](../../iterations/phase-06-evals/061-search-scores.md), [530](../../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand) |
 | 96 | Matrix factorization / ALS | 6% | [512](../../iterations/phase-41-candidates/README.md#512--matrix-factorization-by-hand) |
 | 97 | Two-tower c in-batch negatives | 6% | [514](../../iterations/phase-41-candidates/README.md#514--two-towers-) |
@@ -139,14 +139,14 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 116 | Bias-variance: как диагностировать | 40% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
-| 117 | Переобучение: признаки и лечение | 35% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
+| 116 | Bias-variance: как диагностировать | 40% | [102](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) |
+| 117 | Переобучение: признаки и лечение | 35% | [102](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) |
 | 118 | L1 vs L2 (разреженность, байесовский взгляд) | 30% | [075](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) |
-| 119 | Дисбаланс классов: метрики, веса, ресэмплинг, порог | 35% | [098](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) |
-| 120 | Precision vs recall: когда что | 30% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
-| 121 | ROC-AUC vs PR-AUC | 25% | [097](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) |
-| 122 | Data leakage: примеры и поиск | 25% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
-| 123 | Кросс-валидация, time/group split | 25% | [100](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) |
+| 119 | Дисбаланс классов: метрики, веса, ресэмплинг, порог | 35% | [098](../../iterations/phase-09-measuring-models/098-rare-classes.md) |
+| 120 | Precision vs recall: когда что | 30% | [094](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) |
+| 121 | ROC-AUC vs PR-AUC | 25% | [097](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) |
+| 122 | Data leakage: примеры и поиск | 25% | [101](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) |
+| 123 | Кросс-валидация, time/group split | 25% | [100](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) |
 | 124 | Gradient boosting vs random forest | 30% (RU 50%) | [146](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) |
 | 125 | XGBoost vs LightGBM vs CatBoost | 15% (RU 35%) | [147](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) |
 | 126 | Random forest: bagging, OOB | 18% | [144](../../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) |
@@ -162,7 +162,7 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 136 | Пропуски в данных | 15% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
 | 137 | Устойчивость к выбросам | 10% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
 | 138 | Важность признаков: gain vs permutation vs SHAP | 15% | [150](../../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) |
-| 139 | Калибровка (Platt, isotonic) и зачем она рекламе | 15% | [099](../../iterations/phase-09-measuring-models/README.md#099--is-70-really-70-calibration) |
+| 139 | Калибровка (Platt, isotonic) и зачем она рекламе | 15% | [099](../../iterations/phase-09-measuring-models/099-is-70-really-70-calibration.md) |
 | 140 | MSE vs MAE vs Huber; log loss | 15% | [072](../../iterations/phase-07-linear-models/072-losses-how-a-model-is-punished.md) |
 | 141 | Quantile regression (P90 времени доставки) | 6% | [072](../../iterations/phase-07-linear-models/072-losses-how-a-model-is-punished.md) |
 | 142 | Generative vs discriminative | 8% | [226](../../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) |
@@ -187,7 +187,7 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 161 | Выбор модели при малых и больших данных | 10% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
 | 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
 | 163 | Survival analysis / отток | 5% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
-| 164 | Метрика при асимметричной цене ошибок | 8% | [095](../../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) |
+| 164 | Метрика при асимметричной цене ошибок | 8% | [095](../../iterations/phase-09-measuring-models/095-the-threshold-is-a-business-decision.md) |
 | 165 | Объясните модель нетехническому стейкхолдеру | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md), [027](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) |
 
 ## ML P4: Deep learning
@@ -230,7 +230,7 @@ Questions 166–200. In one interview loop you can expect about 3.7 of them.
 | 197 | Activation checkpointing | 8% | [306](../../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) |
 | 198 | Label smoothing | 5% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 199 | Градиент через softmax | 5% | [254](../../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) |
-| 200 | Оценка помимо accuracy: робастность, калибровка | 8% | [105](../../iterations/phase-09-measuring-models/README.md#105--review-measuring-models) |
+| 200 | Оценка помимо accuracy: робастность, калибровка | 8% | [105](../../iterations/phase-09-measuring-models/105-review-measuring-models.md) |
 
 ## ML P5: Language models: architecture and pretraining
 

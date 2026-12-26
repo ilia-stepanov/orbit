@@ -21,5 +21,10 @@ From 'Linear regression in one formula':
     duration.py  the delivery time in days (purchase to delivery) and the table that the
                  linear models of phase 07 learn from
 
+From 'The threshold is a business decision':
+
+    threshold.py the prices of the four boxes (PRICES), the break-even formula, the cost
+                 sweep and best_threshold() with a limit on calls
+
 Later iterations make the model better.
 """

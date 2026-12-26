@@ -338,14 +338,14 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 | 291 | Gradient checkpointing and accumulation | 8% | [305](../../iterations/phase-26-gpus-and-training-runs/README.md#305--bigger-batches-than-fit-), [306](../../iterations/phase-26-gpus-and-training-runs/README.md#306--trade-time-for-memory) |
 | 292 | FSDP / DeepSpeed ZeRO basics | 8% | [634](../../iterations/phase-52-scale/README.md#634--sharing-the-weights-zero-and-fsdp) |
 | 293 | Design a fine-tuning pipeline (MLOps) | 15% | [490](../../iterations/phase-39-llm-inference/README.md#490--serve-the-fine-tuned-model) |
-| 294 | Bias-variance trade-off | 20% | [102](../../iterations/phase-09-measuring-models/README.md#102--overfitting-bias-and-variance-) |
-| 295 | Precision/recall/F1; when accuracy misleads | 25% | [094](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) |
+| 294 | Bias-variance trade-off | 20% | [102](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) |
+| 295 | Precision/recall/F1; when accuracy misleads | 25% | [094](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) |
 | 296 | Overfitting and regularization | 20% | [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
-| 297 | Data leakage examples | 12% | [101](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) |
+| 297 | Data leakage examples | 12% | [101](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) |
 | 298 | Gradient descent, Adam, LR schedules | 15% | [279](../../iterations/phase-24-training-deep-nets/README.md#279--optimizers-by-hand-momentum-and-adam-) |
 | 299 | Vanishing/exploding gradients | 10% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) |
-| 300 | Train/val/test, cross-validation | 12% | [100](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) |
-| 301 | Class imbalance | 12% | [098](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) |
+| 300 | Train/val/test, cross-validation | 12% | [100](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) |
+| 301 | Class imbalance | 12% | [098](../../iterations/phase-09-measuring-models/098-rare-classes.md) |
 | 302 | Logistic regression from scratch | 8% | [073](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) |
 | 303 | NN training loop in NumPy/PyTorch | 12% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--the-training-loop-properly) |
 | 304 | Vectorized k-means / kNN | 12% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors), [238](../../iterations/phase-20-classic-toolbox/README.md#238--drill-k-means-from-a-blank-file) |
@@ -353,7 +353,7 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 | 306 | Confidence intervals, bootstrap | 10% | [067](../../iterations/phase-06-evals/067-is-the-difference-real.md) |
 | 307 | Activation functions: sigmoid→ReLU→GELU | 10% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--activations) |
 | 308 | Dropout, batch norm | 10% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-), [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
-| 309 | ROC-AUC vs PR-AUC | 10% | [097](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) |
+| 309 | ROC-AUC vs PR-AUC | 10% | [097](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) |
 | 310 | GBDT vs NN on tabular data | 8% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
 | 311 | Feature engineering vs representation learning | 8% | [342](../../iterations/phase-28-vision-sequences-embeddings/README.md#342--review-pictures-sequences-and-embeddings) |
 | 312 | Detecting data/concept drift | 15% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) |
@@ -506,7 +506,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
 | 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
-| 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) |
+| 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
 | 443 | OOP design for an extensible system | 20% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
 | 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
