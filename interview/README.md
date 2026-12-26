@@ -5,6 +5,8 @@ What you write for the interview itself, in the Review iterations:
 - `designs/`: one page for each system design, all in the same steps. There are designs for all three jobs: a data platform, an AI system and a machine learning system.
 - `stories/`: your stories, each in four parts: the situation, your task, what you did, the result as a number.
 - `patterns.md`: one line for each family of coding task: how to recognize it, the idea, the cost, and the mistake you made.
+- `explain-*.md`: one-minute explanations of a model or a choice for someone who does not build models, each with your numbers, its limits and the questions they may ask back.
+- `numpy-cheat-sheet.md`: one page of NumPy idioms, shape rules and costs for the ML coding round, with a part for your own traps.
 - `papers/`: one note for each paper you read: three passes, what you would question, and a three-minute retelling.
 - `mocks/`: your notes after each mock round: what went well, and the three weakest moments.
 

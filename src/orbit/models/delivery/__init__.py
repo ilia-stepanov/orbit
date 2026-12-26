@@ -16,5 +16,10 @@ From 'The first model, end to end':
     train.py     the life of the first model: train a logistic regression in a pipeline,
                  score it on the exam, save it to models/delivery/, load it, predict
 
+From 'Linear regression in one formula':
+
+    duration.py  the delivery time in days (purchase to delivery) and the table that the
+                 linear models of phase 07 learn from
+
 Later iterations make the model better.
 """

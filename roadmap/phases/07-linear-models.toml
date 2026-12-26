@@ -53,7 +53,7 @@ bank = "AI 302; ML 81"
 [[iteration]]
 title = "What the weights mean"
 type = "Lab"
-do = "Read a trained model as statements about the world: 'each extra 100 km raises the odds of a late delivery by 8%'. See where such readings are safe and where they mislead, and why this loss fits a model that gives probabilities (the full reason comes in 'Likelihood and priors')."
+do = "Read a trained model as statements about the world: 'each extra 100 km raises the odds of a late delivery by about 9%'. See where such readings are safe and where they mislead, and why this loss fits a model that gives probabilities (the full reason comes in 'Likelihood and priors')."
 terms = "coefficient, odds, log-odds, odds ratio, maximum likelihood, interpretation"
 ask = "How do you interpret the coefficients of a logistic regression?"
 bank = "ML 128"
