@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 069 · Linear regression in one formula
+### 069 · [Linear regression in one formula](069-linear-regression-in-one-formula.md)
 
 `Scratch` · Predict the delivery time of an order from its distance and weight by drawing the best straight line through the data. Find the line with one formula, and see what the formula does when two columns say almost the same thing.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 82 (15%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 82 (15%)
 
-### 070 · Linear regression by gradient descent
+### 070 · [Linear regression by gradient descent](070-linear-regression-by-gradient-descent.md)
 
 `Scratch` · Find the same line by improving a guess step by step. It fails until the columns are put on the same scale: see why. Then check your weights against scikit-learn to four decimal places.
 
@@ -33,7 +33,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Why does gradient descent need the features to be scaled?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
-### 071 · What a straight line assumes
+### 071 · [What a straight line assumes](071-what-a-straight-line-assumes.md)
 
 `Lab` · A linear model quietly assumes several things about the data. Break each assumption on purpose, look at the pattern it leaves in the errors, and learn what to do when two features move together.
 
@@ -42,7 +42,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 129 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 129 (15%)
 
-### 072 · Losses: how a model is punished ★
+### 072 · [Losses: how a model is punished](072-losses-how-a-model-is-punished.md) ★
 
 `Lab` · The loss decides what the model cares about. Train the same line with three losses on data with a few wild values and watch the line move. Then predict not the average delivery time but the time that nine deliveries out of ten will beat.
 
@@ -51,7 +51,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [A range, not one number](../../iterations/phase-20-classic-toolbox/README.md#235--a-range-not-one-number).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 140 (15%), 141 (6%)
 
-### 073 · Logistic regression by hand ★
+### 073 · [Logistic regression by hand](073-logistic-regression-by-hand.md) ★
 
 `Scratch` · Predict yes or no: will this order arrive late? Build the model that squeezes a straight line into a probability between 0 and 1, write its loss and its gradient, and train it with your own gradient descent.
 
@@ -60,16 +60,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 302 (8%) · [ML](../../docs/coverage/ml.md) 81 (22%)
 
-### 074 · What the weights mean ★
+### 074 · [What the weights mean](074-what-the-weights-mean.md) ★
 
-`Lab` · Read a trained model as statements about the world: 'each extra 100 km raises the odds of a late delivery by 8%'. See where such readings are safe and where they mislead, and why this loss fits a model that gives probabilities (the full reason comes in 'Likelihood and priors').
+`Lab` · Read a trained model as statements about the world: 'each extra 100 km raises the odds of a late delivery by about 9%'. See where such readings are safe and where they mislead, and why this loss fits a model that gives probabilities (the full reason comes in 'Likelihood and priors').
 
 - **New words:** coefficient, odds, log-odds, odds ratio, maximum likelihood, interpretation
 - **Interview question:** How do you interpret the coefficients of a logistic regression?
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 128 (25%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 128 (25%)
 
-### 075 · Regularization: L1 and L2 ★
+### 075 · [Regularization: L1 and L2](075-regularization-l1-and-l2.md) ★
 
 `Scratch` · Stop the model from trusting any single feature too much by adding a price for large weights. Add both kinds to your model, watch one of them switch useless features off completely, and plot how the weights shrink as the price goes up.
 
@@ -78,7 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 118 (30%), ML 152 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 118 (30%), 152 (4%)
 
-### 076 · Likelihood and priors
+### 076 · [Likelihood and priors](076-likelihood-and-priors.md)
 
 `Scratch` · Two ways to choose the best weights: the ones that make the data most likely, or the ones that also fit what you believed beforehand. Flip a coin three times to feel the difference, then show that L2 regularization is exactly the second way.
 
@@ -87,7 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 143 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 143 (8%)
 
-### 077 · Many classes: softmax ★
+### 077 · [Many classes: softmax](077-many-classes-softmax.md) ★
 
 `Scratch` · Go from yes-or-no to one of many: which of ten product categories is this? Write the function that turns scores into probabilities, then break it with large numbers and repair it with the standard trick.
 
@@ -96,7 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 79 (20%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 108 (15%) · [ML](../../docs/coverage/ml.md) 79 (20%)
 
-### 078 · Drill: two pointers on text ★
+### 078 · [Drill: two pointers on text](078-drill-two-pointers-on-text.md) ★
 
 `Drill` · Tasks solved by walking through a text from both ends, or through two texts side by side: is this a palindrome if you may delete one letter, and does 'i18n' abbreviate 'internationalization'?
 
@@ -105,7 +105,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 3 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 1 (10%), 3 (8%)
 
-### 079 · Drill: logistic regression from a blank file
+### 079 · [Drill: logistic regression from a blank file](079-drill-logistic-regression-from-a-blank-file.md)
 
 `Drill` · The most common ML coding task of all. Close every page, open an empty file, and write training and prediction in fifteen minutes. Then answer the follow-up questions: regularization, stopping, and what you would test.
 
@@ -113,7 +113,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Write logistic regression from scratch, and tell me how you would test it.
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
-### 080 · Review: linear models
+### 080 · [Review: linear models](080-review-linear-models.md)
 
 `Review` · A quiz on the whole phase and a round of rapid questions on linear models. Then the practical one: when is a linear model all you need, and what does it give you that a bigger model does not?
 

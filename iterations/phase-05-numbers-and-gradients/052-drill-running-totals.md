@@ -887,4 +887,7 @@ Notes:
 ---
 
 <!-- nav:start -->
+**Previous:** [051 · Broadcasting: math without loops](051-broadcasting-math-without-loops.md) · **Next:** [053 · Slopes: the derivative](053-slopes-the-derivative.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, in 2 iterations)
 <!-- nav:end -->

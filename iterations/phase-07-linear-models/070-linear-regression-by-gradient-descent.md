@@ -817,4 +817,7 @@ For the three orders: 2.0412 ÷ 0.8165 = 2.5, and 11 − 2.5 × 2 = 6.
 ---
 
 <!-- nav:start -->
+**Previous:** [069 · Linear regression in one formula](069-linear-regression-in-one-formula.md) · **Next:** [071 · What a straight line assumes](071-what-a-straight-line-assumes.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 22 iterations)
 <!-- nav:end -->

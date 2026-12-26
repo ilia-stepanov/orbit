@@ -751,4 +751,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 ---
 
 <!-- nav:start -->
+**Previous:** [054 · Gradient descent by hand](054-gradient-descent-by-hand.md) · **Next:** [056 · Randomness you can repeat](056-randomness-you-can-repeat.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 37 iterations)
 <!-- nav:end -->

@@ -885,4 +885,7 @@ new = soft_threshold(rho, lam / 2) / z[j]
 ---
 
 <!-- nav:start -->
+**Previous:** [074 · What the weights mean](074-what-the-weights-mean.md) · **Next:** [076 · Likelihood and priors](076-likelihood-and-priors.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 17 iterations)
 <!-- nav:end -->

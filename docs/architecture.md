@@ -245,6 +245,7 @@ Each row is a module of the library. It is finished when its tests agree with th
 
 | Module | What you write by hand | Checked against |
 |---|---|---|
+| `scratch.numbers` | Vectors, matrices, math on whole tables without loops (broadcasting), slopes measured by nudging, gradient descent, random numbers you can repeat | NumPy, SciPy, scikit-learn and PyTorch |
 | `scratch.linear` | Linear regression (by formula and by gradient descent), logistic regression, softmax regression, L1 and L2 regularization | scikit-learn |
 | `scratch.metrics` | Precision, recall, ROC-AUC, calibration, ranking metrics such as NDCG, the bootstrap, prediction intervals | scikit-learn |
 | `scratch.tree` | A decision tree, a random forest, boosting on stumps, gradient boosting | scikit-learn, LightGBM |
@@ -577,11 +578,8 @@ orbit/
 ├── questions/            # three banks of interview questions
 ├── iterations/           # the course: one page per iteration, grouped by phase
 ├── src/scratch/          # everything written by hand
-│   ├── linear.py, tree.py, classic.py, metrics.py, stats.py, features.py
-│   ├── autograd.py, nn.py
-│   ├── text.py, transformer.py, tuning.py
-│   ├── search.py, recsys.py
-│   └── systems.py, db.py
+│   ├── numbers/, linear/, tree/, classic/, metrics/, stats/, features/   # one folder per part
+│   └── autograd/, nn/, text/, transformer/, tuning/, search/, recsys/, systems/, db/
 ├── src/orbit/            # the product's Python code
 │   ├── data/             # loading, checks, the simulator that replays events
 │   ├── llm/              # the model client, exact output formats, the gateway

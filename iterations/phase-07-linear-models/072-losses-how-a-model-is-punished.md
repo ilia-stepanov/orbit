@@ -848,4 +848,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 - **Why it matters:** too-high coverage is not "safe": it means dates a week too late on the checkout page, which may cost sales. Too-low coverage means broken promises and calls to Leo's team.
 
 <!-- nav:start -->
+**Previous:** [071 · What a straight line assumes](071-what-a-straight-line-assumes.md) · **Next:** [073 · Logistic regression by hand](073-logistic-regression-by-hand.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 20 iterations)
 <!-- nav:end -->

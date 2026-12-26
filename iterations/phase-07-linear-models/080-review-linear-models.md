@@ -701,4 +701,7 @@ Every number below is quoted from the page in brackets, where its command is. Sc
 ---
 
 <!-- nav:start -->
+**Previous:** [079 · Drill: logistic regression from a blank file](079-drill-logistic-regression-from-a-blank-file.md) · **Next:** *A small pipeline: read, check, write* (planned) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 12 iterations)
 <!-- nav:end -->

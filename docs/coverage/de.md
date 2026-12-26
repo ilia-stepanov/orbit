@@ -515,7 +515,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 | 480 | Re-embedding при смене модели | 5% | [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
 | 481 | Поддержка DS: features, данные | 10% | [584](../../iterations/phase-47-feature-platform/README.md#584--the-offline-store) |
 | 482 | Данные для fine-tuning | <5% | [460](../../iterations/phase-38-post-training/README.md#460--training-data-from-your-own-system-) |
-| 483 | LLM eval: golden datasets | <5% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) |
+| 483 | LLM eval: golden datasets | <5% | [060](../../iterations/phase-06-evals/060-build-a-golden-set.md) |
 | 484 | PDF и неструктурированные данные | <5% | [196](../../iterations/phase-17-retrieval/README.md#196--hard-documents-pdfs-with-tables) |
 | 485 | ACL в vector search | <5% | [193](../../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions), [596](../../iterations/phase-48-data-for-ai/README.md#596--keep-permissions-in-step) |
 | 486 | Hybrid search | <5% | [188](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) |
@@ -554,7 +554,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 137 | Customer obsession | 20% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 138 | Dive deep: root cause | 20% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |
 | 139 | Disagree and commit | 15% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
-| 140 | Подняли стандарты | 15% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
+| 140 | Подняли стандарты | 15% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 141 | Отказ стейкхолдеру | 10% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 142 | Результат при малых ресурсах | 10% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 143 | Ваши вопросы к нам | 60% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
@@ -563,7 +563,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 241 | Самая крупная система: объёмы, SLA | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
 | 242 | Решение при неполной информации | 20% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |
 | 243 | Техдолг vs фичи | 15% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |
-| 244 | Ревью и стандарты | 15% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
+| 244 | Ревью и стандарты | 15% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 245 | Ownership чужой проблемы | 15% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
 | 246 | Изменили мнение из-за данных | 10% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
 | 247 | Bias for action | 10% | [599](../../iterations/phase-48-data-for-ai/README.md#599--review-data-for-ai) |

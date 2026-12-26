@@ -911,4 +911,7 @@ Notes:
 ---
 
 <!-- nav:start -->
+**Previous:** [056 · Randomness you can repeat](056-randomness-you-can-repeat.md) · **Next:** [058 · Review: numbers and gradients](058-review-numbers-and-gradients.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 35 iterations)
 <!-- nav:end -->

@@ -919,4 +919,7 @@ The minus sign walks downhill. With η = 4 the four orders need 10 steps and the
 ---
 
 <!-- nav:start -->
+**Previous:** [072 · Losses: how a model is punished](072-losses-how-a-model-is-punished.md) · **Next:** [074 · What the weights mean](074-what-the-weights-mean.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 19 iterations)
 <!-- nav:end -->

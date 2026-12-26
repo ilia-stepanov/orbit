@@ -748,4 +748,7 @@ The order is the point of the rule. Taken before the move, `slope(value)` is the
 ---
 
 <!-- nav:start -->
+**Previous:** [052 · Drill: running totals](052-drill-running-totals.md) · **Next:** [054 · Gradient descent by hand](054-gradient-descent-by-hand.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, the next iteration)
 <!-- nav:end -->

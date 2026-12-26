@@ -28,8 +28,8 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 16 | Model hallucinates when context lacks the answer | 50% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
 | 17 | Common RAG failure points and debugging | 50% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
 | 18 | Retriever or generator problem: how to tell | 40% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
-| 19 | Retrieval metrics: recall@k, MRR, nDCG | 45% | [061](../../iterations/phase-06-evals/README.md#061--search-scores) |
-| 20 | Faithfulness vs answer relevance vs context precision | 35% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
+| 19 | Retrieval metrics: recall@k, MRR, nDCG | 45% | [061](../../iterations/phase-06-evals/061-search-scores.md) |
+| 20 | Faithfulness vs answer relevance vs context precision | 35% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
 | 21 | Query rewriting, HyDE, multi-query | 25% | [194](../../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) |
 | 22 | Scale RAG to 10M+ documents | 35% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
 | 23 | Index freshness: updates, deletes, re-embedding | 30% | [594](../../iterations/phase-48-data-for-ai/README.md#594--fresh-knowledge-updates-and-deletes) |
@@ -57,7 +57,7 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 45 | Embedding dims, Matryoshka, vector quantization | 15% | [190](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) |
 | 46 | Storage math: 100M × 1024-d float32 vectors | 15% | [192](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) |
 | 47 | Sparse embeddings (SPLADE) vs BM25 | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
-| 48 | Building a golden Q&A set for RAG | 35% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) |
+| 48 | Building a golden Q&A set for RAG | 35% | [060](../../iterations/phase-06-evals/060-build-a-golden-set.md) |
 | 49 | Synthetic questions for retrieval eval | 20% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) |
 | 50 | RAG confidently wrong in prod: triage plan | 35% | [035](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) |
 | 51 | Live-code a minimal RAG pipeline | 25% | [032](../../iterations/phase-03-rag-basics/032-the-whole-rag-pipeline.md) |
@@ -124,7 +124,7 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 | 105 | Implement BPE tokenizer training | 12% | [381](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) |
 | 106 | Implement top-k / top-p sampling | 15% | [412](../../iterations/phase-34-our-own-gpt/README.md#412--sampling-temperature-top-k-and-top-p) |
 | 107 | Implement a KV-cached generation loop | 10% | [414](../../iterations/phase-34-our-own-gpt/README.md#414--the-kv-cache-) |
-| 108 | Numerically stable softmax; layernorm | 15% | [077](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-), [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
+| 108 | Numerically stable softmax; layernorm | 15% | [077](../../iterations/phase-07-linear-models/077-many-classes-softmax.md), [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-) |
 | 109 | Find bugs in a transformer training notebook | 15% | [415](../../iterations/phase-34-our-own-gpt/README.md#415--drill-a-transformer-with-four-bugs) |
 | 110 | Implement beam search | 8% | [413](../../iterations/phase-34-our-own-gpt/README.md#413--beam-search) |
 | 111 | Implement grouped-query attention | 5% | [429](../../iterations/phase-36-inside-modern-llms/README.md#429--fewer-heads-to-remember-grouped-attention) |
@@ -196,56 +196,56 @@ Questions 166–215. In one interview loop you can expect about 11.3 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 166 | How do you evaluate an LLM app/chatbot? | 65% | [059](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) |
-| 167 | Metrics for LLM performance | 45% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
-| 168 | Building a golden dataset | 40% | [060](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-), [109](../../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) |
-| 169 | Error analysis: discovering failure modes | 25% | [059](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) |
-| 170 | LLM-as-judge: design and biases | 45% | [063](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) |
-| 171 | Validating a judge vs humans (TPR/TNR) | 20% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 172 | Binary pass/fail vs Likert scores | 15% | [063](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) |
-| 173 | Pairwise comparison and position bias | 15% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 174 | Detecting and mitigating hallucinations | 60% | [065](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) |
-| 175 | Measuring hallucination rate in production | 30% | [065](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) |
+| 166 | How do you evaluate an LLM app/chatbot? | 65% | [059](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) |
+| 167 | Metrics for LLM performance | 45% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
+| 168 | Building a golden dataset | 40% | [060](../../iterations/phase-06-evals/060-build-a-golden-set.md), [109](../../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) |
+| 169 | Error analysis: discovering failure modes | 25% | [059](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) |
+| 170 | LLM-as-judge: design and biases | 45% | [063](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) |
+| 171 | Validating a judge vs humans (TPR/TNR) | 20% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
+| 172 | Binary pass/fail vs Likert scores | 15% | [063](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) |
+| 173 | Pairwise comparison and position bias | 15% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
+| 174 | Detecting and mitigating hallucinations | 60% | [065](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) |
+| 175 | Measuring hallucination rate in production | 30% | [065](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) |
 | 176 | Offline vs online evaluation | 35% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
 | 177 | Testing a new model before full rollout | 35% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
 | 178 | A/B testing LLM features: metrics, sample size | 30% | [421](../../iterations/phase-35-online-evals/README.md#421--ab-testing-an-ai-feature-) |
-| 179 | Regression suite for prompts in CI | 30% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 180 | Evals as a release gate | 25% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
+| 179 | Regression suite for prompts in CI | 30% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
+| 180 | Evals as a release gate | 25% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
 | 181 | Benchmark limits and contamination | 20% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 182 | Has the model memorized our eval set? | 8% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
-| 183 | Are BLEU/ROUGE/BERTScore useful? | 20% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
+| 183 | Are BLEU/ROUGE/BERTScore useful? | 20% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
 | 184 | Evaluating summarization; preventing factual errors | 25% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries), [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
 | 185 | Ensuring consistent, accurate outputs | 30% | [113](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) |
 | 186 | Evaluating multi-turn conversations | 20% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries) |
 | 187 | Explicit and implicit user feedback signals | 20% | [423](../../iterations/phase-35-online-evals/README.md#423--feedback-from-users), [669](../../iterations/phase-56-capstone/README.md#669--the-feedback-loop) |
-| 188 | Annotation and inter-annotator agreement | 15% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
+| 188 | Annotation and inter-annotator agreement | 15% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
 | 189 | Synthetic eval data and its risks | 15% | [420](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model) |
-| 190 | Significance with small eval sets | 15% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
+| 190 | Significance with small eval sets | 15% | [067](../../iterations/phase-06-evals/067-is-the-difference-real.md) |
 | 191 | Eval scores up but users complain: now what? | 20% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
-| 192 | Precision/recall for LLM classifiers | 20% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
+| 192 | Precision/recall for LLM classifiers | 20% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
 | 193 | Calibration and abstention thresholds | 15% | [425](../../iterations/phase-35-online-evals/README.md#425--how-sure-is-the-model) |
 | 194 | Eval drift; when to retire evals | 10% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 195 | Operational and business metrics for AI | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
-| 196 | Managing eval cost | 10% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 197 | Same model as generator and judge? | 10% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
+| 196 | Managing eval cost | 10% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
+| 197 | Same model as generator and judge? | 10% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
 | 198 | Design an org-wide eval platform | 20% | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
 | 199 | Red-teaming / adversarial testing | 20% | [297](../../iterations/phase-25-ai-security/README.md#297--red-teaming) |
 | 200 | Safety evals: toxicity, bias | 15% | [298](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) |
-| 201 | Code a small eval harness with a judge | 15% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 202 | Compute recall@k / nDCG in code | 10% | [061](../../iterations/phase-06-evals/README.md#061--search-scores) |
+| 201 | Code a small eval harness with a judge | 15% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
+| 202 | Compute recall@k / nDCG in code | 10% | [061](../../iterations/phase-06-evals/061-search-scores.md) |
 | 203 | Evaluating voice/multimodal outputs | 8% | [504](../../iterations/phase-40-product/README.md#504--voice-) |
 | 204 | Online guardrail metrics vs offline evals | 8% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
 | 205 | Canary and shadow deployments for LLMs | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
-| 206 | How to know a prompt change helped | 30% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
+| 206 | How to know a prompt change helped | 30% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
 | 207 | Slice-based failure analysis | 12% | [112](../../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) |
 | 208 | Agent metrics: tool selection, action advancement | 15% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
-| 209 | Evaluating retrieval and generation separately | 25% | [062](../../iterations/phase-06-evals/README.md#062--answer-scores-) |
-| 210 | Human vs automatic evaluation trade-offs | 20% | [064](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) |
-| 211 | Rubric design for judge prompts | 15% | [063](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) |
+| 209 | Evaluating retrieval and generation separately | 25% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
+| 210 | Human vs automatic evaluation trade-offs | 20% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
+| 211 | Rubric design for judge prompts | 15% | [063](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) |
 | 212 | Goodhart: overfitting to evals | 12% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
-| 213 | Non-determinism: multiple samples, pass@k | 15% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
-| 214 | Tools: LangSmith, Langfuse, Braintrust, Ragas | 20% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 215 | Defining success metrics before building | 25% | [059](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) |
+| 213 | Non-determinism: multiple samples, pass@k | 15% | [067](../../iterations/phase-06-evals/067-is-the-difference-real.md) |
+| 214 | Tools: LangSmith, Langfuse, Braintrust, Ragas | 20% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
+| 215 | Defining success metrics before building | 25% | [059](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) |
 
 ## AI P5: Inference and serving
 
@@ -346,11 +346,11 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 | 299 | Vanishing/exploding gradients | 10% | [283](../../iterations/phase-24-training-deep-nets/README.md#283--gradients-that-vanish-or-explode-) |
 | 300 | Train/val/test, cross-validation | 12% | [100](../../iterations/phase-09-measuring-models/README.md#100--an-honest-exam-validation-) |
 | 301 | Class imbalance | 12% | [098](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) |
-| 302 | Logistic regression from scratch | 8% | [073](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) |
+| 302 | Logistic regression from scratch | 8% | [073](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) |
 | 303 | NN training loop in NumPy/PyTorch | 12% | [278](../../iterations/phase-24-training-deep-nets/README.md#278--the-training-loop-properly) |
 | 304 | Vectorized k-means / kNN | 12% | [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors), [238](../../iterations/phase-20-classic-toolbox/README.md#238--drill-k-means-from-a-blank-file) |
 | 305 | Hypothesis testing, p-values | 12% | [204](../../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) |
-| 306 | Confidence intervals, bootstrap | 10% | [067](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) |
+| 306 | Confidence intervals, bootstrap | 10% | [067](../../iterations/phase-06-evals/067-is-the-difference-real.md) |
 | 307 | Activation functions: sigmoid→ReLU→GELU | 10% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--activations) |
 | 308 | Dropout, batch norm | 10% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-), [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 309 | ROC-AUC vs PR-AUC | 10% | [097](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) |
@@ -482,7 +482,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
-| 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) |
+| 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) |
 | 418 | Sliding window / two pointers | 25% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
 | 419 | LRU cache | 15% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
 | 420 | In-memory DB with TTL/transactions (progressive) | 15% | [572](../../iterations/phase-46-backend-systems/README.md#572--drill-a-key-value-store-levels-three-and-four) |
@@ -499,8 +499,8 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 431 | AI-assisted round: direct, verify, explain | 35% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 432 | Multi-file codebase: fix, extend, optimize | 25% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 433 | Reviewing a (possibly AI-written) PR | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
-| 434 | Testing non-deterministic LLM code | 15% | [066](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) |
-| 435 | Matrix prefix products / parallel scan | 5% | [052](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) |
+| 434 | Testing non-deterministic LLM code | 15% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
+| 435 | Matrix prefix products / parallel scan | 5% | [052](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) |
 | 436 | Vectorized 1-NN rewritten as a linear layer | 5% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) |
 | 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) |
 | 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
@@ -550,7 +550,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 475 | Optimizing a process for scale/efficiency | 25% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-) |
 | 476 | A production incident you owned | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
 | 477 | Prioritizing technical debt | 25% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |
-| 478 | Raising the bar: standards, design reviews | 25% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
+| 478 | Raising the bar: standards, design reviews | 25% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 479 | Contribution to hiring | 15% | [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
 | 480 | Explaining a technical decision to executives | 30% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 481 | Handling a pivot / changed priorities | 25% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
@@ -561,7 +561,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 487 | Compensation expectations | 80% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 488 | Making the ROI case for an AI investment | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
-| 489 | Getting a team to adopt evals/new practice | 30% | [068](../../iterations/phase-06-evals/README.md#068--review-evaluation) |
+| 489 | Getting a team to adopt evals/new practice | 30% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 490 | Handling an underperforming teammate | 15% | [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 491 | Working with PM, design, data science | 25% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 492 | Customer-facing technical conversation | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |

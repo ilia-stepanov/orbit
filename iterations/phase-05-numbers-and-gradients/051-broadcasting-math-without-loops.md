@@ -893,4 +893,7 @@ The subtraction makes a new array, so the caller's table stays as it was. `table
 ---
 
 <!-- nav:start -->
+**Previous:** [050 · Matrices: tables that transform](050-matrices-tables-that-transform.md) · **Next:** [052 · Drill: running totals](052-drill-running-totals.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, in 3 iterations)
 <!-- nav:end -->

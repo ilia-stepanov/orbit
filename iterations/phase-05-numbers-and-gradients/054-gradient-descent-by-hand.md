@@ -794,4 +794,7 @@ The minus sign sends the walk downhill. Writing `point = point - learning_rate *
 ---
 
 <!-- nav:start -->
+**Previous:** [053 · Slopes: the derivative](053-slopes-the-derivative.md) · **Next:** [055 · Batches, noise and bumpy ground](055-batches-noise-and-bumpy-ground.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 38 iterations)
 <!-- nav:end -->

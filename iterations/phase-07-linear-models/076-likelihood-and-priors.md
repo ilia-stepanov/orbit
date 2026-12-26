@@ -855,4 +855,7 @@ return float(noise + belief)
 ---
 
 <!-- nav:start -->
+**Previous:** [075 · Regularization: L1 and L2](075-regularization-l1-and-l2.md) · **Next:** [077 · Many classes: softmax](077-many-classes-softmax.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 16 iterations)
 <!-- nav:end -->

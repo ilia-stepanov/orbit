@@ -825,4 +825,7 @@ Things to notice:
 - The finished version, [`src/scratch/numbers/randomness.py`](../../src/scratch/numbers/randomness.py), adds `summarize()` (count, mean, sample standard deviation, smallest, largest), `ToyGenerator.randrange()`, `seed_everything()` and `spawn_generators()`.
 
 <!-- nav:start -->
+**Previous:** [055 · Batches, noise and bumpy ground](055-batches-noise-and-bumpy-ground.md) · **Next:** [057 · Drill: tables in place](057-drill-tables-in-place.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 36 iterations)
 <!-- nav:end -->

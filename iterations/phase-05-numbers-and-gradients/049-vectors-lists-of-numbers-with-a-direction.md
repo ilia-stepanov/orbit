@@ -895,4 +895,7 @@ Things to notice:
 - The finished version, [`src/scratch/numbers/vectors.py`](../../src/scratch/numbers/vectors.py), adds the max and Lp norms, the Manhattan distance, the shadow, four measures in `row_scores()`, and a `top_k()` with argpartition that leaves out the query row and keeps ties in row order.
 
 <!-- nav:start -->
+**Previous:** [048 · Review: the SQL round](../phase-04-analytics-sql/048-review-the-sql-round.md) · **Next:** [050 · Matrices: tables that transform](050-matrices-tables-that-transform.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, in 5 iterations)
 <!-- nav:end -->

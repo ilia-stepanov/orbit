@@ -786,7 +786,7 @@ done
 ---
 
 <!-- nav:start -->
-**Previous:** [047 · Why did the number drop?](047-why-did-the-number-drop.md) · **Next:** *Vectors: lists of numbers with a direction* (planned) · [Phase 04: Questions in SQL](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [047 · Why did the number drop?](047-why-did-the-number-drop.md) · **Next:** [049 · Vectors: lists of numbers with a direction](../phase-05-numbers-and-gradients/049-vectors-lists-of-numbers-with-a-direction.md) · [Phase 04: Questions in SQL](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, in 6 iterations)
 <!-- nav:end -->

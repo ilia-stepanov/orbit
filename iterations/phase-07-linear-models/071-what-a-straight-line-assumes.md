@@ -911,4 +911,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 - **Choose by time, never on the test:** we learned on orders before May 2018 and checked on May; the last month won (May RMSE 7.06 against 7.26 for all months), and only then the test: 6.02 days against 6.98, with the average error down from +4.56 to +2.85. The remaining +2.85 days says the world kept moving after May, which is why retraining on a schedule ('When to train again') is part of the answer.
 
 <!-- nav:start -->
+**Previous:** [070 · Linear regression by gradient descent](070-linear-regression-by-gradient-descent.md) · **Next:** [072 · Losses: how a model is punished](072-losses-how-a-model-is-punished.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 21 iterations)
 <!-- nav:end -->

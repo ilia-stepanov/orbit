@@ -892,4 +892,7 @@ For the one product x = (1, 2) at W = 0 with the first class right: P − Y = (�
 ---
 
 <!-- nav:start -->
+**Previous:** [076 · Likelihood and priors](076-likelihood-and-priors.md) · **Next:** [078 · Drill: two pointers on text](078-drill-two-pointers-on-text.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 15 iterations)
 <!-- nav:end -->

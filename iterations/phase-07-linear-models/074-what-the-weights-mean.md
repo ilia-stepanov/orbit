@@ -816,4 +816,7 @@ Read these only after you have answered out loud. The words in **bold** are the 
 - statsmodels prints these; scikit-learn does not (and its default L2 penalty biases the coefficients towards 0).
 
 <!-- nav:start -->
+**Previous:** [073 · Logistic regression by hand](073-logistic-regression-by-hand.md) · **Next:** [075 · Regularization: L1 and L2](075-regularization-l1-and-l2.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 18 iterations)
 <!-- nav:end -->

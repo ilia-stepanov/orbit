@@ -286,7 +286,7 @@ Questions 476–500. 25 iterations.
 | 001 | [Tokens and generation](../../iterations/phase-00-llm-basics/001-tokens-and-generation.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) ★ | Build | 03 · Ask the documents | 1 |
 | 031 | [Chunking](../../iterations/phase-03-rag-basics/031-chunking.md) ★ | Build | 03 · Ask the documents | 1 |
-| 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) ★ | Build | 06 · Prove it works | 1 |
+| 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/README.md#101--leakage-when-the-answer-hides-in-the-data-) ★ | Lab | 09 · Is the model any good? | 1 |
 | 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | 10 · Ask the data | 1 |
 | 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | 11 · Ship the first model | 1 |
@@ -319,7 +319,7 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) ★ | Review | 01 · The shop's database | 1 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) ★ | Review | 03 · Ask the documents | 1 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 2 |
-| 068 | [Review: evaluation](../../iterations/phase-06-evals/README.md#068--review-evaluation) | Review | 06 · Prove it works | 2 |
+| 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
@@ -376,9 +376,9 @@ Questions 1–60. 35 iterations.
 | 034 | [Keep the vectors in a database](../../iterations/phase-03-rag-basics/034-keep-the-vectors-in-a-database.md) ★ | Evolve | 03 · Ask the documents | 2 |
 | 035 | [Why RAG fails](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) ★ | Lab | 03 · Ask the documents | 3 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) ★ | Review | 03 · Ask the documents | 2 |
-| 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) ★ | Build | 06 · Prove it works | 1 |
-| 061 | [Search scores](../../iterations/phase-06-evals/README.md#061--search-scores) | Build | 06 · Prove it works | 1 |
-| 062 | [Answer scores](../../iterations/phase-06-evals/README.md#062--answer-scores-) ★ | Build | 06 · Prove it works | 1 |
+| 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
+| 061 | [Search scores](../../iterations/phase-06-evals/061-search-scores.md) | Build | 06 · Prove it works | 1 |
+| 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 1 |
 | 106 | [Documents or database?](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) | Lab | 10 · Ask the data | 2 |
 | 162 | [The data agent, version one](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | 14 · From chat to agent | 1 |
 | 187 | [Keyword search from scratch: BM25](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) ★ | Scratch | 17 · Better search | 3 |
@@ -417,7 +417,7 @@ Questions 61–115. 34 iterations.
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 026 | [How to read a paper](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) | Review | 02 · One model, end to end | 1 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) ★ | Scratch | 03 · Ask the documents | 1 |
-| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 110 | [The schema as context](../../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) | Build | 10 · Ask the data | 1 |
 | 111 | [Examples that fit the question](../../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) | Build | 10 · Ask the data | 1 |
 | 242 | [Short-term memory](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) ★ | Build | 21 · The agent platform | 2 |
@@ -482,15 +482,15 @@ Questions 166–215. 25 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 059 | [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) ★ | Lab | 06 · Prove it works | 3 |
-| 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) ★ | Build | 06 · Prove it works | 1 |
-| 061 | [Search scores](../../iterations/phase-06-evals/README.md#061--search-scores) | Build | 06 · Prove it works | 1 |
-| 062 | [Answer scores](../../iterations/phase-06-evals/README.md#062--answer-scores-) ★ | Build | 06 · Prove it works | 3 |
-| 063 | [A model as the grader](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) ★ | Build | 06 · Prove it works | 3 |
-| 064 | [Can we trust the grader?](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) ★ | Lab | 06 · Prove it works | 6 |
-| 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) ★ | Lab | 06 · Prove it works | 2 |
-| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) ★ | Build | 06 · Prove it works | 6 |
-| 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 2 |
+| 059 | [Look at the answers first](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) ★ | Lab | 06 · Prove it works | 3 |
+| 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
+| 061 | [Search scores](../../iterations/phase-06-evals/061-search-scores.md) | Build | 06 · Prove it works | 1 |
+| 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 3 |
+| 063 | [A model as the grader](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) ★ | Build | 06 · Prove it works | 3 |
+| 064 | [Can we trust the grader?](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) ★ | Lab | 06 · Prove it works | 6 |
+| 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) ★ | Lab | 06 · Prove it works | 2 |
+| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) ★ | Build | 06 · Prove it works | 6 |
+| 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 2 |
 | 112 | [Where the SQL goes wrong](../../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | 10 · Ask the data | 1 |
 | 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) ★ | Build | 10 · Ask the data | 1 |
 | 293 | [Guardrails](../../iterations/phase-25-ai-security/README.md#293--guardrails-) ★ | Build | 25 · Safety and security | 1 |
@@ -556,8 +556,8 @@ Questions 266–315. 41 iterations.
 | 000 | [Setup and first LLM call](../../iterations/phase-00-llm-basics/000-setup-and-first-llm-call.md) ★ | Build | 00 · Talk to a model | 1 |
 | 004 | [How a language model works](../../iterations/phase-00-llm-basics/004-how-a-language-model-works.md) ★ | Lab | 00 · Talk to a model | 1 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) ★ | Build | 03 · Ask the documents | 1 |
-| 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |
-| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 1 |
+| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
 | 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) ★ | Lab | 09 · Is the model any good? | 1 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) ★ | Lab | 09 · Is the model any good? | 1 |
@@ -677,9 +677,9 @@ Questions 411–450. 31 iterations.
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) ★ | Build | 03 · Ask the documents | 1 |
 | 036 | [Drill: build a RAG from an empty file](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) ★ | Drill | 03 · Ask the documents | 2 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) ★ | Build | 04 · Questions in SQL | 1 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) ★ | Drill | 05 · Numbers, vectors and gradients | 1 |
-| 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) | Drill | 05 · Numbers, vectors and gradients | 1 |
-| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) ★ | Build | 06 · Prove it works | 1 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) ★ | Drill | 05 · Numbers, vectors and gradients | 1 |
+| 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) | Drill | 05 · Numbers, vectors and gradients | 1 |
+| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) ★ | Build | 06 · Prove it works | 1 |
 | 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/README.md#089--pandas-polars-and-duckdb) | Lab | 08 · The first pipeline | 1 |
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/README.md#091--generators-decorators-and-context-managers) | Scratch | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 1 |
@@ -712,7 +712,7 @@ Questions 451–500. 32 iterations.
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) ★ | Review | 01 · The shop's database | 1 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) ★ | Review | 03 · Ask the documents | 2 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
-| 068 | [Review: evaluation](../../iterations/phase-06-evals/README.md#068--review-evaluation) | Review | 06 · Prove it works | 2 |
+| 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) ★ | Review | 10 · Ask the data | 3 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
@@ -770,9 +770,9 @@ Questions 1–70. 39 iterations.
 |---|---|---|---|---|
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) ★ | Drill | 01 · The shop's database | 3 |
 | 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) ★ | Drill | 02 · One model, end to end | 1 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) ★ | Drill | 05 · Numbers, vectors and gradients | 3 |
-| 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/README.md#057--drill-tables-in-place) | Drill | 05 · Numbers, vectors and gradients | 1 |
-| 078 | [Drill: two pointers on text](../../iterations/phase-07-linear-models/README.md#078--drill-two-pointers-on-text-) ★ | Drill | 07 · Lines and curves: linear models by hand | 2 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) ★ | Drill | 05 · Numbers, vectors and gradients | 3 |
+| 057 | [Drill: tables in place](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) | Drill | 05 · Numbers, vectors and gradients | 1 |
+| 078 | [Drill: two pointers on text](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md) ★ | Drill | 07 · Lines and curves: linear models by hand | 2 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) ★ | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/README.md#103--drill-binary-search-without-mistakes-) ★ | Drill | 09 · Is the model any good? | 3 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 3 |
@@ -816,11 +816,11 @@ Questions 71–115. 44 iterations.
 |---|---|---|---|---|
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) ★ | Scratch | 03 · Ask the documents | 1 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) ★ | Build | 03 · Ask the documents | 2 |
-| 061 | [Search scores](../../iterations/phase-06-evals/README.md#061--search-scores) | Build | 06 · Prove it works | 1 |
-| 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |
-| 069 | [Linear regression in one formula](../../iterations/phase-07-linear-models/README.md#069--linear-regression-in-one-formula) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 061 | [Search scores](../../iterations/phase-06-evals/061-search-scores.md) | Build | 06 · Prove it works | 1 |
+| 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 1 |
+| 069 | [Linear regression in one formula](../../iterations/phase-07-linear-models/069-linear-regression-in-one-formula.md) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
 | 096 | [ROC-AUC by hand](../../iterations/phase-09-measuring-models/README.md#096--roc-auc-by-hand) | Scratch | 09 · Is the model any good? | 1 |
 | 141 | [A decision tree: the best question](../../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | 13 · Trees, forests and boosting | 1 |
@@ -866,14 +866,14 @@ Questions 116–165. 45 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) ★ | Review | 00 · Talk to a model | 1 |
-| 054 | [Gradient descent by hand](../../iterations/phase-05-numbers-and-gradients/README.md#054--gradient-descent-by-hand-) ★ | Scratch | 05 · Numbers, vectors and gradients | 1 |
-| 055 | [Batches, noise and bumpy ground](../../iterations/phase-05-numbers-and-gradients/README.md#055--batches-noise-and-bumpy-ground) | Lab | 05 · Numbers, vectors and gradients | 1 |
-| 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |
-| 071 | [What a straight line assumes](../../iterations/phase-07-linear-models/README.md#071--what-a-straight-line-assumes) | Lab | 07 · Lines and curves: linear models by hand | 1 |
-| 072 | [Losses: how a model is punished](../../iterations/phase-07-linear-models/README.md#072--losses-how-a-model-is-punished-) ★ | Lab | 07 · Lines and curves: linear models by hand | 2 |
-| 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) ★ | Lab | 07 · Lines and curves: linear models by hand | 1 |
-| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) ★ | Scratch | 07 · Lines and curves: linear models by hand | 2 |
-| 076 | [Likelihood and priors](../../iterations/phase-07-linear-models/README.md#076--likelihood-and-priors) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
+| 054 | [Gradient descent by hand](../../iterations/phase-05-numbers-and-gradients/054-gradient-descent-by-hand.md) ★ | Scratch | 05 · Numbers, vectors and gradients | 1 |
+| 055 | [Batches, noise and bumpy ground](../../iterations/phase-05-numbers-and-gradients/055-batches-noise-and-bumpy-ground.md) | Lab | 05 · Numbers, vectors and gradients | 1 |
+| 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 1 |
+| 071 | [What a straight line assumes](../../iterations/phase-07-linear-models/071-what-a-straight-line-assumes.md) | Lab | 07 · Lines and curves: linear models by hand | 1 |
+| 072 | [Losses: how a model is punished](../../iterations/phase-07-linear-models/072-losses-how-a-model-is-punished.md) ★ | Lab | 07 · Lines and curves: linear models by hand | 2 |
+| 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) ★ | Lab | 07 · Lines and curves: linear models by hand | 1 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 2 |
+| 076 | [Likelihood and priors](../../iterations/phase-07-linear-models/076-likelihood-and-priors.md) | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) ★ | Scratch | 09 · Is the model any good? | 1 |
 | 095 | [The threshold is a business decision](../../iterations/phase-09-measuring-models/README.md#095--the-threshold-is-a-business-decision) | Lab | 09 · Is the model any good? | 1 |
 | 097 | [ROC or precision-recall?](../../iterations/phase-09-measuring-models/README.md#097--roc-or-precision-recall-) ★ | Lab | 09 · Is the model any good? | 1 |
@@ -1022,9 +1022,9 @@ Questions 266–300. 33 iterations.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) ★ | Build | 03 · Ask the documents | 2 |
 | 031 | [Chunking](../../iterations/phase-03-rag-basics/031-chunking.md) ★ | Build | 03 · Ask the documents | 1 |
 | 033 | [Grounded answers and citations](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) ★ | Build | 03 · Ask the documents | 1 |
-| 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) ★ | Build | 06 · Prove it works | 1 |
-| 062 | [Answer scores](../../iterations/phase-06-evals/README.md#062--answer-scores-) ★ | Build | 06 · Prove it works | 1 |
-| 063 | [A model as the grader](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) ★ | Build | 06 · Prove it works | 1 |
+| 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
+| 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 1 |
+| 063 | [A model as the grader](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) ★ | Build | 06 · Prove it works | 1 |
 | 156 | [The agent loop from scratch](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) ★ | Build | 14 · From chat to agent | 1 |
 | 158 | [Knowing when to stop](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) ★ | Build | 14 · From chat to agent | 1 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
@@ -1205,7 +1205,7 @@ Questions 431–455. 20 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 042 | [Product metrics: active users, retention, churn](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) ★ | Build | 04 · Questions in SQL | 1 |
-| 067 | [Is the difference real?](../../iterations/phase-06-evals/README.md#067--is-the-difference-real-) ★ | Scratch | 06 · Prove it works | 1 |
+| 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 1 |
 | 205 | [How many users do we need?](../../iterations/phase-18-statistics/README.md#205--how-many-users-do-we-need) | Scratch | 18 · Chance, statistics and the first experiment | 1 |
 | 207 | [Moving together is not causing](../../iterations/phase-18-statistics/README.md#207--moving-together-is-not-causing) | Lab | 18 · Chance, statistics and the first experiment | 1 |
 | 210 | [When the bell curve does not fit](../../iterations/phase-18-statistics/README.md#210--when-the-bell-curve-does-not-fit) | Lab | 18 · Chance, statistics and the first experiment | 1 |

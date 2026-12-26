@@ -961,4 +961,7 @@ Row j of the result is column j of m. A shorter Python spelling is `[list(col) f
 ---
 
 <!-- nav:start -->
+**Previous:** [049 · Vectors: lists of numbers with a direction](049-vectors-lists-of-numbers-with-a-direction.md) · **Next:** [051 · Broadcasting: math without loops](051-broadcasting-math-without-loops.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *A model learns with ten lines of math that you wrote yourself.* (Gradient descent by hand, in 4 iterations)
 <!-- nav:end -->

@@ -31,7 +31,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** embedding, vector, dimension, embedding model, cosine similarity, dot product, Euclidean distance, normalization of a vector
 - **Interview question:** What is an embedding? What is the difference between cosine similarity and dot product?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../../iterations/phase-05-numbers-and-gradients/README.md#049--vectors-lists-of-numbers-with-a-direction).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Vectors: lists of numbers with a direction](../../iterations/phase-05-numbers-and-gradients/049-vectors-lists-of-numbers-with-a-direction.md).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 11 (25%), 69 (35%), 437 (20%) · [ML](../../docs/coverage/ml.md) 105 (10%), 179 (15%)
 
 ### 030 · [Search by meaning in NumPy](030-search-by-meaning-in-numpy.md) ★
@@ -68,7 +68,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** grounded answer, citation, source attribution, abstention, unanswerable question, prompt template
 - **Interview question:** The retrieved text does not contain the answer, and the model makes one up. What do you do?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 15 (35%), 16 (50%), 37 (25%), 41 (25%) · [ML](../../docs/coverage/ml.md) 276 (15%)
 
 ### 034 · [Keep the vectors in a database](034-keep-the-vectors-in-a-database.md) ★
@@ -87,7 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** failure mode, retrieval failure, generation failure, error analysis, triage
 - **Interview question:** A RAG system gives bad answers. How do you tell whether retrieval or generation is at fault?
-- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-).
+- **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Look at the answers first](../../iterations/phase-06-evals/059-look-at-the-answers-first.md).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 17 (50%), 18 (40%), 50 (35%)
 
 ### 036 · [Drill: build a RAG from an empty file](036-drill-build-a-rag-from-an-empty-file.md) ★

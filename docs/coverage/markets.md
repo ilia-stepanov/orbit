@@ -17,8 +17,8 @@ These 40 iterations carry 34% of the questions you can expect there.
 | 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.54 |
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 1.17 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.58 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
-| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.70 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.31 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.55 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.37 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/README.md#098--rare-classes-) | Lab | 09 · Is the model any good? | 0.32 |
@@ -68,8 +68,8 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 1.00 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) | Scratch | 03 · Ask the documents | 0.40 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.53 |
-| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/README.md#073--logistic-regression-by-hand-) | Scratch | 07 · Lines and curves: linear models by hand | 0.44 |
-| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/README.md#077--many-classes-softmax-) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
+| 073 | [Logistic regression by hand](../../iterations/phase-07-linear-models/073-logistic-regression-by-hand.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.44 |
+| 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.39 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
@@ -113,9 +113,9 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.81 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.80 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md) | Build | 04 · Questions in SQL | 0.32 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.46 |
-| 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.30 |
-| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.46 |
+| 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) | Lab | 07 · Lines and curves: linear models by hand | 0.30 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.41 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.42 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.45 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.43 |
@@ -159,9 +159,9 @@ These 40 iterations carry 30% of the questions you can expect there.
 | 025 | [Drill: two numbers that add up](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md) | Drill | 02 · One model, end to end | 0.50 |
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.63 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.89 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.64 |
-| 074 | [What the weights mean](../../iterations/phase-07-linear-models/README.md#074--what-the-weights-mean-) | Lab | 07 · Lines and curves: linear models by hand | 0.35 |
-| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.64 |
+| 074 | [What the weights mean](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) | Lab | 07 · Lines and curves: linear models by hand | 0.35 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.48 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.47 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.35 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.53 |

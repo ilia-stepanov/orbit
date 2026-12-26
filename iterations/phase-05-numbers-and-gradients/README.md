@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 049 · Vectors: lists of numbers with a direction
+### 049 · [Vectors: lists of numbers with a direction](049-vectors-lists-of-numbers-with-a-direction.md)
 
 `Scratch` · A customer, a product and a word can each be written as a list of numbers. You may have met such lists as embeddings, in 'Embeddings: meaning as numbers'. Write the three operations used everywhere: length, dot product and the angle between two lists. Then find the ten products most similar to a given one, first with a loop and then in one line.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 105 (10%)
 
-### 050 · Matrices: tables that transform
+### 050 · [Matrices: tables that transform](050-matrices-tables-that-transform.md)
 
 `Scratch` · A matrix is a table of numbers that turns one vector into another. Multiply two matrices with three loops, then with NumPy, and time both. Learn to read shapes, because most bugs in machine learning code are shapes that do not fit.
 
@@ -33,16 +33,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What are the shapes of the result when you multiply two matrices, and what does the product cost?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
-### 051 · Broadcasting: math without loops
+### 051 · [Broadcasting: math without loops](051-broadcasting-math-without-loops.md)
 
-`Scratch` · Compute the distance between every pair of 5,000 points. The loop takes a minute, the NumPy version a fraction of a second. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory.
+`Scratch` · Compute the distance between every pair of 5,000 points. The double loop takes many seconds, the NumPy version a small part of that. Learn the rule that makes it work, and the trap of two arrays that secretly share the same memory.
 
 - **New words:** vectorization, broadcasting, axis, view and copy, pairwise distance, memory layout
 - **Interview question:** Rewrite this double loop as one NumPy expression.
 - **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too. The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 104 (12%), 468 (6%)
 
-### 052 · Drill: running totals ★
+### 052 · [Drill: running totals](052-drill-running-totals.md) ★
 
 `Drill` · A family of tasks solved by adding numbers up once and reusing the sums: count the stretches of a list that add up to k, and multiply all numbers except the current one. Start from the slow double loop and make it fast, as the interviewer will ask.
 
@@ -51,7 +51,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: ML 70 (40%), ML 8 (12%), ML 35 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 435 (5%) · [ML](../../docs/coverage/ml.md) 8 (12%), 35 (6%), 70 (40%)
 
-### 053 · Slopes: the derivative
+### 053 · [Slopes: the derivative](053-slopes-the-derivative.md)
 
 `Scratch` · A derivative says how much the result changes when you nudge the input. Measure it by nudging, for one input and then for many, and check the rule for chains of calculations that all of deep learning rests on.
 
@@ -59,7 +59,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What is a gradient, in plain words?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it. The next hand-written piece of this phase may use what it writes.
 
-### 054 · Gradient descent by hand ★
+### 054 · [Gradient descent by hand](054-gradient-descent-by-hand.md) ★
 
 `Scratch` · Find the lowest point of a bowl-shaped function by taking small steps downhill. Make the step too small and wait for ever, make it too large and fly out of the bowl. This loop is how the linear models and every neural network in the course learn.
 
@@ -69,7 +69,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 153 (20%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 153 (20%)
 
-### 055 · Batches, noise and bumpy ground
+### 055 · [Batches, noise and bumpy ground](055-batches-noise-and-bumpy-ground.md)
 
 `Lab` · Real training looks at a handful of examples at a time, not at all of them. Fit a line to a thousand points in three ways: with all the points at every step, with one point, and with a handful. Watch the noisy ways win on speed. Then swap the bowl for a bumpy surface and see why the starting point begins to matter.
 
@@ -78,7 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 154 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 154 (6%)
 
-### 056 · Randomness you can repeat
+### 056 · [Randomness you can repeat](056-randomness-you-can-repeat.md)
 
 `Scratch` · Models are trained with random numbers: random starting values, random order, random splits. Learn to control them, so that a result can be reproduced, and measure how much a score moves when only the random seed changes.
 
@@ -86,7 +86,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** Two runs of the same training give different scores. Why, and what do you do about it?
 - **In interviews:** none. **Can you skip it?** **Yes**. It is there for understanding: no question of the banks needs it.
 
-### 057 · Drill: tables in place
+### 057 · [Drill: tables in place](057-drill-tables-in-place.md)
 
 `Drill` · Two classic tasks on a grid of numbers: turn it by ninety degrees without a second grid, and read it in a spiral. They train the care with indexes that matrix code needs.
 
@@ -95,7 +95,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 417 (10%), ML 62 (5%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 417 (10%) · [ML](../../docs/coverage/ml.md) 62 (5%)
 
-### 058 · Review: numbers and gradients
+### 058 · [Review: numbers and gradients](058-review-numbers-and-gradients.md)
 
 `Review` · A quiz on the whole phase and a small mock of the ML coding round: vectorize a loop, find the top k by cosine similarity, and write gradient descent for a new function from a blank file.
 

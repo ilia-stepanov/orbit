@@ -787,4 +787,7 @@ Why, with the rule of theory part 6: along the line where x and y move together,
 ---
 
 <!-- nav:start -->
+**Previous:** [057 · Drill: tables in place](057-drill-tables-in-place.md) · **Next:** [059 · Look at the answers first](../phase-06-evals/059-look-at-the-answers-first.md) · [Phase 05: Numbers, vectors and gradients](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 34 iterations)
 <!-- nav:end -->

@@ -877,4 +877,7 @@ Notes:
 ---
 
 <!-- nav:start -->
+**Previous:** [077 · Many classes: softmax](077-many-classes-softmax.md) · **Next:** [079 · Drill: logistic regression from a blank file](079-drill-logistic-regression-from-a-blank-file.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 14 iterations)
 <!-- nav:end -->

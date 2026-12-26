@@ -899,4 +899,7 @@ Square first, then average: `np.mean(y_pred - y_true) ** 2` would average first,
 ---
 
 <!-- nav:start -->
+**Previous:** [068 · Review: evaluation](../phase-06-evals/068-review-evaluation.md) · **Next:** [070 · Linear regression by gradient descent](070-linear-regression-by-gradient-descent.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 23 iterations)
 <!-- nav:end -->

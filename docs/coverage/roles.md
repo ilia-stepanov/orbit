@@ -179,13 +179,13 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 033 | [Grounded answers and citations](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) | Build | 03 · Ask the documents | 1.35 |
 | 035 | [Why RAG fails](../../iterations/phase-03-rag-basics/035-why-rag-fails.md) | Lab | 03 · Ask the documents | 1.25 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) | Review | 03 · Ask the documents | 2.40 |
-| 059 | [Look at the answers first](../../iterations/phase-06-evals/README.md#059--look-at-the-answers-first-) | Lab | 06 · Prove it works | 1.15 |
-| 060 | [Build a golden set](../../iterations/phase-06-evals/README.md#060--build-a-golden-set-) | Build | 06 · Prove it works | 0.75 |
-| 062 | [Answer scores](../../iterations/phase-06-evals/README.md#062--answer-scores-) | Build | 06 · Prove it works | 1.25 |
-| 063 | [A model as the grader](../../iterations/phase-06-evals/README.md#063--a-model-as-the-grader-) | Build | 06 · Prove it works | 0.75 |
-| 064 | [Can we trust the grader?](../../iterations/phase-06-evals/README.md#064--can-we-trust-the-grader-) | Lab | 06 · Prove it works | 1.00 |
-| 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/README.md#065--hallucinations-measure-and-reduce-) | Lab | 06 · Prove it works | 0.90 |
-| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/README.md#066--the-eval-harness-and-the-gate-) | Build | 06 · Prove it works | 1.45 |
+| 059 | [Look at the answers first](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) | Lab | 06 · Prove it works | 1.15 |
+| 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) | Build | 06 · Prove it works | 0.75 |
+| 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) | Build | 06 · Prove it works | 1.25 |
+| 063 | [A model as the grader](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) | Build | 06 · Prove it works | 0.75 |
+| 064 | [Can we trust the grader?](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) | Lab | 06 · Prove it works | 1.00 |
+| 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) | Lab | 06 · Prove it works | 0.90 |
+| 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) | Build | 06 · Prove it works | 1.45 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 1.30 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 1.25 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 1.30 |
@@ -283,8 +283,8 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) | Review | 02 · One model, end to end | 0.90 |
 | 028 | [What RAG is, and the simplest one](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) | Build | 03 · Ask the documents | 0.67 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) | Build | 03 · Ask the documents | 0.30 |
-| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/README.md#052--drill-running-totals-) | Drill | 05 · Numbers, vectors and gradients | 0.58 |
-| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/README.md#075--regularization-l1-and-l2-) | Scratch | 07 · Lines and curves: linear models by hand | 0.34 |
+| 052 | [Drill: running totals](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) | Drill | 05 · Numbers, vectors and gradients | 0.58 |
+| 075 | [Regularization: L1 and L2](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.34 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) | Build | 08 · The first pipeline | 0.29 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/README.md#093--review-a-daily-batch-pipeline-) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/README.md#094--precision-and-recall-) | Scratch | 09 · Is the model any good? | 0.42 |

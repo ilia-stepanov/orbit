@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 059 · Look at the answers first ★
+### 059 · [Look at the answers first](059-look-at-the-answers-first.md) ★
 
 `Lab` · Before measuring anything, read. In 'Why RAG fails' you sorted bad answers into two ready-made piles. Now let the piles come from your own notes: run fifty questions, read every answer, and write a short note next to each bad one. Group the notes: the groups are your real list of problems, and they tell you what to measure.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: AI 166 (65%), AI 169 (25%), AI 215 (25%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 166 (65%), 169 (25%), 215 (25%)
 
-### 060 · Build a golden set ★
+### 060 · [Build a golden set](060-build-a-golden-set.md) ★
 
 `Build` · Build the exam: sixty questions about the handbook, each with the correct answer and the page it comes from. Fifty come with this iteration: check them, and write the last ten yourself. Include easy ones, hard ones and questions that have no answer at all.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Test questions written by a model](../../iterations/phase-35-online-evals/README.md#420--test-questions-written-by-a-model).
 - **Question bank:** [DE](../../docs/coverage/de.md) 483 (<5%) · [AI](../../docs/coverage/ai.md) 48 (35%), 168 (40%) · [ML](../../docs/coverage/ml.md) 274 (12%)
 
-### 061 · Search scores
+### 061 · [Search scores](061-search-scores.md)
 
 `Build` · Score the search step on its own: was the right page among the top five results, and how close to the top? Write the three standard scores by hand, a few lines each.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Ranking metrics by hand](../../iterations/phase-43-ranking/README.md#530--ranking-metrics-by-hand).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 19 (45%), 202 (10%) · [ML](../../docs/coverage/ml.md) 95 (10%)
 
-### 062 · Answer scores ★
+### 062 · [Answer scores](062-answer-scores.md) ★
 
 `Build` · Score the answer step on its own: does every claim come from the pages given to the model, does the answer address the question, and were the pages actually useful? See why counting matching words is a poor score.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 20 (35%), 167 (45%), 183 (20%), 209 (25%) · [ML](../../docs/coverage/ml.md) 272 (22%)
 
-### 063 · A model as the grader ★
+### 063 · [A model as the grader](063-a-model-as-the-grader.md) ★
 
 `Build` · Reading a thousand answers by hand is too slow, so let the model do the grading, in a separate call that sees the question, the answer and the correct answer. Write clear marking rules for it, ask for 'pass' or 'fail' with a reason, and compare its marks with yours.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [A model that grades a model](../../iterations/phase-38-post-training/README.md#473--a-model-that-grades-a-model).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 170 (45%), 172 (15%), 211 (15%) · [ML](../../docs/coverage/ml.md) 273 (15%)
 
-### 064 · Can we trust the grader? ★
+### 064 · [Can we trust the grader?](064-can-we-trust-the-grader.md) ★
 
 `Lab` · A grading model has habits: it prefers long answers, the first option it sees, and its own writing. Measure how often it agrees with you on fifty answers, and find out where it is wrong.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: AI 171 (20%), AI 192 (20%), AI 210 (20%) and 3 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 171 (20%), 173 (15%), 188 (15%), 192 (20%), 197 (10%), 210 (20%)
 
-### 065 · Hallucinations: measure and reduce ★
+### 065 · [Hallucinations: measure and reduce](065-hallucinations-measure-and-reduce.md) ★
 
 `Lab` · A hallucination is a confident statement that is not true. Count how often the assistant makes one, then measure four ways to reduce the count. Two are already built, in 'Grounded answers and citations': switch the strict instructions and the permission to say 'I do not know' off and on, to see what each one is worth. Two are new: better pages, and a second check of the answer.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 174 (60%), AI 175 (30%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 174 (60%), 175 (30%)
 
-### 066 · The eval harness and the gate ★
+### 066 · [The eval harness and the gate](066-the-eval-harness-and-the-gate.md) ★
 
 `Build` · Put all the scores behind one command. Then make the rule automatic: a script runs the exam on our own server before any change to the code or to a prompt is accepted, and a change that lowers the score is turned away.
 
@@ -88,7 +88,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 179 (30%), 180 (25%), 196 (10%), 201 (15%), 206 (30%), 214 (20%), 434 (15%)
 
-### 067 · Is the difference real? ★
+### 067 · [Is the difference real?](067-is-the-difference-real.md) ★
 
 `Scratch` · The score went from 81 to 83. Is the new version better, or was it luck? With sixty questions, luck is a real possibility. Learn a simple way to put an honest range around a score, and run each question several times, because the model does not answer the same way twice.
 
@@ -97,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Averages become bell-shaped](../../iterations/phase-18-statistics/README.md#203--averages-become-bell-shaped).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 190 (15%), 213 (15%), 306 (10%) · [ML](../../docs/coverage/ml.md) 107 (6%), 151 (8%), 450 (5%)
 
-### 068 · Review: evaluation
+### 068 · [Review: evaluation](068-review-evaluation.md)
 
 `Review` · A quiz on the whole phase, then a design exercise: an evaluation plan for a chatbot that a bank wants to launch. Then a story about raising the quality bar in a team.
 

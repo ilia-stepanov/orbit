@@ -853,4 +853,7 @@ Notes:
 ---
 
 <!-- nav:start -->
+**Previous:** [078 · Drill: two pointers on text](078-drill-two-pointers-on-text.md) · **Next:** [080 · Review: linear models](080-review-linear-models.md) · [Phase 07: Lines and curves: linear models by hand](README.md) · [Roadmap](../../ROADMAP.md)
+
+**Next milestone:** *Your pipeline runs by itself every night.* (Run it every night: cron, in 13 iterations)
 <!-- nav:end -->
