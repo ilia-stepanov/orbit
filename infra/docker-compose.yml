@@ -1,0 +1,62 @@
+# Orbit's services, started with Docker Compose (a tool that starts several containers from one
+# file). So far there is one: the shop's database, PostgreSQL. Later phases add their services
+# here, so that one command starts the whole system.
+#
+# How to use it, from the project folder (~/orbit):
+#     cp .env.example .env                             # once: then put a password into .env
+#     docker compose -f infra/docker-compose.yml up -d # start (-d: in the background)
+#     docker compose -f infra/docker-compose.yml ps    # is it running and healthy?
+#     docker compose -f infra/docker-compose.yml stop  # stop; the data stays in the volume
+#
+# Words used below:
+#     image      a packed, read-only copy of a program and everything it needs, downloaded
+#                once from Docker Hub (the public library of images)
+#     container  a running copy of an image, sealed off from the rest of the computer
+#     volume     a folder that Docker keeps for a container; it survives when the container
+#                is removed and created again, so the database does not lose its data
+#     port       a numbered door on a computer at which a server listens
+
+# The name of this group of containers. Without it, Compose would take the folder's name,
+# "infra", which says nothing.
+name: orbit
+
+services:
+  postgres:
+    # A pinned version: 19.0 on Debian "trixie" (the Linux inside the image). A pinned version
+    # means that every machine, today and next year, runs the same database. A bare
+    # "postgres:latest" could jump to a new major version and refuse to open our old files.
+    image: postgres:19.0-trixie
+    container_name: orbit-postgres
+    # The user name, the password and the name of the database come from the file .env in the
+    # project folder. It is listed in .gitignore, so the password never goes into git.
+    # .env.example shows which names it must hold. On the first start (an empty volume) the
+    # image creates that user and that database.
+    env_file:
+      - path: ../.env
+        required: true
+    ports:
+      # "127.0.0.1:5432:5432" = door 5432 of this computer, but only for programs on this same
+      # computer (127.0.0.1), leads to door 5432 inside the container. Without "127.0.0.1:"
+      # the database would be open to the whole network.
+      - "127.0.0.1:5432:5432"
+    volumes:
+      # The named volume "pgdata" holds the database files. Since PostgreSQL 18 the image
+      # expects it at /var/lib/postgresql (the files go into a folder named after the major
+      # version below it, here 19/docker).
+      - pgdata:/var/lib/postgresql
+    # Shared memory for PostgreSQL's helper processes. Docker gives a container only 64 MB,
+    # which is too little for queries that several processes work on together.
+    shm_size: 256mb
+    # Start again after a crash or a reboot of the server, unless we stopped it ourselves.
+    restart: unless-stopped
+    # How Docker checks that the database really answers, not only that the container runs.
+    # pg_isready is a small program in the image that asks the server "are you ready?".
+    # "$$" is how Compose writes a single "$": the variables are read inside the container.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

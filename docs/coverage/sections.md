@@ -28,13 +28,13 @@ Questions 1–70. 23 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/README.md#011--select-and-the-order-of-execution-) ★ | Build | 01 · The shop's database | 4 |
-| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) ★ | Build | 01 · The shop's database | 4 |
-| 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/README.md#013--null-the-value-that-is-not-there-) ★ | Build | 01 · The shop's database | 2 |
+| 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) ★ | Build | 01 · The shop's database | 4 |
+| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) ★ | Build | 01 · The shop's database | 4 |
+| 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) ★ | Build | 01 · The shop's database | 2 |
 | 014 | [Keys and normal forms](../../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) | Scratch | 01 · The shop's database | 1 |
-| 015 | [Transactions and isolation](../../iterations/phase-01-sql-basics/README.md#015--transactions-and-isolation) | Lab | 01 · The shop's database | 2 |
-| 016 | [Indexes and query plans](../../iterations/phase-01-sql-basics/README.md#016--indexes-and-query-plans-) ★ | Lab | 01 · The shop's database | 2 |
-| 017 | [CTEs, subqueries and views](../../iterations/phase-01-sql-basics/README.md#017--ctes-subqueries-and-views-) ★ | Build | 01 · The shop's database | 4 |
+| 015 | [Transactions and isolation](../../iterations/phase-01-sql-basics/015-transactions-and-isolation.md) | Lab | 01 · The shop's database | 2 |
+| 016 | [Indexes and query plans](../../iterations/phase-01-sql-basics/016-indexes-and-query-plans.md) ★ | Lab | 01 · The shop's database | 2 |
+| 017 | [CTEs, subqueries and views](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) ★ | Build | 01 · The shop's database | 4 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) ★ | Build | 04 · Questions in SQL | 6 |
 | 039 | [Window functions: running totals](../../iterations/phase-04-analytics-sql/README.md#039--window-functions-running-totals-) ★ | Build | 04 · Questions in SQL | 5 |
 | 040 | [Window functions: comparing rows in time](../../iterations/phase-04-analytics-sql/README.md#040--window-functions-comparing-rows-in-time-) ★ | Build | 04 · Questions in SQL | 4 |
@@ -193,7 +193,7 @@ Questions 296–335. 15 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 010 | [Meet the data: load the shop into Postgres](../../iterations/phase-01-sql-basics/README.md#010--meet-the-data-load-the-shop-into-postgres) | Build | 01 · The shop's database | 1 |
+| 010 | [Meet the data: load the shop into Postgres](../../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) | Build | 01 · The shop's database | 1 |
 | 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/README.md#082--get-data-from-an-api-) ★ | Build | 08 · The first pipeline | 1 |
 | 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/README.md#084--test-the-pipeline) | Build | 08 · The first pipeline | 1 |
 | 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | 15 · Pipelines on a schedule | 3 |
@@ -1232,7 +1232,7 @@ Questions 456–470. 12 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 1 |
-| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) ★ | Build | 01 · The shop's database | 1 |
+| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) ★ | Build | 01 · The shop's database | 1 |
 | 030 | [Search by meaning in NumPy](../../iterations/phase-03-rag-basics/README.md#030--search-by-meaning-in-numpy-) ★ | Build | 03 · Ask the documents | 1 |
 | 038 | [Window functions: ranking](../../iterations/phase-04-analytics-sql/README.md#038--window-functions-ranking-) ★ | Build | 04 · Questions in SQL | 2 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/README.md#083--files-bigger-than-memory-) ★ | Build | 08 · The first pipeline | 3 |

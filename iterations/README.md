@@ -86,7 +86,7 @@ Open a phase to see each of its iterations in detail. An iteration whose title i
 | Stage | Phase | Track | Iterations | Written |
 |---|---|---|---|---|
 | 1 · First steps | [00 · Talk to a model](phase-00-llm-basics/README.md) | AI | 000–009 | 10 of 10 |
-| 1 · First steps | [01 · The shop's database](phase-01-sql-basics/README.md) | DE | 010–019 | 0 of 10 |
+| 1 · First steps | [01 · The shop's database](phase-01-sql-basics/README.md) | DE | 010–019 | 7 of 10 |
 | 1 · First steps | [02 · One model, end to end](phase-02-first-model/README.md) | ML | 020–027 | 0 of 8 |
 | 1 · First steps | [03 · Ask the documents](phase-03-rag-basics/README.md) | AI | 028–037 | 0 of 10 |
 | 1 · First steps | [04 · Questions in SQL](phase-04-analytics-sql/README.md) | DE | 038–048 | 0 of 11 |

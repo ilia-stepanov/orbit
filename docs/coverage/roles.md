@@ -60,9 +60,9 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 | # | Iteration | Type | Phase | Expected questions |
 |---|---|---|---|---|
 | 009 | [Review: talking to a model](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | 00 · Talk to a model | 1.05 |
-| 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/README.md#011--select-and-the-order-of-execution-) | Build | 01 · The shop's database | 0.70 |
-| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) | Build | 01 · The shop's database | 0.95 |
-| 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/README.md#013--null-the-value-that-is-not-there-) | Build | 01 · The shop's database | 0.50 |
+| 011 | [SELECT and the order of execution](../../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) | Build | 01 · The shop's database | 0.70 |
+| 012 | [Joins and their traps](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) | Build | 01 · The shop's database | 0.95 |
+| 013 | [NULL: the value that is not there](../../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) | Build | 01 · The shop's database | 0.50 |
 | 018 | [Drill: count things with Python](../../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | 01 · The shop's database | 0.90 |
 | 019 | [Review: SQL basics](../../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | 01 · The shop's database | 0.50 |
 | 037 | [Review: RAG basics](../../iterations/phase-03-rag-basics/README.md#037--review-rag-basics-) | Review | 03 · Ask the documents | 0.70 |

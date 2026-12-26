@@ -250,14 +250,14 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 010 | [Meet the data: load the shop into Postgres](../iterations/phase-01-sql-basics/README.md#010--meet-the-data-load-the-shop-into-postgres) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 011 | [SELECT and the order of execution](../iterations/phase-01-sql-basics/README.md#011--select-and-the-order-of-execution-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 012 | [Joins and their traps](../iterations/phase-01-sql-basics/README.md#012--joins-and-their-traps-) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 013 | [NULL: the value that is not there](../iterations/phase-01-sql-basics/README.md#013--null-the-value-that-is-not-there-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 010 | [Meet the data: load the shop into Postgres](../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) | Build | DE | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 011 | [SELECT and the order of execution](../iterations/phase-01-sql-basics/011-select-and-the-order-of-execution.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 012 | [Joins and their traps](../iterations/phase-01-sql-basics/012-joins-and-their-traps.md) | Build | DE, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 013 | [NULL: the value that is not there](../iterations/phase-01-sql-basics/013-null-the-value-that-is-not-there.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
 | 014 | [Keys and normal forms](../iterations/phase-01-sql-basics/README.md#014--keys-and-normal-forms) | Scratch | DE | low | **Yes**. You lose 1 question that no other iteration teaches: DE 50 (10%). |
-| 015 | [Transactions and isolation](../iterations/phase-01-sql-basics/README.md#015--transactions-and-isolation) | Lab | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
-| 016 | [Indexes and query plans](../iterations/phase-01-sql-basics/README.md#016--indexes-and-query-plans-) | Lab | DE | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
-| 017 | [CTEs, subqueries and views](../iterations/phase-01-sql-basics/README.md#017--ctes-subqueries-and-views-) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies). |
+| 015 | [Transactions and isolation](../iterations/phase-01-sql-basics/015-transactions-and-isolation.md) | Lab | DE | medium | **Yes**. No question is lost: other iterations teach its questions too. |
+| 016 | [Indexes and query plans](../iterations/phase-01-sql-basics/016-indexes-and-query-plans.md) | Lab | DE | high ★ | **Yes**. No question is lost: other iterations teach its questions too. |
+| 017 | [CTEs, subqueries and views](../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) | Build | DE | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies). |
 | 018 | [Drill: count things with Python](../iterations/phase-01-sql-basics/README.md#018--drill-count-things-with-python-) | Drill | DE, AI, ML | high ★ | **No**. A later iteration builds on it. Named in [How fast is your code?](../iterations/phase-02-first-model/README.md#024--how-fast-is-your-code), [Drill: the best k with a heap](../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-). |
 | 019 | [Review: SQL basics](../iterations/phase-01-sql-basics/README.md#019--review-sql-basics-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 452 (90%), DE 130 (50%). |
 
