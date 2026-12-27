@@ -85,7 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** subquery, correlated subquery, CTE, recursive CTE, temporary table, view, materialized view, stored procedure, user-defined function
 - **Interview question:** When do you use a CTE, a subquery, a temporary table or a view?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/135-many-to-many-and-hierarchies.md).
 - **Question bank:** [DE](../../docs/coverage/de.md) 19 (20%), 42 (10%), 60 (5%), 65 (<5%)
 
 ### 018 · [Drill: count things with Python](018-drill-count-things-with-python.md) ★

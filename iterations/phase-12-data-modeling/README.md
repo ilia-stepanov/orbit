@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 128 · Grain, facts and dimensions ★
+### 128 · [Grain, facts and dimensions](128-grain-facts-and-dimensions.md) ★
 
 `Scratch` · Every analytical table must answer one question first: what does one row mean? One order, one item in an order, or one day of sales? Decide this for the shop, then sort its columns into numbers you add up and descriptions you filter by.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 3 questions that no other iteration teaches: DE 72 (40%), DE 74 (30%), DE 89 (10%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [DE](../../docs/coverage/de.md) 72 (40%), 74 (30%), 89 (10%)
 
-### 129 · A star schema for the shop ★
+### 129 · [A star schema for the shop](129-a-star-schema-for-the-shop.md) ★
 
 `Build` · Build the model, in a schema of its own in the PostgreSQL database, next to the shop's tables: one table of order items in the middle, with customers, products, sellers and dates around it. Then write the same business question against the old tables and the new ones, and compare.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 71 (40%), 77 (25%), 90 (10%), 99 (10%)
 
-### 130 · Keys
+### 130 · [Keys](130-keys.md)
 
 `Build` · The source system's identifiers change, repeat and sometimes disappear. Give every row in your own tables a key that you control, and decide what to do with an order that points to a customer you have never seen.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 78 (20%)
 
-### 131 · One big table or a star? ★
+### 131 · [One big table or a star?](131-one-big-table-or-a-star.md) ★
 
 `Lab` · Some teams put everything into one wide table with hundreds of columns. Build both versions and compare speed, size and how easy they are to change. Then look at the same choice for click events whose fields keep changing.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: DE 79 (20%), DE 96 (10%), DE 115 (5%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 79 (20%), 96 (10%), 115 (5%), 117 (5%), 119 (5%)
 
-### 132 · History: slowly changing dimensions ★
+### 132 · [History: slowly changing dimensions](132-history-slowly-changing-dimensions.md) ★
 
 `Build` · A customer moves to another city. Should last year's orders now count for the new city? Usually not. Store each version of the customer with the dates it was valid, so that old orders keep pointing to the old city.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 63 (5%), 73 (40%), 75 (30%), 103 (5%), 104 (5%)
 
-### 133 · The right version at the right time
+### 133 · [The right version at the right time](133-the-right-version-at-the-right-time.md)
 
 `Build` · Join each order to the version of the customer that was valid on the day of the order, not today's version. Then handle the awkward cases: an order that arrives a week late, and an order for a customer whose record has not arrived yet.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Features as they were then](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then).
 - **Question bank:** [DE](../../docs/coverage/de.md) 82 (15%), 101 (10%)
 
-### 134 · Kinds of fact table ★
+### 134 · [Kinds of fact table](134-kinds-of-fact-table.md) ★
 
 `Build` · Not every fact is a single event. Build three kinds for the shop: one row per payment, one row per product per day of stock, and one row per order that is updated as the order moves from 'paid' to 'delivered'. Add refunds and a second currency without breaking the totals. A script makes up the stock levels, the refunds and the second currency for this exercise.
 
@@ -79,7 +79,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 83 (15%), 91 (10%), 94 (10%), 108 (5%), 109 (5%)
 
-### 135 · Many-to-many and hierarchies
+### 135 · [Many-to-many and hierarchies](135-many-to-many-and-hierarchies.md)
 
 `Build` · One order can use several discount codes, and one code is used by many orders (a small made-up table of codes is added for this). A product sits in a category inside a larger category (the made-up table from 'CTEs, subqueries and views'). Model both without counting anything twice.
 
@@ -88,7 +88,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 81 (15%), 102 (5%)
 
-### 136 · From a business question to a schema ★
+### 136 · [From a business question to a schema](136-from-a-business-question-to-a-schema.md) ★
 
 `Build` · Start from what the business wants to know, not from the data you happen to have. Go from a goal to the numbers that measure it, then to the tables those numbers need. Practice on advertising clicks and on experiments, and review a badly designed schema.
 
@@ -97,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 76 (30%), 107 (10%), 118 (10%), 123 (<5%), 124 (5%), 125 (5%)
 
-### 137 · Drill: model five businesses ★
+### 137 · [Drill: model five businesses](137-drill-model-five-businesses.md) ★
 
 `Drill` · Interviewers pick a business you know as a user and ask you to model it in half an hour. Practice the first two minutes of that round five times: for taxi rides, a social network, subscriptions, a rental marketplace and food delivery, name the main tables and say how they connect.
 
@@ -106,7 +106,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 7 questions that no other iteration teaches: DE 80 (20%), DE 88 (15%), DE 92 (10%) and 4 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 80 (20%), 88 (15%), 92 (10%), 93 (10%), 100 (10%), 106 (5%), 122 (5%)
 
-### 138 · Kimball, Inmon and Data Vault ★
+### 138 · [Kimball, Inmon and Data Vault](138-kimball-inmon-and-data-vault.md) ★
 
 `Scratch` · There are three well-known schools of warehouse design, and interviewers like to ask you to compare them. Model one small example in each style and see what each one makes easy and what it makes hard.
 
@@ -115,7 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 6 questions that no other iteration teaches: DE 84 (15%), DE 85 (15%), DE 86 (15%) and 3 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 84 (15%), 85 (15%), 86 (15%), 105 (<5%), 111 (5%), 112 (<5%)
 
-### 139 · Drill: intervals and stacks in Python ★
+### 139 · [Drill: intervals and stacks in Python](139-drill-intervals-and-stacks-in-python.md) ★
 
 `Drill` · Two families of coding tasks that data engineers meet often: merging time ranges that overlap (bookings, sessions, shifts), and using a stack to check that brackets are balanced.
 
@@ -124,7 +124,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Drill: brackets and stacks](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-).
 - **Question bank:** [DE](../../docs/coverage/de.md) 149 (15%), 158 (10%), 166 (10%), 168 (5%), 169 (5%) · [AI](../../docs/coverage/ai.md) 415 (20%) · [ML](../../docs/coverage/ml.md) 4 (15%), 45 (8%), 59 (6%)
 
-### 140 · Review: the data modeling round ★
+### 140 · [Review: the data modeling round](140-review-the-data-modeling-round.md) ★
 
 `Review` · A quiz on the whole phase and a short mock modeling round: ten minutes, one unfamiliar business, your reasoning said out loud. Then two interview habits: a story about a task that was unclear at the start, and how to talk about salary.
 

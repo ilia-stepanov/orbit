@@ -46,7 +46,7 @@ Questions 1–70. 23 iterations.
 | 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) ★ | Build | 04 · Questions in SQL | 6 |
 | 047 | [Why did the number drop?](../../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) | Lab | 04 · Questions in SQL | 2 |
 | 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md) | Evolve | 08 · The first pipeline | 1 |
-| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) ★ | Build | 12 · Tables built for questions | 1 |
+| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) ★ | Build | 12 · Tables built for questions | 1 |
 | 219 | [Partitioning and clustering](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) ★ | Lab | 19 · The lakehouse | 2 |
 | 268 | [Skew: a few giant keys](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) ★ | Lab | 23 · Big data: Spark | 1 |
 | 527 | [Why columnar engines are fast](../../iterations/phase-42-database-internals/README.md#527--why-columnar-engines-are-fast) | Scratch | 42 · Inside the database | 1 |
@@ -73,7 +73,7 @@ Questions 146–185. 23 iterations.
 | 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 1 |
-| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 5 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 5 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 2 |
 | 228 | [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) ★ | Drill | 20 · The rest of the classic toolbox | 1 |
@@ -88,17 +88,17 @@ Questions 71–125. 21 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) ★ | Scratch | 12 · Tables built for questions | 3 |
-| 129 | [A star schema for the shop](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) ★ | Build | 12 · Tables built for questions | 4 |
-| 130 | [Keys](../../iterations/phase-12-data-modeling/README.md#130--keys) | Build | 12 · Tables built for questions | 1 |
-| 131 | [One big table or a star?](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) ★ | Lab | 12 · Tables built for questions | 5 |
-| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) ★ | Build | 12 · Tables built for questions | 4 |
-| 133 | [The right version at the right time](../../iterations/phase-12-data-modeling/README.md#133--the-right-version-at-the-right-time) | Build | 12 · Tables built for questions | 2 |
-| 134 | [Kinds of fact table](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) ★ | Build | 12 · Tables built for questions | 5 |
-| 135 | [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies) | Build | 12 · Tables built for questions | 2 |
-| 136 | [From a business question to a schema](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) ★ | Build | 12 · Tables built for questions | 6 |
-| 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) ★ | Drill | 12 · Tables built for questions | 7 |
-| 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) ★ | Scratch | 12 · Tables built for questions | 6 |
+| 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/128-grain-facts-and-dimensions.md) ★ | Scratch | 12 · Tables built for questions | 3 |
+| 129 | [A star schema for the shop](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) ★ | Build | 12 · Tables built for questions | 4 |
+| 130 | [Keys](../../iterations/phase-12-data-modeling/130-keys.md) | Build | 12 · Tables built for questions | 1 |
+| 131 | [One big table or a star?](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) ★ | Lab | 12 · Tables built for questions | 5 |
+| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) ★ | Build | 12 · Tables built for questions | 4 |
+| 133 | [The right version at the right time](../../iterations/phase-12-data-modeling/133-the-right-version-at-the-right-time.md) | Build | 12 · Tables built for questions | 2 |
+| 134 | [Kinds of fact table](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) ★ | Build | 12 · Tables built for questions | 5 |
+| 135 | [Many-to-many and hierarchies](../../iterations/phase-12-data-modeling/135-many-to-many-and-hierarchies.md) | Build | 12 · Tables built for questions | 2 |
+| 136 | [From a business question to a schema](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) ★ | Build | 12 · Tables built for questions | 6 |
+| 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) ★ | Drill | 12 · Tables built for questions | 7 |
+| 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) ★ | Scratch | 12 · Tables built for questions | 6 |
 | 171 | [dbt: SQL as code](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) | Evolve | 15 · Pipelines on a schedule | 1 |
 | 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | 15 · Pipelines on a schedule | 1 |
 | 218 | [Change the shape of a table](../../iterations/phase-19-lakehouse/README.md#218--change-the-shape-of-a-table) | Build | 19 · The lakehouse | 1 |
@@ -321,7 +321,7 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 2 |
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
-| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
 | 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | 15 · Pipelines on a schedule | 1 |
@@ -685,7 +685,7 @@ Questions 411–450. 31 iterations.
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
-| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 1 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 1 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | 15 · Pipelines on a schedule | 1 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) ★ | Drill | 17 · Better search | 1 |
@@ -715,7 +715,7 @@ Questions 451–500. 32 iterations.
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 3 |
-| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 2 |
@@ -778,7 +778,7 @@ Questions 1–70. 39 iterations.
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 3 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
 | 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/126-code-review-find-the-bugs.md) | Drill | 11 · Ship the first model | 1 |
-| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 3 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 3 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 3 |
 | 153 | [Drill: ancestors and trees as text](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) | Drill | 13 · Trees, forests and boosting | 2 |
 | 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 1 |
@@ -1256,7 +1256,7 @@ Questions 471–500. 24 iterations.
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 1 |
-| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 1 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 1 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |

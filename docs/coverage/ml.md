@@ -13,7 +13,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 1 | Valid Palindrome II (≤1 удаление) | 10% | [078](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md), [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
 | 2 | Minimum Remove to Make Valid Parentheses | 10% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
 | 3 | Valid Word Abbreviation | 8% | [078](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md) |
-| 4 | Merge/Insert Intervals | 15% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 4 | Merge/Insert Intervals | 15% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 5 | Kth Largest Element (heap/quickselect) | 14% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 6 | Top K Frequent Elements/Words | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md), [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 7 | K Closest Points to Origin | 9% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
@@ -54,7 +54,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 42 | Longest Increasing Subsequence | 5% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
 | 43 | Coin Change / knapsack | 6% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
 | 44 | Decode String | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
-| 45 | Meeting Rooms II | 8% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 45 | Meeting Rooms II | 8% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 46 | Task Scheduler | 5% | [554](../../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) |
 | 47 | Rate limiter (token bucket/sliding window) | 10% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-), [491](../../iterations/phase-39-llm-inference/README.md#491--drill-a-rate-limiter) |
 | 48 | In-memory KV store с TTL и snapshot, по уровням | 12% (Labs 35%) | [571](../../iterations/phase-46-backend-systems/README.md#571--drill-a-key-value-store-levels-one-and-two) |
@@ -68,7 +68,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 56 | Heavy hitters в потоке (count-min sketch) | 6% | [528](../../iterations/phase-42-database-internals/README.md#528--counting-roughly-but-fast), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
 | 57 | Лог 10 ГБ: топ-10 URL при ограниченной памяти | 6% (RU 12%) | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md), [587](../../iterations/phase-47-feature-platform/README.md#587--drill-heavy-hitters-in-a-stream) |
 | 58 | Скользящие статистики по потоку | 6% | [208](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) |
-| 59 | Interval List Intersections | 6% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 59 | Interval List Intersections | 6% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 60 | Alien Dictionary | 4% | [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
 | 61 | Union-Find: Accounts Merge / компоненты | 6% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [627](../../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution) |
 | 62 | Rotate/Spiral Matrix | 5% | [057](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) |
@@ -577,7 +577,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 474 | Конфликт с коллегой/стейкхолдером | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 475 | Не согласились с решением (disagree & commit) | 30% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
-| 477 | Как вы сузили неопределённую задачу | 25% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
+| 477 | Как вы сузили неопределённую задачу | 25% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 478 | Менторинг | 25% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
 | 479 | Приоритизация при жёстком дедлайне | 20% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 480 | Решение при неполных данных | 15% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |

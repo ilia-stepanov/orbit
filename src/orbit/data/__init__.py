@@ -16,6 +16,8 @@ Each file names the iteration that wrote it in its own docstring. In course orde
     shop_time.py          shop days, date spines, time windows and attribution
     contacts.py           made-up, untidy customer contacts: the table `customer_contacts` (generator)
     messy.py              Python twins of the cleaning SQL, and a short report
+    discounts.py          made-up discount codes and their uses on real orders: the tables
+                          discount_codes and order_discount_codes (generator)
 
 Checks after every load and the simulator that replays events come here later.
 """

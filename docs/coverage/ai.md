@@ -480,7 +480,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 412 | Graphs BFS/DFS (grid simulation) | 35% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
 | 413 | Trees and recursion | 30% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
 | 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
-| 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
 | 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) |
 | 418 | Sliding window / two pointers | 25% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
@@ -535,7 +535,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 460 | Conflict with a colleague/stakeholder | 60% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
 | 461 | A failure and what you learned | 60% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 462 | Disagree and commit; pushing back | 45% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
-| 463 | Handling an ambiguous problem | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
+| 463 | Handling an ambiguous problem | 50% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) |
 | 464 | Deadline: quality vs speed trade-off | 40% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |
 | 465 | Mentoring others | 40% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) |
 | 466 | Influence without authority across teams | 55% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
@@ -559,7 +559,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 484 | Where you see yourself in 3–5 years | 35% | [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 485 | How you evaluate a new AI tool before adopting | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 | 486 | What questions do you have for us? | 90% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
-| 487 | Compensation expectations | 80% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 487 | Compensation expectations | 80% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 488 | Making the ROI case for an AI investment | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 | 489 | Getting a team to adopt evals/new practice | 30% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 490 | Handling an underperforming teammate | 15% | [663](../../iterations/phase-55-stories/README.md#663--people) |

@@ -72,7 +72,7 @@ Questions 1–70. In one interview loop you can expect about 11.1 of them.
 | 60 | Materialized view vs view vs table | 5% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
 | 61 | Clustering/sort keys (Snowflake/Redshift/BQ) | 5% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
 | 62 | Метрика упала на 10%: расследование SQL | 10% | [047](../../iterations/phase-04-analytics-sql/047-why-did-the-number-drop.md) |
-| 63 | SCD2 из дневных snapshot через LAG | 5% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
+| 63 | SCD2 из дневных snapshot через LAG | 5% | [132](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) |
 | 64 | Ratio of sums vs avg of ratios | 5% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
 | 65 | Stored procedures/UDF | <5% | [017](../../iterations/phase-01-sql-basics/017-ctes-subqueries-and-views.md) |
 | 66 | GROUPING SETS/ROLLUP/CUBE | <5% | [043](../../iterations/phase-04-analytics-sql/043-funnels-and-pivots.md) |
@@ -90,7 +90,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 146 | Разбор логов, агрегация через dict | 35% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 147 | Top-K частых (Counter, heap) | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 148 | Flatten вложенного JSON | 20% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
-| 149 | Merge intervals | 15% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 149 | Merge intervals | 15% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 150 | Two-sum / hash map | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 151 | Файл больше памяти: генераторы | 20% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 152 | Слить два отсортированных потока | 15% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
@@ -99,7 +99,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 155 | Генераторы vs списки | 15% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 156 | API: пагинация, retries, backoff | 15% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
 | 157 | Moving average по потоку | 10% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
-| 158 | Скобки, stack | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 158 | Скобки, stack | 10% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 159 | Сортировка по нескольким ключам | 10% | [090](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) |
 | 160 | Big-O; сложность dict/list | 15% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 161 | Decorators, context managers | 10% | [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
@@ -107,10 +107,10 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 163 | GIL: threads vs processes vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) |
 | 164 | pytest для трансформации | 10% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 165 | Исключения и логирование | 10% | [081](../../iterations/phase-08-python-pipelines/081-a-small-pipeline-read-check-write.md) |
-| 166 | Sessionize на Python | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 166 | Sessionize на Python | 10% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 167 | LRU cache | 5% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
-| 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
-| 169 | Пропуски в последовательности | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
+| 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
+| 169 | Пропуски в последовательности | 5% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 170 | Topological sort | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
 | 171 | Binary search | 5% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 172 | Top-K на потоке | 5% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
@@ -134,61 +134,61 @@ Questions 71–125. In one interview loop you can expect about 6.7 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 71 | Star schema для e-commerce | 40% | [129](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) |
-| 72 | Grain: почему объявлять первым | 40% | [128](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) |
-| 73 | SCD Type 1/2/3 | 40% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
-| 74 | Fact vs dimension; additive measures | 30% | [128](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) |
-| 75 | SCD2: MERGE, effective dates, is_current | 30% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
-| 76 | Product sense → метрики → схема | 30% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
-| 77 | Star vs snowflake | 25% | [129](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) |
-| 78 | Surrogate vs natural key | 20% | [130](../../iterations/phase-12-data-modeling/README.md#130--keys) |
-| 79 | Нормализация vs wide table (OBT) | 20% | [131](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) |
-| 80 | Модель поездок ride-sharing | 20% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 81 | Many-to-many: bridge table | 15% | [135](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies) |
-| 82 | Late-arriving facts/dimensions | 15% | [133](../../iterations/phase-12-data-modeling/README.md#133--the-right-version-at-the-right-time) |
-| 83 | Transaction/periodic/accumulating snapshot | 15% | [134](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) |
-| 84 | Conformed dimensions, bus matrix | 15% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
-| 85 | Data Vault vs Kimball | 15% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
-| 86 | Kimball vs Inmon | 15% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
+| 71 | Star schema для e-commerce | 40% | [129](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) |
+| 72 | Grain: почему объявлять первым | 40% | [128](../../iterations/phase-12-data-modeling/128-grain-facts-and-dimensions.md) |
+| 73 | SCD Type 1/2/3 | 40% | [132](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) |
+| 74 | Fact vs dimension; additive measures | 30% | [128](../../iterations/phase-12-data-modeling/128-grain-facts-and-dimensions.md) |
+| 75 | SCD2: MERGE, effective dates, is_current | 30% | [132](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) |
+| 76 | Product sense → метрики → схема | 30% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
+| 77 | Star vs snowflake | 25% | [129](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) |
+| 78 | Surrogate vs natural key | 20% | [130](../../iterations/phase-12-data-modeling/130-keys.md) |
+| 79 | Нормализация vs wide table (OBT) | 20% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
+| 80 | Модель поездок ride-sharing | 20% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 81 | Many-to-many: bridge table | 15% | [135](../../iterations/phase-12-data-modeling/135-many-to-many-and-hierarchies.md) |
+| 82 | Late-arriving facts/dimensions | 15% | [133](../../iterations/phase-12-data-modeling/133-the-right-version-at-the-right-time.md) |
+| 83 | Transaction/periodic/accumulating snapshot | 15% | [134](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) |
+| 84 | Conformed dimensions, bus matrix | 15% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
+| 85 | Data Vault vs Kimball | 15% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
+| 86 | Kimball vs Inmon | 15% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
 | 87 | Medallion и dimensional | 15% | [223](../../iterations/phase-19-lakehouse/README.md#223--bronze-silver-gold) |
-| 88 | Модель соцсети | 15% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 89 | Зачем date dimension | 10% | [128](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) |
-| 90 | Degenerate и junk dimension | 10% | [129](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) |
-| 91 | Factless fact | 10% | [134](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) |
-| 92 | Подписки со сменой плана | 10% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 93 | Marketplace: hosts, listings, bookings | 10% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 94 | Refunds и корректировки | 10% | [134](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) |
+| 88 | Модель соцсети | 15% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 89 | Зачем date dimension | 10% | [128](../../iterations/phase-12-data-modeling/128-grain-facts-and-dimensions.md) |
+| 90 | Degenerate и junk dimension | 10% | [129](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) |
+| 91 | Factless fact | 10% | [134](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) |
+| 92 | Подписки со сменой плана | 10% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 93 | Marketplace: hosts, listings, bookings | 10% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 94 | Refunds и корректировки | 10% | [134](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) |
 | 95 | Partition/cluster key факта | 10% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
-| 96 | Clickstream: wide vs EAV vs JSON | 10% | [131](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) |
+| 96 | Clickstream: wide vs EAV vs JSON | 10% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
 | 97 | Schema evolution в marts | 10% | [218](../../iterations/phase-19-lakehouse/README.md#218--change-the-shape-of-a-table) |
 | 98 | Semantic/metric layer | 10% | [176](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) |
-| 99 | OLTP 3NF → warehouse | 10% | [129](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) |
-| 100 | Food delivery: orders, couriers | 10% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 101 | Point-in-time join к SCD2 | 10% | [133](../../iterations/phase-12-data-modeling/README.md#133--the-right-version-at-the-right-time) |
-| 102 | Иерархии категорий | 5% | [135](../../iterations/phase-12-data-modeling/README.md#135--many-to-many-and-hierarchies) |
-| 103 | Mini-dimension | 5% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
-| 104 | SCD Type 4/6 | 5% | [132](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) |
-| 105 | Activity schema | <5% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
-| 106 | Бронирования перелётов и отелей | 5% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 107 | Модель A/B-экспериментов | 10% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
-| 108 | Snapshot остатков склада | 5% | [134](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) |
-| 109 | Мультивалютные факты | 5% | [134](../../iterations/phase-12-data-modeling/README.md#134--kinds-of-fact-table-) |
+| 99 | OLTP 3NF → warehouse | 10% | [129](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) |
+| 100 | Food delivery: orders, couriers | 10% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 101 | Point-in-time join к SCD2 | 10% | [133](../../iterations/phase-12-data-modeling/133-the-right-version-at-the-right-time.md) |
+| 102 | Иерархии категорий | 5% | [135](../../iterations/phase-12-data-modeling/135-many-to-many-and-hierarchies.md) |
+| 103 | Mini-dimension | 5% | [132](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) |
+| 104 | SCD Type 4/6 | 5% | [132](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) |
+| 105 | Activity schema | <5% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
+| 106 | Бронирования перелётов и отелей | 5% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 107 | Модель A/B-экспериментов | 10% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
+| 108 | Snapshot остатков склада | 5% | [134](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) |
+| 109 | Мультивалютные факты | 5% | [134](../../iterations/phase-12-data-modeling/134-kinds-of-fact-table.md) |
 | 110 | GDPR-удаления в измерениях | 5% | [324](../../iterations/phase-27-data-quality-governance/README.md#324--the-right-to-be-forgotten) |
-| 111 | DV 2.0: hash keys, PIT, bridge | 5% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
-| 112 | Anchor modeling | <5% | [138](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) |
+| 111 | DV 2.0: hash keys, PIT, bridge | 5% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
+| 112 | Anchor modeling | <5% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
 | 113 | Data mesh: data products | 5% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
 | 114 | Слои dbt: staging/marts | 5% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
-| 115 | Одна модель для BI и ML | 5% | [131](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) |
+| 115 | Одна модель для BI и ML | 5% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
 | 116 | CDC-поток в SCD2 | 10% | [450](../../iterations/phase-37-stream-processing-cdc/README.md#450--from-changes-to-history) |
-| 117 | Nested/repeated под columnar | 5% | [131](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) |
-| 118 | Impressions/clicks/conversions | 10% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
-| 119 | Предагрегированные rollups | 5% | [131](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) |
+| 117 | Nested/repeated под columnar | 5% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
+| 118 | Impressions/clicks/conversions | 10% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
+| 119 | Предагрегированные rollups | 5% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
 | 120 | Geo-данные (H3) | <5% | [628](../../iterations/phase-51-platform-at-scale/README.md#628--places-on-a-map) |
 | 121 | Identity resolution | 5% | [627](../../iterations/phase-51-platform-at-scale/README.md#627--identity-resolution) |
-| 122 | Multi-tenant SaaS | 5% | [137](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) |
-| 123 | Data dictionary | <5% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
-| 124 | Ревью плохой схемы | 5% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
-| 125 | Сверка модели с источником | 5% | [136](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) |
+| 122 | Multi-tenant SaaS | 5% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
+| 123 | Data dictionary | <5% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
+| 124 | Ревью плохой схемы | 5% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
+| 125 | Сверка модели с источником | 5% | [136](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) |
 
 ## DE P4: Spark and batch processing
 
@@ -547,7 +547,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 131 | Провал и выводы | 35% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 132 | Дедлайн, приоритизация | 30% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |
-| 133 | Неясные требования | 30% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) |
+| 133 | Неясные требования | 30% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) |
 | 134 | DQ-проблема дошла до бизнеса | 25% | [318](../../iterations/phase-27-data-quality-governance/README.md#318--freshness-promises-and-unusual-numbers-) |
 | 135 | Влияние без власти | 25% | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) |
 | 136 | Менторство | 20% | [328](../../iterations/phase-27-data-quality-governance/README.md#328--review-governance-) |
@@ -558,7 +558,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 141 | Отказ стейкхолдеру | 10% | [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |
 | 142 | Результат при малых ресурсах | 10% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 143 | Ваши вопросы к нам | 60% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
-| 144 | Зарплата, notice period | 50% | [140](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
+| 144 | Зарплата, notice period | 50% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md), [667](../../iterations/phase-55-stories/README.md#667--the-recruiter-call) |
 | 145 | Объяснить нетехническому человеку | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 241 | Самая крупная система: объёмы, SLA | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
 | 242 | Решение при неполной информации | 20% | [048](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) |

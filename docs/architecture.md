@@ -583,6 +583,7 @@ orbit/
 ├── src/orbit/            # the product's Python code
 │   ├── data/             # loading, checks, the simulator that replays events
 │   ├── pipelines/        # the code of the batch pipelines: checks, fetching, partitions, reports
+│   ├── star/             # the shop as a star schema: dimensions, keys, history (SCD), kinds of fact table, bridges
 │   ├── llm/              # the model client, exact output formats, the gateway
 │   ├── retrieval/        # chunking, hybrid search, reranking
 │   ├── text_to_sql/      # data questions: the safe SQL tool, the schema as context, examples, trusted answers

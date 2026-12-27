@@ -682,7 +682,7 @@ Say the method in one sentence, then walk it with examples: "I measure before I 
 - **Measuring tools lie:** the slowest request was the load script's garbage collector; at 400 per second the sending script was the limit. And two things are still unexplained (the resting slowdown's cause, a slower prediction inside the console), and I say so.
 
 <!-- nav:start -->
-**Previous:** [126 · Code review: find the bugs](126-code-review-find-the-bugs.md) · **Next:** *Grain, facts and dimensions* (planned) · [Phase 11: Ship the first model](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [126 · Code review: find the bugs](126-code-review-find-the-bugs.md) · **Next:** [128 · Grain, facts and dimensions](../phase-12-data-modeling/128-grain-facts-and-dimensions.md) · [Phase 11: Ship the first model](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *The assistant asks your own model about a delivery.* (The agent asks a model, in 36 iterations)
 <!-- nav:end -->

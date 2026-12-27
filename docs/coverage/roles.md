@@ -77,14 +77,14 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 | 046 | [Messy data in SQL](../../iterations/phase-04-analytics-sql/046-messy-data-in-sql.md) | Build | 04 · Questions in SQL | 0.48 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) | Build | 08 · The first pipeline | 0.60 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 1.35 |
-| 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/README.md#128--grain-facts-and-dimensions-) | Scratch | 12 · Tables built for questions | 0.80 |
-| 129 | [A star schema for the shop](../../iterations/phase-12-data-modeling/README.md#129--a-star-schema-for-the-shop-) | Build | 12 · Tables built for questions | 0.85 |
-| 131 | [One big table or a star?](../../iterations/phase-12-data-modeling/README.md#131--one-big-table-or-a-star-) | Lab | 12 · Tables built for questions | 0.45 |
-| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/README.md#132--history-slowly-changing-dimensions-) | Build | 12 · Tables built for questions | 0.85 |
-| 136 | [From a business question to a schema](../../iterations/phase-12-data-modeling/README.md#136--from-a-business-question-to-a-schema-) | Build | 12 · Tables built for questions | 0.63 |
-| 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/README.md#137--drill-model-five-businesses-) | Drill | 12 · Tables built for questions | 0.75 |
-| 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/README.md#138--kimball-inmon-and-data-vault-) | Scratch | 12 · Tables built for questions | 0.56 |
-| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 0.80 |
+| 128 | [Grain, facts and dimensions](../../iterations/phase-12-data-modeling/128-grain-facts-and-dimensions.md) | Scratch | 12 · Tables built for questions | 0.80 |
+| 129 | [A star schema for the shop](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) | Build | 12 · Tables built for questions | 0.85 |
+| 131 | [One big table or a star?](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) | Lab | 12 · Tables built for questions | 0.45 |
+| 132 | [History: slowly changing dimensions](../../iterations/phase-12-data-modeling/132-history-slowly-changing-dimensions.md) | Build | 12 · Tables built for questions | 0.85 |
+| 136 | [From a business question to a schema](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) | Build | 12 · Tables built for questions | 0.63 |
+| 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) | Drill | 12 · Tables built for questions | 0.75 |
+| 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) | Scratch | 12 · Tables built for questions | 0.56 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) | Review | 12 · Tables built for questions | 0.80 |
 | 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) | Build | 15 · Pipelines on a schedule | 0.65 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) | Build | 15 · Pipelines on a schedule | 0.48 |
 | 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) | Lab | 15 · Pipelines on a schedule | 0.50 |
@@ -188,7 +188,7 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) | Build | 06 · Prove it works | 1.45 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 1.30 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 1.25 |
-| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 1.30 |
+| 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) | Review | 12 · Tables built for questions | 1.30 |
 | 155 | [Function calling](../../iterations/phase-14-agents/README.md#155--function-calling-) | Build | 14 · From chat to agent | 0.75 |
 | 156 | [The agent loop from scratch](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) | Build | 14 · From chat to agent | 1.45 |
 | 158 | [Knowing when to stop](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) | Build | 14 · From chat to agent | 0.85 |
@@ -291,7 +291,7 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.35 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.75 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 0.40 |
-| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.29 |
+| 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) | Drill | 12 · Tables built for questions | 0.29 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.30 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
