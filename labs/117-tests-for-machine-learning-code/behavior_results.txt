@@ -1,0 +1,20 @@
+1. trained on 77,867 orders; exam 18,603 orders
+2. directions, on the 18,525 exam orders with a known distance
+   promised_days +5: median -0.0190, smallest -0.06790, largest -0.0015, moved up 0.0%
+   promised_days -5: median +0.0238, smallest +0.00195, largest +0.0677, moved up 100.0%
+   distance_km +1000: median +0.0922, smallest +0.00506, largest +0.2082, moved up 100.0%
+   weight_kg +10: median +0.0146, smallest +0.00119, largest +0.0431, moved up 100.0%
+   weight_kg +0.001: median +0.0000, smallest +0.00000, largest +0.0000, moved up 100.0%
+3. invariances: largest change of a probability
+   other ids, customer and purchase time: 0.0
+   columns in reverse order: 0.0
+   rows shuffled: 0.0
+   200 orders one at a time vs in a batch: 0.0
+4. floors
+   exam AUC 0.7343; bootstrap 95% range 0.7178 to 0.7509, lowest 0.6971; draws below the floor 0.7: 1 of 1,000
+   Leo's list 76 of 930; bootstrap 95% range 60 to 92, lowest 50; draws below the floor 50: 0 of 1,000; a random list: about 33.6
+   without promised_days  AUC 0.4140, Leo's list  44: the floor test fails
+   without weight_kg      AUC 0.7309, Leo's list  68: the floor test passes
+   without distance_km    AUC 0.7410, Leo's list 128: the floor test passes
+   alpha 10,000 (a typo)  AUC 0.6287, Leo's list 55, median effect of +5 days -0.0023, weight of distance 0.12900
+   no scaling step        AUC 0.7344, Leo's list 76, median effect of +5 days -0.0190, weight of distance 0.00085

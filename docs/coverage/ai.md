@@ -484,7 +484,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |
 | 417 | Rotate a matrix | 10% | [057](../../iterations/phase-05-numbers-and-gradients/057-drill-tables-in-place.md) |
 | 418 | Sliding window / two pointers | 25% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
-| 419 | LRU cache | 15% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 419 | LRU cache | 15% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
 | 420 | In-memory DB with TTL/transactions (progressive) | 15% | [572](../../iterations/phase-46-backend-systems/README.md#572--drill-a-key-value-store-levels-three-and-four) |
 | 421 | Multi-level bank system | 10% | [653](../../iterations/phase-54-coding-gym/README.md#653--drill-a-bank-system-levels-one-and-two) |
 | 422 | Implement a rate limiter | 15% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
@@ -507,7 +507,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
 | 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
 | 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
-| 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
 | 443 | OOP design for an extensible system | 20% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
 | 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 445 | Take-home: build a small RAG/agent | 35% | [036](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) |

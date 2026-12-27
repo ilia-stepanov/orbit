@@ -72,7 +72,7 @@ Questions 146–185. 23 iterations.
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
-| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 1 |
+| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 5 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 2 |
@@ -289,7 +289,7 @@ Questions 476–500. 25 iterations.
 | 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) | Build | 10 · Ask the data | 1 |
-| 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | 11 · Ship the first model | 1 |
+| 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) | Build | 11 · Ship the first model | 1 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
 | 192 | [pgvector or a vector database?](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) | Lab | 17 · Better search | 1 |
 | 193 | [Search that respects permissions](../../iterations/phase-17-retrieval/README.md#193--search-that-respects-permissions) | Build | 17 · Better search | 1 |
@@ -684,7 +684,7 @@ Questions 411–450. 31 iterations.
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 1 |
-| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
+| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 1 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | 15 · Pipelines on a schedule | 1 |
@@ -776,8 +776,8 @@ Questions 1–70. 39 iterations.
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 3 |
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 3 |
-| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
-| 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) | Drill | 11 · Ship the first model | 1 |
+| 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
+| 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/126-code-review-find-the-bugs.md) | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 3 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 3 |
 | 153 | [Drill: ancestors and trees as text](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) | Drill | 13 · Trees, forests and boosting | 2 |
@@ -1163,11 +1163,11 @@ Questions 396–430. 34 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 117 | [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code) | Build | 11 · Ship the first model | 1 |
-| 118 | [Track every experiment](../../iterations/phase-11-ship-the-first-model/README.md#118--track-every-experiment) | Build | 11 · Ship the first model | 1 |
-| 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | 11 · Ship the first model | 1 |
-| 122 | [Online or batch?](../../iterations/phase-11-ship-the-first-model/README.md#122--online-or-batch) | Lab | 11 · Ship the first model | 1 |
-| 123 | [One feature, two codes: training-serving skew](../../iterations/phase-11-ship-the-first-model/README.md#123--one-feature-two-codes-training-serving-skew-) ★ | Lab | 11 · Ship the first model | 1 |
+| 117 | [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md) | Build | 11 · Ship the first model | 1 |
+| 118 | [Track every experiment](../../iterations/phase-11-ship-the-first-model/118-track-every-experiment.md) | Build | 11 · Ship the first model | 1 |
+| 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) | Build | 11 · Ship the first model | 1 |
+| 122 | [Online or batch?](../../iterations/phase-11-ship-the-first-model/122-online-or-batch.md) | Lab | 11 · Ship the first model | 1 |
+| 123 | [One feature, two codes: training-serving skew](../../iterations/phase-11-ship-the-first-model/123-one-feature-two-codes-training-serving-skew.md) ★ | Lab | 11 · Ship the first model | 1 |
 | 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | 15 · Pipelines on a schedule | 1 |
 | 184 | [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it) | Build | 16 · Features and data | 1 |
 | 275 | [Do we need Spark at all?](../../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all) | Evolve | 23 · Big data: Spark | 1 |

@@ -1842,6 +1842,7 @@ def answer(
     timeout_s: float = DEFAULT_TIMEOUT_S,
     runner=None,
     examples=None,
+    repair_hints=None,
 ) -> TrustedAnswer:
     """Answer one question with everything the user needs to trust (or distrust) it.
 
@@ -1855,7 +1856,10 @@ def answer(
          explain_result: False writes no explanation (no model call for it);
          today, limit, timeout_s, runner: passed to generate.ask();
          examples: solved examples for the prompt, passed to generate.ask() only if it
-                 accepts them ('Examples that fit the question').
+                 accepts them ('Examples that fit the question');
+         repair_hints: a function (sql, error) -> hint for the repair messages, such as
+                 repair.hinter(schema) ('Where the SQL goes wrong'); None: no hints. Added
+                 by 'The Orbit console', which answers with the whole product.
     Out: a TrustedAnswer. Nothing is raised for a bad query or an unclear question.
     """
     from orbit.text_to_sql import schema_context as sc
@@ -1881,6 +1885,8 @@ def answer(
         settings["runner"] = runner
     if examples is not None and "examples" in inspect.signature(generate.ask).parameters:
         settings["examples"] = examples
+    if repair_hints is not None:
+        settings["repair_hints"] = repair_hints
     done.generated = generate.ask(question, client, **settings)
     done.seconds["sql"] = round(done.generated.model_seconds, 2)
     if not done.generated.ok:

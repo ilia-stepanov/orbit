@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--
+  The Orbit console: the page itself (the FRONT END), from 'The Orbit console'.
+
+  HTML (HyperText Markup Language) describes what is on the page: headings, forms, buttons,
+  places for answers. It does nothing by itself. console.css says how it looks, and
+  console.js makes it react: when a form is sent, the script asks the BACK END (the Python
+  program src/orbit/console/app.py) with a JSON request and writes the answer into the page.
+
+  The back end sends this file for GET /, and the two others under /static/. Run it with
+    CUDA_VISIBLE_DEVICES=0 uv run python -m orbit.console.app --port 8080
+  and open http://127.0.0.1:8080 in a browser.
+
+  Words for accessibility (a page that people with a screen reader or only a keyboard can
+  use): role="tablist", "tab" and "tabpanel" tell a screen reader that the three buttons
+  switch between three panels; aria-selected says which tab is open; aria-live="polite"
+  asks a screen reader to read out what appears in that place, once the user is idle;
+  a <label for="..."> names its input, so a click on the label goes to the input too.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit console</title>
+  <link rel="stylesheet" href="/static/console.css">
+  <!-- defer: run the script after the whole page has been read, so every element exists -->
+  <script src="/static/console.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Orbit console</h1>
+    <p>Everything Orbit has built, one tab per part. Every answer says where it comes from.</p>
+    <!-- Filled by the script from GET /api/status: which parts are ready right now. -->
+    <div id="status" role="status" aria-live="polite">Checking the parts...</div>
+  </header>
+
+  <nav role="tablist" aria-label="Parts of Orbit">
+    <button type="button" role="tab" id="tab-handbook" aria-controls="panel-handbook"
+            aria-selected="true">Handbook</button>
+    <button type="button" role="tab" id="tab-data" aria-controls="panel-data"
+            aria-selected="false" tabindex="-1">Data</button>
+    <button type="button" role="tab" id="tab-delivery" aria-controls="panel-delivery"
+            aria-selected="false" tabindex="-1">Late deliveries</button>
+  </nav>
+
+  <main>
+    <!-- Tab 1: the handbook assistant ('Grounded answers and citations'). -->
+    <section role="tabpanel" id="panel-handbook" aria-labelledby="tab-handbook">
+      <h2>Ask the handbook</h2>
+      <p class="about">The assistant answers only from Orbit's handbook, names the piece of
+        the handbook behind each sentence, or says it does not know. An answer takes a few
+        seconds: the language model writes it word by word.</p>
+      <form id="form-handbook" data-api="/api/handbook">
+        <label for="q-handbook">Your question</label>
+        <div class="ask">
+          <input id="q-handbook" name="question" maxlength="500" required
+                 placeholder="How much does a change-of-mind return cost?">
+          <button type="submit">Ask</button>
+        </div>
+      </form>
+      <p class="try">Try:
+        <button type="button" class="example" data-for="q-handbook">How long is an Orbit gift card valid?</button>
+        <button type="button" class="example" data-for="q-handbook">Does Orbit offer a discount for students?</button>
+      </p>
+      <div id="out-handbook" class="out" aria-live="polite"></div>
+    </section>
+
+    <!-- Tab 2: the data assistant ('Numbers you can trust: tables and charts'). -->
+    <section role="tabpanel" id="panel-data" aria-labelledby="tab-data" hidden>
+      <h2>Ask the data</h2>
+      <p class="about">Ask about the shop's numbers in plain English. The model writes a SQL
+        query, a safe tool runs it as a reader that cannot change anything, and code computes
+        every number you see. The query and where its numbers come from are shown under the
+        answer. Unclear questions get a question back. This takes 5 to 20 seconds.</p>
+      <form id="form-data" data-api="/api/data">
+        <label for="q-data">Your question</label>
+        <div class="ask">
+          <input id="q-data" name="question" maxlength="500" required
+                 placeholder="How many orders were placed each month in 2017?">
+          <button type="submit">Ask</button>
+        </div>
+      </form>
+      <p class="try">Try:
+        <button type="button" class="example" data-for="q-data">How many orders were placed each month in 2017?</button>
+        <button type="button" class="example" data-for="q-data">Which 5 product categories had the most revenue in 2018?</button>
+        <button type="button" class="example" data-for="q-data">Who are our top customers?</button>
+      </p>
+      <div id="out-data" class="out" aria-live="polite"></div>
+    </section>
+
+    <!-- Tab 3: the late-delivery model ('A prediction service'). -->
+    <section role="tabpanel" id="panel-delivery" aria-labelledby="tab-delivery" hidden>
+      <h2>Will this order arrive late?</h2>
+      <p class="about">The late-delivery model gives the chance that an order arrives after the
+        promised day. Choose a real order from June 2018 (the model never saw them while it
+        learned) and compare with what really happened, or type your own.</p>
+      <button type="button" id="load-orders">Show six real orders of 11 June 2018</button>
+      <div id="orders" aria-live="polite"></div>
+      <form id="form-delivery">
+        <div class="grid">
+          <label for="d-customer">Customer's zip code area (5 digits)</label>
+          <input id="d-customer" required pattern="[0-9]{5}" value="50030">
+          <label for="d-time">Purchase time (shop time)</label>
+          <input id="d-time" type="datetime-local" step="1" required value="2018-06-02T10:15:00">
+          <label for="d-promised">Promised delivery day</label>
+          <input id="d-promised" type="date" required value="2018-06-17">
+          <label for="d-items">Items: one per line, the seller's zip code area and the weight
+            in grams (write ? when the weight is unknown)</label>
+          <textarea id="d-items" rows="3" required>01310 2500</textarea>
+        </div>
+        <input id="d-order-id" type="hidden" value="">
+        <button type="submit">Judge this order</button>
+      </form>
+      <div id="out-delivery" class="out" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    One program serves this page and answers its tabs: <code>python -m orbit.console.app</code>
+    (the back end, <code>src/orbit/console/app.py</code>). This page, its script and its style
+    are the front end, in <code>ui/console/</code>.
+  </footer>
+</body>
+</html>

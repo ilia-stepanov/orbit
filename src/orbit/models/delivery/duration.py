@@ -55,12 +55,17 @@ Words used below:
     NumPy array NumPy's block of numbers, which the hand-written models of src/scratch read
 """
 
+from typing import TYPE_CHECKING, Any
+
 import numpy as np
 import pandas as pd
 
 from orbit.models.delivery.data import load_orders
 from orbit.models.delivery.features import FEATURES, add_features, load_features
 from orbit.models.delivery.split import CUT_DATE, split_by_time
+
+if TYPE_CHECKING:  # True only for a type checker such as mypy, never when the code runs
+    from psycopg import Connection
 
 # The name of the target column: the delivery time in days.
 TARGET = "delivery_days"
@@ -121,7 +126,9 @@ def build_delivery_times(
     return timed[known], int((~known).sum())
 
 
-def load_delivery_times(conn=None, inputs: list[str] | None = None) -> pd.DataFrame:
+def load_delivery_times(
+    conn: "Connection[Any] | None" = None, inputs: list[str] | None = None
+) -> pd.DataFrame:
     """Load one row per delivered order with known inputs and its delivery time in days.
 
     In:  optionally an open database connection (without it, load_orders() and

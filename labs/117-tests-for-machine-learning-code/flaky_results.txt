@@ -1,0 +1,15 @@
+1. exact: harmless changes, scored on the same exam
+   the model of the course    AUC 0.734282  Recife 0.3198 (shown as 0.320)  largest change of a probability 0.000000
+   exam cut one day earlier   AUC 0.734020  Recife 0.3190 (shown as 0.319)  largest change of a probability 0.001141
+   alpha 0 instead of 1.0     AUC 0.734308  Recife 0.3199 (shown as 0.320)  largest change of a probability 0.000268
+2. order: same rows, same order: weights identical bit for bit: True
+   same rows, one thread instead of all: identical: True
+   same rows, another order: largest difference of a weight 4.4e-16
+3. noise: exam AUC with shuffled labels, 300 seeds each
+    2,000 orders: spread (standard deviation) 0.0434, lowest 0.353, highest 0.622; seeds outside 0.5 +- 0.02: 193, +- 0.05: 77, +- 0.10: 5 (of 300)
+   20,000 orders: spread (standard deviation) 0.0125, lowest 0.471, highest 0.531; seeds outside 0.5 +- 0.02: 35, +- 0.05: 0, +- 0.10: 0 (of 300)
+4. clock: split + fit of the real model, 30 runs: fastest 55 ms, median 56 ms, slowest 80 ms; runs above 1.5 x the median: 0
+5. made-up world (seed 1): 12,657 train, 7,343 exam, 522 late; model AUC 0.8469, the rule itself 0.8471; weights [0.739, 0.046, -1.395]
+   shuffled labels (seed 2): exam AUC 0.5181
+   no signal (seed 3): exam AUC 0.5002
+   sum of the weights (seed 5): alpha 1.0 2.11, alpha 1,000 0.16

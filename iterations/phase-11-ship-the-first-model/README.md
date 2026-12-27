@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 116 · Python that other people can read
+### 116 · [Python that other people can read](116-python-that-other-people-can-read.md)
 
 `Build` · Move the model out of a long script into small functions with clear names and type hints, in a folder layout that tools understand. Let an automatic checker find the style problems, so that people can review the ideas.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 467 (6%)
 
-### 117 · Tests for machine learning code
+### 117 · [Tests for machine learning code](117-tests-for-machine-learning-code.md)
 
 `Build` · The tests you wrote in 'Test the pipeline' check exact results, and a model has none. Write the three kinds of test that do work: on the data, on the training code, and on the behavior of the finished model. Then add them to the automatic check that runs before every change (it began in 'The eval harness and the gate').
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 407 (10%)
 
-### 118 · Track every experiment
+### 118 · [Track every experiment](118-track-every-experiment.md)
 
 `Build` · After twenty training runs nobody remembers which settings gave which score. Record every run automatically: the settings, the scores, the charts and the model file. Then compare runs in a table instead of in your memory.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 425 (5%)
 
-### 119 · Which model is the real one? A registry
+### 119 · [Which model is the real one? A registry](119-which-model-is-the-real-one-a-registry.md)
 
 `Build` · Give every trained model a version, and mark which version is in use. Store with it what is needed to build it again: the code version, the data version, the settings and the random seed. Then prove it by rebuilding last week's model exactly.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 492 (5%) · [ML](../../docs/coverage/ml.md) 405 (10%)
 
-### 120 · A prediction service
+### 120 · [A prediction service](120-a-prediction-service.md)
 
 `Build` · The late-delivery model becomes a service, as the language model did in the first phase: a program that waits for requests from other programs and answers with a prediction. This time you build it with FastAPI, a library made for web services, which checks every request against a fixed form. Check what comes in, measure how long an answer takes, and look at the slowest requests, because they are what users remember.
 
@@ -60,7 +60,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What happens between a request arriving and the prediction going back?
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
-### 121 · The Orbit console
+### 121 · [The Orbit console](121-the-orbit-console.md)
 
 `Build` · Give Orbit one place where its employees can see everything you have built: the console, a small web page with one tab for each part. Start with three tabs: ask the assistant about the handbook, ask the data a question in plain English, and let the late-delivery model judge an order. The page is plain HTML (the language web pages are written in) with a little JavaScript (the language that makes a page react to clicks), served by the same FastAPI program, so nothing new has to be installed. From now on, every stage adds a tab, and the evolution log in the roadmap lists them.
 
@@ -69,7 +69,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **Interview question:** What should an internal tool for a data and machine learning team show, and why build it early?
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 
-### 122 · Online or batch?
+### 122 · [Online or batch?](122-online-or-batch.md)
 
 `Lab` · Give the same predictions in two ways: one at a time when asked, or for all orders at once every night. Measure the cost and the freshness of each, and write down the rule for choosing.
 
@@ -78,7 +78,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 403 (15%)
 
-### 123 · One feature, two codes: training-serving skew ★
+### 123 · [One feature, two codes: training-serving skew](123-one-feature-two-codes-training-serving-skew.md) ★
 
 `Lab` · The feature 'distance' is computed in one way in the training script and slightly differently in the service. Nothing crashes, and the predictions are quietly worse. Produce this bug on purpose, measure the damage, and remove its cause.
 
@@ -87,7 +87,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. A later iteration builds on it. Named in [The same features in training and in serving](../../iterations/phase-44-living-recommender/README.md#542--the-same-features-in-training-and-in-serving).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 400 (18%)
 
-### 124 · Threads, processes and async
+### 124 · [Threads, processes and async](124-threads-processes-and-async.md)
 
 `Lab` · Python can do only one calculation at a time, and still serve many requests at once. You used one way already, async code, in 'A client that survives errors'. Now run the same job with threads, with processes and with async code, for a task that waits and for a task that calculates, and see which helps where.
 
@@ -96,7 +96,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** none. **Can you skip it?** **Yes**. No question is lost: other iterations teach its questions too.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 460 (10%)
 
-### 125 · Drill: an LRU cache ★
+### 125 · [Drill: an LRU cache](125-drill-an-lru-cache.md) ★
 
 `Drill` · Many requests ask about the same order. Build the classic memory of recent answers that throws out the one unused for longest, with every operation in constant time. Then extend it as interviewers do: entries that expire, and safety with several threads.
 
@@ -105,7 +105,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it.
 - **Question bank:** [DE](../../docs/coverage/de.md) 167 (5%) · [AI](../../docs/coverage/ai.md) 419 (15%), 442 (12%) · [ML](../../docs/coverage/ml.md) 24 (18%), 25 (4%)
 
-### 126 · Code review: find the bugs
+### 126 · [Code review: find the bugs](126-code-review-find-the-bugs.md)
 
 `Drill` · A colleague's training script runs and reports a great score. It contains five mistakes of the kind you now know: a leak, a wrong split, a metric on the wrong data. Find them by reading, as in a code review round, and say how you would report each kindly.
 
@@ -114,7 +114,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 69 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 69 (15%)
 
-### 127 · Review: ship the first model
+### 127 · [Review: ship the first model](127-review-ship-the-first-model.md)
 
 `Review` · A quiz on the whole phase, then a short design exercise: the service must answer a hundred requests per second. Say what you would measure first and what you would change. Write the decision record for this service.
 

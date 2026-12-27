@@ -1,32 +1,45 @@
-"""The first late-delivery model, end to end: train, score, save, load, predict.
+"""The late-delivery model, end to end: train, score, save, load, predict.
 
 How to run it, from the project folder (~/orbit), with the database container running and
 the shop loaded ('Meet the data: load the shop into Postgres'):
 
-    uv run python -m orbit.models.delivery.train
+    uv run python -m orbit.models.delivery.train              # the model of the course
+    uv run python -m orbit.models.delivery.train --metrics    # ... and every exam number
+    uv run python -m orbit.models.delivery.train --alpha 10 --model-file /tmp/strong.joblib
+    uv run python -m orbit.models.delivery.train --help       # every option, explained
+    uv run python -m orbit.models.delivery.train --track      # ... and record the run in
+                                                  # MLflow ('Track every experiment')
 
 It takes about 3 seconds, only reads the database, and writes one file:
 models/delivery/first_model.joblib (the folder models/ at the top of the project is
 git-ignored: model files are rebuilt from code and data, not stored in git).
 
-What this script does (the life of a model, one step per numbered comment in main()):
-    1. Data      loads the delivered orders with their label `late` (load_orders) and puts
-                 the three inputs next to them (load_features): the distance from the seller
-                 to the customer, the weight of the parcel, and the promised number of days.
-    2. Split     sets the newest orders aside as the exam (split_by_time, cut 1 June 2018).
-    3. Pipeline  builds a scikit-learn pipeline of three steps: fill the missing values,
-                 put the three columns on the same scale, and a logistic regression.
-    4. Train     fits the pipeline on the training orders (scikit-learn calls it `fit`).
-    5. Score     predicts the test orders, which the model has never seen: the accuracy next
-                 to the baseline "always on time", and how many late orders are among the 5%
-                 of orders with the highest probability of being late.
-    6. Save      writes the trained pipeline to a model file with joblib.
-    7. Load      reads the file back, as another program would, and checks that it gives the
-                 same answers.
-    8. Predict   gives the probability of being late for two brand-new, made-up orders
-                 (scikit-learn calls it `predict`; the general word is inference).
-It also prints three measurements: how long training took, how big the file is, and how long
-one prediction takes.
+Or from your own code (no printing; the tests do this with made-up orders):
+
+    from orbit.models.delivery.settings import Settings
+    from orbit.models.delivery.train import train
+    trained = train(Settings(alpha=10.0))      # loads the orders, splits, fits
+    trained.model, trained.test                # the fitted pipeline and the exam orders
+
+What this file does (the life of a model; 'The first model, end to end' introduced it, and
+'Python that other people can read' cut it into the functions below):
+    1. Data      load_examples(): the delivered orders with their label `late` (load_orders)
+                 and the three inputs next to them (load_features): the distance from the
+                 seller to the customer, the weight of the parcel, the promised days.
+    2. Split     train(): the newest orders are set aside as the exam (split_by_time, cut
+                 1 June 2018, or the cut date of the settings).
+    3. Pipeline  build_pipeline(): fill the missing values, put the columns on one scale, a
+                 logistic regression.
+    4. Train     train(): fits the pipeline on the training orders (scikit-learn: `fit`).
+    5. Score     evaluate() of evaluate.py: every number of the exam as one Evaluation.
+    6. Save      save_model(): writes the trained pipeline to a model file with joblib.
+    7. Load      load_model(): reads the file back, as another program would; end_to_end()
+                 checks that it gives the same answers.
+    8. Predict   made_up_orders(): the probability of being late for two brand-new orders
+                 (scikit-learn: `predict`; the general word is inference).
+    end_to_end() runs the eight steps and returns their results; report_lines() turns them
+    into the printed lines; main() reads the options of the command and prints. It also
+    measures how long training took, how big the file is, and how long a prediction takes.
 
 Words used below:
     model             a rule that takes an example (an order) and gives a prediction
@@ -35,16 +48,21 @@ Words used below:
     inference         using a trained model on new examples; scikit-learn's word is `predict`
     probability       a number from 0 to 1 that says how likely something is: 0.08 = 8 in 100
     logistic regression  a small ready-made model that gives a probability for a yes/no
-                      question; used here as a closed box ('Logistic regression by hand'
-                      opens it later)
+                      question ('Logistic regression by hand' opens it)
     pipeline          a chain of steps that is trained and used as one object
     model file        the trained pipeline written to disk, so that another program can use
                       it without training again
     joblib            a library that writes Python objects to a file and reads them back
     threshold         the probability above which an order is called late; predict() uses 0.5
+    Settings          every choice of a run in one frozen dataclass (settings.py)
+    CLI               command-line interface: the options a program takes when it is started
+                      from the terminal, such as --alpha 10; argparse is Python's module for it
 """
 
+import argparse
 import time
+from collections.abc import Sequence
+from dataclasses import dataclass
 from pathlib import Path
 
 import joblib
@@ -55,51 +73,79 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-from orbit.models.delivery.baseline import accuracy, late_caught
 from orbit.models.delivery.data import LABEL, load_orders
+from orbit.models.delivery.evaluate import Evaluation, evaluate
 from orbit.models.delivery.features import FEATURES, add_features, distance_km, load_features
+from orbit.models.delivery.settings import DEFAULTS, MODEL_FILE, PROJECT, Settings
 from orbit.models.delivery.split import split_by_time
+from orbit.models.delivery.threshold import CALL_SHARE
 
-# Where the trained model goes: models/delivery/ at the top of the project. This file is
-# src/orbit/models/delivery/train.py, so the project folder is four levels up.
-PROJECT = Path(__file__).resolve().parents[4]
-MODEL_FILE = PROJECT / "models" / "delivery" / "first_model.joblib"
+# The share of the riskiest orders that Leo's team can call: 5%, one order in twenty. The
+# number itself lives in threshold.py (CALL_SHARE); this old name is kept for the earlier
+# pages and labs that import it from here. MODEL_FILE and PROJECT, imported above from
+# settings.py, are kept importable from here for the same reason.
+TOP_SHARE = CALL_SHARE
 
-# The share of the riskiest orders that Leo's team could warn: 5%, one order in twenty.
-TOP_SHARE = 0.05
+__all__ = [
+    "MODEL_FILE",
+    "PROJECT",
+    "TOP_SHARE",
+    "EndToEnd",
+    "Trained",
+    "build_pipeline",
+    "caught_in_top",
+    "end_to_end",
+    "late_probability",
+    "load_examples",
+    "load_model",
+    "made_up_orders",
+    "main",
+    "report_lines",
+    "save_model",
+    "settings_from_args",
+    "time_one_order",
+    "train",
+]
 
 
-def build_pipeline() -> Pipeline:
+# --- The model and its small helpers --------------------------------------------------------
+
+
+def build_pipeline(alpha: float = 1.0) -> Pipeline:
     """The untrained model: three steps that are trained together and used together.
 
+    In:  alpha, the strength of the penalty on large weights (1.0, scikit-learn's default,
+         gives the model of the earlier pages; 0 = no penalty).
     Out: a scikit-learn Pipeline. Its steps, in order:
         fill   SimpleImputer(strategy="median") replaces a missing value with the median (the
-               middle value) of its column; fit() learns the three medians from the
-               training orders, and every later prediction reuses them
+               middle value) of its column; fit() learns the medians from the training
+               orders, and every later prediction reuses them
         scale  StandardScaler() turns each column into "how many typical spreads above or
-               below its average", so that kilometres (hundreds) and kilograms (ones) become
+               below its average", so that kilometers (hundreds) and kilograms (ones) become
                numbers of the same size; fit() learns each column's average and spread
-        model  LogisticRegression() with scikit-learn's default settings; fit() learns one
-               weight per column and one starting number, and predict_proba() turns them into
-               a probability of "late"
+        model  LogisticRegression(alpha=alpha); fit() learns one weight per column and one
+               starting number, and predict_proba() turns them into a probability of "late"
     """
     return Pipeline(
         [
             ("fill", SimpleImputer(strategy="median")),
             ("scale", StandardScaler()),
-            ("model", LogisticRegression()),
+            ("model", LogisticRegression(alpha=alpha)),
         ]
     )
 
 
-def late_probability(model: Pipeline, orders: pd.DataFrame) -> np.ndarray:
+def late_probability(
+    model: Pipeline, orders: pd.DataFrame, features: Sequence[str] = FEATURES
+) -> np.ndarray:
     """The model's probability that each order will be late.
 
-    In:  a trained pipeline, and orders with the columns of FEATURES.
+    In:  a trained pipeline, orders with the input columns, and the names of those columns
+         (by default the three FEATURES; pass settings.features for a model trained on others).
     Out: one number from 0 to 1 per order. predict_proba() gives two columns, the probability
          of class 0 (on time) and of class 1 (late), which add up to 1; [:, 1] keeps the second.
     """
-    return model.predict_proba(orders[FEATURES])[:, 1]
+    return np.asarray(model.predict_proba(orders[list(features)])[:, 1], dtype=float)
 
 
 def caught_in_top(labels: pd.Series, probabilities: np.ndarray, share: float) -> tuple[int, int]:
@@ -136,7 +182,8 @@ def load_model(path: Path = MODEL_FILE) -> Pipeline:
     Load only files you made or trust: reading such a file can run code hidden in it. Load
     it with the same scikit-learn version that saved it (uv.lock pins it for this project).
     """
-    return joblib.load(path)
+    model: Pipeline = joblib.load(path)
+    return model
 
 
 def made_up_orders() -> pd.DataFrame:
@@ -163,66 +210,201 @@ def time_one_order(model: Pipeline, order: pd.DataFrame, repeats: int = 100) -> 
     One order alone is how a live service would ask (one customer at a time), and most of its
     time is checking the input, not arithmetic. The median (the middle value after sorting)
     ignores the few runs that the computer slowed down for other work.
+
+    The inputs are the ones the model was trained on (scikit-learn keeps their names in
+    feature_names_in_), so a model trained without one of the three inputs can be timed too
+    ('Track every experiment' found that it could not).
     """
+    features = list(getattr(model, "feature_names_in_", FEATURES))
     times = []
     for _ in range(repeats):
         start = time.perf_counter()
-        late_probability(model, order)
+        late_probability(model, order, features)
         times.append(time.perf_counter() - start)
     return float(np.median(times))
 
 
-def main() -> None:
-    # 1. Data: the examples with their label, and the three inputs next to them.
-    orders = add_features(load_orders(), load_features())
-    # 2. Split: learn from the past, take the exam on the newest three months.
-    train, test = split_by_time(orders)
-    # 3. Pipeline: fill the gaps, put the columns on one scale, a logistic regression.
-    model = build_pipeline()
-    # 4. Train (fit): the pipeline learns medians, averages, spreads and weights.
+# --- Steps 1 to 4: train ------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class Trained:
+    """What train() gives back: the fitted model and the two parts of the split.
+
+    frozen=True stops anyone from replacing a field (trained.model = ...); the tables inside
+    can still be changed, so treat them as read-only.
+    """
+
+    settings: Settings  # the settings the model was trained with
+    model: Pipeline  # the fitted pipeline
+    train: pd.DataFrame  # the orders it learned from
+    test: pd.DataFrame  # the exam orders, never seen in training
+    fit_seconds: float  # how long fit() took, in seconds
+
+
+def load_examples() -> pd.DataFrame:
+    """Step 1: the delivered orders with their label `late` and the three inputs next to them.
+
+    Reads the shop's database (only reads). Out: one row per order (96,470 on the full shop).
+    """
+    return add_features(load_orders(), load_features())
+
+
+def train(settings: Settings = DEFAULTS, orders: pd.DataFrame | None = None) -> Trained:
+    """Steps 1 to 4: load the orders, split them by time, build the pipeline and fit it.
+
+    In:  settings  every choice of the run (inputs, cut date, alpha); the defaults give the
+                   model of the course
+         orders    the examples, if the caller already has them (the tests pass a few
+                   made-up orders); None = load them from the database with load_examples()
+    Out: a Trained with the fitted model, the training and exam orders and the time of fit().
+    """
+    if orders is None:
+        orders = load_examples()
+    train_part, test_part = split_by_time(orders, settings.cut_date)
+    model = build_pipeline(settings.alpha)
+    columns = list(settings.features)
     start = time.perf_counter()  # a clock for short durations, in seconds
-    model.fit(train[FEATURES], train[LABEL])
+    model.fit(train_part[columns], train_part[LABEL])
     fit_seconds = time.perf_counter() - start
-    # 5. Score on the exam, which the model has never seen.
+    return Trained(settings, model, train_part, test_part, fit_seconds)
+
+
+# --- Steps 5 to 8: the whole life, as data ------------------------------------------------
+
+
+@dataclass(frozen=True)
+class EndToEnd:
+    """Every result of one run of the life of the model, ready to print, test or record."""
+
+    trained: Trained  # steps 1 to 4
+    evaluation: Evaluation  # step 5: every number of the exam
+    seconds_per_order: float  # step 5: scoring the whole exam, divided by its orders
+    model_bytes: int  # step 6: the size of the model file
+    same_after_loading: bool  # step 7: the loaded model gives the same probabilities
+    new_orders: pd.DataFrame  # step 8: two made-up orders with their probability
+    seconds_one_order: float  # step 8: the median time of one prediction for one order
+
+
+def end_to_end(settings: Settings = DEFAULTS, orders: pd.DataFrame | None = None) -> EndToEnd:
+    """The eight steps of the life of the model, one after the other, without printing.
+
+    In:  the settings, and optionally the orders (as train()).
+    Out: an EndToEnd. Writes the model file settings.model_file (and its folder).
+    """
+    trained = train(settings, orders)
+    test, features = trained.test, settings.features
+    # 5. Score on the exam, timing the whole batch.
     start = time.perf_counter()
-    probabilities = late_probability(model, test)
-    per_order = (time.perf_counter() - start) / len(test)
-    called = pd.Series(model.predict(test[FEATURES]), index=test.index)  # threshold 0.5
-    flagged, caught = caught_in_top(test[LABEL], probabilities, TOP_SHARE)
-    late = int(test[LABEL].sum())
-    # 6. Save the trained pipeline to a file.
-    size = save_model(model)
-    # 7. Load it again, as a different program would, and check it answers the same.
-    loaded = load_model()
-    same = np.allclose(late_probability(loaded, test), probabilities)
+    probabilities = late_probability(trained.model, test, features)
+    seconds_per_order = (time.perf_counter() - start) / len(test)
+    evaluation = evaluate(test[LABEL], probabilities, settings)
+    # 6. Save, and 7. load again, as a different program would, and compare the answers.
+    size = save_model(trained.model, settings.model_file)
+    loaded = load_model(settings.model_file)
+    same = bool(np.allclose(late_probability(loaded, test, features), probabilities))
     # 8. Predict for brand-new orders that no table holds.
     new = made_up_orders()
-    new["late probability"] = late_probability(loaded, new)
+    new["late probability"] = late_probability(loaded, new, features)
     one_order = time_one_order(loaded, new.iloc[[0]])
+    return EndToEnd(trained, evaluation, seconds_per_order, size, same, new, one_order)
 
-    print(f"trained on {len(train):,} orders in {fit_seconds * 1000:.0f} ms")
-    print(f"exam: {len(test):,} orders, {late} late ({late / len(test):.2%})")
-    right = round(accuracy(test[LABEL], called) * len(test))
-    print(
-        f"accuracy at threshold 0.5: {right:,} of {len(test):,} right ({right / len(test):.2%});"
-        f" baseline 'always on time': {len(test) - late:,} ({1 - late / len(test):.2%})"
+
+# --- Printing and the command line ----------------------------------------------------------
+
+
+def shown_path(path: Path) -> Path:
+    """A path as the report shows it: from the project folder if it is inside it, else whole."""
+    return path.relative_to(PROJECT) if path.is_relative_to(PROJECT) else path
+
+
+def report_lines(result: EndToEnd, metrics: bool = False) -> list[str]:
+    """The printed report of one run, as a list of lines (main() prints them).
+
+    In:  the EndToEnd of a run; metrics=True adds the numbers of the phase 'Is the model any
+         good?' (ROC-AUC, the cost of Leo's list, calibration) after the usual lines.
+    Out: the lines. Without metrics they are exactly the lines the earlier pages show.
+    """
+    e, s, t = result.evaluation, result.trained.settings, result.trained
+    share, right, on_time = s.call_share, e.right, e.orders - e.late
+    lines = [f"trained on {len(t.train):,} orders in {t.fit_seconds * 1000:.0f} ms"]
+    lines.append(f"exam: {e.orders:,} orders, {e.late} late ({e.late / e.orders:.2%})")
+    lines.append(
+        f"accuracy at threshold {e.threshold:g}: {right:,} of {e.orders:,} right"
+        f" ({e.accuracy:.2%}); baseline 'always on time': {on_time:,}"
+        f" ({e.baseline_accuracy:.2%})"
     )
-    print(
-        f"called late: {int(called.sum())}, of them really late: {late_caught(test[LABEL], called)}"
+    lines.append(f"called late: {e.called}, of them really late: {e.caught}")
+    lines.append(
+        f"riskiest {share:.0%} ({e.flagged} orders): {e.caught_in_top} of {e.late} late orders"
+        f"  (random pick of {e.flagged}: about {share * e.late:.1f})"
     )
-    print(
-        f"riskiest {TOP_SHARE:.0%} ({flagged} orders): {caught} of {late} late orders"
-        f"  (random pick of {flagged}: about {TOP_SHARE * late:.1f})"
+    lines.append(f"average probability on the exam: {e.mean_probability:.2%}")
+    lines.append(
+        f"model file: {shown_path(s.model_file)}, {result.model_bytes:,} bytes;"
+        f" loaded, same answers: {result.same_after_loading}"
     )
-    print(f"average probability on the exam: {probabilities.mean():.2%}")
-    print(
-        f"model file: {MODEL_FILE.relative_to(PROJECT)}, {size:,} bytes; loaded, same answers: {same}"
+    lines.append(
+        f"prediction time: {result.seconds_per_order * 1e6:.2f} µs per order in a batch,"
+        f" {result.seconds_one_order * 1000:.2f} ms for one order alone (median of 100)"
     )
-    print(
-        f"prediction time: {per_order * 1e6:.2f} µs per order in a batch,"
-        f" {one_order * 1000:.2f} ms for one order alone (median of 100)"
+    lines.append(result.new_orders.round(3).to_string())
+    if metrics:  # the numbers of the phase 'Is the model any good?'
+        lines.append(f"ROC-AUC on the exam: {e.auc:.6f}")
+        lines.append(
+            f"Leo's list costs R$ {e.cost_of_list:,.0f},"
+            f" calling nobody R$ {e.cost_of_nobody:,.0f}: saving R$ {e.saving:,.0f}"
+        )
+        lines.append(
+            f"calibration: ECE {e.calibration_error:.4f} ({s.calibration_bins} bins of"
+            f" equal size), Brier score {e.brier:.5f}"
+        )
+    return lines
+
+
+def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
+    """Read the options of the command. argv=None means the words typed after the command."""
+    parser = argparse.ArgumentParser(
+        prog="python -m orbit.models.delivery.train",
+        description="Train the late-delivery model, score it on the exam, save it.",
     )
-    print(new.round(3).to_string())
+    parser.add_argument("--alpha", type=float, default=Settings.alpha, help="penalty strength")
+    parser.add_argument(
+        "--cut-date", default=str(Settings.cut_date.date()), help="first day of the exam"
+    )
+    parser.add_argument(
+        "--model-file", type=Path, default=Settings.model_file, help="where to save the model"
+    )
+    parser.add_argument(
+        "--metrics", action="store_true", help="also print ROC-AUC, cost and calibration"
+    )
+    parser.add_argument(
+        "--track",
+        action="store_true",
+        help="also record the run on the MLflow server named by MLFLOW_TRACKING_URI",
+    )
+    return parser.parse_args(argv)
+
+
+def settings_from_args(args: argparse.Namespace) -> Settings:
+    """Turn the parsed options into Settings; the other choices keep their defaults."""
+    return Settings(
+        alpha=args.alpha, cut_date=pd.Timestamp(args.cut_date), model_file=args.model_file
+    )
+
+
+def main(argv: Sequence[str] | None = None) -> None:
+    """The command: read the options, run the life of the model, print the report."""
+    args = parse_args(argv)
+    if args.track:  # 'Track every experiment': check the server first, not after training
+        from orbit.models.delivery.tracking import check_server, import_mlflow, track
+
+        import_mlflow()
+        check_server()
+    result = end_to_end(settings_from_args(args))
+    print("\n".join(report_lines(result, metrics=args.metrics)))
+    if args.track:
+        print(f"recorded: {track(result)}")
 
 
 if __name__ == "__main__":

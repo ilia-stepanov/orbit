@@ -39,9 +39,14 @@ Words used below:
     query           a question to the database, written in SQL
 """
 
+from typing import TYPE_CHECKING, Any
+
 import pandas as pd
 
 from orbit.data.shop_db import connect
+
+if TYPE_CHECKING:  # True only for a type checker such as mypy, never when the code runs
+    from psycopg import Connection
 
 # The question to the database. It returns every column of `orders`, but only for the orders
 # whose outcome is known. ORDER BY makes the row order the same on every run: oldest purchase
@@ -74,7 +79,7 @@ DATE_COLUMNS = (
 LABEL = "late"
 
 
-def rows_to_frame(columns: list[str], rows: list[tuple]) -> pd.DataFrame:
+def rows_to_frame(columns: list[str], rows: list[tuple[Any, ...]]) -> pd.DataFrame:
     """Turn the rows that the database sent into a pandas DataFrame with real date columns.
 
     In:  the column names, and the rows as tuples (one tuple per order, in column order).
@@ -112,7 +117,7 @@ def add_late_label(frame: pd.DataFrame) -> pd.DataFrame:
     return labeled
 
 
-def load_orders(conn=None) -> pd.DataFrame:
+def load_orders(conn: "Connection[Any] | None" = None) -> pd.DataFrame:
     """Load the delivered orders of the shop with their label: the examples of this model.
 
     In:  optionally an open database connection (the tests pass a fake one); without it,
@@ -132,6 +137,10 @@ def load_orders(conn=None) -> pd.DataFrame:
             return load_orders(own_conn)
     cursor = conn.execute(LABELED_ORDERS_SQL)
     # cursor.description describes the columns of the answer; .name is each column's name.
+    # It is None for a statement that returns no rows (an UPDATE, say): say so clearly
+    # instead of failing later with "'NoneType' object is not iterable".
+    if cursor.description is None:
+        raise ValueError("the query returned no columns")
     columns = [column.name for column in cursor.description]
     frame = rows_to_frame(columns, cursor.fetchall())
     return add_late_label(frame)

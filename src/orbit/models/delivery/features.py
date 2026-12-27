@@ -14,7 +14,7 @@ What this file does:
     1. It sends ONE query to the database. The query returns one row per item of a delivered
        order: the order, the weight of the item, how many days the shop promised, and the map
        positions of the customer and of the item's seller.
-    2. It works out, for every item, the distance in kilometres from the seller to the
+    2. It works out, for every item, the distance in kilometers from the seller to the
        customer, with the haversine formula (distance_km below).
     3. It brings the items back to one row per order, with three inputs:
            distance_km    the distance to the FARTHEST seller of the order
@@ -39,16 +39,34 @@ Words used below:
     grain          what one row stands for: here first one item, then one order
 """
 
+from typing import TYPE_CHECKING, Any
+
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 
 from orbit.data.shop_db import connect
+
+if TYPE_CHECKING:  # True only for a type checker such as mypy, never when the code runs
+    from psycopg import Connection
 
 # The three inputs of the model, in the order the model reads them.
 FEATURES = ["distance_km", "weight_kg", "promised_days"]
 
-# The radius of the Earth in kilometres (the average one: the Earth is not a perfect ball).
+# The radius of the Earth in kilometers (the average one: the Earth is not a perfect ball).
 EARTH_RADIUS_KM = 6371.0
+
+# One map position per zip code area: the average of the area's points in geolocation.
+# Written once and used twice: inside ITEM_ROWS_SQL for training, and by load_zip_positions()
+# for the prediction service ('A prediction service'), so that both place an area at exactly
+# the same spot.
+ZIP_POSITION_SQL = """
+    SELECT geolocation_zip_code_prefix AS zip,
+           avg(geolocation_lat) AS lat,
+           avg(geolocation_lng) AS lng
+    FROM geolocation
+    GROUP BY geolocation_zip_code_prefix
+"""
 
 # One row per item of a delivered order with a delivery date (the same orders as load_orders).
 # - zip_position averages the map positions per zip code area FIRST: geolocation has about
@@ -57,14 +75,9 @@ EARTH_RADIUS_KM = 6371.0
 # - LEFT JOIN keeps an item whose zip code area has no position, with NULL positions: the
 #   distance of such an order is then missing, not invented.
 # - date - date in PostgreSQL gives a whole number of days; ::date drops the time of day.
-ITEM_ROWS_SQL = """
-WITH zip_position AS (
-    SELECT geolocation_zip_code_prefix AS zip,
-           avg(geolocation_lat) AS lat,
-           avg(geolocation_lng) AS lng
-    FROM geolocation
-    GROUP BY geolocation_zip_code_prefix
-)
+#   promised_days() below is the same rule in Python, for orders that are not in the database.
+ITEM_ROWS_SQL = f"""
+WITH zip_position AS ({ZIP_POSITION_SQL})
 SELECT o.order_id,
        o.order_estimated_delivery_date::date
          - o.order_purchase_timestamp::date   AS promised_days,
@@ -84,12 +97,14 @@ ORDER BY o.order_id
 """
 
 
-def distance_km(lat1, lng1, lat2, lng2):
-    """The distance in kilometres between two map positions, along the Earth's surface.
+def distance_km(lat1: ArrayLike, lng1: ArrayLike, lat2: ArrayLike, lng2: ArrayLike) -> Any:
+    """The distance in kilometers between two map positions, along the Earth's surface.
 
     In:  the latitude and longitude of the first place and of the second place, in degrees:
          four numbers, or four whole columns at once (NumPy works on all rows together).
     Out: the distance in km (a number, or one number per row); NaN where a position is NaN.
+         The hint says Any: the answer has the kind of the input (a number for numbers, a
+         pandas column for columns), which a single type cannot say here.
 
     Example: São Paulo (-23.55, -46.63) to Rio de Janeiro (-22.91, -43.17) gives about 360 km.
     The haversine formula itself is explained in 'Features from time and place'; here it is a
@@ -135,7 +150,7 @@ def features_from_items(items: pd.DataFrame) -> pd.DataFrame:
     return frame[FEATURES]
 
 
-def load_features(conn=None) -> pd.DataFrame:
+def load_features(conn: "Connection[Any] | None" = None) -> pd.DataFrame:
     """Build the three inputs for every delivered order, with one query to the database.
 
     In:  optionally an open database connection (the tests pass a fake one); without it,
@@ -148,6 +163,10 @@ def load_features(conn=None) -> pd.DataFrame:
             return load_features(own_conn)
     cursor = conn.execute(ITEM_ROWS_SQL)  # step 1: the one query
     # cursor.description describes the columns of the answer; .name is each column's name.
+    # It is None for a statement that returns no rows (an UPDATE, say): say so clearly
+    # instead of failing later with "'NoneType' object is not iterable".
+    if cursor.description is None:
+        raise ValueError("the query returned no columns")
     columns = [column.name for column in cursor.description]
     items = pd.DataFrame(cursor.fetchall(), columns=columns)
     # Numbers that came back as NULL arrive as None; to_numeric makes them NaN, so that the
@@ -155,6 +174,34 @@ def load_features(conn=None) -> pd.DataFrame:
     number_columns = [c for c in columns if c != "order_id"]
     items[number_columns] = items[number_columns].apply(pd.to_numeric)
     return features_from_items(items)
+
+
+def load_zip_positions(conn: "Connection[Any] | None" = None) -> pd.DataFrame:
+    """The map position of every zip code area, as training computes it (ZIP_POSITION_SQL).
+
+    In:  optionally an open database connection; without it, one is opened and closed.
+    Out: a DataFrame with the index zip (five digits, as text, such as "01310") and the
+         columns lat and lng. On the full shop: 19,015 areas.
+    The prediction service loads it once when it starts, and looks up the areas of each new
+    order in it, as ITEM_ROWS_SQL's LEFT JOIN does for the orders in the database.
+    """
+    if conn is None:
+        with connect() as own_conn:
+            return load_zip_positions(own_conn)
+    rows = conn.execute(ZIP_POSITION_SQL).fetchall()
+    positions = pd.DataFrame(rows, columns=["zip", "lat", "lng"]).set_index("zip")
+    return positions.astype(float)  # NUMERIC or float8 from the database: plain floats
+
+
+def promised_days(purchase_time: Any, promised_date: Any) -> int:
+    """How many days the shop promised: the promised day minus the day of the purchase.
+
+    The same rule as ITEM_ROWS_SQL's `estimated::date - purchase::date`: the time of day is
+    dropped first, so an order bought at 23:59 on 1 June and promised for 15 June was
+    promised 14 days, not 13.99. tests/test_delivery_service.py checks on every real order
+    that this Python twin and the SQL agree.
+    """
+    return (pd.Timestamp(promised_date).normalize() - pd.Timestamp(purchase_time).normalize()).days
 
 
 def add_features(orders: pd.DataFrame, features: pd.DataFrame) -> pd.DataFrame:

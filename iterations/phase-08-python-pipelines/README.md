@@ -49,7 +49,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** unit test, pytest, fixture, edge case, integration test, data test, type hint
 - **Interview question:** How do you test a data pipeline?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it).
 - **Question bank:** [DE](../../docs/coverage/de.md) 164 (10%), 312 (15%) · [ML](../../docs/coverage/ml.md) 66 (45%), 467 (6%)
 
 ### 085 · [Idempotency: safe to run twice](085-idempotency-safe-to-run-twice.md)

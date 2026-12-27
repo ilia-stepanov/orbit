@@ -18,7 +18,7 @@ it safely and explaining the result. The phase 'Ask the data' builds it piece by
     answer.py      numbers you can trust: the table, the query, its provenance, facts
                    computed by code, sanity checks, a checked explanation, a chart
                    specification and clarifying questions ('Numbers you can trust: tables
-                   and charts')
+                   and charts'); optional repair hints for the console ('The Orbit console')
     examples.py    solved examples from the examples half, chosen per question (fixed,
                    random, shared words, or by meaning with question embeddings), shown as
                    chat turns before the question ('Examples that fit the question')

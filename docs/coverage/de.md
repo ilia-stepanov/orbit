@@ -108,7 +108,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 164 | pytest для трансформации | 10% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 165 | Исключения и логирование | 10% | [081](../../iterations/phase-08-python-pipelines/081-a-small-pipeline-read-check-write.md) |
 | 166 | Sessionize на Python | 10% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
-| 167 | LRU cache | 5% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 167 | LRU cache | 5% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
 | 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 169 | Пропуски в последовательности | 5% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 170 | Topological sort | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
@@ -524,7 +524,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 | 489 | LLM внутри pipeline: cost | 5% | [597](../../iterations/phase-48-data-for-ai/README.md#597--a-language-model-inside-a-pipeline) |
 | 490 | AI-агенты: governance | <5% | [295](../../iterations/phase-25-ai-security/README.md#295--least-privilege) |
 | 491 | Batch inference | <5% | [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
-| 492 | Model registry | 5% | [119](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) |
+| 492 | Model registry | 5% | [119](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) |
 | 493 | Загрузка данных в GPU | <5% | [307](../../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) |
 | 494 | Real-time рекомендации | <5% | [550](../../iterations/phase-44-living-recommender/README.md#550--fresh-signals) |
 | 495 | Text-to-SQL: риски | <5% | [107](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) |

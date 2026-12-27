@@ -46,12 +46,15 @@ Words used below:
     calibrated      a probability that means what it says: of the orders given 0.08, about
                     8 in 100 are late ('Is 70% really 70%? Calibration')
     operating point the threshold that is used, with its four counts and its cost
+    ArrayLike       the type hint (from numpy.typing) for anything NumPy can turn into an
+                    array: a list, a NumPy array, a pandas column
 """
 
 from dataclasses import dataclass
 from typing import NamedTuple
 
 import numpy as np
+from numpy.typing import ArrayLike
 
 
 @dataclass(frozen=True)
@@ -120,7 +123,7 @@ class OperatingPoint(NamedTuple):
     cost_per_order: float  # total / number of orders: the expected cost of one order
 
 
-def _check(y_true, scores) -> tuple[np.ndarray, np.ndarray]:
+def _check(y_true: ArrayLike, scores: ArrayLike) -> tuple[np.ndarray, np.ndarray]:
     """The labels as 0/1 integers and the scores as floats; a ValueError if they do not fit."""
     y = np.asarray(y_true)
     s = np.asarray(scores, dtype=float)
@@ -142,7 +145,9 @@ def total_cost(tp: int, fp: int, fn: int, tn: int, prices: CostMatrix) -> float:
     return prices.tp * tp + prices.fp * fp + prices.fn * fn + prices.tn * tn
 
 
-def expected_cost(y_true, scores, threshold: float, prices: CostMatrix) -> float:
+def expected_cost(
+    y_true: ArrayLike, scores: ArrayLike, threshold: float, prices: CostMatrix
+) -> float:
     """The average cost per order when every order with a score at or above `threshold` is
     called. In: the labels (1 = late), the scores, the threshold, the prices. Out: a number."""
     y, s = _check(y_true, scores)
@@ -171,7 +176,7 @@ def break_even(prices: CostMatrix) -> float:
     return r.fp / (r.fp + r.fn)
 
 
-def cost_curve(y_true, scores, prices: CostMatrix) -> CostCurve:
+def cost_curve(y_true: ArrayLike, scores: ArrayLike, prices: CostMatrix) -> CostCurve:
     """The four counts and the cost of every distinct line, in one sort and one pass.
 
     In:  the labels (1 = late), the scores (probabilities), the prices.
@@ -197,7 +202,7 @@ def cost_curve(y_true, scores, prices: CostMatrix) -> CostCurve:
 
 
 def best_threshold(
-    y_true, scores, prices: CostMatrix, max_called: int | None = None
+    y_true: ArrayLike, scores: ArrayLike, prices: CostMatrix, max_called: int | None = None
 ) -> OperatingPoint:
     """The cheapest line, optionally among the lines that call at most `max_called` orders.
 

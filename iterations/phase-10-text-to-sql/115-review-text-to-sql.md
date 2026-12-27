@@ -719,7 +719,7 @@ Frame it first, then three decisions in four parts, then one sentence on what yo
 - **At ten times:** the context window first (hundreds of tables need schema linking); the cards (one answer at a time is about 199 hard questions an hour; a serving engine that batches); the shared reader account (rights per person); the cache (keys with rights and data version); and the people who review new queries, who become the real limit on quality: the pool of verified examples must grow with the users.
 
 <!-- nav:start -->
-**Previous:** [114 · Drill: did you mean? Edit distance](114-drill-did-you-mean-edit-distance.md) · **Next:** *Python that other people can read* (planned) · [Phase 10: Ask the data](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [114 · Drill: did you mean? Edit distance](114-drill-did-you-mean-edit-distance.md) · **Next:** [116 · Python that other people can read](../phase-11-ship-the-first-model/116-python-that-other-people-can-read.md) · [Phase 10: Ask the data](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Orbit has a console, with three tabs to click.* (The Orbit console, in 6 iterations)
 <!-- nav:end -->

@@ -33,8 +33,8 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 21 | Shortest Path in Binary Matrix | 6% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
 | 22 | Dijkstra / Network Delay Time | 7% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
 | 23 | Merge k Sorted Lists | 9% | [539](../../iterations/phase-43-ranking/README.md#539--drill-merging-streams-and-running-medians) |
-| 24 | LRU Cache (+TTL, +thread-safe) | 18% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
-| 25 | LFU Cache | 4% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
+| 24 | LRU Cache (+TTL, +thread-safe) | 18% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
+| 25 | LFU Cache | 4% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
 | 26 | Random Pick with Weight | 9% | [209](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) |
 | 27 | Basic Calculator II | 8% | [383](../../iterations/phase-32-tokens-and-attention/README.md#383--drill-a-calculator-from-text-) |
 | 28 | Simplify Path | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
@@ -78,7 +78,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 66 | Напишите тесты и edge cases к своему коду | 45% | [025](../../iterations/phase-02-first-model/025-drill-two-numbers-that-add-up.md), [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
 | 67 | AI-assisted: починить падающие тесты в незнакомом многофайловом репо | 20% (Meta 50%) | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 68 | AI-assisted: добавить фичу в существующий код с ассистентом | 15% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
-| 69 | Code review: найти баги в данном коде | 15% | [126](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) |
+| 69 | Code review: найти баги в данном коде | 15% | [126](../../iterations/phase-11-ship-the-first-model/126-code-review-find-the-bugs.md) |
 | 70 | Follow-up: ускорить наивное O(n²) решение | 40% | [052](../../iterations/phase-05-numbers-and-gradients/052-drill-running-totals.md) |
 
 ## ML P2: ML coding from scratch (NumPy and PyTorch)
@@ -479,14 +479,14 @@ Questions 396–430. In one interview loop you can expect about 3.4 of them.
 | 397 | ZeRO/FSDP | 12% | [634](../../iterations/phase-52-scale/README.md#634--sharing-the-weights-zero-and-fsdp) |
 | 398 | All-reduce, ring, NCCL | 8% | [310](../../iterations/phase-26-gpus-and-training-runs/README.md#310--two-gpus-then-eight-) |
 | 399 | Модель не влезает в одну GPU | 15% | [313](../../iterations/phase-26-gpus-and-training-runs/README.md#313--review-gpus-and-training-runs) |
-| 400 | Training-serving skew | 18% | [123](../../iterations/phase-11-ship-the-first-model/README.md#123--one-feature-two-codes-training-serving-skew-) |
+| 400 | Training-serving skew | 18% | [123](../../iterations/phase-11-ship-the-first-model/123-one-feature-two-codes-training-serving-skew.md) |
 | 401 | Data drift vs concept drift, PSI/KS | 20% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) |
 | 402 | Метрики мониторинга модели в проде | 18% | [600](../../iterations/phase-49-monitoring-and-retraining/README.md#600--what-to-watch-) |
-| 403 | Online vs batch инференс | 15% | [122](../../iterations/phase-11-ship-the-first-model/README.md#122--online-or-batch), [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
+| 403 | Online vs batch инференс | 15% | [122](../../iterations/phase-11-ship-the-first-model/122-online-or-batch.md), [378](../../iterations/phase-31-llmops/README.md#378--slow-work-in-the-background) |
 | 404 | Shadow, canary, blue-green | 15% | [361](../../iterations/phase-30-serving-and-releases/README.md#361--canary-and-blue-green), [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
-| 405 | Registry, версионирование, воспроизводимость | 10% | [119](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) |
+| 405 | Registry, версионирование, воспроизводимость | 10% | [119](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) |
 | 406 | Feature store: offline/online, point-in-time | 12% | [583](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) |
-| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/README.md#117--tests-for-machine-learning-code), [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
 | 408 | Частота и триггеры переобучения | 12% | [604](../../iterations/phase-49-monitoring-and-retraining/README.md#604--when-to-train-again) |
 | 409 | Оркестрация (Airflow/Kubeflow) | 6% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag), [588](../../iterations/phase-47-feature-platform/README.md#588--scheduling-the-pipelines) |
 | 410 | Kubernetes и шедулинг GPU | 6% (Ozon 15%) | [364](../../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) |
@@ -504,7 +504,7 @@ Questions 396–430. In one interview loop you can expect about 3.4 of them.
 | 422 | Multi-region, HA | 4% | [363](../../iterations/phase-30-serving-and-releases/README.md#363--many-copies-of-a-service), [625](../../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency) |
 | 423 | Приватность, резидентность данных (PDPL/GDPR) | 4% (UAE 10%) | [625](../../iterations/phase-51-platform-at-scale/README.md#625--several-regions-and-data-residency), [639](../../iterations/phase-52-scale/README.md#639--private-data-and-where-it-may-live) |
 | 424 | Обновление эмбеддингов, backfill | 4% | [518](../../iterations/phase-41-candidates/README.md#518--tables-of-vectors-that-do-not-fit), [595](../../iterations/phase-48-data-for-ai/README.md#595--change-the-embedding-model-without-downtime) |
-| 425 | Трекинг экспериментов | 5% | [118](../../iterations/phase-11-ship-the-first-model/README.md#118--track-every-experiment) |
+| 425 | Трекинг экспериментов | 5% | [118](../../iterations/phase-11-ship-the-first-model/118-track-every-experiment.md) |
 | 426 | Иерархия памяти GPU, H100 vs A100 | 5% (Labs 15%) | [302](../../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) |
 | 427 | Профилирование обучения в PyTorch | 5% | [309](../../iterations/phase-26-gpus-and-training-runs/README.md#309--find-the-slow-line-profiling) |
 | 428 | Build vs buy ML-платформы | 5% (staff 15%) | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
@@ -553,14 +553,14 @@ Questions 456–470. In one interview loop you can expect about 1.1 of them.
 | 457 | JOIN, агрегаты, когорты удержания | 10% | [012](../../iterations/phase-01-sql-basics/012-joins-and-their-traps.md), [042](../../iterations/phase-04-analytics-sql/042-product-metrics-active-users-retention-churn.md) |
 | 458 | Top-N в группе | 8% | [038](../../iterations/phase-04-analytics-sql/038-window-functions-ranking.md), [182](../../iterations/phase-16-features-and-data/README.md#182--sql-for-features) |
 | 459 | Генераторы/итераторы | 10% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md), [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
-| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md), [124](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) |
+| 460 | GIL; threading vs multiprocessing vs asyncio | 10% | [007](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md), [124](../../iterations/phase-11-ship-the-first-model/124-threads-processes-and-async.md) |
 | 461 | Мутабельные дефолты, ссылки, copy | 8% | [090](../../iterations/phase-08-python-pipelines/090-python-traps-that-interviewers-love.md) |
 | 462 | Декораторы, контекст-менеджеры | 6% | [091](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) |
 | 463 | Производительность pandas groupby/merge | 6% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
 | 464 | Структуры данных для больших объёмов в памяти | 5% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 465 | Данные не влезают в память | 8% | [083](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) |
 | 466 | Дедупликация в масштабе | 5% | [183](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale), [317](../../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) |
-| 467 | Чистый, типизированный, протестированный Python | 6% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md), [116](../../iterations/phase-11-ship-the-first-model/README.md#116--python-that-other-people-can-read) |
+| 467 | Чистый, типизированный, протестированный Python | 6% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md), [116](../../iterations/phase-11-ship-the-first-model/116-python-that-other-people-can-read.md) |
 | 468 | NumPy: broadcasting, views | 6% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md), [051](../../iterations/phase-05-numbers-and-gradients/051-broadcasting-math-without-loops.md) |
 | 469 | Spark vs pandas, партиции, перекос | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-), [589](../../iterations/phase-47-feature-platform/README.md#589--features-with-spark) |
 | 470 | Идемпотентный пайплайн без дублей | 5% | [085](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) |

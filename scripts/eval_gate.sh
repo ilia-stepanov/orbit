@@ -8,6 +8,11 @@
 #     scripts/eval_gate.sh --quick    # the dev part, correctness only (what the hook runs)
 #
 # What it does:
+#     0. It runs the check of the late-delivery model first, scripts/check_model.sh ('Tests
+#        for machine learning code'): linter, data tests, training-code tests and behavior
+#        tests, 10 to 15 seconds, no model server needed. If that check fails (1) or cannot
+#        run because the shop's database is down (2), the gate stops here with the same
+#        status, before the slower exam.
 #     1. It goes to the project folder and checks that the model server answers.
 #     2. It runs the exam with the harness and writes the candidate's scorecard into
 #        data/evals/ (git ignores that folder, so a candidate never lands in a commit).
@@ -30,8 +35,14 @@
 
 set -euo pipefail
 
-# 1. Go to the top folder of the project (git knows where it is), and check the server.
+# 1. Go to the top folder of the project (git knows where it is).
 cd "$(git rev-parse --show-toplevel)"
+
+# 0. The model's own check, before anything that needs the model server. set -e stops the
+#    gate here when it fails, and the shell gives back its status (1 or 2).
+scripts/check_model.sh
+
+# 1. (continued) Check the server.
 SERVER="${ORBIT_EVAL_SERVER:-http://127.0.0.1:8000}"
 GPU="${ORBIT_EVAL_GPU:-0}"
 MODE="${1:-}"  # "--quick" or nothing

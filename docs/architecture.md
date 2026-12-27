@@ -590,6 +590,7 @@ orbit/
 │   ├── agent/            # the agent loop, state, memory, safety checks
 │   ├── tools/            # MCP servers: handbook search, data questions, orders, sandbox, Orbit's models
 │   ├── api/              # the API service
+│   ├── console/          # the back end of the Orbit console, Orbit's internal web page (one tab per part)
 │   ├── features/         # feature definitions, the offline and the online store
 │   ├── models/           # one folder per model: delivery, rides, fraud, recsys, search, ads
 │   ├── gpt/              # our own GPT: the model, its training runs, post-training, generation
@@ -604,7 +605,7 @@ orbit/
 ├── labs/                 # the experiments, with their results
 ├── interview/            # one-page designs, stories, the sheet of coding patterns
 ├── infra/                # Compose files, dashboards, alarms, Kubernetes and infrastructure files
-├── ui/                   # the chat page and the demo page
+├── ui/                   # the console's page, the chat page and the demo page
 ├── tests/                # automatic tests: `scratch` against the libraries, and the product
 ├── scripts/              # small runnable scripts, and the tools that build and check the course
 └── docs/                 # this page, decisions, question coverage, the glossary, the scoreboard, your notes

@@ -1,0 +1,26 @@
+flipped_label         9 failed  test_delivery_baseline.py 3, test_delivery_data_and_behavior.py 5, test_delivery_split.py 1
+                         test_label_compares_days_not_minutes; test_load_orders_returns_every_column_and_the_label; test_load_orders_on_the_real_database
+grams                 3 failed  test_delivery_data_and_behavior.py 1, test_delivery_model.py 2
+                         test_weight_is_the_sum_and_missing_if_any_item_has_none; test_load_features_with_a_fake_connection; test_the_real_examples_pass_every_data_rule
+promised_backwards    4 failed  test_delivery_data_and_behavior.py 3, test_delivery_model.py 1
+                         test_weight_is_the_sum_and_missing_if_any_item_has_none; test_the_real_examples_pass_every_data_rule; test_more_promised_days_lower_the_probability
+lost_feature          9 failed  test_delivery_data_and_behavior.py 6, test_delivery_model.py 3
+                         test_weight_is_the_sum_and_missing_if_any_item_has_none; test_load_features_with_a_fake_connection; test_load_features_on_the_real_database
+degrees              10 failed  test_delivery_data_and_behavior.py 5, test_delivery_model.py 5
+                         test_sao_paulo_to_rio_is_about_360_km; test_distance_works_on_whole_columns; test_distance_is_to_the_farthest_seller
+random_split          4 failed  test_delivery_data_and_behavior.py 1, test_delivery_training.py 3
+                         test_training_keeps_the_exam_in_the_future; test_the_same_orders_in_another_row_order_give_the_same_model; test_a_cut_outside_the_orders_stops_training
+fit_on_everything     1 failed  test_delivery_training.py 1
+                         test_the_fill_values_come_from_the_training_orders_only
+misaligned_labels     8 failed  test_delivery_data_and_behavior.py 5, test_delivery_training.py 3
+                         test_it_learns_the_made_up_rule; test_the_same_data_and_settings_give_the_same_model; test_the_same_orders_in_another_row_order_give_the_same_model
+unseeded_sample       3 failed  test_delivery_training.py 3
+                         test_the_fill_values_come_from_the_training_orders_only; test_the_same_data_and_settings_give_the_same_model; test_the_same_orders_in_another_row_order_give_the_same_model
+no_scaler             4 failed  test_delivery_data_and_behavior.py 1, test_delivery_model.py 1, test_delivery_training.py 2
+                         test_the_pipeline_has_three_named_steps; test_it_learns_the_made_up_rule; test_a_stronger_penalty_gives_smaller_weights
+zero_fill             2 failed  test_delivery_model.py 1, test_delivery_training.py 1
+                         test_fit_learns_the_fill_value_and_probabilities_follow_the_examples; test_the_fill_values_come_from_the_training_orders_only
+alpha_typo            5 failed  test_delivery_data_and_behavior.py 4, test_delivery_training.py 1
+                         test_it_learns_the_made_up_rule; test_more_promised_days_lower_the_probability; test_fewer_promised_days_raise_the_probability
+wrong_column          4 failed  test_delivery_data_and_behavior.py 2, test_delivery_model.py 1, test_delivery_training.py 1
+                         test_fit_learns_the_fill_value_and_probabilities_follow_the_examples; test_it_learns_the_made_up_rule; test_the_exam_scores_stay_above_the_floors

@@ -25,6 +25,7 @@ dependencies = [
     "fastavro>=1.14.0",
     "threadpoolctl>=3.8.0",
     "sqlglot>=30.41.0",
+    "mlflow-skinny>=3.19.0",
 ]
 
 [dependency-groups]

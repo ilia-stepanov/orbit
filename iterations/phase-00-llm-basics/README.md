@@ -84,7 +84,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** timeout, retry, exponential backoff, jitter, idempotent request, async and await, event loop, semaphore, global interpreter lock (GIL)
 - **Interview question:** Write a client for a model API with timeouts, retries and backoff.
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../../iterations/phase-11-ship-the-first-model/124-threads-processes-and-async.md).
 - **Question bank:** [DE](../../docs/coverage/de.md) 163 (10%) · [AI](../../docs/coverage/ai.md) 319 (25%), 365 (20%), 424 (25%), 425 (20%), 426 (15%) · [ML](../../docs/coverage/ml.md) 460 (10%)
 
 ### 008 · [Thinking models and choosing a model](008-thinking-models-and-choosing-a-model.md) ★
