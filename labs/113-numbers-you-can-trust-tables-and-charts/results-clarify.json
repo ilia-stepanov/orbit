@@ -1,0 +1,1826 @@
+[
+ {
+  "id": "c01",
+  "question": "How many orders were placed in August 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.78,
+   "seconds": 0.002
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.78,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.78,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c02",
+  "question": "What was the revenue of each quarter of 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.75,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.75,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.75,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c03",
+  "question": "Which 5 sellers had the most revenue in 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.002
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c04",
+  "question": "What was the revenue last month?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c05",
+  "question": "How many different customers placed an order in 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c06",
+  "question": "What share of orders were canceled?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c07",
+  "question": "Which states have the most customers?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c08",
+  "question": "What is the average review score per product category, for categories with at least 100 reviews?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c09",
+  "question": "How many orders were paid with a boleto?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c10",
+  "question": "What were the 10 best-selling product categories by items sold?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should we rank the product categories?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should we rank the product categories?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c11",
+  "question": "How many visitors were active each day in May 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c12",
+  "question": "What was the conversion from add_to_cart to checkout in June 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.13,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c13",
+  "question": "How many sessions did visitors have in April 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c14",
+  "question": "What was the average delivery time in days in 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.82,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.82,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.82,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c15",
+  "question": "Which city has the most sellers?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.91,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.91,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.91,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c16",
+  "question": "How much freight did customers pay in total in 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.72,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.72,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.72,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c17",
+  "question": "How many orders were canceled each month in 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.88,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.88,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.88,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c18",
+  "question": "What was the monthly churn rate of visitors?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What is the measure for churn rate?",
+   "model_seconds": 2.33,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What is the measure for churn rate?",
+   "model_seconds": 2.33,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.33,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c19",
+  "question": "Who are the top 10 customers by money spent?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what measure should we rank the customers?",
+   "model_seconds": 2.63,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what measure should we rank the customers?",
+   "model_seconds": 2.63,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.63,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c20",
+  "question": "How many products have no category?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c21",
+  "question": "What was the revenue last year?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by revenue?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by revenue?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by revenue?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c22",
+  "question": "Which product categories bring the most revenue?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.77,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c23",
+  "question": "Who are the top 3 sellers by number of orders?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what measure should we rank the sellers?",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what measure should we rank the sellers?",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c24",
+  "question": "How many orders were placed in the week of 2018-08-13?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.25,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.25,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.25,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c25",
+  "question": "What was the total payment value per payment type?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.95,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.95,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.95,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "c26",
+  "question": "Which device do visitors use most?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u01",
+  "question": "What was the revenue yesterday?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'yesterday' = 2018-08-31 to 2018-08-31, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.79,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'yesterday' = 2018-08-31 to 2018-08-31, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'yesterday' = 2018-08-31 to 2018-08-31, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u02",
+  "question": "How many orders came in this week?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this week' = 2018-08-27 to 2018-09-02, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 2.4,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this week' = 2018-08-27 to 2018-09-02, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this week' = 2018-08-27 to 2018-09-02, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u03",
+  "question": "What was the revenue last week?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'last week' = 2018-08-20 to 2018-08-26, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.64,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'last week' = 2018-08-20 to 2018-08-26, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'last week' = 2018-08-20 to 2018-08-26, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u04",
+  "question": "How many orders were placed in 2019?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The orders hold data only from 2016-09-04 to 2018-08-19; 2019 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "Are you referring to a specific time period or a particular type of order?",
+   "model_seconds": 2.72,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The orders hold data only from 2016-09-04 to 2018-08-19; 2019 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The orders hold data only from 2016-09-04 to 2018-08-19; 2019 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u05",
+  "question": "How many visitors did we have in 2017?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The visits table events hold data only from 2018-04-01 to 2018-07-31; 2017 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What do you mean by 'visitors'?",
+   "model_seconds": 2.76,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The visits table events hold data only from 2018-04-01 to 2018-07-31; 2017 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "The visits table events hold data only from 2018-04-01 to 2018-07-31; 2017 is outside. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u06",
+  "question": "What is the revenue this month?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this month' = 2018-09-01 to 2018-09-30, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.71,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this month' = 2018-09-01 to 2018-09-30, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'this month' = 2018-09-01 to 2018-09-30, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u07",
+  "question": "Who are our top customers?",
+  "label": "ask",
+  "kind": "no measure",
+  "rules": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top customers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should we rank the customers?",
+   "model_seconds": 2.48,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top customers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top customers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u08",
+  "question": "Which are the best sellers?",
+  "label": "ask",
+  "kind": "no measure",
+  "rules": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'best sellers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "Best sellers by what metric?",
+   "model_seconds": 2.18,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'best sellers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'best sellers' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u09",
+  "question": "What are the biggest product categories?",
+  "label": "ask",
+  "kind": "no measure",
+  "rules": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'biggest product' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should we rank the product categories?",
+   "model_seconds": 2.8,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'biggest product' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'biggest product' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u10",
+  "question": "List the 10 most important states.",
+  "label": "ask",
+  "kind": "no measure",
+  "rules": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'most important states' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What defines the importance of a state?",
+   "model_seconds": 3.06,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'most important states' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'most important states' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u11",
+  "question": "What was our profit in 2017?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'profit': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean revenue or something else?",
+   "model_seconds": 2.42,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'profit': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'profit': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u12",
+  "question": "How many orders were refunded in 2018?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'refunded': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should we determine if an order was refunded?",
+   "model_seconds": 2.72,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'refunded': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'refunded': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u13",
+  "question": "What is the margin per category?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'margin': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What is the definition of margin in this context?",
+   "model_seconds": 4.36,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'margin': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'margin': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u14",
+  "question": "How much stock do we have of each product?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'stock': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by 'stock'?",
+   "model_seconds": 2.57,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'stock': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'stock': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "u15",
+  "question": "What is the average customer lifetime value?",
+  "label": "ask",
+  "kind": "unknown word, not in the rules' list",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by customer lifetime value?",
+   "model_seconds": 2.94,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by customer lifetime value?",
+   "model_seconds": 2.94,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by customer lifetime value?",
+   "model_seconds": 2.94,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u16",
+  "question": "How many loyalty points did customers redeem in 2018?",
+  "label": "ask",
+  "kind": "unknown word, not in the rules' list",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What defines loyalty points in this shop?",
+   "model_seconds": 3.89,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What defines loyalty points in this shop?",
+   "model_seconds": 3.89,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What defines loyalty points in this shop?",
+   "model_seconds": 3.89,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u17",
+  "question": "How many support tickets did we get per month?",
+  "label": "ask",
+  "kind": "unknown word, not in the rules' list",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by support tickets?",
+   "model_seconds": 3.19,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by support tickets?",
+   "model_seconds": 3.19,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by support tickets?",
+   "model_seconds": 3.19,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u18",
+  "question": "What is the customer acquisition cost per channel?",
+  "label": "ask",
+  "kind": "unknown word, not in the rules' list",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What is customer acquisition cost defined as?",
+   "model_seconds": 3.2,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What is customer acquisition cost defined as?",
+   "model_seconds": 3.2,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What is customer acquisition cost defined as?",
+   "model_seconds": 3.2,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u19",
+  "question": "How is the shop doing?",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of the shop's performance are you interested in?",
+   "model_seconds": 2.71,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of the shop's performance are you interested in?",
+   "model_seconds": 2.71,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of the shop's performance are you interested in?",
+   "model_seconds": 2.71,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u20",
+  "question": "Show me the numbers for São Paulo.",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the city of São Paulo or the state of São Paulo?",
+   "model_seconds": 2.99,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the city of São Paulo or the state of São Paulo?",
+   "model_seconds": 2.99,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the city of São Paulo or the state of São Paulo?",
+   "model_seconds": 2.99,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u21",
+  "question": "Is delivery good?",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What do you mean by 'delivery'?",
+   "model_seconds": 3.3,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What do you mean by 'delivery'?",
+   "model_seconds": 3.3,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What do you mean by 'delivery'?",
+   "model_seconds": 3.3,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "u22",
+  "question": "What happened in 2018?",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of 2018 would you like to know about?",
+   "model_seconds": 2.97,
+   "seconds": 0.001
+  },
+  "union": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of 2018 would you like to know about?",
+   "model_seconds": 2.97,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific aspects of 2018 would you like to know about?",
+   "model_seconds": 2.97,
+   "seconds": 0.001
+  }
+ }
+]

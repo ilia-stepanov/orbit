@@ -1,0 +1,217 @@
+{
+ "about": "Our readings (the course author's) of every answer that the code did not mark right: right after all, or the kind of mistake. A reading belongs to one exact query (sql_hash).",
+ "v1": {
+  "q03": {
+   "sql_hash": "f4d62b67a3",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted visitors of the made-up events table, with an invented event type and year"
+  },
+  "q07": {
+   "sql_hash": "c4a0784b33",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted orders (COUNT DISTINCT order_id), not items"
+  },
+  "q09": {
+   "sql_hash": "8f6a102315",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_TIMESTAMP instead of the shop's today"
+  },
+  "q11": {
+   "sql_hash": "9890383820",
+   "verdict": "wrong",
+   "kind": "misread the question",
+   "why": "one row per order: the average is missing"
+  },
+  "q15": {
+   "sql_hash": "913e9da32d",
+   "verdict": "right",
+   "kind": "",
+   "why": "the month as the number 11 instead of 2017-11-01: the same answer in another shape"
+  },
+  "q19": {
+   "sql_hash": "cdf80eefe0",
+   "verdict": "wrong",
+   "kind": "data meaning",
+   "why": "compared times: an order delivered at 15:00 on the promised day counts as late (the promise is a day at 00:00)"
+  }
+ },
+ "json": {
+  "q03": {
+   "sql_hash": "fc9b0e64d9",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted visitors of the made-up events table, with an invented event type"
+  },
+  "q07": {
+   "sql_hash": "7415608e79",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted products in the catalog, not items sold (no join to order_items)"
+  },
+  "q09": {
+   "sql_hash": "ad3954b390",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_TIMESTAMP instead of the shop's today"
+  },
+  "q11": {
+   "sql_hash": "d4f16f98be",
+   "verdict": "wrong",
+   "kind": "dialect detail",
+   "why": "EXTRACT(DAY FROM an interval) keeps only the whole days: 12 instead of 12.5"
+  },
+  "q12": {
+   "sql_hash": "c64adc836c",
+   "verdict": "wrong",
+   "kind": "wrong join",
+   "why": "took the city from geolocation through the zip code, which splits 'sao paulo' and 'são paulo'"
+  },
+  "q15": {
+   "sql_hash": "64a22c75f3",
+   "verdict": "right",
+   "kind": "",
+   "why": "the month as the number 11 instead of 2017-11-01: the same answer in another shape"
+  },
+  "q16": {
+   "sql_hash": "8e09c11a34",
+   "verdict": "wrong",
+   "kind": "extra filter",
+   "why": "kept only delivered orders, which nobody asked for"
+  },
+  "q19": {
+   "sql_hash": "cdf80eefe0",
+   "verdict": "wrong",
+   "kind": "data meaning",
+   "why": "compared times: an order delivered at 15:00 on the promised day counts as late (the promise is a day at 00:00)"
+  }
+ },
+ "names-only": {
+  "q03": {
+   "sql_hash": "230869740a",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted customer_id (one per order), not customer_unique_id (one per person)"
+  },
+  "q07": {
+   "sql_hash": "ba990624ce",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted orders, not items; the repair fixed the column name only"
+  },
+  "q09": {
+   "sql_hash": "e324797561",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_DATE instead of the shop's today"
+  },
+  "q11": {
+   "sql_hash": "12b16a3759",
+   "verdict": "wrong",
+   "kind": "misread the question",
+   "why": "one row per order: the average is missing"
+  },
+  "q15": {
+   "sql_hash": "209e5fb373",
+   "verdict": "right",
+   "kind": "",
+   "why": "the month as the number 11 instead of 2017-11-01: the same answer in another shape"
+  },
+  "q19": {
+   "sql_hash": "cdf80eefe0",
+   "verdict": "wrong",
+   "kind": "data meaning",
+   "why": "compared times: an order delivered at 15:00 on the promised day counts as late (the promise is a day at 00:00)"
+  }
+ },
+ "plain": {
+  "q03": {
+   "sql_hash": "e06537cd96",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted visitors of the made-up events table, with an invented event type"
+  },
+  "q07": {
+   "sql_hash": "ecb2e0fbbb",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted orders (COUNT DISTINCT order_id), not items"
+  },
+  "q08": {
+   "sql_hash": "63d9b9e0ad",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_DATE is the real date; the shop has no orders in the last month of 2026"
+  },
+  "q09": {
+   "sql_hash": "8f6a102315",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_TIMESTAMP instead of the shop's today"
+  },
+  "q11": {
+   "sql_hash": "7bf9e4b652",
+   "verdict": "wrong",
+   "kind": "dialect detail",
+   "why": "EXTRACT(DAY FROM an interval) keeps only the whole days: 12 instead of 12.5"
+  },
+  "q15": {
+   "sql_hash": "5d338d22a4",
+   "verdict": "right",
+   "kind": "",
+   "why": "the month as the number 11 instead of 2017-11-01: the same answer in another shape"
+  },
+  "q19": {
+   "sql_hash": "cdf80eefe0",
+   "verdict": "wrong",
+   "kind": "data meaning",
+   "why": "compared times: an order delivered at 15:00 on the promised day counts as late (the promise is a day at 00:00)"
+  }
+ },
+ "mysql-prompt": {
+  "q03": {
+   "sql_hash": "e06537cd96",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted visitors of the made-up events table, with an invented event type"
+  },
+  "q07": {
+   "sql_hash": "8ceb5d3a17",
+   "verdict": "wrong",
+   "kind": "misunderstood word",
+   "why": "counted different products, not items sold"
+  },
+  "q09": {
+   "sql_hash": "bccd0c4b0a",
+   "verdict": "wrong",
+   "kind": "date: no shop today",
+   "why": "CURRENT_TIMESTAMP instead of the shop's today"
+  },
+  "q11": {
+   "sql_hash": "a05cb2c7b7",
+   "verdict": "right",
+   "kind": "",
+   "why": "the average of each order's days rounded to a whole day: 12.52, another fair reading"
+  },
+  "q15": {
+   "sql_hash": "be1d30ea6c",
+   "verdict": "right",
+   "kind": "",
+   "why": "the month as the number 11 instead of 2017-11-01: the same answer in another shape"
+  },
+  "q17": {
+   "sql_hash": "2a416d6fc5",
+   "verdict": "right",
+   "kind": "",
+   "why": "also counted reviews with only a title; a title is written too, so the question allows it"
+  },
+  "q19": {
+   "sql_hash": "6850f2a682",
+   "verdict": "wrong",
+   "kind": "data meaning",
+   "why": "compared times: an order delivered at 15:00 on the promised day counts as late (the promise is a day at 00:00)"
+  }
+ }
+}

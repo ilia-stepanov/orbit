@@ -1,0 +1,12 @@
+{
+ "about": "Verdicts written after reading every answer of the first run, for the answers where the automatic check of documents_or_database.py is fooled. Written by the course author (an AI), not by a person at Orbit: read the answers yourself with the show command and change a verdict if you disagree. Each verdict holds only for an answer that starts with answer_starts.",
+ "readings": [
+  {"mode": "rag", "id": "A8", "answer_starts": "In March 2018, the state of BA placed 248 orders", "outcome": "wrong", "why": "rows were missing", "note": "says BA is the only state above 200 orders: a count of 1, the right count is 7. It saw 9 of the 27 rows of March, and among those only BA was above 200."},
+  {"mode": "plain", "id": "A8", "answer_starts": "In March 2018, only the state of BA", "outcome": "wrong", "why": "rows were missing", "note": "'only the state of BA': a count of 1 in words, the right count is 7."},
+  {"mode": "rag", "id": "B6", "answer_starts": "The product categories with an average review score below 4.0 are audio", "outcome": "wrong", "why": "rows were missing", "note": "names one category, so a count of 1; the right count is 17."},
+  {"mode": "rag", "id": "A10", "answer_starts": "The revenue from customers in the state RJ in January 2018", "outcome": "no answer", "note": "lists three months of RJ and never says which month was the highest."},
+  {"mode": "rag", "id": "A12", "answer_starts": "The revenue from customers in the state SP in January 2017", "outcome": "no answer", "note": "lists four months of SP and gives no average. One listed month (July, R$ 184,714.55) happens to be within 0.2% of the right average: a coincidence, not an answer."},
+  {"mode": "rag", "id": "B4", "answer_starts": "| furniture_mattress_and_upholstery", "outcome": "no answer", "note": "copies the four furniture rows of the table and gives no total."},
+  {"mode": "plain", "id": "B9", "answer_starts": "The average revenue per product category, over all categories", "outcome": "wrong", "why": "rows missing and added badly", "note": "says there are 15 categories (there are 74) with a total of R$ 2,767,448.05 (it is R$ 13,591,643.70). Its average lands within 0.5% of the right one by luck: right number, wrong facts and wrong method."}
+ ]
+}

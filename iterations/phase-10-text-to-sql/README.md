@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 106 · Documents or database?
+### 106 · [Documents or database?](106-documents-or-database.md)
 
 `Lab` · Give the assistant a spreadsheet of numbers as if it were a document, and ask for a total. It fails, because search finds similar text and cannot add. Learn to tell which questions need documents and which need a query, and how to send each to the right place.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: AI 34 (20%), AI 55 (8%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 34 (20%), 55 (8%)
 
-### 107 · A safe SQL tool
+### 107 · [A safe SQL tool](107-a-safe-sql-tool.md)
 
 `Build` · Before the model writes any SQL, build the fence. The assistant gets its own account in PostgreSQL, and that account can only read. Every query is checked before it runs, is stopped after a few seconds, and returns a limited number of rows.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 495 (<5%) · [AI](../../docs/coverage/ai.md) 345 (20%)
 
-### 108 · Text-to-SQL, version one
+### 108 · [Text-to-SQL, version one](108-text-to-sql-version-one.md)
 
 `Build` · Give the model the names of the tables and of their columns, and connect the parts: a question goes in, a query comes out, the safe tool runs it, and you see the table. Add one repair step: when the database returns an error, show the error to the model and let it try again.
 
@@ -44,7 +44,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 385 (15%)
 
-### 109 · An exam made of your own queries
+### 109 · [An exam made of your own queries](109-an-exam-made-of-your-own-queries.md)
 
 `Build` · Split the library of questions and queries from the SQL phases in two. One half becomes the exam. The other half is kept as solved examples for later. A generated query passes when its result is the same as the result of your verified query, even if the text of the two queries is different.
 
@@ -53,7 +53,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** none. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 168 (40%), 385 (15%)
 
-### 110 · The schema as context
+### 110 · [The schema as context](110-the-schema-as-context.md)
 
 `Build` · So far the model knows only the names of the tables and columns. Describe the database properly: what each table and each column means, and a few example rows. Run the exam after each addition, and measure how much each part of the description improves the SQL.
 
@@ -62,7 +62,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 96 (35%)
 
-### 111 · Examples that fit the question
+### 111 · [Examples that fit the question](111-examples-that-fit-the-question.md)
 
 `Build` · Showing the model a few solved examples helps most when they resemble the new question. For each question, find the most similar solved ones among the examples you kept out of the exam, and put those into the prompt.
 
@@ -71,7 +71,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 100 (15%)
 
-### 112 · Where the SQL goes wrong
+### 112 · [Where the SQL goes wrong](112-where-the-sql-goes-wrong.md)
 
 `Lab` · Sort the failed exam questions by kind: a wrong join, a wrong filter, a misunderstood word, a date mistake. Count each kind, fix the largest group, and run the exam again.
 
@@ -80,7 +80,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: AI 207 (12%).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 207 (12%)
 
-### 113 · Numbers you can trust: tables and charts ★
+### 113 · [Numbers you can trust: tables and charts](113-numbers-you-can-trust-tables-and-charts.md) ★
 
 `Build` · A wrong number that looks right is worse than no number. Show the query and the row count with every answer, let the code (never the model) do the arithmetic and draw the chart, and make the assistant ask a question back when the request is unclear.
 
@@ -89,7 +89,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 185 (30%), 405 (35%)
 
-### 114 · Drill: did you mean? Edit distance ★
+### 114 · [Drill: did you mean? Edit distance](114-drill-did-you-mean-edit-distance.md) ★
 
 `Drill` · The user typed 'reveneu'. Find the closest column name by counting how many single-letter changes turn one word into another. This is the standard first task for a method called dynamic programming. Then see how the same method solves two relatives: the longest rising run in a list, and paying a sum with the fewest coins.
 
@@ -98,7 +98,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: AI 440 (15%), ML 41 (7%), ML 43 (6%) and 1 more.
 - **Question bank:** [AI](../../docs/coverage/ai.md) 440 (15%) · [ML](../../docs/coverage/ml.md) 41 (7%), 42 (5%), 43 (6%)
 
-### 115 · Review: text-to-SQL ★
+### 115 · [Review: text-to-SQL](115-review-text-to-sql.md) ★
 
 `Review` · A quiz on the whole phase, then a design exercise: an analytics assistant for a whole company. Then practice the follow-up questions interviewers ask about any project: what exactly did you do, why this way and not another, and which prompt problem was the hardest.
 

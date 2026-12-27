@@ -1,0 +1,148 @@
+{
+  "about": "Twenty questions about the shop written for 'Text-to-SQL, version one', each with a SQL query checked by hand. NOT the exam: the exam of 'An exam made of your own queries' is built from the question library, which this page does not look at.",
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How many orders does the shop have in total?",
+      "sql": "SELECT count(*) FROM orders",
+      "also_right": [],
+      "tests": "one table, one count"
+    },
+    {
+      "id": "q02",
+      "question": "How many orders have the status delivered?",
+      "sql": "SELECT count(*) FROM orders WHERE order_status = 'delivered'",
+      "also_right": [],
+      "tests": "a filter on a text value"
+    },
+    {
+      "id": "q03",
+      "question": "How many different people have ever placed an order?",
+      "sql": "SELECT count(DISTINCT customer_unique_id) FROM customers",
+      "also_right": [],
+      "tests": "word: a person is customer_unique_id, not customer_id"
+    },
+    {
+      "id": "q04",
+      "question": "How many sellers are there in the state of Sao Paulo?",
+      "sql": "SELECT count(*) FROM sellers WHERE seller_state = 'SP'",
+      "also_right": [],
+      "tests": "word: the state is stored as the code SP"
+    },
+    {
+      "id": "q05",
+      "question": "What is the average review score?",
+      "sql": "SELECT avg(review_score) FROM order_reviews",
+      "also_right": [],
+      "tests": "an average"
+    },
+    {
+      "id": "q06",
+      "question": "Which payment type is used most often, and in how many payments?",
+      "sql": "SELECT payment_type, count(*) FROM order_payments GROUP BY 1 ORDER BY 2 DESC LIMIT 1",
+      "also_right": [],
+      "tests": "group, sort, top 1"
+    },
+    {
+      "id": "q07",
+      "question": "What are the five product categories, by their English names, with the most items sold?",
+      "sql": "SELECT t.product_category_name_english, count(*) FROM order_items i JOIN products p USING (product_id) JOIN category_translation t USING (product_category_name) GROUP BY 1 ORDER BY 2 DESC LIMIT 5",
+      "also_right": [],
+      "tests": "two joins"
+    },
+    {
+      "id": "q08",
+      "question": "How many orders were placed last month?",
+      "sql": "SELECT count(*) FROM orders WHERE order_purchase_timestamp >= '2018-08-01' AND order_purchase_timestamp < '2018-09-01'",
+      "also_right": [],
+      "tests": "today: last month is August 2018"
+    },
+    {
+      "id": "q09",
+      "question": "How many orders were placed in the last 7 days?",
+      "sql": "SELECT count(*) FROM orders WHERE order_purchase_timestamp >= '2018-08-25' AND order_purchase_timestamp < '2018-09-01'",
+      "also_right": [],
+      "tests": "today and date arithmetic"
+    },
+    {
+      "id": "q10",
+      "question": "What is the total of the item prices of the orders placed in 2017?",
+      "sql": "SELECT sum(i.price) FROM order_items i JOIN orders o USING (order_id) WHERE o.order_purchase_timestamp >= '2017-01-01' AND o.order_purchase_timestamp < '2018-01-01'",
+      "also_right": [],
+      "tests": "a join and a year"
+    },
+    {
+      "id": "q11",
+      "question": "On average, how many days pass between the purchase and the delivery to the customer, for delivered orders?",
+      "sql": "SELECT avg(extract(epoch FROM order_delivered_customer_date - order_purchase_timestamp) / 86400) FROM orders WHERE order_status = 'delivered' AND order_delivered_customer_date IS NOT NULL",
+      "also_right": [
+        "SELECT avg(order_delivered_customer_date::date - order_purchase_timestamp::date) FROM orders WHERE order_status = 'delivered'",
+        "SELECT avg(order_delivered_customer_date::date - order_purchase_timestamp::date) FROM orders WHERE order_status = 'delivered' AND order_delivered_customer_date IS NOT NULL"
+      ],
+      "tests": "date arithmetic: dialect"
+    },
+    {
+      "id": "q12",
+      "question": "Which five customer cities placed the most orders?",
+      "sql": "SELECT c.customer_city, count(*) FROM orders o JOIN customers c USING (customer_id) GROUP BY 1 ORDER BY 2 DESC LIMIT 5",
+      "also_right": [],
+      "tests": "a join and a top 5"
+    },
+    {
+      "id": "q13",
+      "question": "How many orders contain more than one item?",
+      "sql": "SELECT count(*) FROM (SELECT order_id FROM order_items GROUP BY order_id HAVING count(*) > 1) AS x",
+      "also_right": [],
+      "tests": "HAVING in a subquery"
+    },
+    {
+      "id": "q14",
+      "question": "What percentage of orders were canceled?",
+      "sql": "SELECT 100.0 * count(*) FILTER (WHERE order_status = 'canceled') / count(*) FROM orders",
+      "also_right": [],
+      "tests": "a percentage, not a fraction"
+    },
+    {
+      "id": "q15",
+      "question": "Which month of 2017 had the most orders, and how many?",
+      "sql": "SELECT date_trunc('month', order_purchase_timestamp), count(*) FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY 1 ORDER BY 2 DESC LIMIT 1",
+      "also_right": [],
+      "tests": "months: dialect"
+    },
+    {
+      "id": "q16",
+      "question": "Which three customer states pay the highest average freight value per item?",
+      "sql": "SELECT c.customer_state, avg(i.freight_value) FROM order_items i JOIN orders o USING (order_id) JOIN customers c USING (customer_id) GROUP BY 1 ORDER BY 2 DESC LIMIT 3",
+      "also_right": [],
+      "tests": "three tables"
+    },
+    {
+      "id": "q17",
+      "question": "How many reviews with a score of 1 have a written comment?",
+      "sql": "SELECT count(*) FROM order_reviews WHERE review_score = 1 AND review_comment_message IS NOT NULL",
+      "also_right": [],
+      "tests": "NULL means no comment"
+    },
+    {
+      "id": "q18",
+      "question": "Which seller has earned the most from item prices, and how much?",
+      "sql": "SELECT seller_id, sum(price) FROM order_items GROUP BY 1 ORDER BY 2 DESC LIMIT 1",
+      "also_right": [],
+      "tests": "group and top 1"
+    },
+    {
+      "id": "q19",
+      "question": "How many orders arrived after their estimated delivery date?",
+      "sql": "SELECT count(*) FROM orders WHERE order_delivered_customer_date::date > order_estimated_delivery_date::date",
+      "also_right": [],
+      "tests": "word: late means a later DAY; the estimate is a date at midnight"
+    },
+    {
+      "id": "q20",
+      "question": "What is the average number of installments for credit card payments?",
+      "sql": "SELECT avg(payment_installments) FROM order_payments WHERE payment_type = 'credit_card'",
+      "also_right": [],
+      "tests": "word: the value is credit_card"
+    }
+  ]
+}

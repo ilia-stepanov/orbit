@@ -1,0 +1,421 @@
+{
+ "about": "Questions of our own (not the exam, not the library) to measure the clarifying question of 'Numbers you can trust: tables and charts'. 'label' says what a careful analyst would do: answer (clear) or ask back (ask). Written before the clarifier was run on them. The 'dev' questions are the only ones the clarifier's prompt was tuned on. The 'confirm' questions were written after the first run on 'questions', to check the change it led to (the model's 'no measure' is left to the rules) on questions nobody had tuned on.",
+ "dev": [
+  {
+   "id": "d01",
+   "question": "What was the revenue of each month in 2017?"
+  },
+  {
+   "id": "d02",
+   "question": "How many orders were placed in July 2018?"
+  },
+  {
+   "id": "d03",
+   "question": "Top products?"
+  },
+  {
+   "id": "d04",
+   "question": "What were the sales last Tuesday?"
+  },
+  {
+   "id": "d05",
+   "question": "What is our EBITDA?"
+  },
+  {
+   "id": "d06",
+   "question": "Which states have the highest revenue?"
+  },
+  {
+   "id": "d07",
+   "question": "Give me an overview."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c01",
+   "question": "How many orders were placed in August 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c02",
+   "question": "What was the revenue of each quarter of 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c03",
+   "question": "Which 5 sellers had the most revenue in 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c04",
+   "question": "What was the revenue last month?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c05",
+   "question": "How many different customers placed an order in 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c06",
+   "question": "What share of orders were canceled?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c07",
+   "question": "Which states have the most customers?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c08",
+   "question": "What is the average review score per product category, for categories with at least 100 reviews?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c09",
+   "question": "How many orders were paid with a boleto?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c10",
+   "question": "What were the 10 best-selling product categories by items sold?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c11",
+   "question": "How many visitors were active each day in May 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c12",
+   "question": "What was the conversion from add_to_cart to checkout in June 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c13",
+   "question": "How many sessions did visitors have in April 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c14",
+   "question": "What was the average delivery time in days in 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c15",
+   "question": "Which city has the most sellers?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c16",
+   "question": "How much freight did customers pay in total in 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c17",
+   "question": "How many orders were canceled each month in 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c18",
+   "question": "What was the monthly churn rate of visitors?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c19",
+   "question": "Who are the top 10 customers by money spent?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c20",
+   "question": "How many products have no category?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c21",
+   "question": "What was the revenue last year?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c22",
+   "question": "Which product categories bring the most revenue?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c23",
+   "question": "Who are the top 3 sellers by number of orders?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c24",
+   "question": "How many orders were placed in the week of 2018-08-13?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c25",
+   "question": "What was the total payment value per payment type?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "c26",
+   "question": "Which device do visitors use most?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "u01",
+   "question": "What was the revenue yesterday?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u02",
+   "question": "How many orders came in this week?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u03",
+   "question": "What was the revenue last week?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u04",
+   "question": "How many orders were placed in 2019?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u05",
+   "question": "How many visitors did we have in 2017?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u06",
+   "question": "What is the revenue this month?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "u07",
+   "question": "Who are our top customers?",
+   "label": "ask",
+   "kind": "no measure"
+  },
+  {
+   "id": "u08",
+   "question": "Which are the best sellers?",
+   "label": "ask",
+   "kind": "no measure"
+  },
+  {
+   "id": "u09",
+   "question": "What are the biggest product categories?",
+   "label": "ask",
+   "kind": "no measure"
+  },
+  {
+   "id": "u10",
+   "question": "List the 10 most important states.",
+   "label": "ask",
+   "kind": "no measure"
+  },
+  {
+   "id": "u11",
+   "question": "What was our profit in 2017?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "u12",
+   "question": "How many orders were refunded in 2018?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "u13",
+   "question": "What is the margin per category?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "u14",
+   "question": "How much stock do we have of each product?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "u15",
+   "question": "What is the average customer lifetime value?",
+   "label": "ask",
+   "kind": "unknown word, not in the rules' list"
+  },
+  {
+   "id": "u16",
+   "question": "How many loyalty points did customers redeem in 2018?",
+   "label": "ask",
+   "kind": "unknown word, not in the rules' list"
+  },
+  {
+   "id": "u17",
+   "question": "How many support tickets did we get per month?",
+   "label": "ask",
+   "kind": "unknown word, not in the rules' list"
+  },
+  {
+   "id": "u18",
+   "question": "What is the customer acquisition cost per channel?",
+   "label": "ask",
+   "kind": "unknown word, not in the rules' list"
+  },
+  {
+   "id": "u19",
+   "question": "How is the shop doing?",
+   "label": "ask",
+   "kind": "vague"
+  },
+  {
+   "id": "u20",
+   "question": "Show me the numbers for São Paulo.",
+   "label": "ask",
+   "kind": "vague"
+  },
+  {
+   "id": "u21",
+   "question": "Is delivery good?",
+   "label": "ask",
+   "kind": "vague"
+  },
+  {
+   "id": "u22",
+   "question": "What happened in 2018?",
+   "label": "ask",
+   "kind": "vague"
+  }
+ ],
+ "confirm": [
+  {
+   "id": "k01",
+   "question": "Which 3 states have the highest number of sellers?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k02",
+   "question": "What were the top 5 products by items sold in 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k03",
+   "question": "What was the revenue of São Paulo state in 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k04",
+   "question": "Which payment type has the largest total payment value?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k05",
+   "question": "How many orders were delivered late in 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k06",
+   "question": "What was the daily number of active visitors in June 2018?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k07",
+   "question": "Who are the 10 biggest sellers by revenue?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k08",
+   "question": "What was the average order value in 2017?",
+   "label": "clear",
+   "kind": ""
+  },
+  {
+   "id": "k09",
+   "question": "What were the sales today?",
+   "label": "ask",
+   "kind": "period"
+  },
+  {
+   "id": "k10",
+   "question": "Top 5 categories?",
+   "label": "ask",
+   "kind": "no measure"
+  },
+  {
+   "id": "k11",
+   "question": "What is the return rate per category?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "k12",
+   "question": "How many coupons were used in 2018?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "k13",
+   "question": "How many app downloads did we have per month?",
+   "label": "ask",
+   "kind": "unknown word"
+  },
+  {
+   "id": "k14",
+   "question": "Which are our most loyal customers?",
+   "label": "ask",
+   "kind": "vague"
+  },
+  {
+   "id": "k15",
+   "question": "How did we do last quarter?",
+   "label": "ask",
+   "kind": "vague"
+  },
+  {
+   "id": "k16",
+   "question": "Give me the key numbers for 2017.",
+   "label": "ask",
+   "kind": "vague"
+  }
+ ]
+}

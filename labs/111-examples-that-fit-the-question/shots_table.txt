@@ -1,0 +1,167 @@
+# uv run python labs/111-examples-that-fit-the-question/shots_table.py table
+| Variant | Strict | Lenient | Ran | Model calls | Prompt tokens per call | Tokens written per call | Model s per question (median) | vs no examples |
+|---|---|---|---|---|---|---|---|---|
+| `ctx-no-samples` | 4/44 | 4/44 | 29/44 | 77 | 3,506 | 273 | 14.82 | - |
+| `shots-fixed-3` | 5/44 | 6/44 | 30/44 | 82 | 3,906 | 238 | 17.66 | +2 / -1, p = 1.000 |
+| `shots-random-3` | 4/44 | 5/44 | 31/44 | 77 | 4,046 | 218 | 18.02 | +2 / -2, p = 1.000 |
+| `shots-words-3` | 8/44 | 10/44 | 33/44 | 69 | 4,029 | 245 | 17.26 | +6 / -2, p = 0.289 |
+| `shots-embed-1` | 4/44 | 4/44 | 32/44 | 75 | 3,640 | 233 | 18.92 | +2 / -2, p = 1.000 |
+| `shots-embed-3` | 10/44 | 11/44 | 31/44 | 79 | 4,129 | 226 | 18.03 | +7 / -1, p = 0.070 |
+| `shots-embed-5` | 7/44 | 9/44 | 27/44 | 83 | 4,575 | 247 | 22.39 | +5 / -2, p = 0.453 |
+| `shots-embed-3-no-siblings` | 3/44 | 5/44 | 25/44 | 85 | 4,165 | 237 | 15.98 | +0 / -1, p = 1.000 |
+
+# uv run python labs/111-examples-that-fit-the-question/shots_table.py table --half examples
+| Variant | Strict | Lenient | Ran | Model calls | Prompt tokens per call | Tokens written per call | Model s per question (median) | vs no examples |
+|---|---|---|---|---|---|---|---|---|
+| `dev-ctx-no-samples` | 1/43 | 2/43 | 29/43 | 77 | 3,415 | 239 | 18.5 | - |
+| `dev-shots-embed-3` | 4/43 | 4/43 | 32/43 | 70 | 4,074 | 218 | 16.58 | +3 / -0, p = 0.250 |
+| `dev-shots-embed-3-block` | 4/43 | 4/43 | 31/43 | 75 | 4,143 | 228 | 15.83 | +3 / -0, p = 0.250 |
+
+# uv run python labs/111-examples-that-fit-the-question/shots_table.py siblings shots-embed-3
+PASS  038  sellers_with_top3_order_counts_per_city        [038 038 038]  best 0.886
+fail  038  states_with_fewest_sellers                     [038 038 038]  best 0.736
+PASS  038  top3_sellers_by_revenue_per_city               [038 038 038]  best 0.769
+fail  038  top_category_per_customer_state                [038 038 038]  best 0.443
+fail  039  library_category_share_of_month                [040 040 039]  best 0.510
+PASS  039  library_half_of_revenue                        [039 038 047]  best 0.566
+PASS  039  library_running_total                          [039 042 039]  best 0.654
+fail  039  library_year_to_date                           [039 040 042]  best 0.659
+PASS  040  average_revenue_per_weekday                    [040 047 040]  best 0.735
+fail  040  revenue_day_over_day                           [039 046 039]  best 0.694
+fail  040  revenue_month_over_month                       [039 040 040]  best 0.757
+fail  040  revenue_same_day_last_week                     [039 039 046]  best 0.645
+PASS  040  share_of_people_who_ordered_again              [040 040 038]  best 0.700
+fail  042  customers_by_number_of_orders                  [040 042 040]  best 0.657
+fail  042  monthly_churn                                  [042 042 042]  best 0.683
+fail  042  monthly_new_retained_resurrected_churned       [042 042 042]  best 0.630
+fail  042  order_cohorts_2017_repeat_months               [040 040 046]  best 0.576
+fail  042  page_dwell_time_histogram                      [044 045 043]  best 0.563
+fail  042  retention_d1_d7_d30_by_monthly_cohort          [042 042 042]  best 0.799
+PASS  043  events_per_month_by_step_pivot                 [043 043 043]  best 0.720
+fail  043  funnel_by_channel                              [043 043 043]  best 0.842
+fail  043  funnel_by_device                               [043 043 043]  best 0.887
+fail  043  funnel_per_visitor_day_in_order                [043 043 042]  best 0.868
+fail  043  payments_and_revenue_month_device_rollup       [043 043 039]  best 0.708
+fail  043  payments_per_month_per_device_and_total        [043 043 043]  best 0.777
+fail  043  visitors_per_month_and_in_all                  [043 042 042]  best 0.695
+fail  044  longest_streaks                                [042 044 044]  best 0.518
+PASS  044  peak_concurrent_sessions                       [044 044 044]  best 0.799
+fail  044  sessions_by_gap_10_30_60                       [044 044 044]  best 0.591
+fail  044  visitors_with_3_day_streak                     [042 042 042]  best 0.688
+fail  045  attribution_first_and_last_touch_by_channel    [045 043 043]  best 0.688
+fail  045  daily_events_with_empty_days                   [042 042 042]  best 0.638
+fail  045  daily_orders_per_state_july_2018               [045 043 047]  best 0.629
+PASS  045  events_on_another_date_in_utc                  [045 045 044]  best 0.517
+fail  045  orders_placed_on_summer_time                   [045 045 045]  best 0.644
+PASS  045  page_views_paid_within_10_minutes              [045 043 045]  best 0.839
+fail  046  contacts_per_interest                          [046 046 044]  best 0.587
+fail  046  median_order_value_per_category                [046 046 046]  best 0.572
+fail  046  newsletter_subscribers_per_device              [046 043 046]  best 0.534
+fail  046  people_you_may_know                            [046 044 044]  best 0.441
+fail  046  price_outliers_per_category                    [046 038 046]  best 0.505
+fail  046  share_of_contacts_who_bought_an_interest       [046 038 038]  best 0.385
+fail  047  revenue_vs_usual_weekday                       [047 046 039]  best 0.671
+fail  048  busiest_week_per_state_2018                    [039 045 043]  best 0.636
+
+best example is a sibling      10 of 33 passed
+best example is not a sibling  0 of 11 passed
+best cosine >= median 0.658: 7 of 22 passed; below it: 3 of 22
+
+# uv run python labs/111-examples-that-fit-the-question/shots_table.py siblings shots-words-3
+PASS  038  sellers_with_top3_order_counts_per_city        [038 038 038]  best 5.000
+fail  038  states_with_fewest_sellers                     [038 038 038]  best 4.000
+PASS  038  top3_sellers_by_revenue_per_city               [038 038 038]  best 6.000
+fail  038  top_category_per_customer_state                [039 046 047]  best 2.000
+fail  039  library_category_share_of_month                [039 040 039]  best 2.000
+fail  039  library_half_of_revenue                        [045 045 047]  best 3.000
+PASS  039  library_running_total                          [039 045 045]  best 3.000
+fail  039  library_year_to_date                           [042 039 039]  best 2.000
+PASS  040  average_revenue_per_weekday                    [040 047 040]  best 7.000
+fail  040  revenue_day_over_day                           [046 047 039]  best 4.000
+fail  040  revenue_month_over_month                       [039 040 046]  best 4.000
+fail  040  revenue_same_day_last_week                     [047 040 046]  best 6.000
+fail  040  share_of_people_who_ordered_again              [040 045 042]  best 4.000
+fail  042  customers_by_number_of_orders                  [040 042 042]  best 4.000
+fail  042  monthly_churn                                  [043 045 042]  best 4.000
+fail  042  monthly_new_retained_resurrected_churned       [045 043 045]  best 3.000
+fail  042  order_cohorts_2017_repeat_months               [040 040 042]  best 3.000
+fail  042  page_dwell_time_histogram                      [045 043 047]  best 5.000
+fail  042  retention_d1_d7_d30_by_monthly_cohort          [042 042 042]  best 6.000
+PASS  043  events_per_month_by_step_pivot                 [043 043 045]  best 7.000
+fail  043  funnel_by_channel                              [043 043 042]  best 7.000
+fail  043  funnel_by_device                               [043 043 042]  best 7.000
+fail  043  funnel_per_visitor_day_in_order                [043 043 042]  best 6.000
+fail  043  payments_and_revenue_month_device_rollup       [043 047 043]  best 4.000
+fail  043  payments_per_month_per_device_and_total        [043 042 040]  best 7.000
+fail  043  visitors_per_month_and_in_all                  [043 042 042]  best 4.000
+fail  044  longest_streaks                                [042 044 042]  best 2.000
+fail  044  peak_concurrent_sessions                       [044 038 044]  best 6.000
+fail  044  sessions_by_gap_10_30_60                       [044 045 044]  best 3.000
+fail  044  visitors_with_3_day_streak                     [042 042 045]  best 3.000
+fail  045  attribution_first_and_last_touch_by_channel    [045 039 042]  best 4.000
+fail  045  daily_events_with_empty_days                   [042 042 042]  best 5.000
+fail  045  daily_orders_per_state_july_2018               [046 045 047]  best 4.000
+PASS  045  events_on_another_date_in_utc                  [042 045 045]  best 4.000
+fail  045  orders_placed_on_summer_time                   [045 040 042]  best 4.000
+PASS  045  page_views_paid_within_10_minutes              [045 043 043]  best 8.000
+fail  046  contacts_per_interest                          [046 046 042]  best 3.000
+fail  046  median_order_value_per_category                [046 040 042]  best 2.000
+fail  046  newsletter_subscribers_per_device              [043 044 046]  best 3.000
+fail  046  people_you_may_know                            [038 040 039]  best 2.000
+fail  046  price_outliers_per_category                    [045 044 047]  best 2.000
+fail  046  share_of_contacts_who_bought_an_interest       [044 043 043]  best 3.000
+PASS  047  revenue_vs_usual_weekday                       [047 046 047]  best 8.000
+fail  048  busiest_week_per_state_2018                    [039 046 040]  best 4.000
+
+best example is a sibling      7 of 23 passed
+best example is not a sibling  1 of 21 passed
+
+# uv run python labs/111-examples-that-fit-the-question/shots_table.py siblings shots-embed-3-no-siblings
+fail  038  sellers_with_top3_order_counts_per_city        [043 045 046]  best 0.540
+fail  038  states_with_fewest_sellers                     [039 039 046]  best 0.491
+fail  038  top3_sellers_by_revenue_per_city               [039 047 039]  best 0.475
+fail  038  top_category_per_customer_state                [043 043 046]  best 0.368
+fail  039  library_category_share_of_month                [040 040 040]  best 0.510
+PASS  039  library_half_of_revenue                        [038 047 047]  best 0.540
+fail  039  library_running_total                          [042 038 047]  best 0.598
+fail  039  library_year_to_date                           [040 042 047]  best 0.591
+fail  040  average_revenue_per_weekday                    [047 039 039]  best 0.688
+fail  040  revenue_day_over_day                           [039 046 039]  best 0.694
+fail  040  revenue_month_over_month                       [039 043 046]  best 0.757
+fail  040  revenue_same_day_last_week                     [039 039 046]  best 0.645
+fail  040  share_of_people_who_ordered_again              [038 046 045]  best 0.603
+fail  042  customers_by_number_of_orders                  [040 040 038]  best 0.657
+fail  042  monthly_churn                                  [043 040 043]  best 0.586
+fail  042  monthly_new_retained_resurrected_churned       [043 043 043]  best 0.574
+fail  042  order_cohorts_2017_repeat_months               [040 040 046]  best 0.576
+fail  042  page_dwell_time_histogram                      [044 045 043]  best 0.563
+fail  042  retention_d1_d7_d30_by_monthly_cohort          [043 043 039]  best 0.551
+PASS  043  events_per_month_by_step_pivot                 [045 045 042]  best 0.624
+fail  043  funnel_by_channel                              [045 042 042]  best 0.605
+fail  043  funnel_by_device                               [042 042 042]  best 0.586
+fail  043  funnel_per_visitor_day_in_order                [042 042 042]  best 0.606
+fail  043  payments_and_revenue_month_device_rollup       [039 040 040]  best 0.642
+fail  043  payments_per_month_per_device_and_total        [042 039 045]  best 0.529
+fail  043  visitors_per_month_and_in_all                  [042 042 042]  best 0.679
+fail  044  longest_streaks                                [042 045 042]  best 0.518
+fail  044  peak_concurrent_sessions                       [045 040 042]  best 0.436
+fail  044  sessions_by_gap_10_30_60                       [045 042 040]  best 0.442
+fail  044  visitors_with_3_day_streak                     [042 042 042]  best 0.688
+fail  045  attribution_first_and_last_touch_by_channel    [043 043 043]  best 0.627
+fail  045  daily_events_with_empty_days                   [042 042 042]  best 0.638
+fail  045  daily_orders_per_state_july_2018               [043 047 046]  best 0.615
+PASS  045  events_on_another_date_in_utc                  [044 042 044]  best 0.383
+fail  045  orders_placed_on_summer_time                   [038 040 040]  best 0.450
+fail  045  page_views_paid_within_10_minutes              [043 043 043]  best 0.669
+fail  046  contacts_per_interest                          [044 043 040]  best 0.356
+fail  046  median_order_value_per_category                [040 045 038]  best 0.508
+fail  046  newsletter_subscribers_per_device              [043 044 043]  best 0.422
+fail  046  people_you_may_know                            [044 044 038]  best 0.419
+fail  046  price_outliers_per_category                    [038 038 047]  best 0.399
+fail  046  share_of_contacts_who_bought_an_interest       [038 038 040]  best 0.360
+fail  047  revenue_vs_usual_weekday                       [046 039 039]  best 0.657
+fail  048  busiest_week_per_state_2018                    [039 045 043]  best 0.636
+
+best example is a sibling      0 of 0 passed
+best example is not a sibling  3 of 44 passed
+best cosine >= median 0.581: 1 of 22 passed; below it: 2 of 22

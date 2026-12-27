@@ -585,6 +585,8 @@ orbit/
 │   ├── pipelines/        # the code of the batch pipelines: checks, fetching, partitions, reports
 │   ├── llm/              # the model client, exact output formats, the gateway
 │   ├── retrieval/        # chunking, hybrid search, reranking
+│   ├── text_to_sql/      # data questions: the safe SQL tool, the schema as context, examples, trusted answers
+│   ├── evals/            # the exams of the assistant: the harness, the gate, the SQL exam
 │   ├── agent/            # the agent loop, state, memory, safety checks
 │   ├── tools/            # MCP servers: handbook search, data questions, orders, sandbox, Orbit's models
 │   ├── api/              # the API service

@@ -40,7 +40,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 096 | [ROC-AUC by hand](../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) | Scratch | low | ML 93 (12%) |
 | 104 | [Drill: metrics from a blank file](../iterations/phase-09-measuring-models/104-drill-metrics-from-a-blank-file.md) | Drill | none | nothing |
 | 105 | [Review: measuring models](../iterations/phase-09-measuring-models/105-review-measuring-models.md) | Review | low | ML 200 (8%) |
-| 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | low | AI 207 (12%) |
+| 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/112-where-the-sql-goes-wrong.md) | Lab | low | AI 207 (12%) |
 | 124 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/README.md#124--threads-processes-and-async) | Lab | none | nothing |
 | 127 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/README.md#127--review-ship-the-first-model) | Review | none | nothing |
 | 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | low | ML 85 (8%) |
@@ -393,16 +393,16 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 106 | [Documents or database?](../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 34 (20%), AI 55 (8%). |
-| 107 | [A safe SQL tool](../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | DE, AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 108 | [Text-to-SQL, version one](../iterations/phase-10-text-to-sql/README.md#108--text-to-sql-version-one) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 109 | [An exam made of your own queries](../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 110 | [The schema as context](../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 111 | [Examples that fit the question](../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
-| 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 207 (12%). |
-| 113 | [Numbers you can trust: tables and charts](../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 114 | [Drill: did you mean? Edit distance](../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) | Drill | AI, ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 440 (15%), ML 41 (7%), ML 43 (6%) and 1 more. |
-| 115 | [Review: text-to-SQL](../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 456 (55%), AI 455 (50%), AI 474 (20%). |
+| 106 | [Documents or database?](../iterations/phase-10-text-to-sql/106-documents-or-database.md) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 34 (20%), AI 55 (8%). |
+| 107 | [A safe SQL tool](../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) | Build | DE, AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 108 | [Text-to-SQL, version one](../iterations/phase-10-text-to-sql/108-text-to-sql-version-one.md) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 109 | [An exam made of your own queries](../iterations/phase-10-text-to-sql/109-an-exam-made-of-your-own-queries.md) | Build | AI | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 110 | [The schema as context](../iterations/phase-10-text-to-sql/110-the-schema-as-context.md) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 111 | [Examples that fit the question](../iterations/phase-10-text-to-sql/111-examples-that-fit-the-question.md) | Build | AI | low | **No**. It builds a part of the product, and later iterations use that part. |
+| 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/112-where-the-sql-goes-wrong.md) | Lab | AI | low | **Yes**. You lose 1 question that no other iteration teaches: AI 207 (12%). |
+| 113 | [Numbers you can trust: tables and charts](../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 114 | [Drill: did you mean? Edit distance](../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) | Drill | AI, ML | medium ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 440 (15%), ML 41 (7%), ML 43 (6%) and 1 more. |
+| 115 | [Review: text-to-SQL](../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 456 (55%), AI 455 (50%), AI 474 (20%). |
 
 #### [Phase 11: Ship the first model](../iterations/phase-11-ship-the-first-model/README.md)
 

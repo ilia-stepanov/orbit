@@ -527,7 +527,7 @@ Questions 476–500. In one interview loop you can expect about 1.1 of them.
 | 492 | Model registry | 5% | [119](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) |
 | 493 | Загрузка данных в GPU | <5% | [307](../../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) |
 | 494 | Real-time рекомендации | <5% | [550](../../iterations/phase-44-living-recommender/README.md#550--fresh-signals) |
-| 495 | Text-to-SQL: риски | <5% | [107](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) |
+| 495 | Text-to-SQL: риски | <5% | [107](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) |
 | 496 | Как используете AI-инструменты в работе | 10% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 497 | Pipelines разметки | <5% | [598](../../iterations/phase-48-data-for-ai/README.md#598--labels-and-human-review) |
 | 498 | Chunking | <5% | [031](../../iterations/phase-03-rag-basics/031-chunking.md) |

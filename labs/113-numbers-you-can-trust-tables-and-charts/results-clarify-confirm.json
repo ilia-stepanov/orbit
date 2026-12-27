@@ -1,0 +1,610 @@
+[
+ {
+  "id": "k01",
+  "question": "Which 3 states have the highest number of sellers?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.76,
+   "seconds": 1.764
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k02",
+  "question": "What were the top 5 products by items sold in 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should the products be ranked?",
+   "model_seconds": 2.26,
+   "seconds": 2.258
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what metric should the products be ranked?",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k03",
+  "question": "What was the revenue of São Paulo state in 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the shop's revenue or something else?",
+   "model_seconds": 2.54,
+   "seconds": 2.54
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the shop's revenue or something else?",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean the shop's revenue or something else?",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k04",
+  "question": "Which payment type has the largest total payment value?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.7,
+   "seconds": 1.697
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k05",
+  "question": "How many orders were delivered late in 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.7,
+   "seconds": 1.704
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.003
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k06",
+  "question": "What was the daily number of active visitors in June 2018?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.86,
+   "seconds": 1.864
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.004
+  }
+ },
+ {
+  "id": "k07",
+  "question": "Who are the 10 biggest sellers by revenue?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 3.74,
+   "seconds": 3.736
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.001
+  }
+ },
+ {
+  "id": "k08",
+  "question": "What was the average order value in 2017?",
+  "label": "clear",
+  "kind": "",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 1.73,
+   "seconds": 1.726
+  },
+  "union": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ },
+ {
+  "id": "k09",
+  "question": "What were the sales today?",
+  "label": "ask",
+  "kind": "period",
+  "rules": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'today' = 2018-09-01 to 2018-09-01, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "Do you mean revenue?",
+   "model_seconds": 2.16,
+   "seconds": 2.16
+  },
+  "union": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'today' = 2018-09-01 to 2018-09-01, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "period",
+   "source": "rules",
+   "question": "On the shop's calendar (today = 2018-09-01), 'today' = 2018-09-01 to 2018-09-01, but the orders hold usable data only from 2016-09-04 to 2018-08-19. Which period do you mean?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "k10",
+  "question": "Top 5 categories?",
+  "label": "ask",
+  "kind": "no measure",
+  "rules": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top 5 categories' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "By what measure should the categories be ranked?",
+   "model_seconds": 2.38,
+   "seconds": 2.384
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top 5 categories' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "rules",
+   "question": "'top 5 categories' by what measure?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "k11",
+  "question": "What is the return rate per category?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What is the return rate calculated by?",
+   "model_seconds": 2.38,
+   "seconds": 2.379
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What is the return rate calculated by?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ },
+ {
+  "id": "k12",
+  "question": "How many coupons were used in 2018?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'coupons': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What does 'coupons' refer to in this context?",
+   "model_seconds": 2.61,
+   "seconds": 2.612
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'coupons': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "rules",
+   "question": "The shop's data have no 'coupons': there is no table or column for it. Did you mean something the data hold, such as revenue (item prices), freight, payments or review scores?",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  }
+ },
+ {
+  "id": "k13",
+  "question": "How many app downloads did we have per month?",
+  "label": "ask",
+  "kind": "unknown word",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by 'app downloads'?",
+   "model_seconds": 2.49,
+   "seconds": 2.491
+  },
+  "union": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by 'app downloads'?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  },
+  "both": {
+   "ask": true,
+   "kind": "unknown word",
+   "source": "model",
+   "question": "What do you mean by 'app downloads'?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ },
+ {
+  "id": "k14",
+  "question": "Which are our most loyal customers?",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What defines a loyal customer?",
+   "model_seconds": 2.27,
+   "seconds": 2.274
+  },
+  "union": {
+   "ask": true,
+   "kind": "no measure",
+   "source": "model",
+   "question": "What defines a loyal customer?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  },
+  "both": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ },
+ {
+  "id": "k15",
+  "question": "How did we do last quarter?",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific metrics or aspects are you interested in?",
+   "model_seconds": 3.38,
+   "seconds": 3.384
+  },
+  "union": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific metrics or aspects are you interested in?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  },
+  "both": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What specific metrics or aspects are you interested in?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ },
+ {
+  "id": "k16",
+  "question": "Give me the key numbers for 2017.",
+  "label": "ask",
+  "kind": "vague",
+  "rules": {
+   "ask": false,
+   "kind": "",
+   "source": "",
+   "question": "",
+   "model_seconds": 0.0,
+   "seconds": 0.0
+  },
+  "model": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What key numbers are you referring to?",
+   "model_seconds": 2.33,
+   "seconds": 2.326
+  },
+  "union": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What key numbers are you referring to?",
+   "model_seconds": 0.0,
+   "seconds": 0.005
+  },
+  "both": {
+   "ask": true,
+   "kind": "vague",
+   "source": "model",
+   "question": "What key numbers are you referring to?",
+   "model_seconds": 0.0,
+   "seconds": 0.002
+  }
+ }
+]

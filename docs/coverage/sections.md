@@ -288,7 +288,7 @@ Questions 476–500. 25 iterations.
 | 031 | [Chunking](../../iterations/phase-03-rag-basics/031-chunking.md) ★ | Build | 03 · Ask the documents | 1 |
 | 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
-| 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | 10 · Ask the data | 1 |
+| 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) | Build | 10 · Ask the data | 1 |
 | 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/README.md#119--which-model-is-the-real-one-a-registry) | Build | 11 · Ship the first model | 1 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
 | 192 | [pgvector or a vector database?](../../iterations/phase-17-retrieval/README.md#192--pgvector-or-a-vector-database) | Lab | 17 · Better search | 1 |
@@ -379,7 +379,7 @@ Questions 1–60. 35 iterations.
 | 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
 | 061 | [Search scores](../../iterations/phase-06-evals/061-search-scores.md) | Build | 06 · Prove it works | 1 |
 | 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 1 |
-| 106 | [Documents or database?](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) | Lab | 10 · Ask the data | 2 |
+| 106 | [Documents or database?](../../iterations/phase-10-text-to-sql/106-documents-or-database.md) | Lab | 10 · Ask the data | 2 |
 | 162 | [The data agent, version one](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | 14 · From chat to agent | 1 |
 | 187 | [Keyword search from scratch: BM25](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) ★ | Scratch | 17 · Better search | 3 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
@@ -418,8 +418,8 @@ Questions 61–115. 34 iterations.
 | 026 | [How to read a paper](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) | Review | 02 · One model, end to end | 1 |
 | 029 | [Embeddings: meaning as numbers](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) ★ | Scratch | 03 · Ask the documents | 1 |
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
-| 110 | [The schema as context](../../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) | Build | 10 · Ask the data | 1 |
-| 111 | [Examples that fit the question](../../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) | Build | 10 · Ask the data | 1 |
+| 110 | [The schema as context](../../iterations/phase-10-text-to-sql/110-the-schema-as-context.md) | Build | 10 · Ask the data | 1 |
+| 111 | [Examples that fit the question](../../iterations/phase-10-text-to-sql/111-examples-that-fit-the-question.md) | Build | 10 · Ask the data | 1 |
 | 242 | [Short-term memory](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) ★ | Build | 21 · The agent platform | 2 |
 | 249 | [Reuse the start of the prompt](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) | Lab | 21 · The agent platform | 1 |
 | 381 | [Text into pieces: BPE by hand](../../iterations/phase-32-tokens-and-attention/README.md#381--text-into-pieces-bpe-by-hand) | Scratch | 32 · Tokens and attention | 1 |
@@ -491,8 +491,8 @@ Questions 166–215. 25 iterations.
 | 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) ★ | Lab | 06 · Prove it works | 2 |
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) ★ | Build | 06 · Prove it works | 6 |
 | 067 | [Is the difference real?](../../iterations/phase-06-evals/067-is-the-difference-real.md) ★ | Scratch | 06 · Prove it works | 2 |
-| 112 | [Where the SQL goes wrong](../../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) | Lab | 10 · Ask the data | 1 |
-| 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) ★ | Build | 10 · Ask the data | 1 |
+| 112 | [Where the SQL goes wrong](../../iterations/phase-10-text-to-sql/112-where-the-sql-goes-wrong.md) | Lab | 10 · Ask the data | 1 |
+| 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) ★ | Build | 10 · Ask the data | 1 |
 | 293 | [Guardrails](../../iterations/phase-25-ai-security/README.md#293--guardrails-) ★ | Build | 25 · Safety and security | 1 |
 | 297 | [Red teaming](../../iterations/phase-25-ai-security/README.md#297--red-teaming) | Build | 25 · Safety and security | 1 |
 | 298 | [Harmful and unfair output](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) | Lab | 25 · Safety and security | 1 |
@@ -603,7 +603,7 @@ Questions 316–365. 25 iterations.
 |---|---|---|---|---|
 | 007 | [A client that survives errors](../../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) ★ | Build | 00 · Talk to a model | 2 |
 | 008 | [Thinking models and choosing a model](../../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) ★ | Lab | 00 · Talk to a model | 1 |
-| 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) | Build | 10 · Ask the data | 1 |
+| 107 | [A safe SQL tool](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) | Build | 10 · Ask the data | 1 |
 | 291 | [Prompt injection](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) ★ | Lab | 25 · Safety and security | 2 |
 | 292 | [Defending against injection](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) ★ | Build | 25 · Safety and security | 2 |
 | 293 | [Guardrails](../../iterations/phase-25-ai-security/README.md#293--guardrails-) ★ | Build | 25 · Safety and security | 2 |
@@ -633,8 +633,8 @@ Questions 366–410. 30 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 108 | [Text-to-SQL, version one](../../iterations/phase-10-text-to-sql/README.md#108--text-to-sql-version-one) | Build | 10 · Ask the data | 1 |
-| 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) ★ | Build | 10 · Ask the data | 1 |
+| 108 | [Text-to-SQL, version one](../../iterations/phase-10-text-to-sql/108-text-to-sql-version-one.md) | Build | 10 · Ask the data | 1 |
+| 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) ★ | Build | 10 · Ask the data | 1 |
 | 162 | [The data agent, version one](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | 14 · From chat to agent | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 1 |
 | 292 | [Defending against injection](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) ★ | Build | 25 · Safety and security | 1 |
@@ -683,7 +683,7 @@ Questions 411–450. 31 iterations.
 | 089 | [pandas, Polars and DuckDB](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) | Lab | 08 · The first pipeline | 1 |
 | 091 | [Generators, decorators and context managers](../../iterations/phase-08-python-pipelines/091-generators-decorators-and-context-managers.md) | Scratch | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
-| 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 1 |
+| 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 1 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
@@ -714,7 +714,7 @@ Questions 451–500. 32 iterations.
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) ★ | Review | 10 · Ask the data | 3 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 3 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
@@ -775,7 +775,7 @@ Questions 1–70. 39 iterations.
 | 078 | [Drill: two pointers on text](../../iterations/phase-07-linear-models/078-drill-two-pointers-on-text.md) ★ | Drill | 07 · Lines and curves: linear models by hand | 2 |
 | 083 | [Files bigger than memory](../../iterations/phase-08-python-pipelines/083-files-bigger-than-memory.md) ★ | Build | 08 · The first pipeline | 1 |
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 3 |
-| 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) ★ | Drill | 10 · Ask the data | 3 |
+| 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 3 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) ★ | Drill | 11 · Ship the first model | 2 |
 | 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/README.md#126--code-review-find-the-bugs) | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) ★ | Drill | 12 · Tables built for questions | 3 |
@@ -1255,7 +1255,7 @@ Questions 471–500. 24 iterations.
 | 027 | [Review: the whole loop, small](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) ★ | Review | 02 · One model, end to end | 2 |
 | 048 | [Review: the SQL round](../../iterations/phase-04-analytics-sql/048-review-the-sql-round.md) ★ | Review | 04 · Questions in SQL | 1 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) ★ | Review | 10 · Ask the data | 1 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 1 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) ★ | Review | 12 · Tables built for questions | 1 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "p01",
+  "question": "How many days passed between the first and the last order in the shop?",
+  "ran": true,
+  "sql": "SELECT CAST(EXTRACT(epoch FROM CAST(MAX(order_purchase_timestamp) AS TIMESTAMP) - CAST(MIN(order_purchase_timestamp) AS TIMESTAMP)) / 86400 AS BIGINT) AS days_passed FROM orders",
+  "attempts": [
+   {
+    "sql": "SELECT CAST(EXTRACT(epoch FROM CAST(MAX(order_purchase_timestamp) AS TIMESTAMP) - CAST(MIN(order_purchase_timestamp) AS TIMESTAMP)) / 86400 AS BIGINT) AS days_passed FROM orders",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "question": "How many orders were placed in each month of 2018? Write the month as YYYY-MM.",
+  "ran": false,
+  "sql": "SELECT DATE_FORMAT(order_purchase_timestamp, '%Y-%m') AS month, COUNT(*) AS order_count FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018 GROUP BY DATE_FORMAT(order_purchase_timestamp, '%Y-%m') ORDER BY month",
+  "attempts": [
+   {
+    "sql": "SELECT DATE_FORMAT(order_purchase_timestamp, '%Y-%m') AS month, COUNT(*) AS order_count FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018 GROUP BY DATE_FORMAT(order_purchase_timestamp, '%Y-%m') ORDER BY month",
+    "error": "function date_format(timestamp without time zone, unknown) does not exist",
+    "stopped_by": "database error"
+   },
+   {
+    "sql": "SELECT DATE_FORMAT(order_purchase_timestamp, '%Y-%m') AS month, COUNT(*) AS order_count FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018 GROUP BY DATE_FORMAT(order_purchase_timestamp, '%Y-%m') ORDER BY month",
+    "error": "function date_format(timestamp without time zone, unknown) does not exist",
+    "stopped_by": "database error"
+   },
+   {
+    "sql": "SELECT DATE_FORMAT(order_purchase_timestamp, '%Y-%m') AS month, COUNT(*) AS order_count FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018 GROUP BY DATE_FORMAT(order_purchase_timestamp, '%Y-%m') ORDER BY month",
+    "error": "function date_format(timestamp without time zone, unknown) does not exist",
+    "stopped_by": "database error"
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "question": "Show the 3 most expensive order items with their price.",
+  "ran": true,
+  "sql": "SELECT order_item_id, price FROM order_items ORDER BY price DESC LIMIT 3",
+  "attempts": [
+   {
+    "sql": "SELECT order_item_id, price FROM order_items ORDER BY price DESC LIMIT 3",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "question": "Which five orders took the longest to deliver, in days?",
+  "ran": true,
+  "sql": "SELECT order_id, EXTRACT(DAY FROM (order_delivered_customer_date - order_purchase_timestamp)) AS delivery_days FROM orders ORDER BY delivery_days DESC LIMIT 5",
+  "attempts": [
+   {
+    "sql": "SELECT order_id, EXTRACT(DAY FROM (order_delivered_customer_date - order_purchase_timestamp)) AS delivery_days FROM orders ORDER BY delivery_days DESC LIMIT 5",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "question": "How many orders were placed on a Saturday or a Sunday?",
+  "ran": true,
+  "sql": "SELECT COUNT(*) FROM orders WHERE EXTRACT(DOW FROM order_purchase_timestamp) IN (0, 1)",
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE EXTRACT(DOW FROM order_purchase_timestamp) IN (0, 1)",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "question": "How many orders were placed in each quarter of 2017?",
+  "ran": true,
+  "sql": "SELECT EXTRACT(QUARTER FROM order_purchase_timestamp) AS quarter, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp BETWEEN '2017-01-01' AND '2017-12-31' GROUP BY EXTRACT(QUARTER FROM order_purchase_timestamp) ORDER BY quarter",
+  "attempts": [
+   {
+    "sql": "SELECT EXTRACT(QUARTER FROM order_purchase_timestamp) AS quarter, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp BETWEEN '2017-01-01' AND '2017-12-31' GROUP BY EXTRACT(QUARTER FROM order_purchase_timestamp) ORDER BY quarter",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "question": "Show the 5 most common review comment titles, writing 'none' where the title is missing.",
+  "ran": true,
+  "sql": "SELECT COALESCE(review_comment_title, 'none') AS review_comment_title, COUNT(*) AS count FROM order_reviews GROUP BY COALESCE(review_comment_title, 'none') ORDER BY count DESC LIMIT 5",
+  "attempts": [
+   {
+    "sql": "SELECT COALESCE(review_comment_title, 'none') AS review_comment_title, COUNT(*) AS count FROM order_reviews GROUP BY COALESCE(review_comment_title, 'none') ORDER BY count DESC LIMIT 5",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "question": "On average, how many hours pass between the purchase and the approval of an order?",
+  "ran": false,
+  "sql": "SELECT EXTRACT(EPOCH FROM AVG(JULIANDAY(order_approved_at) - JULIANDAY(order_purchase_timestamp))) / 3600 AS average_hours FROM orders WHERE order_approved_at IS NOT NULL AND order_purchase_timestamp IS NOT NULL",
+  "attempts": [
+   {
+    "sql": "SELECT EXTRACT(EPOCH FROM AVG(JULIANDAY(order_approved_at) - JULIANDAY(order_purchase_timestamp))) / 3600 AS average_hours FROM orders WHERE order_approved_at IS NOT NULL AND order_purchase_timestamp IS NOT NULL",
+    "error": "function julianday(timestamp without time zone) does not exist",
+    "stopped_by": "database error"
+   },
+   {
+    "sql": "SELECT EXTRACT(EPOCH FROM AVG(JULIANDAY(CAST(order_approved_at AS TIMESTAMP)) - JULIANDAY(CAST(order_purchase_timestamp AS TIMESTAMP)))) / 3600 AS average_hours FROM orders WHERE order_approved_at IS NOT NULL AND order_purchase_timestamp IS NOT NULL",
+    "error": "function julianday(timestamp without time zone) does not exist",
+    "stopped_by": "database error"
+   },
+   {
+    "sql": "SELECT EXTRACT(EPOCH FROM AVG(JULIANDAY(order_approved_at) - JULIANDAY(order_purchase_timestamp))) / 3600 AS average_hours FROM orders WHERE order_approved_at IS NOT NULL AND order_purchase_timestamp IS NOT NULL",
+    "error": "function julianday(timestamp without time zone) does not exist",
+    "stopped_by": "database error"
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "question": "For each seller state, list its seller cities in one text, separated by commas. Show 3 states.",
+  "ran": false,
+  "sql": "SELECT \n    seller_state, \n    GROUP_CONCAT(DISTINCT seller_city ORDER BY seller_city SEPARATOR ', ') AS cities\nFROM sellers\nGROUP BY seller_state\nLIMIT 3;",
+  "attempts": [
+   {
+    "sql": "SELECT \n    seller_state, \n    GROUP_CONCAT(DISTINCT seller_city ORDER BY seller_city SEPARATOR ', ') AS cities\nFROM sellers\nGROUP BY seller_state\nLIMIT 3;",
+    "error": "the query could not be parsed: Expecting ). Line 3, Col: 68.",
+    "stopped_by": "check"
+   },
+   {
+    "sql": "SELECT \n    seller_state, \n    GROUP_CONCAT(DISTINCT seller_city ORDER BY seller_city SEPARATOR ', ') AS cities\nFROM sellers\nGROUP BY seller_state\nLIMIT 3;",
+    "error": "the query could not be parsed: Expecting ). Line 3, Col: 68.",
+    "stopped_by": "check"
+   },
+   {
+    "sql": "SELECT \n    seller_state, \n    GROUP_CONCAT(DISTINCT seller_city ORDER BY seller_city SEPARATOR ', ') AS cities\nFROM sellers\nGROUP BY seller_state\nLIMIT 3;",
+    "error": "the query could not be parsed: Expecting ). Line 3, Col: 68.",
+    "stopped_by": "check"
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "question": "How many orders were placed in the week of 2018-05-14, day by day?",
+  "ran": true,
+  "sql": "SELECT DATE(order_purchase_timestamp) AS order_date, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2018-05-08' AND order_purchase_timestamp < '2018-05-15' GROUP BY DATE(order_purchase_timestamp) ORDER BY order_date",
+  "attempts": [
+   {
+    "sql": "SELECT DATE(order_purchase_timestamp) AS order_date, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2018-05-08' AND order_purchase_timestamp < '2018-05-15' GROUP BY DATE(order_purchase_timestamp) ORDER BY order_date",
+    "error": "",
+    "stopped_by": ""
+   }
+  ]
+ }
+]

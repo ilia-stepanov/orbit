@@ -1,0 +1,73 @@
+# SQL exam: dev-shots-embed-3-hints-5
+
+Variant **shots-embed-3-hints-5**: shots-embed-3 + repair hints, 5 tries.
+Model `qwen3-8b`, prompt hash `15747c7ebc64`, split `fa1bf1219489` (43 examples questions), notes `df0397ab16dd`, commit `593a5d6` (dirty), database `orbit_p10`, made 2026-12-27T06:14:13+00:00.
+
+| Score | Questions | 95% range |
+|---|---|---|
+| execution accuracy, strict | 5/43 (12%) | 0.02 to 0.21 |
+| execution accuracy, lenient (extra columns forgiven) | 5/43 (12%) | 0.02 to 0.21 |
+| exact match (same SQL text after sqlglot) | 0/43 (0%) | 0.00 to 0.00 |
+| a query ran | 37/43 (86%) | 0.76 to 0.96 |
+
+Tries: {1: 27, 2: 6, 3: 2, 4: 1, 5: 7}; repaired 10 (right after it: 2); failed tries stopped by {'database error': 47}.
+Right by result but not by text: 5. Same text but wrong result: 0.
+Model seconds per question (median): 17.84; database: generated 0.2188 s, verified 0.3761 s; questions really asked now: 8; wall time 270.7 s.
+
+| Folder | Questions | Strict | Lenient | Exact |
+|---|---|---|---|---|
+| 038-window-functions-ranking | 4 | 2 | 2 | 0 |
+| 039-window-functions-running-totals | 4 | 0 | 0 | 0 |
+| 040-window-functions-comparing-rows-in-time | 5 | 1 | 1 | 0 |
+| 042-product-metrics-active-users-retention-churn | 6 | 1 | 1 | 0 |
+| 043-funnels-and-pivots | 6 | 1 | 1 | 0 |
+| 044-sessions-streaks-and-overlaps | 4 | 0 | 0 | 0 |
+| 045-time-dates-and-missing-days | 6 | 0 | 0 | 0 |
+| 046-messy-data-in-sql | 6 | 0 | 0 | 0 |
+| 047-why-did-the-number-drop | 2 | 0 | 0 | 0 |
+
+| Question | Verdict | Tries |
+|---|---|---|
+| exactly_three_sellers_per_city_by_orders | FAIL: 2158 rows, the verified answer has 1083 | 1 |
+| second_highest_seller_revenue | PASS: right | 1 |
+| second_highest_seller_revenue_per_state | PASS: right | 2 |
+| top3_sellers_by_orders_per_city | FAIL: 1074 rows, the verified answer has 1095 | 1 |
+| library_first_and_last_day | FAIL: 4 columns, the verified answer has 5 | 1 |
+| library_moving_average | FAIL: 3 columns, the verified answer has 4 | 2 |
+| library_state_shares | FAIL: 3 columns, the verified answer has 4 | 3 |
+| library_states_for_80_percent | FAIL: no result (database error: column "sorted_revenue.cumulative" must appear in the GROUP BY clause or be used) | 5 |
+| compound_monthly_revenue_growth | FAIL: 18 rows, the verified answer has 1 | 1 |
+| median_wait_before_second_order | PASS: right | 2 |
+| revenue_feb_to_jul_2018_vs_2017 | FAIL: 1 columns, the verified answer has 3 | 1 |
+| revenue_year_over_year | FAIL: 0 rows, the verified answer has 24 | 1 |
+| second_order_per_person | FAIL: 4 columns, the verified answer has 5 | 1 |
+| daily_active_users | PASS: right | 1 |
+| dau_mau_stickiness_per_month | FAIL: no result (database error: column "visitor_id" does not exist) | 5 |
+| retention_d7_by_weekly_cohort | FAIL: no result (database error: column f.active_day does not exist (hint: Perhaps you meant to reference the col) | 5 |
+| retention_on_day_7_or_later_april | FAIL: 2 columns, the verified answer has 3 | 1 |
+| visitors_and_buyers | FAIL: no generated column has the values of 'visitors' | 2 |
+| visitors_by_active_days_histogram | FAIL: 2 columns, the verified answer has 3 | 3 |
+| cancellation_rate_per_day_without_banned_sellers | FAIL: no generated column has the values of 'orders_kept' | 1 |
+| conversion_device_channel_cube | FAIL: 9 rows, the verified answer has 24 | 1 |
+| conversion_per_month_average_vs_total | FAIL: 4 rows, the verified answer has 6 | 1 |
+| funnel_per_visitor_day | FAIL: 119 rows, the verified answer has 1 | 1 |
+| funnel_per_visitor_four_months | PASS: right | 1 |
+| payments_per_month_by_device_pivot | FAIL: 4 columns, the verified answer has 5 | 1 |
+| busy_periods_and_quiet_gaps | FAIL: 1 rows, the verified answer has 10 | 4 |
+| daily_peak_concurrent_sessions | FAIL: no result (database error: column "event_time" does not exist) | 5 |
+| session_summary_30_min | FAIL: 4 columns, the verified answer has 5 | 1 |
+| sessions_by_device | FAIL: no result (database error: aggregate functions are not allowed in FROM clause of their own query level) | 5 |
+| busiest_hour_amazonas_two_clocks | FAIL: 738 rows, the verified answer has 2 | 1 |
+| daily_orders_including_days_without | FAIL: no generated column has the values of 'orders' | 1 |
+| last_non_direct_touch_per_payment | FAIL: no generated column has the values of 'last_non_direct_touch' | 5 |
+| payments_with_a_page_view_10_minutes_before | FAIL: 1 columns, the verified answer has 2 | 1 |
+| sao_paulo_clock_changes_2016_2026 | FAIL: 3654 rows, the verified answer has 7 | 1 |
+| shop_days_not_24_hours | FAIL: 651 rows, the verified answer has 4 | 1 |
+| contacts_per_mail_provider | FAIL: 4073 rows, the verified answer has 10 | 1 |
+| contacts_with_broken_email | FAIL: 1044 rows, the verified answer has 143 | 1 |
+| item_price_percentiles | FAIL: no generated column has the values of 'p25_p50_p75_p90_p99' | 1 |
+| median_delivery_days_per_state | FAIL: 3 columns, the verified answer has 4 | 2 |
+| orders_in_the_10pct_hash_sample | FAIL: no result (database error: invalid input syntax for type integer: "adce139aab") | 5 |
+| unusual_revenue_days | FAIL: 13 rows, the verified answer has 10 | 1 |
+| days_ten_percent_below_usual | FAIL: 0 rows, the verified answer has 143 | 2 |
+| revenue_change_by_state_2018_05_23 | FAIL: 13 rows, the verified answer has 25 | 1 |

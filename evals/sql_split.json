@@ -1,0 +1,709 @@
+{
+ "about": "The question library split once into an exam half and an examples half ('An exam made of your own queries'). Never edit this file: a new split is a new exam, and no earlier score could be compared with the next one.",
+ "made": "2026-12-26",
+ "seed": 109,
+ "method": "per folder (sorted), shuffle with random.Random(seed); the first half goes to the exam; left-over entries of odd folders go to exam and examples in turn",
+ "library_entries": 87,
+ "halves": {
+  "exam": 44,
+  "examples": 43
+ },
+ "entries": [
+  {
+   "name": "sellers_with_top3_order_counts_per_city",
+   "folder": "038-window-functions-ranking",
+   "half": "exam",
+   "rows": 1100,
+   "question_hash": "68cf764c0b8d756c",
+   "sql_hash": "25c8ec9c9599f461"
+  },
+  {
+   "name": "states_with_fewest_sellers",
+   "folder": "038-window-functions-ranking",
+   "half": "exam",
+   "rows": 5,
+   "question_hash": "9239a51c6c59ac0d",
+   "sql_hash": "fa368174bb1f6c87"
+  },
+  {
+   "name": "top3_sellers_by_revenue_per_city",
+   "folder": "038-window-functions-ranking",
+   "half": "exam",
+   "rows": 1083,
+   "question_hash": "4d14103aaa8fac50",
+   "sql_hash": "7de48fc19db3a3e6"
+  },
+  {
+   "name": "top_category_per_customer_state",
+   "folder": "038-window-functions-ranking",
+   "half": "exam",
+   "rows": 27,
+   "question_hash": "534af66b03b5e1f0",
+   "sql_hash": "6365149cc3c7f831"
+  },
+  {
+   "name": "exactly_three_sellers_per_city_by_orders",
+   "folder": "038-window-functions-ranking",
+   "half": "examples",
+   "rows": 1083,
+   "question_hash": "57c7d96af5b478a4",
+   "sql_hash": "f0fca9269f7542cd"
+  },
+  {
+   "name": "second_highest_seller_revenue",
+   "folder": "038-window-functions-ranking",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "193decb14077f28f",
+   "sql_hash": "b1c74ec9f4c5d703"
+  },
+  {
+   "name": "second_highest_seller_revenue_per_state",
+   "folder": "038-window-functions-ranking",
+   "half": "examples",
+   "rows": 18,
+   "question_hash": "2e9cfbae5c194bc1",
+   "sql_hash": "eac37dd986441a61"
+  },
+  {
+   "name": "top3_sellers_by_orders_per_city",
+   "folder": "038-window-functions-ranking",
+   "half": "examples",
+   "rows": 1095,
+   "question_hash": "4e611b555ea814fb",
+   "sql_hash": "cecf09a2b54cf7df"
+  },
+  {
+   "name": "library_category_share_of_month",
+   "folder": "039-window-functions-running-totals",
+   "half": "exam",
+   "rows": null,
+   "question_hash": "9bd733b2e6b0df1c",
+   "sql_hash": "2edb2998c57c1ddc"
+  },
+  {
+   "name": "library_half_of_revenue",
+   "folder": "039-window-functions-running-totals",
+   "half": "exam",
+   "rows": null,
+   "question_hash": "d6106b5886d84a3b",
+   "sql_hash": "63049930ac4e5e95"
+  },
+  {
+   "name": "library_running_total",
+   "folder": "039-window-functions-running-totals",
+   "half": "exam",
+   "rows": null,
+   "question_hash": "2a3c995c40f3ddf7",
+   "sql_hash": "392dfd17c7c4dfc8"
+  },
+  {
+   "name": "library_year_to_date",
+   "folder": "039-window-functions-running-totals",
+   "half": "exam",
+   "rows": null,
+   "question_hash": "d7462cfb869540ce",
+   "sql_hash": "e792f00a349f17cf"
+  },
+  {
+   "name": "library_first_and_last_day",
+   "folder": "039-window-functions-running-totals",
+   "half": "examples",
+   "rows": null,
+   "question_hash": "c2b4d45b1cae5243",
+   "sql_hash": "2ba49568ac05b1ab"
+  },
+  {
+   "name": "library_moving_average",
+   "folder": "039-window-functions-running-totals",
+   "half": "examples",
+   "rows": null,
+   "question_hash": "cecca300716e2161",
+   "sql_hash": "088bc379dadbea91"
+  },
+  {
+   "name": "library_state_shares",
+   "folder": "039-window-functions-running-totals",
+   "half": "examples",
+   "rows": null,
+   "question_hash": "d5924e4ae25300c0",
+   "sql_hash": "1a885055e51b5662"
+  },
+  {
+   "name": "library_states_for_80_percent",
+   "folder": "039-window-functions-running-totals",
+   "half": "examples",
+   "rows": null,
+   "question_hash": "3437b04644f2c855",
+   "sql_hash": "b23fa3614f3f829a"
+  },
+  {
+   "name": "average_revenue_per_weekday",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "exam",
+   "rows": 7,
+   "question_hash": "ece1e880f283af84",
+   "sql_hash": "e24bbc7a3f4302b2"
+  },
+  {
+   "name": "revenue_day_over_day",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "exam",
+   "rows": 616,
+   "question_hash": "760967fd5d2dbb8d",
+   "sql_hash": "120fa2f122a9d758"
+  },
+  {
+   "name": "revenue_month_over_month",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "exam",
+   "rows": 24,
+   "question_hash": "5fc801e2dd46a825",
+   "sql_hash": "9649087934be66d9"
+  },
+  {
+   "name": "revenue_same_day_last_week",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "exam",
+   "rows": 616,
+   "question_hash": "6ba2cdabe92fdaca",
+   "sql_hash": "845b47cf542d399d"
+  },
+  {
+   "name": "share_of_people_who_ordered_again",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "6c8cbd9d12a37bb2",
+   "sql_hash": "5acb0bde56c21492"
+  },
+  {
+   "name": "compound_monthly_revenue_growth",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "c21d84a9a17cb47a",
+   "sql_hash": "d6cd62479b6ef21d"
+  },
+  {
+   "name": "median_wait_before_second_order",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "f85a312c11f392df",
+   "sql_hash": "83f86f004b5cec53"
+  },
+  {
+   "name": "revenue_feb_to_jul_2018_vs_2017",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "0620211b6a12fed0",
+   "sql_hash": "f448fd19d54bec26"
+  },
+  {
+   "name": "revenue_year_over_year",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "examples",
+   "rows": 24,
+   "question_hash": "8f746fb27ed41af9",
+   "sql_hash": "08c4aebeda7fec73"
+  },
+  {
+   "name": "second_order_per_person",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "half": "examples",
+   "rows": 2997,
+   "question_hash": "a236d389635ded5f",
+   "sql_hash": "b15f0636a7022558"
+  },
+  {
+   "name": "customers_by_number_of_orders",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 9,
+   "question_hash": "17e1db8ba3eaf26c",
+   "sql_hash": "0ff1d635d82fb743"
+  },
+  {
+   "name": "monthly_churn",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 3,
+   "question_hash": "92eefa62bd26542c",
+   "sql_hash": "81ed253dca5b07a7"
+  },
+  {
+   "name": "monthly_new_retained_resurrected_churned",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 4,
+   "question_hash": "1e4ba9b09e334236",
+   "sql_hash": "7b177b03cc48d520"
+  },
+  {
+   "name": "order_cohorts_2017_repeat_months",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 12,
+   "question_hash": "8b34c5b4f9a9613e",
+   "sql_hash": "09f629e8d139f4ab"
+  },
+  {
+   "name": "page_dwell_time_histogram",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 6,
+   "question_hash": "76c315da07258e4d",
+   "sql_hash": "f9a93ecc288d622b"
+  },
+  {
+   "name": "retention_d1_d7_d30_by_monthly_cohort",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "exam",
+   "rows": 4,
+   "question_hash": "90d327ddbad767a7",
+   "sql_hash": "5aed0150c868c189"
+  },
+  {
+   "name": "daily_active_users",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 119,
+   "question_hash": "10ffe4ea5f6ac37d",
+   "sql_hash": "9788e473aeebf8e3"
+  },
+  {
+   "name": "dau_mau_stickiness_per_month",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 4,
+   "question_hash": "7b3ca6299a0c92d8",
+   "sql_hash": "dbd65aa784386517"
+  },
+  {
+   "name": "retention_d7_by_weekly_cohort",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 17,
+   "question_hash": "771938da9ff072b4",
+   "sql_hash": "1ccaf00ac53980eb"
+  },
+  {
+   "name": "retention_on_day_7_or_later_april",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "4e649d5406dfc7d9",
+   "sql_hash": "55c639448f183c78"
+  },
+  {
+   "name": "visitors_and_buyers",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "7aee30893d4f2285",
+   "sql_hash": "5230ff590583b6fd"
+  },
+  {
+   "name": "visitors_by_active_days_histogram",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "half": "examples",
+   "rows": 7,
+   "question_hash": "c4d2e8706ca5c239",
+   "sql_hash": "ea5b2cef5bd7b0d3"
+  },
+  {
+   "name": "events_per_month_by_step_pivot",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 4,
+   "question_hash": "6ec80f8416e42813",
+   "sql_hash": "5faa67f41d3cf992"
+  },
+  {
+   "name": "funnel_by_channel",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 5,
+   "question_hash": "957926cd3c172c54",
+   "sql_hash": "c4c960e0de4cf7fa"
+  },
+  {
+   "name": "funnel_by_device",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 3,
+   "question_hash": "42afc56af65e9237",
+   "sql_hash": "f881e0f75c4659cd"
+  },
+  {
+   "name": "funnel_per_visitor_day_in_order",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "a3b18d2ba096b5b9",
+   "sql_hash": "6fbac635e24be677"
+  },
+  {
+   "name": "payments_and_revenue_month_device_rollup",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 17,
+   "question_hash": "7404063ed7dc0e4e",
+   "sql_hash": "6bad971ce252ffc8"
+  },
+  {
+   "name": "payments_per_month_per_device_and_total",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 8,
+   "question_hash": "cd0483c828f57384",
+   "sql_hash": "2c594f6964bb8aa0"
+  },
+  {
+   "name": "visitors_per_month_and_in_all",
+   "folder": "043-funnels-and-pivots",
+   "half": "exam",
+   "rows": 5,
+   "question_hash": "152038509e025f3d",
+   "sql_hash": "7b21a7eff9e0fe89"
+  },
+  {
+   "name": "cancellation_rate_per_day_without_banned_sellers",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 10,
+   "question_hash": "1bd3852c1098608b",
+   "sql_hash": "42fe3f10a4988ade"
+  },
+  {
+   "name": "conversion_device_channel_cube",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 24,
+   "question_hash": "283f33720120a8e1",
+   "sql_hash": "0510dfb3a54c681a"
+  },
+  {
+   "name": "conversion_per_month_average_vs_total",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 6,
+   "question_hash": "dfe9eeddd75487c4",
+   "sql_hash": "5789232fe65636df"
+  },
+  {
+   "name": "funnel_per_visitor_day",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "9b4890151ec8ea88",
+   "sql_hash": "94d9ce14bd13e913"
+  },
+  {
+   "name": "funnel_per_visitor_four_months",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "8832c07d4c440232",
+   "sql_hash": "82f642f834313bb2"
+  },
+  {
+   "name": "payments_per_month_by_device_pivot",
+   "folder": "043-funnels-and-pivots",
+   "half": "examples",
+   "rows": 4,
+   "question_hash": "957fe6c69a06047e",
+   "sql_hash": "ac8785ae4fc7a428"
+  },
+  {
+   "name": "longest_streaks",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "exam",
+   "rows": 10,
+   "question_hash": "14188a6a3e7fe9a4",
+   "sql_hash": "3ea2df60c64bda77"
+  },
+  {
+   "name": "peak_concurrent_sessions",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "32c3599271f586d4",
+   "sql_hash": "0bcac3920859b1e1"
+  },
+  {
+   "name": "sessions_by_gap_10_30_60",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "6e334e2c98efb3fc",
+   "sql_hash": "1f0540c22f2ec374"
+  },
+  {
+   "name": "visitors_with_3_day_streak",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "exam",
+   "rows": 8980,
+   "question_hash": "c62f62c38409b250",
+   "sql_hash": "aafb406d5cba0fbb"
+  },
+  {
+   "name": "busy_periods_and_quiet_gaps",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "examples",
+   "rows": 10,
+   "question_hash": "1c4959df90e84da7",
+   "sql_hash": "2d47fb25ade2b200"
+  },
+  {
+   "name": "daily_peak_concurrent_sessions",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "examples",
+   "rows": 119,
+   "question_hash": "4fe4c7714a8d38af",
+   "sql_hash": "c19d17a8a3dce5b5"
+  },
+  {
+   "name": "session_summary_30_min",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "ec3943703f4cc491",
+   "sql_hash": "b06640ff462ed685"
+  },
+  {
+   "name": "sessions_by_device",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "half": "examples",
+   "rows": 3,
+   "question_hash": "bb2c97aff3e20bbe",
+   "sql_hash": "afcebbed6403fc1d"
+  },
+  {
+   "name": "attribution_first_and_last_touch_by_channel",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 5,
+   "question_hash": "793bf96fcdc43dfc",
+   "sql_hash": "6da2c5926d969eba"
+  },
+  {
+   "name": "daily_events_with_empty_days",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 122,
+   "question_hash": "cf487a4282da8edb",
+   "sql_hash": "36940572da65640b"
+  },
+  {
+   "name": "daily_orders_per_state_july_2018",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 837,
+   "question_hash": "296e30963352fa36",
+   "sql_hash": "822ee02285beed33"
+  },
+  {
+   "name": "events_on_another_date_in_utc",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "d043e60e2b3878d8",
+   "sql_hash": "e47ed28dd5a27e1a"
+  },
+  {
+   "name": "orders_placed_on_summer_time",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "bb3883bc1094ee0d",
+   "sql_hash": "629a8f8587ce8611"
+  },
+  {
+   "name": "page_views_paid_within_10_minutes",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "b6dfd1679b832fdb",
+   "sql_hash": "96f37d614179bd9f"
+  },
+  {
+   "name": "busiest_hour_amazonas_two_clocks",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 2,
+   "question_hash": "8cf2fa50ced2ead3",
+   "sql_hash": "ab6c3444f0d358fb"
+  },
+  {
+   "name": "daily_orders_including_days_without",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 774,
+   "question_hash": "5a7dca6ffb025de6",
+   "sql_hash": "ded744f5aac243a4"
+  },
+  {
+   "name": "last_non_direct_touch_per_payment",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 5,
+   "question_hash": "7e427d93511215b5",
+   "sql_hash": "2a83096ae7bedc7f"
+  },
+  {
+   "name": "payments_with_a_page_view_10_minutes_before",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "ef967f09d346784c",
+   "sql_hash": "fac272c08bf258f8"
+  },
+  {
+   "name": "sao_paulo_clock_changes_2016_2026",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 7,
+   "question_hash": "76855b7927eb9772",
+   "sql_hash": "503571ca680c8ea0"
+  },
+  {
+   "name": "shop_days_not_24_hours",
+   "folder": "045-time-dates-and-missing-days",
+   "half": "examples",
+   "rows": 4,
+   "question_hash": "08d3bf32332d520a",
+   "sql_hash": "69582c9e66dc429c"
+  },
+  {
+   "name": "contacts_per_interest",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 64,
+   "question_hash": "7d030a4375ae1db7",
+   "sql_hash": "30c10979c90094d4"
+  },
+  {
+   "name": "median_order_value_per_category",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 74,
+   "question_hash": "2a34d082811ed7b8",
+   "sql_hash": "ab097c5bd943802a"
+  },
+  {
+   "name": "newsletter_subscribers_per_device",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 3,
+   "question_hash": "8a091fef60cd00ae",
+   "sql_hash": "f5012e259a26283b"
+  },
+  {
+   "name": "people_you_may_know",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 4488,
+   "question_hash": "a12d1722c8585513",
+   "sql_hash": "a4165aef61fab14f"
+  },
+  {
+   "name": "price_outliers_per_category",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 74,
+   "question_hash": "35414470e07ebf6c",
+   "sql_hash": "18fbb8728bd16f3a"
+  },
+  {
+   "name": "share_of_contacts_who_bought_an_interest",
+   "folder": "046-messy-data-in-sql",
+   "half": "exam",
+   "rows": 1,
+   "question_hash": "7ee69e1078a7033f",
+   "sql_hash": "4d2836bac51d435a"
+  },
+  {
+   "name": "contacts_per_mail_provider",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 10,
+   "question_hash": "0eadf1c9709796da",
+   "sql_hash": "6ad9135b59c5285d"
+  },
+  {
+   "name": "contacts_with_broken_email",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 143,
+   "question_hash": "313598a51384961d",
+   "sql_hash": "2ca205ba047749de"
+  },
+  {
+   "name": "item_price_percentiles",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 1,
+   "question_hash": "1a89919b23918e9c",
+   "sql_hash": "4ae8dfc63f0de9c4"
+  },
+  {
+   "name": "median_delivery_days_per_state",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 27,
+   "question_hash": "a1a4f889ea708427",
+   "sql_hash": "12ea538d4282de84"
+  },
+  {
+   "name": "orders_in_the_10pct_hash_sample",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 10063,
+   "question_hash": "ea645e6c0ab4481c",
+   "sql_hash": "2d75b5de128594f5"
+  },
+  {
+   "name": "unusual_revenue_days",
+   "folder": "046-messy-data-in-sql",
+   "half": "examples",
+   "rows": 10,
+   "question_hash": "0329b94a4de72a60",
+   "sql_hash": "d1fc3296abbb0676"
+  },
+  {
+   "name": "revenue_vs_usual_weekday",
+   "folder": "047-why-did-the-number-drop",
+   "half": "exam",
+   "rows": 616,
+   "question_hash": "e9ac134e602c6e08",
+   "sql_hash": "665592138f365735"
+  },
+  {
+   "name": "days_ten_percent_below_usual",
+   "folder": "047-why-did-the-number-drop",
+   "half": "examples",
+   "rows": 143,
+   "question_hash": "590ab318e52b57f9",
+   "sql_hash": "5227d3a8e5e693b3"
+  },
+  {
+   "name": "revenue_change_by_state_2018_05_23",
+   "folder": "047-why-did-the-number-drop",
+   "half": "examples",
+   "rows": 25,
+   "question_hash": "f004b2bbfc1e04c4",
+   "sql_hash": "35b68b3caa044734"
+  },
+  {
+   "name": "busiest_week_per_state_2018",
+   "folder": "048-review-the-sql-round",
+   "half": "exam",
+   "rows": 43,
+   "question_hash": "914fdcfa953e68cf",
+   "sql_hash": "38f0ffb1ad375e93"
+  }
+ ]
+}

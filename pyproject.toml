@@ -24,6 +24,7 @@ dependencies = [
     "polars>=2.2.0",
     "fastavro>=1.14.0",
     "threadpoolctl>=3.8.0",
+    "sqlglot>=30.41.0",
 ]
 
 [dependency-groups]

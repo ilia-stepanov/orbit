@@ -187,7 +187,7 @@ These 40 iterations carry 43% of the questions you can expect as an AI engineer.
 | 065 | [Hallucinations: measure and reduce](../../iterations/phase-06-evals/065-hallucinations-measure-and-reduce.md) | Lab | 06 · Prove it works | 0.90 |
 | 066 | [The eval harness and the gate](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) | Build | 06 · Prove it works | 1.45 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 1.30 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 1.25 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 1.25 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 1.30 |
 | 155 | [Function calling](../../iterations/phase-14-agents/README.md#155--function-calling-) | Build | 14 · From chat to agent | 0.75 |
 | 156 | [The agent loop from scratch](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) | Build | 14 · From chat to agent | 1.45 |
@@ -290,7 +290,7 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.42 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.35 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.75 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 0.40 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.29 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.30 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |

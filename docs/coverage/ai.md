@@ -43,7 +43,7 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 31 | Contextual retrieval, parent-child, late chunking | 15% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
 | 32 | ColBERT / late interaction trade-offs | 8% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
 | 33 | Fine-tuning the embedder for a domain | 15% | [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
-| 34 | Structured data: text-to-SQL vs RAG | 20% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
+| 34 | Structured data: text-to-SQL vs RAG | 20% | [106](../../iterations/phase-10-text-to-sql/106-documents-or-database.md) |
 | 35 | RAG over code repositories | 12% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 36 | Conversational RAG: follow-ups, history condensation | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 37 | Detecting unanswerable questions; abstention | 25% | [033](../../iterations/phase-03-rag-basics/033-grounded-answers-and-citations.md) |
@@ -64,7 +64,7 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 52 | Cosine kNN search in NumPy | 25% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md) |
 | 53 | BM25 scoring from scratch | 8% | [187](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) |
 | 54 | Chunker with overlap | 15% | [031](../../iterations/phase-03-rag-basics/031-chunking.md) |
-| 55 | RAG over spreadsheets/tabular files | 8% | [106](../../iterations/phase-10-text-to-sql/README.md#106--documents-or-database) |
+| 55 | RAG over spreadsheets/tabular files | 8% | [106](../../iterations/phase-10-text-to-sql/106-documents-or-database.md) |
 | 56 | Image/table retrieval (multimodal RAG) | 12% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 57 | Time-aware retrieval: recency, versioned docs | 12% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
 | 58 | Syncing document ACLs into the index | 10% | [596](../../iterations/phase-48-data-for-ai/README.md#596--keep-permissions-in-step) |
@@ -112,11 +112,11 @@ Questions 61–115. In one interview loop you can expect about 14.0 of them.
 | 93 | Structured outputs: JSON mode vs constrained decoding | 40% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 94 | How grammar-constrained decoding works | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 95 | Prompting techniques: few-shot, CoT, roles | 45% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
-| 96 | Context engineering: what goes into context and why | 35% | [110](../../iterations/phase-10-text-to-sql/README.md#110--the-schema-as-context) |
+| 96 | Context engineering: what goes into context and why | 35% | [110](../../iterations/phase-10-text-to-sql/110-the-schema-as-context.md) |
 | 97 | Model ignores instructions: how to debug | 35% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
 | 98 | Prompt caching; structuring prompts for hits | 30% | [249](../../iterations/phase-21-agent-platform/README.md#249--reuse-the-start-of-the-prompt) |
 | 99 | System prompt design and versioning | 25% | [003](../../iterations/phase-00-llm-basics/003-messages-roles-and-the-context-window.md) |
-| 100 | Dynamic few-shot example selection | 15% | [111](../../iterations/phase-10-text-to-sql/README.md#111--examples-that-fit-the-question) |
+| 100 | Dynamic few-shot example selection | 15% | [111](../../iterations/phase-10-text-to-sql/111-examples-that-fit-the-question.md) |
 | 101 | Prompt compression / context compaction | 15% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
 | 102 | Prompt brittleness across model versions | 25% | [005](../../iterations/phase-00-llm-basics/005-prompting-techniques.md) |
 | 103 | Implement scaled dot-product attention (NumPy) | 25% | [384](../../iterations/phase-32-tokens-and-attention/README.md#384--attention-every-piece-looks-at-every-piece-) |
@@ -198,7 +198,7 @@ Questions 166–215. In one interview loop you can expect about 11.3 of them.
 |---|---|---|---|
 | 166 | How do you evaluate an LLM app/chatbot? | 65% | [059](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) |
 | 167 | Metrics for LLM performance | 45% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
-| 168 | Building a golden dataset | 40% | [060](../../iterations/phase-06-evals/060-build-a-golden-set.md), [109](../../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) |
+| 168 | Building a golden dataset | 40% | [060](../../iterations/phase-06-evals/060-build-a-golden-set.md), [109](../../iterations/phase-10-text-to-sql/109-an-exam-made-of-your-own-queries.md) |
 | 169 | Error analysis: discovering failure modes | 25% | [059](../../iterations/phase-06-evals/059-look-at-the-answers-first.md) |
 | 170 | LLM-as-judge: design and biases | 45% | [063](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) |
 | 171 | Validating a judge vs humans (TPR/TNR) | 20% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
@@ -215,7 +215,7 @@ Questions 166–215. In one interview loop you can expect about 11.3 of them.
 | 182 | Has the model memorized our eval set? | 8% | [424](../../iterations/phase-35-online-evals/README.md#424--when-the-scores-lie-) |
 | 183 | Are BLEU/ROUGE/BERTScore useful? | 20% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
 | 184 | Evaluating summarization; preventing factual errors | 25% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries), [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
-| 185 | Ensuring consistent, accurate outputs | 30% | [113](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) |
+| 185 | Ensuring consistent, accurate outputs | 30% | [113](../../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) |
 | 186 | Evaluating multi-turn conversations | 20% | [419](../../iterations/phase-35-online-evals/README.md#419--long-conversations-and-summaries) |
 | 187 | Explicit and implicit user feedback signals | 20% | [423](../../iterations/phase-35-online-evals/README.md#423--feedback-from-users), [669](../../iterations/phase-56-capstone/README.md#669--the-feedback-loop) |
 | 188 | Annotation and inter-annotator agreement | 15% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
@@ -237,7 +237,7 @@ Questions 166–215. In one interview loop you can expect about 11.3 of them.
 | 204 | Online guardrail metrics vs offline evals | 8% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
 | 205 | Canary and shadow deployments for LLMs | 20% | [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
 | 206 | How to know a prompt change helped | 30% | [066](../../iterations/phase-06-evals/066-the-eval-harness-and-the-gate.md) |
-| 207 | Slice-based failure analysis | 12% | [112](../../iterations/phase-10-text-to-sql/README.md#112--where-the-sql-goes-wrong) |
+| 207 | Slice-based failure analysis | 12% | [112](../../iterations/phase-10-text-to-sql/112-where-the-sql-goes-wrong.md) |
 | 208 | Agent metrics: tool selection, action advancement | 15% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
 | 209 | Evaluating retrieval and generation separately | 25% | [062](../../iterations/phase-06-evals/062-answer-scores.md) |
 | 210 | Human vs automatic evaluation trade-offs | 20% | [064](../../iterations/phase-06-evals/064-can-we-trust-the-grader.md) |
@@ -396,7 +396,7 @@ Questions 316–365. In one interview loop you can expect about 9.5 of them.
 | 342 | System-prompt leakage; no secrets in prompts | 15% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
 | 343 | Sending regulated data to a closed API | 15% | [294](../../iterations/phase-25-ai-security/README.md#294--personal-data-in-prompts-and-logs) |
 | 344 | Content moderation pipeline | 25% | [293](../../iterations/phase-25-ai-security/README.md#293--guardrails-) |
-| 345 | Validating outputs before execution (SQL, code) | 20% | [107](../../iterations/phase-10-text-to-sql/README.md#107--a-safe-sql-tool) |
+| 345 | Validating outputs before execution (SQL, code) | 20% | [107](../../iterations/phase-10-text-to-sql/107-a-safe-sql-tool.md) |
 | 346 | Insecure output handling: markdown/link exfiltration | 10% | [296](../../iterations/phase-25-ai-security/README.md#296--how-data-leaks-out) |
 | 347 | Data poisoning and supply chain | 8% | [299](../../iterations/phase-25-ai-security/README.md#299--poisoned-data-stolen-keys-and-abuse) |
 | 348 | AI governance: audit logs, EU AI Act | 12% | [300](../../iterations/phase-25-ai-security/README.md#300--audit-logs-and-the-rules) |
@@ -443,7 +443,7 @@ Questions 366–410. In one interview loop you can expect about 8.2 of them.
 | 382 | Internal Slack HR bot | 12% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
 | 383 | LLM email assistant (triage, drafts) | 8% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
 | 384 | Meeting summarization | 10% | [505](../../iterations/phase-40-product/README.md#505--summaries-of-long-texts) |
-| 385 | Text-to-SQL analytics assistant | 15% | [108](../../iterations/phase-10-text-to-sql/README.md#108--text-to-sql-version-one), [109](../../iterations/phase-10-text-to-sql/README.md#109--an-exam-made-of-your-own-queries) |
+| 385 | Text-to-SQL analytics assistant | 15% | [108](../../iterations/phase-10-text-to-sql/108-text-to-sql-version-one.md), [109](../../iterations/phase-10-text-to-sql/109-an-exam-made-of-your-own-queries.md) |
 | 386 | Image-understanding product | 10% | [503](../../iterations/phase-40-product/README.md#503--documents-with-pictures-) |
 | 387 | AI tutor / mock interviewer | 5% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 388 | Distributed search: 1B docs, 1M QPS | 15% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
@@ -463,7 +463,7 @@ Questions 366–410. In one interview loop you can expect about 8.2 of them.
 | 402 | Cost-latency-quality triangle | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 403 | AI app from kickoff to deployment | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
 | 404 | Back-of-envelope estimates for AI systems | 25% | [497](../../iterations/phase-39-llm-inference/README.md#497--review-serving-language-models) |
-| 405 | What happens when the model is wrong | 35% | [113](../../iterations/phase-10-text-to-sql/README.md#113--numbers-you-can-trust-tables-and-charts-) |
+| 405 | What happens when the model is wrong | 35% | [113](../../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) |
 | 406 | Build vs buy; vendor selection | 20% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |
 | 407 | Prototype → production migration plan | 20% | [506](../../iterations/phase-40-product/README.md#506--one-command-starts-everything-) |
 | 408 | Untrusted input and tool permissions | 15% | [292](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) |
@@ -505,7 +505,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 437 | Cosine similarity in NumPy | 20% | [029](../../iterations/phase-03-rag-basics/029-embeddings-meaning-as-numbers.md) |
 | 438 | Robustly parsing/validating LLM JSON | 15% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 439 | Streaming SSE token parser | 5% | [498](../../iterations/phase-40-product/README.md#498--the-api-service) |
-| 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
+| 440 | Dynamic programming | 15% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
 | 441 | Binary search | 15% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 442 | Linked lists | 12% | [125](../../iterations/phase-11-ship-the-first-model/README.md#125--drill-an-lru-cache-) |
 | 443 | OOP design for an extensible system | 20% | [578](../../iterations/phase-46-backend-systems/README.md#578--drill-design-for-change) |
@@ -527,8 +527,8 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 452 | Why this company / why AI? | 90% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 453 | Walk me through an AI project end-to-end | 85% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md) |
 | 454 | Your most technically challenging project | 60% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
-| 455 | Your actual role; who made decisions | 50% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
-| 456 | Why that approach over alternatives | 55% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
+| 455 | Your actual role; who made decisions | 50% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) |
+| 456 | Why that approach over alternatives | 55% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) |
 | 457 | What went wrong; what you'd change | 50% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
 | 458 | Business problem and impact | 45% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 459 | Reducing cost/latency of a production AI system | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
@@ -546,7 +546,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 471 | Building something against your values | 15% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
 | 472 | What AI safety means to you | 20% | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-) |
 | 473 | Defend a view most people you respect reject | 12% | [677](../../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) |
-| 474 | A hard prompt-engineering problem you solved | 20% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) |
+| 474 | A hard prompt-engineering problem you solved | 20% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) |
 | 475 | Optimizing a process for scale/efficiency | 25% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-) |
 | 476 | A production incident you owned | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
 | 477 | Prioritizing technical debt | 25% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |

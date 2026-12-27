@@ -1,0 +1,3072 @@
+{
+ "name": "v1-json",
+ "version": {
+  "made": "2026-12-26T21:22:25+00:00",
+  "command": "sql_exam --server http://127.0.0.1:8103 run --name v1-json --variant v1-json",
+  "code": {
+   "commit": "593a5d6",
+   "dirty": true,
+   "src_hash": "a90cae022a96"
+  },
+  "variant": {
+   "name": "v1-json",
+   "about": "version one with the SQL in an enforced JSON object instead of a fence"
+  },
+  "prompt_hash": "08a445cf9555",
+  "prompts": 1,
+  "model": "qwen3-8b",
+  "server": "http://127.0.0.1:8103",
+  "temperature": 0.0,
+  "database": "orbit_p10",
+  "limits": {
+   "rows": 20000,
+   "seconds": 30.0
+  },
+  "split": {
+   "file": "evals/sql_split.json",
+   "hash": "fa1bf1219489",
+   "seed": 109,
+   "exam": 44
+  },
+  "notes_hash": "df0397ab16dd"
+ },
+ "cost": {
+  "wall_seconds": 0.7,
+  "model": {
+   "calls": 74,
+   "asked": 0,
+   "reused": 74,
+   "tokens_in": 58323,
+   "tokens_out": 14200,
+   "seconds_spent": 0,
+   "seconds_saved": 809.9
+  }
+ },
+ "scores": {
+  "strict": {
+   "k": 1,
+   "n": 44,
+   "share": 0.023,
+   "low": 0.0,
+   "high": 0.067
+  },
+  "lenient": {
+   "k": 1,
+   "n": 44,
+   "share": 0.023,
+   "low": 0.0,
+   "high": 0.067
+  },
+  "exact": {
+   "k": 0,
+   "n": 44,
+   "share": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  "ran": {
+   "k": 31,
+   "n": 44,
+   "share": 0.705,
+   "low": 0.57,
+   "high": 0.839
+  },
+  "folders": {
+   "038-window-functions-ranking": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 4
+   },
+   "039-window-functions-running-totals": {
+    "strict": 1,
+    "lenient": 1,
+    "exact": 0,
+    "n": 4
+   },
+   "040-window-functions-comparing-rows-in-time": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 5
+   },
+   "042-product-metrics-active-users-retention-churn": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 6
+   },
+   "043-funnels-and-pivots": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 7
+   },
+   "044-sessions-streaks-and-overlaps": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 4
+   },
+   "045-time-dates-and-missing-days": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 6
+   },
+   "046-messy-data-in-sql": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 6
+   },
+   "047-why-did-the-number-drop": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 1
+   },
+   "048-review-the-sql-round": {
+    "strict": 0,
+    "lenient": 0,
+    "exact": 0,
+    "n": 1
+   }
+  },
+  "tries": {
+   "1": 27,
+   "2": 4,
+   "3": 13
+  },
+  "repaired": 4,
+  "repaired_and_right": 0,
+  "failed_stops": {
+   "database error": 37,
+   "reply": 3,
+   "check": 3
+  },
+  "exact_but_wrong": [],
+  "right_not_exact": 1,
+  "reasons": {
+   "cut at the row limit": 3,
+   "3 rows, the verified answer has 5": 1,
+   "no result": 12,
+   "22 rows, the verified answer has 27": 1,
+   "12 rows, the verified answer has 22": 1,
+   "1 rows, the verified answer has 616": 1,
+   "no generated column has the values of 'weekday'": 1,
+   "617 rows, the verified answer has 616": 1,
+   "24 rows, the verified answer has 616": 1,
+   "1 rows, the verified answer has 9": 1,
+   "5 rows, the verified answer has 3": 1,
+   "no SQL in the reply": 1,
+   "409 rows, the verified answer has 6": 1,
+   "0 rows, the verified answer has 4": 1,
+   "5 rows, the verified answer has 4": 1,
+   "0 rows, the verified answer has 1": 2,
+   "20 rows, the verified answer has 8": 1,
+   "6 rows, the verified answer has 5": 1,
+   "no generated column has the values of 'visitor_id'": 1,
+   "1 columns, the verified answer has 3": 1,
+   "0 rows, the verified answer has 5": 1,
+   "121 rows, the verified answer has 122": 1,
+   "622 rows, the verified answer has 837": 1,
+   "no generated column has the values of 'on_summer_time'": 1,
+   "no generated column has the values of 'followed_by_a_payment'": 1,
+   "71 rows, the verified answer has 74": 1,
+   "no generated column has the values of 'named_one_they_bought'": 1,
+   "633 rows, the verified answer has 616": 1,
+   "0 rows, the verified answer has 43": 1
+  },
+  "seconds": {
+   "model_median": 10.19,
+   "db_median": 0.1723,
+   "verified_db_median": 0.3979,
+   "questions_asked_now": 0
+  }
+ },
+ "rows": [
+  {
+   "name": "sellers_with_top3_order_counts_per_city",
+   "folder": "038-window-functions-ranking",
+   "question": "In each city, which sellers have one of the three highest numbers of orders (counting each different number once)?",
+   "verified_sql": "WITH seller_orders AS (\n    SELECT s.seller_id, s.seller_city, s.seller_state, count(DISTINCT i.order_id) AS orders\n    FROM sellers AS s\n    JOIN order_items AS i ON i.seller_id = s.seller_id\n    GROUP BY s.seller_id, s.seller_city, s.seller_state\n),\nranked AS (\n    SELECT *, dense_rank() OVER (PARTITION BY seller_state, seller_city\n                                 ORDER BY orders DESC) AS place\n    FROM seller_orders\n)\nSELECT seller_state, seller_city, seller_id, orders, place\nFROM ranked\nWHERE place <= 3\nORDER BY seller_state, seller_city, place, seller_id",
+   "sql": "WITH seller_order_counts AS (SELECT seller_id, COUNT(DISTINCT order_id) AS order_count FROM order_items GROUP BY seller_id), city_seller_counts AS (SELECT s.seller_id, g.geolocation_city, seller_order_counts.order_count FROM sellers AS s JOIN geolocation AS g ON s.seller_zip_code_prefix = g.geolocation_zip_code_prefix JOIN seller_order_counts ON s.seller_id = seller_order_counts.seller_id), ranked_sellers AS (SELECT *, RANK() OVER (PARTITION BY geolocation_city ORDER BY order_count DESC) AS rank FROM city_seller_counts) SELECT seller_id, geolocation_city, order_count FROM ranked_sellers WHERE rank <= 3",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "cut at the row limit",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 8.429,
+   "db_seconds": 1.0638,
+   "wall_seconds": 0.014,
+   "verified_db_seconds": 0.2688,
+   "prompt_hash": "08a445cf9555",
+   "rows": 20000,
+   "verified_rows": 1100,
+   "columns": [
+    "seller_id",
+    "geolocation_city",
+    "order_count"
+   ],
+   "verified_columns": [
+    "seller_state",
+    "seller_city",
+    "seller_id",
+    "orders",
+    "place"
+   ],
+   "sample": [
+    [
+     "c8143b3069f6746a77421b5ce30a450c",
+     "abadia de goias",
+     "1"
+    ],
+    [
+     "c8143b3069f6746a77421b5ce30a450c",
+     "abadia de goias",
+     "1"
+    ],
+    [
+     "c8143b3069f6746a77421b5ce30a450c",
+     "abadia de goias",
+     "1"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "AC",
+     "rio branco",
+     "4be2e7f96b4fd749d52dff41f80e39dd",
+     "1",
+     "1"
+    ],
+    [
+     "AM",
+     "manaus",
+     "327b89b872c14d1c0be7235ef4871685",
+     "3",
+     "1"
+    ],
+    [
+     "BA",
+     "arraial d'ajuda (porto seguro)",
+     "4aba391bc3b88717ce08eb11e44937b2",
+     "29",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "states_with_fewest_sellers",
+   "folder": "038-window-functions-ranking",
+   "question": "Which three states have the fewest sellers? Include every state that ties with the third one.",
+   "verified_sql": "SELECT seller_state, count(*) AS sellers\nFROM sellers\nGROUP BY seller_state\nORDER BY sellers\nFETCH FIRST 3 ROWS WITH TIES",
+   "sql": "SELECT seller_state, COUNT(*) AS cnt FROM sellers GROUP BY seller_state ORDER BY cnt ASC LIMIT 3",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "3 rows, the verified answer has 5",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 1.603,
+   "db_seconds": 0.0036,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.0028,
+   "prompt_hash": "08a445cf9555",
+   "rows": 3,
+   "verified_rows": 5,
+   "columns": [
+    "seller_state",
+    "cnt"
+   ],
+   "verified_columns": [
+    "seller_state",
+    "sellers"
+   ],
+   "sample": [
+    [
+     "PA",
+     "1"
+    ],
+    [
+     "AM",
+     "1"
+    ],
+    [
+     "PI",
+     "1"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "AC",
+     "1"
+    ],
+    [
+     "MA",
+     "1"
+    ],
+    [
+     "PI",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "top3_sellers_by_revenue_per_city",
+   "folder": "038-window-functions-ranking",
+   "question": "Who are the three sellers with the highest revenue in each city? Sellers with the same revenue share a place.",
+   "verified_sql": "WITH seller_revenue AS (\n    SELECT s.seller_id, s.seller_city, s.seller_state, sum(i.price) AS revenue\n    FROM sellers AS s\n    JOIN order_items AS i ON i.seller_id = s.seller_id\n    GROUP BY s.seller_id, s.seller_city, s.seller_state\n),\nranked AS (\n    SELECT *, rank() OVER (PARTITION BY seller_state, seller_city\n                           ORDER BY revenue DESC) AS place\n    FROM seller_revenue\n)\nSELECT seller_state, seller_city, seller_id, revenue, place\nFROM ranked\nWHERE place <= 3\nORDER BY seller_state, seller_city, place, seller_id",
+   "sql": "WITH seller_revenue AS (SELECT s.seller_id, s.seller_city, SUM(p.payment_value) AS total_revenue FROM sellers AS s JOIN orders AS o ON s.seller_id = o.seller_id JOIN order_payments AS p ON o.order_id = p.order_id GROUP BY s.seller_id, s.seller_city), ranked_sellers AS (SELECT *, RANK() OVER (PARTITION BY seller_city ORDER BY total_revenue DESC) AS revenue_rank FROM seller_revenue) SELECT seller_id, seller_city, total_revenue FROM ranked_sellers WHERE revenue_rank <= 3 ORDER BY seller_city, revenue_rank",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column o.seller_id does not exist (hint: Perhaps you meant to reference the colu)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column o.seller_id does not exist (hint: Perhaps you meant to reference the column \"s.seller_id\".)",
+    "column o.seller_id does not exist (hint: Perhaps you meant to reference the column \"s.seller_id\".)",
+    "column o.seller_id does not exist (hint: Perhaps you meant to reference the column \"s.seller_id\".)"
+   ],
+   "cached": true,
+   "model_seconds": 23.396,
+   "db_seconds": 0.0069,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.1018,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 1083,
+   "columns": [],
+   "verified_columns": [
+    "seller_state",
+    "seller_city",
+    "seller_id",
+    "revenue",
+    "place"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "AC",
+     "rio branco",
+     "4be2e7f96b4fd749d52dff41f80e39dd",
+     "267.00",
+     "1"
+    ],
+    [
+     "AM",
+     "manaus",
+     "327b89b872c14d1c0be7235ef4871685",
+     "1177.00",
+     "1"
+    ],
+    [
+     "BA",
+     "arraial d'ajuda (porto seguro)",
+     "4aba391bc3b88717ce08eb11e44937b2",
+     "7595.87",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "top_category_per_customer_state",
+   "folder": "038-window-functions-ranking",
+   "question": "Which product category sells the most items to the customers of each state? Categories without an English name count under their Portuguese name, products without a category under 'unknown'.",
+   "verified_sql": "WITH state_category AS (\n    SELECT c.customer_state,\n           coalesce(t.product_category_name_english, p.product_category_name, 'unknown')\n               AS category,\n           count(*) AS items\n    FROM order_items AS i\n    JOIN orders AS o ON o.order_id = i.order_id\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    JOIN products AS p ON p.product_id = i.product_id\n    LEFT JOIN category_translation AS t ON t.product_category_name = p.product_category_name\n    GROUP BY c.customer_state, category\n)\nSELECT customer_state, category, items\nFROM (SELECT *, rank() OVER (PARTITION BY customer_state ORDER BY items DESC) AS place\n      FROM state_category) AS ranked\nWHERE place = 1\nORDER BY customer_state, category",
+   "sql": "WITH category_counts AS (SELECT COALESCE(category_translation.product_category_name_english, category_translation.product_category_name) AS category_name, geolocation.geolocation_state, COUNT(DISTINCT order_items.order_id) AS item_count FROM order_items JOIN products ON order_items.product_id = products.product_id LEFT JOIN category_translation ON products.product_category_name = category_translation.product_category_name LEFT JOIN sellers ON order_items.seller_id = sellers.seller_id LEFT JOIN geolocation ON sellers.seller_zip_code_prefix = geolocation.geolocation_zip_code_prefix GROUP BY 1, 2), max_counts AS (SELECT geolocation_state, MAX(item_count) AS max_count FROM category_counts GROUP BY 1) SELECT category_counts.geolocation_state, category_counts.category_name, category_counts.item_count FROM category_counts JOIN max_counts ON category_counts.geolocation_state = max_counts.geolocation_state AND category_counts.item_count = max_counts.max_count",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "22 rows, the verified answer has 27",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 11.192,
+   "db_seconds": 28.2965,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.4238,
+   "prompt_hash": "08a445cf9555",
+   "rows": 22,
+   "verified_rows": 27,
+   "columns": [
+    "geolocation_state",
+    "category_name",
+    "item_count"
+   ],
+   "verified_columns": [
+    "customer_state",
+    "category",
+    "items"
+   ],
+   "sample": [
+    [
+     "MS",
+     "auto",
+     "22"
+    ],
+    [
+     "PI",
+     "auto",
+     "12"
+    ],
+    [
+     "RO",
+     "auto",
+     "14"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "AC",
+     "furniture_decor",
+     "12"
+    ],
+    [
+     "AL",
+     "health_beauty",
+     "63"
+    ],
+    [
+     "AM",
+     "health_beauty",
+     "20"
+    ]
+   ]
+  },
+  {
+   "name": "library_category_share_of_month",
+   "folder": "039-window-functions-running-totals",
+   "question": "What share of each month's revenue did the category health_beauty make?",
+   "verified_sql": "WITH monthly AS (\n    SELECT date_trunc('month', o.order_purchase_timestamp)::date AS month,\n           coalesce(t.product_category_name_english, p.product_category_name, 'unknown')\n               AS category,\n           sum(i.price) AS revenue\n    FROM order_items AS i\n    JOIN orders AS o ON o.order_id = i.order_id\n    JOIN products AS p ON p.product_id = i.product_id\n    LEFT JOIN category_translation AS t ON t.product_category_name = p.product_category_name\n    GROUP BY 1, 2\n),\nshares AS (\n    SELECT month,\n           category,\n           revenue,\n           round(100 * revenue / sum(revenue) OVER (PARTITION BY month), 2) AS percent_of_month\n    FROM monthly\n)\nSELECT month, revenue, percent_of_month\nFROM shares\nWHERE category = 'health_beauty'\nORDER BY month",
+   "sql": "WITH monthly_revenue AS (SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, SUM(price) AS total_revenue FROM orders JOIN order_items ON orders.order_id = order_items.order_id GROUP BY EXTRACT(MONTH FROM order_purchase_timestamp)), health_beauty_revenue AS (SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, SUM(price) AS health_beauty_revenue FROM orders JOIN order_items ON orders.order_id = order_items.order_id JOIN products ON order_items.product_id = products.product_id WHERE products.product_category_name = 'health_beauty' GROUP BY EXTRACT(MONTH FROM order_purchase_timestamp)) SELECT mr.month, CAST((hb.health_beauty_revenue * 100.0 / mr.total_revenue) AS DECIMAL(5, 2)) AS share_of_revenue FROM monthly_revenue AS mr LEFT JOIN health_beauty_revenue AS hb ON mr.month = hb.month ORDER BY mr.month",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "12 rows, the verified answer has 22",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 11.543,
+   "db_seconds": 0.2041,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.3905,
+   "prompt_hash": "08a445cf9555",
+   "rows": 12,
+   "verified_rows": 22,
+   "columns": [
+    "month",
+    "share_of_revenue"
+   ],
+   "verified_columns": [
+    "month",
+    "revenue",
+    "percent_of_month"
+   ],
+   "sample": [
+    [
+     "1",
+     "None"
+    ],
+    [
+     "2",
+     "None"
+    ],
+    [
+     "3",
+     "None"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2016-09-01",
+     "134.97",
+     "50.48"
+    ],
+    [
+     "2016-10-01",
+     "4552.51",
+     "9.20"
+    ],
+    [
+     "2017-01-01",
+     "12561.32",
+     "10.44"
+    ]
+   ]
+  },
+  {
+   "name": "library_half_of_revenue",
+   "folder": "039-window-functions-running-totals",
+   "question": "On which day did the shop's running total of revenue pass half of all its revenue?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n),\nrunning AS (\n    SELECT day,\n           sum(revenue) OVER (ORDER BY day\n                              ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total,\n           sum(revenue) OVER () AS grand_total\n    FROM daily\n)\nSELECT day, running_total, grand_total\nFROM running\nWHERE running_total >= grand_total / 2\nORDER BY day\nLIMIT 1",
+   "sql": "WITH revenue_daily AS (SELECT DATE(order_purchase_timestamp) AS order_date, SUM(payment_value) AS daily_revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id GROUP BY 1), total_revenue AS (SELECT SUM(daily_revenue) AS total FROM revenue_daily), cumulative_revenue AS (SELECT order_date, SUM(daily_revenue) OVER (ORDER BY order_date) AS cumulative FROM revenue_daily), half_total AS (SELECT total / 2 AS half_total FROM total_revenue) SELECT order_date FROM cumulative_revenue, half_total WHERE cumulative >= half_total.half_total ORDER BY order_date LIMIT 1",
+   "strict": true,
+   "lenient": true,
+   "exact": false,
+   "reason": "right",
+   "matched": "verified: day",
+   "pairs": [
+    [
+     "day",
+     "order_date",
+     "1"
+    ]
+   ],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 8.013,
+   "db_seconds": 0.158,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.2099,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 1,
+   "columns": [
+    "order_date"
+   ],
+   "verified_columns": [
+    "day",
+    "running_total",
+    "grand_total"
+   ],
+   "sample": [
+    [
+     "2018-01-19"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-01-19",
+     "6803274.76",
+     "13591643.70"
+    ]
+   ]
+  },
+  {
+   "name": "library_running_total",
+   "folder": "039-window-functions-running-totals",
+   "question": "What was the shop's revenue on each day, and the running total since its first day?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT day,\n       revenue,\n       sum(revenue) OVER (ORDER BY day\n                          ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total\nFROM daily\nORDER BY day",
+   "sql": "SELECT CAST(DATE_TRUNC('DAY', order_purchase_timestamp) AS DATE) AS day, SUM(payment_value) AS daily_revenue, SUM(payment_value) OVER (ORDER BY DATE_TRUNC('DAY', order_purchase_timestamp)) AS running_total FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id GROUP BY day ORDER BY day",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column \"order_payments.payment_value\" must appear in the GROUP BY clause or be u)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function",
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function",
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function"
+   ],
+   "cached": true,
+   "model_seconds": 12.993,
+   "db_seconds": 0.0062,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.1872,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 616,
+   "columns": [],
+   "verified_columns": [
+    "day",
+    "revenue",
+    "running_total"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2016-09-04",
+     "72.89",
+     "72.89"
+    ],
+    [
+     "2016-09-05",
+     "59.50",
+     "132.39"
+    ],
+    [
+     "2016-09-15",
+     "134.97",
+     "267.36"
+    ]
+   ]
+  },
+  {
+   "name": "library_year_to_date",
+   "folder": "039-window-functions-running-totals",
+   "question": "How much revenue had the shop made since 1 January, on each day of each year?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT day,\n       revenue,\n       sum(revenue) OVER (PARTITION BY extract(year FROM day) ORDER BY day\n                          ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS year_to_date\nFROM daily\nORDER BY day",
+   "sql": "SELECT CAST(DATE_TRUNC('YEAR', order_purchase_timestamp) AS DATE) AS year_day, SUM(payment_value) AS revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id WHERE order_purchase_timestamp >= '2018-01-01' GROUP BY 1 ORDER BY 1",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "1 rows, the verified answer has 616",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.019,
+   "db_seconds": 0.1112,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.1715,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 616,
+   "columns": [
+    "year_day",
+    "revenue"
+   ],
+   "verified_columns": [
+    "day",
+    "revenue",
+    "year_to_date"
+   ],
+   "sample": [
+    [
+     "2018-01-01",
+     "8699763.05"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2016-09-04",
+     "72.89",
+     "72.89"
+    ],
+    [
+     "2016-09-05",
+     "59.50",
+     "132.39"
+    ],
+    [
+     "2016-09-15",
+     "134.97",
+     "267.36"
+    ]
+   ]
+  },
+  {
+   "name": "average_revenue_per_weekday",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "question": "What is the average daily revenue of each day of the week, over the complete months from February 2017 to July 2018?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    WHERE o.order_purchase_timestamp >= '2017-02-01' AND o.order_purchase_timestamp < '2018-08-01'\n    GROUP BY 1\n)\nSELECT extract(isodow FROM day) AS weekday_number, to_char(day, 'Dy') AS weekday,\n       round(avg(revenue), 2) AS average_revenue\nFROM daily\nGROUP BY 1, 2\nORDER BY 1",
+   "sql": "WITH daily_revenue AS (SELECT EXTRACT(DOW FROM CAST(order_purchase_timestamp AS DATE)) AS day_of_week, SUM(payment_value) AS total_revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id WHERE order_purchase_timestamp >= '2017-02-01' AND order_purchase_timestamp <= '2018-07-31' GROUP BY EXTRACT(DOW FROM CAST(order_purchase_timestamp AS DATE))), weekly_days AS (SELECT GENERATE_SERIES(0, 6) AS day_of_week) SELECT weekly_days.day_of_week, COALESCE(daily_revenue.total_revenue, 0) AS average_daily_revenue FROM weekly_days LEFT JOIN daily_revenue ON weekly_days.day_of_week = daily_revenue.day_of_week",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no generated column has the values of 'weekday'",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 9.689,
+   "db_seconds": 0.1782,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.1559,
+   "prompt_hash": "08a445cf9555",
+   "rows": 7,
+   "verified_rows": 7,
+   "columns": [
+    "day_of_week",
+    "average_daily_revenue"
+   ],
+   "verified_columns": [
+    "weekday_number",
+    "weekday",
+    "average_revenue"
+   ],
+   "sample": [
+    [
+     "0",
+     "1734951.66"
+    ],
+    [
+     "6",
+     "1632602.39"
+    ],
+    [
+     "1",
+     "2431602.75"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "1",
+     "Mon",
+     "26541.30"
+    ],
+    [
+     "2",
+     "Tue",
+     "25865.76"
+    ],
+    [
+     "3",
+     "Wed",
+     "24851.42"
+    ]
+   ]
+  },
+  {
+   "name": "revenue_day_over_day",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "question": "What was the revenue of each day, and how did it change against the day before? Only a real day before counts: after a day without sales the change is unknown.",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT day,\n       revenue,\n       CASE WHEN lag(day) OVER w = day - 1 THEN lag(revenue) OVER w END AS day_before,\n       CASE WHEN lag(day) OVER w = day - 1\n            THEN round(100 * (revenue - lag(revenue) OVER w) / NULLIF(lag(revenue) OVER w, 0), 1)\n       END AS dod_pct\nFROM daily\nWINDOW w AS (ORDER BY day)\nORDER BY day",
+   "sql": "WITH daily_revenue AS (SELECT DATE(order_purchase_timestamp) AS order_date, SUM(payment_value) AS total_revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id GROUP BY DATE(order_purchase_timestamp)), previous_day_revenue AS (SELECT dr1.order_date, dr1.total_revenue, dr2.total_revenue AS previous_day_revenue FROM daily_revenue AS dr1 LEFT JOIN daily_revenue AS dr2 ON dr1.order_date = dr2.order_date + INTERVAL '1 DAY' WHERE dr2.order_date IS NOT NULL) SELECT order_date, total_revenue, ROUND((total_revenue - previous_day_revenue) * 100.0 / previous_day_revenue, 2) AS revenue_change_percent FROM previous_day_revenue ORDER BY order_date",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "617 rows, the verified answer has 616",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 9.797,
+   "db_seconds": 0.1523,
+   "wall_seconds": 0.002,
+   "verified_db_seconds": 0.1765,
+   "prompt_hash": "08a445cf9555",
+   "rows": 617,
+   "verified_rows": 616,
+   "columns": [
+    "order_date",
+    "total_revenue",
+    "revenue_change_percent"
+   ],
+   "verified_columns": [
+    "day",
+    "revenue",
+    "day_before",
+    "dod_pct"
+   ],
+   "sample": [
+    [
+     "2016-09-05",
+     "75.06",
+     "-44.90"
+    ],
+    [
+     "2016-10-03",
+     "595.14",
+     "444.30"
+    ],
+    [
+     "2016-10-04",
+     "11914.65",
+     "1901.99"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2016-09-04",
+     "72.89",
+     "None",
+     "None"
+    ],
+    [
+     "2016-09-05",
+     "59.50",
+     "72.89",
+     "-18.4"
+    ],
+    [
+     "2016-09-15",
+     "134.97",
+     "None",
+     "None"
+    ]
+   ]
+  },
+  {
+   "name": "revenue_month_over_month",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "question": "What was the revenue of each month, and its growth against the month before? Is the month complete (every day had a sale)?",
+   "verified_sql": "WITH monthly AS (\n    SELECT date_trunc('month', o.order_purchase_timestamp)::date AS month,\n           sum(i.price)                                          AS revenue,\n           count(DISTINCT o.order_purchase_timestamp::date)      AS days_with_sales\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT month,\n       revenue,\n       days_with_sales = extract(day FROM month + interval '1 month' - interval '1 day') AS is_complete,\n       CASE WHEN lag(month) OVER w = month - interval '1 month'\n            THEN round(100 * (revenue - lag(revenue) OVER w) / NULLIF(lag(revenue) OVER w, 0), 1)\n       END AS mom_pct\nFROM monthly\nWINDOW w AS (ORDER BY month)\nORDER BY month",
+   "sql": "WITH monthly_revenue AS (SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, CAST(EXTRACT(YEAR FROM order_purchase_timestamp) AS INT) AS year, SUM(price + freight_value) AS total_revenue FROM orders JOIN order_items ON orders.order_id = order_items.order_id GROUP BY 1, 2 ORDER BY 1, 2), monthly_growth AS (SELECT m1.month, m1.year, m1.total_revenue, ROUND((m1.total_revenue - m2.total_revenue) / m2.total_revenue * 100, 2) AS growth_percentage FROM monthly_revenue AS m1 JOIN monthly_revenue AS m2 ON m1.month = m2.month + 1 AND m1.year = m2.year ORDER BY 1, 2), completeness AS (SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, CAST(EXTRACT(YEAR FROM order_purchase_timestamp) AS INT) AS year, COUNT(DISTINCT CAST(order_purchase_timestamp AS DATE)) AS days_with_sales FROM orders GROUP BY 1, 2 HAVING COUNT(DISTINCT CAST(order_purchase_timestamp AS DATE)) = CAST(EXTRACT(DAY FROM (CAST('2018-09-01' AS DATE) - CAST('2018-01-01' AS DATE)) + 1) AS INT)) SELECT m.month, m.year, m.total_revenue, m.growth_percentage, c.days_with_sales = CAST(EXTRACT(DAY FROM (CAST('2018-09-01' AS DATE) - CAST('2018-01-01' AS DATE)) + 1) AS INT) AS is_complete FROM monthly_revenue AS m LEFT JOIN monthly_growth ON m.month = monthly_growth.month AND m.year = monthly_growth.year LEFT JOIN completeness AS c ON m.month = c.month AND m.year = c.year ORDER BY 1, 2",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: function pg_catalog.extract(unknown, integer) does not exist (hint: You might ne)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "function pg_catalog.extract(unknown, integer) does not exist (hint: You might need to add explicit type casts.)",
+    "function pg_catalog.extract(unknown, integer) does not exist (hint: You might need to add explicit type casts.)",
+    "function pg_catalog.extract(unknown, integer) does not exist (hint: You might need to add explicit type casts.)"
+   ],
+   "cached": true,
+   "model_seconds": 72.423,
+   "db_seconds": 0.0066,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.2533,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 24,
+   "columns": [],
+   "verified_columns": [
+    "month",
+    "revenue",
+    "is_complete",
+    "mom_pct"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2016-09-01",
+     "267.36",
+     "False",
+     "None"
+    ],
+    [
+     "2016-10-01",
+     "49507.66",
+     "False",
+     "18417.2"
+    ],
+    [
+     "2016-12-01",
+     "10.90",
+     "False",
+     "None"
+    ]
+   ]
+  },
+  {
+   "name": "revenue_same_day_last_week",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "question": "What was the revenue of each day against the same weekday one week before?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT t.day,\n       t.revenue,\n       w.revenue                                                     AS same_day_last_week,\n       round(100 * (t.revenue - w.revenue) / NULLIF(w.revenue, 0), 1) AS wow_pct\nFROM daily AS t\nLEFT JOIN daily AS w ON w.day = t.day - 7\nORDER BY t.day",
+   "sql": "WITH daily_revenue AS (SELECT DATE(order_purchase_timestamp) AS order_date, SUM(payment_value) AS revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id WHERE order_purchase_timestamp >= '2018-08-01' AND order_purchase_timestamp <= '2018-09-01' GROUP BY 1), weekly_revenue AS (SELECT order_date, revenue, LAG(revenue, 7) OVER (ORDER BY order_date) AS previous_week_revenue FROM daily_revenue) SELECT order_date, revenue AS current_week_revenue, previous_week_revenue FROM weekly_revenue WHERE previous_week_revenue IS NOT NULL ORDER BY order_date",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "24 rows, the verified answer has 616",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 8.365,
+   "db_seconds": 0.0534,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.1862,
+   "prompt_hash": "08a445cf9555",
+   "rows": 24,
+   "verified_rows": 616,
+   "columns": [
+    "order_date",
+    "current_week_revenue",
+    "previous_week_revenue"
+   ],
+   "verified_columns": [
+    "day",
+    "revenue",
+    "same_day_last_week",
+    "wow_pct"
+   ],
+   "sample": [
+    [
+     "2018-08-08",
+     "51463.76",
+     "48850.81"
+    ],
+    [
+     "2018-08-09",
+     "47261.68",
+     "45932.70"
+    ],
+    [
+     "2018-08-10",
+     "40690.26",
+     "49517.59"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2016-09-04",
+     "72.89",
+     "None",
+     "None"
+    ],
+    [
+     "2016-09-05",
+     "59.50",
+     "None",
+     "None"
+    ],
+    [
+     "2016-09-15",
+     "134.97",
+     "None",
+     "None"
+    ]
+   ]
+  },
+  {
+   "name": "share_of_people_who_ordered_again",
+   "folder": "040-window-functions-comparing-rows-in-time",
+   "question": "Of all the people who placed an order, how many ordered again, and what share is that?",
+   "verified_sql": "WITH person_orders AS (\n    SELECT row_number() OVER w AS n,\n           lead(o.order_purchase_timestamp) OVER w AS next_at\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    WINDOW w AS (PARTITION BY c.customer_unique_id\n                 ORDER BY o.order_purchase_timestamp, o.order_id)\n)\nSELECT count(*) AS people, count(next_at) AS ordered_again,\n       round(100.0 * count(next_at) / count(*), 2) AS ordered_again_pct\nFROM person_orders\nWHERE n = 1",
+   "sql": "WITH order_counts AS (SELECT customer_id, COUNT(*) AS total_orders FROM orders GROUP BY customer_id), order_returns AS (SELECT customer_id, COUNT(*) AS returning_orders FROM orders WHERE order_status = 'delivered' GROUP BY customer_id), total_customers AS (SELECT COUNT(*) AS total_customers FROM orders), returning_customers AS (SELECT COUNT(*) AS returning_customers FROM order_returns), total_orders AS (SELECT COUNT(*) AS total_orders FROM orders) SELECT (returning_customers * 100.0 / total_customers) AS percentage_returning_customers, (SUM(order_returns.returning_orders) * 100.0 / total_orders.total_orders) AS percentage_returning_orders FROM total_customers, returning_customers, total_orders",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: missing FROM-clause entry for table \"order_returns\")",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column \"returning_orders\" does not exist",
+    "missing FROM-clause entry for table \"order_returns\"",
+    "missing FROM-clause entry for table \"order_returns\""
+   ],
+   "cached": true,
+   "model_seconds": 27.478,
+   "db_seconds": 0.0074,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.3048,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 1,
+   "columns": [],
+   "verified_columns": [
+    "people",
+    "ordered_again",
+    "ordered_again_pct"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "96096",
+     "2997",
+     "3.12"
+    ]
+   ]
+  },
+  {
+   "name": "customers_by_number_of_orders",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "How many customers (people) placed 1, 2, 3 or more orders in the shop?",
+   "verified_sql": "WITH per_person AS (\n    SELECT c.customer_unique_id, count(*) AS orders\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    GROUP BY c.customer_unique_id\n)\nSELECT orders, count(*) AS customers\nFROM per_person\nGROUP BY orders\nORDER BY orders",
+   "sql": "SELECT COUNT(*) FILTER(WHERE order_count = 1) AS one_order, COUNT(*) FILTER(WHERE order_count = 2) AS two_orders, COUNT(*) FILTER(WHERE order_count >= 3) AS three_or_more FROM (SELECT customer_id, COUNT(DISTINCT order_id) AS order_count FROM orders GROUP BY customer_id) AS customer_order_counts",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "1 rows, the verified answer has 9",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.526,
+   "db_seconds": 0.3601,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.1839,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 9,
+   "columns": [
+    "one_order",
+    "two_orders",
+    "three_or_more"
+   ],
+   "verified_columns": [
+    "orders",
+    "customers"
+   ],
+   "sample": [
+    [
+     "99441",
+     "0",
+     "0"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "1",
+     "93099"
+    ],
+    [
+     "2",
+     "2745"
+    ],
+    [
+     "3",
+     "203"
+    ]
+   ]
+  },
+  {
+   "name": "monthly_churn",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "Of the visitors active in each month, how many and what share were not active in the next month? Leave out the last month, whose next month is not in the data.",
+   "verified_sql": "WITH monthly AS (\n    SELECT DISTINCT visitor_id,\n           date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date AS month\n    FROM events\n)\nSELECT last.month                                    AS month,\n       count(*)                                      AS active,\n       count(*) FILTER (WHERE this.visitor_id IS NULL) AS churned_next_month,\n       round(100.0 * count(*) FILTER (WHERE this.visitor_id IS NULL) / count(*), 1) AS churn_pct\nFROM monthly AS last\nLEFT JOIN monthly AS this\n       ON this.visitor_id = last.visitor_id\n      AND this.month = (last.month + interval '1 month')::date\nWHERE last.month < (SELECT max(month) FROM monthly)\nGROUP BY last.month\nORDER BY last.month",
+   "sql": "WITH monthly_activity AS (SELECT EXTRACT(MONTH FROM event_time) AS month, COUNT(DISTINCT visitor_id) AS active_visitors FROM events GROUP BY EXTRACT(MONTH FROM event_time)), next_month_activity AS (SELECT EXTRACT(MONTH FROM event_time) AS month, COUNT(DISTINCT visitor_id) AS active_visitors FROM events WHERE event_time >= '2018-01-01' AND event_time < '2019-01-01' GROUP BY EXTRACT(MONTH FROM event_time)), monthly_to_next_month AS (SELECT m.month, m.active_visitors AS current_month_active, n.active_visitors AS next_month_active FROM monthly_activity AS m LEFT JOIN next_month_activity AS n ON m.month = n.month - 1 WHERE m.month < 12), non_active_next_month AS (SELECT month, current_month_active - next_month_active AS non_active_next_month FROM monthly_to_next_month) SELECT monthly_to_next_month.month, monthly_to_next_month.current_month_active, non_active_next_month.non_active_next_month, (non_active_next_month.non_active_next_month * 100.0 / monthly_to_next_month.current_month_active) AS share FROM monthly_to_next_month, non_active_next_month WHERE monthly_to_next_month.month = non_active_next_month.month",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "5 rows, the verified answer has 3",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 2,
+   "repaired": true,
+   "stops": [
+    "database error",
+    ""
+   ],
+   "errors": [
+    "column reference \"month\" is ambiguous"
+   ],
+   "cached": true,
+   "model_seconds": 30.382,
+   "db_seconds": 15.6962,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 2.1371,
+   "prompt_hash": "08a445cf9555",
+   "rows": 5,
+   "verified_rows": 3,
+   "columns": [
+    "month",
+    "current_month_active",
+    "non_active_next_month",
+    "share"
+   ],
+   "verified_columns": [
+    "month",
+    "active",
+    "churned_next_month",
+    "churn_pct"
+   ],
+   "sample": [
+    [
+     "4",
+     "44222",
+     "-9879",
+     "-22.3395594952738456"
+    ],
+    [
+     "5",
+     "54101",
+     "-3801",
+     "-7.0257481377423708"
+    ],
+    [
+     "6",
+     "57902",
+     "-696",
+     "-1.2020310179268419"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "44497",
+     "34141",
+     "76.7"
+    ],
+    [
+     "2018-05-01",
+     "54010",
+     "40803",
+     "75.5"
+    ],
+    [
+     "2018-06-01",
+     "57792",
+     "43340",
+     "75.0"
+    ]
+   ]
+  },
+  {
+   "name": "monthly_new_retained_resurrected_churned",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "For each month, how many active visitors were new, retained (also active the month before) or resurrected (back after a month away), and how many of the previous month's visitors churned?",
+   "verified_sql": "WITH monthly AS (\n    SELECT DISTINCT visitor_id,\n           date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date AS month\n    FROM events\n),\nfirst_month AS (\n    SELECT visitor_id, min(month) AS first_month FROM monthly GROUP BY visitor_id\n),\nlabelled AS (\n    SELECT m.month,\n           CASE\n               WHEN m.month = f.first_month THEN 'new'\n               WHEN prev.visitor_id IS NOT NULL THEN 'retained'\n               ELSE 'resurrected'\n           END AS status\n    FROM monthly AS m\n    JOIN first_month AS f ON f.visitor_id = m.visitor_id\n    LEFT JOIN monthly AS prev\n           ON prev.visitor_id = m.visitor_id\n          AND prev.month = (m.month - interval '1 month')::date\n),\ncounts AS (\n    SELECT month,\n           count(*)                                       AS mau,\n           count(*) FILTER (WHERE status = 'new')         AS new,\n           count(*) FILTER (WHERE status = 'retained')    AS retained,\n           count(*) FILTER (WHERE status = 'resurrected') AS resurrected\n    FROM labelled\n    GROUP BY month\n)\nSELECT c.month, c.mau, c.new, c.retained, c.resurrected, p.mau - c.retained AS churned\nFROM counts AS c\nLEFT JOIN counts AS p ON p.month = (c.month - interval '1 month')::date\nORDER BY c.month",
+   "sql": "",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no SQL in the reply",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "reply",
+    "reply",
+    "reply"
+   ],
+   "errors": [
+    "The answer was cut off after 600 tokens; write less.",
+    "The answer was cut off after 600 tokens; write less.",
+    "The answer was cut off after 600 tokens; write less."
+   ],
+   "cached": true,
+   "model_seconds": 101.644,
+   "db_seconds": 0.0,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 2.4899,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 4,
+   "columns": [],
+   "verified_columns": [
+    "month",
+    "mau",
+    "new",
+    "retained",
+    "resurrected",
+    "churned"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "44497",
+     "44497",
+     "0",
+     "0",
+     "None"
+    ],
+    [
+     "2018-05-01",
+     "54010",
+     "43654",
+     "10356",
+     "0",
+     "34141"
+    ],
+    [
+     "2018-06-01",
+     "57792",
+     "42833",
+     "13207",
+     "1752",
+     "40803"
+    ]
+   ]
+  },
+  {
+   "name": "order_cohorts_2017_repeat_months",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "For each monthly cohort of first orders in 2017, what share of the people ordered again 1, 2, 3 and 6 months after the month of their first order?",
+   "verified_sql": "WITH order_months AS (\n    SELECT DISTINCT c.customer_unique_id AS person,\n           date_trunc('month', o.order_purchase_timestamp)::date AS month\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n),\ncohorts AS (\n    SELECT person, min(month) AS cohort FROM order_months GROUP BY person\n),\noffsets AS (\n    SELECT c.cohort, c.person,\n           (extract(year FROM m.month) * 12 + extract(month FROM m.month))\n         - (extract(year FROM c.cohort) * 12 + extract(month FROM c.cohort)) AS month_n\n    FROM cohorts AS c\n    JOIN order_months AS m ON m.person = c.person\n)\nSELECT cohort,\n       count(DISTINCT person) AS people,\n       round(100.0 * count(DISTINCT person) FILTER (WHERE month_n = 1) / count(DISTINCT person), 2) AS m1_pct,\n       round(100.0 * count(DISTINCT person) FILTER (WHERE month_n = 2) / count(DISTINCT person), 2) AS m2_pct,\n       round(100.0 * count(DISTINCT person) FILTER (WHERE month_n = 3) / count(DISTINCT person), 2) AS m3_pct,\n       round(100.0 * count(DISTINCT person) FILTER (WHERE month_n = 6) / count(DISTINCT person), 2) AS m6_pct\nFROM offsets\nWHERE cohort >= date '2017-01-01' AND cohort < date '2018-01-01'\nGROUP BY cohort\nORDER BY cohort",
+   "sql": "WITH first_orders AS (SELECT customer_id, EXTRACT(YEAR FROM order_purchase_timestamp) AS year, EXTRACT(MONTH FROM order_purchase_timestamp) AS month FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' AND order_status = 'delivered' GROUP BY 1, 2, 3), order_months AS (SELECT customer_id, EXTRACT(YEAR FROM order_purchase_timestamp) AS year, EXTRACT(MONTH FROM order_purchase_timestamp) AS month FROM orders WHERE order_status = 'delivered'), cohort_data AS (SELECT f.customer_id, f.year AS first_year, f.month AS first_month, COUNT(DISTINCT o.year) AS total_orders, SUM(CASE WHEN o.year = f.year AND o.month = f.month + 1 THEN 1 ELSE 0 END) AS one_month, SUM(CASE WHEN o.year = f.year AND o.month = f.month + 2 THEN 1 ELSE 0 END) AS two_months, SUM(CASE WHEN o.year = f.year AND o.month = f.month + 3 THEN 1 ELSE 0 END) AS three_months, SUM(CASE WHEN o.year = f.year AND o.month = f.month + 6 THEN 1 ELSE 0 END) AS six_months FROM first_orders AS f LEFT JOIN order_months AS o ON f.customer_id = o.customer_id GROUP BY 1, 2, 3), final_data AS (SELECT customer_id, first_year, first_month, total_orders, one_month, two_months, three_months, six_months, (CAST(one_month AS DECIMAL) / total_orders) * 100 AS one_month_share, (CAST(two_months AS DECIMAL) / total_orders) * 100 AS two_months_share, (CAST(three_months AS DECIMAL) / total_orders) * 100 AS three_months_share, (CAST(six_months AS DECIMAL) / total_orders) * 100 AS six_months_share FROM cohort_data) SELECT first_month, first_year, one_month_share, two_months_share, three_months_share, six_months_share FROM final_data ORDER BY first_year, first_month",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "cut at the row limit",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 25.658,
+   "db_seconds": 0.5193,
+   "wall_seconds": 0.134,
+   "verified_db_seconds": 0.4052,
+   "prompt_hash": "08a445cf9555",
+   "rows": 20000,
+   "verified_rows": 12,
+   "columns": [
+    "first_month",
+    "first_year",
+    "one_month_share",
+    "two_months_share",
+    "three_months_share",
+    "six_months_share"
+   ],
+   "verified_columns": [
+    "cohort",
+    "people",
+    "m1_pct",
+    "m2_pct",
+    "m3_pct",
+    "m6_pct"
+   ],
+   "sample": [
+    [
+     "1",
+     "2017",
+     "0E-20",
+     "0E-20",
+     "0E-20",
+     "0E-20"
+    ],
+    [
+     "1",
+     "2017",
+     "0E-20",
+     "0E-20",
+     "0E-20",
+     "0E-20"
+    ],
+    [
+     "1",
+     "2017",
+     "0E-20",
+     "0E-20",
+     "0E-20",
+     "0E-20"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2017-01-01",
+     "764",
+     "0.39",
+     "0.26",
+     "0.13",
+     "0.52"
+    ],
+    [
+     "2017-02-01",
+     "1752",
+     "0.23",
+     "0.29",
+     "0.11",
+     "0.23"
+    ],
+    [
+     "2017-03-01",
+     "2636",
+     "0.49",
+     "0.38",
+     "0.38",
+     "0.15"
+    ]
+   ]
+  },
+  {
+   "name": "page_dwell_time_histogram",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "How long do visitors stay on a page before their next step in the same session (dwell time), in buckets from under 10 seconds to 30 minutes?",
+   "verified_sql": "WITH next_step AS (\n    SELECT event_type,\n           extract(epoch FROM\n                   lead(event_time) OVER (PARTITION BY visitor_id ORDER BY event_time, event_id)\n                   - event_time) AS seconds\n    FROM events\n)\nSELECT CASE\n           WHEN seconds < 10  THEN '1. under 10 s'\n           WHEN seconds < 30  THEN '2. 10-30 s'\n           WHEN seconds < 60  THEN '3. 30-60 s'\n           WHEN seconds < 120 THEN '4. 1-2 min'\n           WHEN seconds < 600 THEN '5. 2-10 min'\n           ELSE '6. 10-30 min'\n       END      AS dwell,\n       count(*) AS page_views,\n       round(100.0 * count(*) / sum(count(*)) OVER (), 1) AS pct\nFROM next_step\nWHERE event_type = 'page_view' AND seconds <= 30 * 60\nGROUP BY 1\nORDER BY 1",
+   "sql": "WITH session_events AS (SELECT visitor_id, event_time, event_type, ROW_NUMBER() OVER (PARTITION BY visitor_id ORDER BY event_time) AS event_order FROM events WHERE event_type IN ('page_view', 'add_to_cart', 'purchase') AND event_time >= '2018-08-01' AND event_time < '2018-09-01'), dwell_times AS (SELECT e1.visitor_id, (e2.event_time - e1.event_time) AS dwell_time FROM session_events AS e1 JOIN session_events AS e2 ON e1.visitor_id = e2.visitor_id AND e2.event_order = e1.event_order + 1) SELECT EXTRACT(EPOCH FROM dwell_time) / 60 AS dwell_minutes, COUNT(*) AS count FROM dwell_times WHERE dwell_time IS NOT NULL GROUP BY dwell_minutes ORDER BY dwell_minutes",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "409 rows, the verified answer has 6",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 10.588,
+   "db_seconds": 0.0417,
+   "wall_seconds": 0.003,
+   "verified_db_seconds": 6.3723,
+   "prompt_hash": "08a445cf9555",
+   "rows": 409,
+   "verified_rows": 6,
+   "columns": [
+    "dwell_minutes",
+    "count"
+   ],
+   "verified_columns": [
+    "dwell",
+    "page_views",
+    "pct"
+   ],
+   "sample": [
+    [
+     "0.08333333333333333333",
+     "62"
+    ],
+    [
+     "0.10000000000000000000",
+     "78"
+    ],
+    [
+     "0.11666666666666666667",
+     "73"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "1. under 10 s",
+     "142541",
+     "9.2"
+    ],
+    [
+     "2. 10-30 s",
+     "444397",
+     "28.6"
+    ],
+    [
+     "3. 30-60 s",
+     "408415",
+     "26.3"
+    ]
+   ]
+  },
+  {
+   "name": "retention_d1_d7_d30_by_monthly_cohort",
+   "folder": "042-product-metrics-active-users-retention-churn",
+   "question": "What were the day-1, day-7 and day-30 retention of each monthly signup cohort (the month of a visitor's first visit)? Count only visitors whose day N is in the data.",
+   "verified_sql": "WITH activity AS (\n    SELECT DISTINCT visitor_id, (event_time AT TIME ZONE 'America/Sao_Paulo')::date AS active_day\n    FROM events\n),\nfirst_seen AS (\n    SELECT visitor_id, min(active_day) AS first_day FROM activity GROUP BY visitor_id\n),\nper_visitor AS (\n    SELECT f.visitor_id, f.first_day,\n           bool_or(a.active_day - f.first_day = 1)  AS back_d1,\n           bool_or(a.active_day - f.first_day = 7)  AS back_d7,\n           bool_or(a.active_day - f.first_day = 30) AS back_d30\n    FROM first_seen AS f\n    JOIN activity AS a ON a.visitor_id = f.visitor_id\n    GROUP BY f.visitor_id, f.first_day\n),\ndata_end AS (\n    SELECT max(active_day) AS last_day FROM activity\n)\nSELECT date_trunc('month', p.first_day)::date AS cohort,\n       count(*)                               AS visitors,\n       round(100.0 * count(*) FILTER (WHERE back_d1)\n             / nullif(count(*) FILTER (WHERE p.first_day + 1 <= d.last_day), 0), 1)  AS d1_pct,\n       round(100.0 * count(*) FILTER (WHERE back_d7)\n             / nullif(count(*) FILTER (WHERE p.first_day + 7 <= d.last_day), 0), 1)  AS d7_pct,\n       round(100.0 * count(*) FILTER (WHERE back_d30)\n             / nullif(count(*) FILTER (WHERE p.first_day + 30 <= d.last_day), 0), 1) AS d30_pct\nFROM per_visitor AS p\nCROSS JOIN data_end AS d\nGROUP BY 1\nORDER BY 1",
+   "sql": "WITH first_visits AS (SELECT visitor_id, EXTRACT(MONTH FROM event_time) AS signup_month, EXTRACT(YEAR FROM event_time) AS signup_year, event_time AS first_event_time FROM events WHERE event_type = 'first_visit' ORDER BY event_time), cohorts AS (SELECT signup_month, signup_year, COUNT(visitor_id) AS total FROM first_visits GROUP BY signup_month, signup_year), retention AS (SELECT f.signup_month, f.signup_year, COUNT(DISTINCT f.visitor_id) AS day_1, COUNT(DISTINCT CASE WHEN e.event_time IS NOT NULL THEN f.visitor_id END) AS day_7, COUNT(DISTINCT CASE WHEN e2.event_time IS NOT NULL THEN f.visitor_id END) AS day_30 FROM first_visits AS f LEFT JOIN events AS e ON f.visitor_id = e.visitor_id AND e.event_time >= f.first_event_time + INTERVAL '1 DAY' AND e.event_time < f.first_event_time + INTERVAL '8 DAYS' LEFT JOIN events AS e2 ON f.visitor_id = e2.visitor_id AND e2.event_time >= f.first_event_time + INTERVAL '1 DAY' AND e2.event_time < f.first_event_time + INTERVAL '31 DAYS' GROUP BY f.signup_month, f.signup_year), final AS (SELECT c.signup_month, c.signup_year, c.total, COALESCE(r.day_1, 0) AS day_1, COALESCE(r.day_7, 0) AS day_7, COALESCE(r.day_30, 0) AS day_30 FROM cohorts AS c LEFT JOIN retention AS r ON c.signup_month = r.signup_month AND c.signup_year = r.signup_year) SELECT signup_month, signup_year, total, day_1, day_7, day_30, ROUND(CAST((day_1 * 100.0 / total) AS DECIMAL), 2) AS day_1_retention, ROUND(CAST((day_7 * 100.0 / total) AS DECIMAL), 2) AS day_7_retention, ROUND(CAST((day_30 * 100.0 / total) AS DECIMAL), 2) AS day_30_retention FROM final ORDER BY signup_year, signup_month",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "0 rows, the verified answer has 4",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 26.755,
+   "db_seconds": 0.3756,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 2.2836,
+   "prompt_hash": "08a445cf9555",
+   "rows": 0,
+   "verified_rows": 4,
+   "columns": [
+    "signup_month",
+    "signup_year",
+    "total",
+    "day_1",
+    "day_7",
+    "day_30",
+    "day_1_retention",
+    "day_7_retention",
+    "day_30_retention"
+   ],
+   "verified_columns": [
+    "cohort",
+    "visitors",
+    "d1_pct",
+    "d7_pct",
+    "d30_pct"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "44497",
+     "9.2",
+     "5.9",
+     "3.2"
+    ],
+    [
+     "2018-05-01",
+     "43654",
+     "8.2",
+     "5.7",
+     "3.1"
+    ],
+    [
+     "2018-06-01",
+     "42833",
+     "8.5",
+     "5.0",
+     "2.8"
+    ]
+   ]
+  },
+  {
+   "name": "events_per_month_by_step_pivot",
+   "folder": "043-funnels-and-pivots",
+   "question": "How many events of each step (page view, basket, checkout, payment) did each month have, one column per step?",
+   "verified_sql": "SELECT date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date AS month,\n       count(*) FILTER (WHERE event_type = 'page_view')   AS page_views,\n       count(*) FILTER (WHERE event_type = 'add_to_cart') AS baskets,\n       count(*) FILTER (WHERE event_type = 'checkout')    AS checkouts,\n       count(*) FILTER (WHERE event_type = 'payment')     AS payments\nFROM events\nGROUP BY 1\nORDER BY 1",
+   "sql": "SELECT EXTRACT(MONTH FROM event_time) AS month, COUNT(CASE WHEN event_type = 'page_view' THEN 1 END) AS page_view, COUNT(CASE WHEN event_type = 'basket' THEN 1 END) AS basket, COUNT(CASE WHEN event_type = 'checkout' THEN 1 END) AS checkout, COUNT(CASE WHEN event_type = 'payment' THEN 1 END) AS payment FROM events GROUP BY EXTRACT(MONTH FROM event_time) ORDER BY month",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "5 rows, the verified answer has 4",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 6.142,
+   "db_seconds": 1.9705,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 1.913,
+   "prompt_hash": "08a445cf9555",
+   "rows": 5,
+   "verified_rows": 4,
+   "columns": [
+    "month",
+    "page_view",
+    "basket",
+    "checkout",
+    "payment"
+   ],
+   "verified_columns": [
+    "month",
+    "page_views",
+    "baskets",
+    "checkouts",
+    "payments"
+   ],
+   "sample": [
+    [
+     "4",
+     "332528",
+     "0",
+     "9905",
+     "6914"
+    ],
+    [
+     "5",
+     "509347",
+     "0",
+     "11044",
+     "6513"
+    ],
+    [
+     "6",
+     "599130",
+     "0",
+     "11602",
+     "6172"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "335743",
+     "17213",
+     "9959",
+     "6939"
+    ],
+    [
+     "2018-05-01",
+     "509684",
+     "22184",
+     "11044",
+     "6516"
+    ],
+    [
+     "2018-06-01",
+     "599055",
+     "24770",
+     "11607",
+     "6167"
+    ]
+   ]
+  },
+  {
+   "name": "funnel_by_channel",
+   "folder": "043-funnels-and-pivots",
+   "question": "For each traffic channel, how many visitor-days reached each step of the funnel in order, and what were the conversions?",
+   "verified_sql": "WITH units AS (\n    SELECT visitor_id,\n           (event_time AT TIME ZONE 'America/Sao_Paulo')::date     AS shop_day,\n           channel,\n           min(event_time) FILTER (WHERE event_type = 'page_view')   AS viewed,\n           min(event_time) FILTER (WHERE event_type = 'add_to_cart') AS carted,\n           min(event_time) FILTER (WHERE event_type = 'checkout')    AS checked_out,\n           min(event_time) FILTER (WHERE event_type = 'payment')     AS paid\n    FROM events\n    GROUP BY 1, 2, 3\n),\nsteps AS (\n    SELECT channel,\n           count(viewed)                                                    AS page_view,\n           count(*) FILTER (WHERE carted > viewed)                          AS add_to_cart,\n           count(*) FILTER (WHERE checked_out > carted AND carted > viewed) AS checkout,\n           count(*) FILTER (WHERE paid > checked_out AND checked_out > carted\n                              AND carted > viewed)                          AS payment\n    FROM units\n    GROUP BY channel\n)\nSELECT channel, page_view, add_to_cart, checkout, payment,\n       round(100.0 * add_to_cart / page_view, 1) AS view_to_cart_pct,\n       round(100.0 * checkout / add_to_cart, 1)  AS cart_to_checkout_pct,\n       round(100.0 * payment / checkout, 1)      AS checkout_to_pay_pct,\n       round(100.0 * payment / page_view, 2)     AS overall_pct\nFROM steps\nORDER BY overall_pct DESC",
+   "sql": "WITH funnel_steps AS (SELECT event_type AS step, COUNT(DISTINCT visitor_id) AS visitors FROM events GROUP BY 1 ORDER BY 1), funnel_data AS (SELECT e1.step AS step_1, COUNT(DISTINCT e2.visitor_id) AS visitors_step_1, COUNT(DISTINCT e3.visitor_id) AS visitors_step_2, COUNT(DISTINCT e4.visitor_id) AS visitors_step_3, COUNT(DISTINCT e5.visitor_id) AS visitors_step_4, COUNT(DISTINCT e6.visitor_id) AS visitors_step_5 FROM funnel_steps AS e1 LEFT JOIN events AS e2 ON e1.step = 'start' AND e2.event_type = e1.step AND e2.event_time < '2018-09-01' LEFT JOIN events AS e3 ON e2.visitor_id = e3.visitor_id AND e3.event_type = 'page_view' AND e3.event_time < '2018-09-01' LEFT JOIN events AS e4 ON e3.visitor_id = e4.visitor_id AND e4.event_type = 'add_to_cart' AND e4.event_time < '2018-09-01' LEFT JOIN events AS e5 ON e4.visitor_id = e5.visitor_id AND e5.event_type = 'checkout' AND e5.event_time < '2018-09-01' LEFT JOIN events AS e6 ON e5.visitor_id = e6.visitor_id AND e6.event_type = 'purchase' AND e6.event_time < '2018-09-01' GROUP BY 1), conversions AS (SELECT step_1 AS step, (visitors_step_1 - visitors_step_2) * 100.0 / visitors_step_1 AS conversion_to_step_2, (visitors_step_2 - visitors_step_3) * 100.0 / visitors_step_2 AS conversion_to_step_3, (visitors_step_3 - visitors_step_4) * 100.0 / visitors_step_3 AS conversion_to_step_4, (visitors_step_4 - visitors_step_5) * 100.0 / visitors_step_4 AS conversion_to_step_5 FROM funnel_data) SELECT step, visitors_step_1 AS visitor_days, conversion_to_step_2, conversion_to_step_3, conversion_to_step_4, conversion_to_step_5 FROM conversions",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column \"visitors_step_1\" does not exist)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column \"visitors_step_1\" does not exist",
+    "column \"visitors_step_1\" does not exist",
+    "column \"visitors_step_1\" does not exist"
+   ],
+   "cached": true,
+   "model_seconds": 91.611,
+   "db_seconds": 0.0072,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 2.8751,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 5,
+   "columns": [],
+   "verified_columns": [
+    "channel",
+    "page_view",
+    "add_to_cart",
+    "checkout",
+    "payment",
+    "view_to_cart_pct",
+    "cart_to_checkout_pct",
+    "checkout_to_pay_pct",
+    "overall_pct"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "direct",
+     "179146",
+     "28156",
+     "14346",
+     "8488",
+     "15.7",
+     "51.0",
+     "59.2",
+     "4.74"
+    ],
+    [
+     "email",
+     "89611",
+     "13387",
+     "6827",
+     "4052",
+     "14.9",
+     "51.0",
+     "59.4",
+     "4.52"
+    ],
+    [
+     "social",
+     "69688",
+     "10330",
+     "5033",
+     "2929",
+     "14.8",
+     "48.7",
+     "58.2",
+     "4.20"
+    ]
+   ]
+  },
+  {
+   "name": "funnel_by_device",
+   "folder": "043-funnels-and-pivots",
+   "question": "For each device, how many visitor-days reached each step of the funnel in order, and what were the conversions?",
+   "verified_sql": "WITH units AS (\n    SELECT visitor_id,\n           (event_time AT TIME ZONE 'America/Sao_Paulo')::date     AS shop_day,\n           device,\n           min(event_time) FILTER (WHERE event_type = 'page_view')   AS viewed,\n           min(event_time) FILTER (WHERE event_type = 'add_to_cart') AS carted,\n           min(event_time) FILTER (WHERE event_type = 'checkout')    AS checked_out,\n           min(event_time) FILTER (WHERE event_type = 'payment')     AS paid\n    FROM events\n    GROUP BY 1, 2, 3\n),\nsteps AS (\n    SELECT device,\n           count(viewed)                                                    AS page_view,\n           count(*) FILTER (WHERE carted > viewed)                          AS add_to_cart,\n           count(*) FILTER (WHERE checked_out > carted AND carted > viewed) AS checkout,\n           count(*) FILTER (WHERE paid > checked_out AND checked_out > carted\n                              AND carted > viewed)                          AS payment\n    FROM units\n    GROUP BY device\n)\nSELECT device, page_view, add_to_cart, checkout, payment,\n       round(100.0 * add_to_cart / page_view, 1) AS view_to_cart_pct,\n       round(100.0 * checkout / add_to_cart, 1)  AS cart_to_checkout_pct,\n       round(100.0 * payment / checkout, 1)      AS checkout_to_pay_pct,\n       round(100.0 * payment / page_view, 2)     AS overall_pct\nFROM steps\nORDER BY device",
+   "sql": "WITH funnel_steps AS (SELECT event_type, COUNT(DISTINCT visitor_id) AS visitors FROM events GROUP BY event_type), funnel_sequence AS (SELECT event_type, LEAD(event_type) OVER (ORDER BY event_type) AS next_step FROM funnel_steps), funnel_counts AS (SELECT fs.event_type, fsu.visitors AS visitors, fs.visitors - COALESCE(fsu.visitors, 0) AS conversions, fsu.visitors AS next_visitors FROM funnel_sequence AS fs LEFT JOIN funnel_steps AS fsu ON fs.next_step = fsu.event_type), funnel_days AS (SELECT event_type, COUNT(DISTINCT visitor_id) AS visitor_days FROM events GROUP BY event_type), funnel_sequence_days AS (SELECT event_type, LEAD(event_type) OVER (ORDER BY event_type) AS next_step FROM funnel_days), funnel_days_counts AS (SELECT fs.event_type, fsu.visitor_days AS visitor_days, fs.visitor_days - COALESCE(fsu.visitor_days, 0) AS conversions_days, fsu.visitor_days AS next_visitor_days FROM funnel_sequence_days AS fs LEFT JOIN funnel_days AS fsu ON fs.next_step = fsu.event_type) SELECT fc.event_type, fc.conversions, fc.conversions / fc.visitors * 100 AS conversion_rate, fdc.visitor_days, fdc.conversions_days, fdc.conversions_days / fdc.visitor_days * 100 AS conversion_rate_days FROM funnel_counts AS fc JOIN funnel_days_counts AS fdc ON fc.event_type = fdc.event_type ORDER BY fc.event_type",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column fs.visitors does not exist (hint: Perhaps you meant to reference the colu)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column fs.visitors does not exist (hint: Perhaps you meant to reference the column \"fsu.visitors\".)",
+    "column fs.visitors does not exist (hint: Perhaps you meant to reference the column \"fsu.visitors\".)",
+    "column fs.visitors does not exist (hint: Perhaps you meant to reference the column \"fsu.visitors\".)"
+   ],
+   "cached": true,
+   "model_seconds": 54.407,
+   "db_seconds": 0.0068,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 3.102,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 3,
+   "columns": [],
+   "verified_columns": [
+    "device",
+    "page_view",
+    "add_to_cart",
+    "checkout",
+    "payment",
+    "view_to_cart_pct",
+    "cart_to_checkout_pct",
+    "checkout_to_pay_pct",
+    "overall_pct"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "desktop",
+     "164811",
+     "27330",
+     "13821",
+     "7951",
+     "16.6",
+     "50.6",
+     "57.5",
+     "4.82"
+    ],
+    [
+     "mobile",
+     "322615",
+     "53516",
+     "26774",
+     "15539",
+     "16.6",
+     "50.0",
+     "58.0",
+     "4.82"
+    ],
+    [
+     "tablet",
+     "37034",
+     "6042",
+     "3086",
+     "1815",
+     "16.3",
+     "51.1",
+     "58.8",
+     "4.90"
+    ]
+   ]
+  },
+  {
+   "name": "funnel_per_visitor_day_in_order",
+   "folder": "043-funnels-and-pivots",
+   "question": "How many visitor-days reached each step of the funnel in order, each step after the step before it?",
+   "verified_sql": "WITH units AS (\n    SELECT visitor_id,\n           (event_time AT TIME ZONE 'America/Sao_Paulo')::date     AS shop_day,\n           min(event_time) FILTER (WHERE event_type = 'page_view')   AS viewed,\n           min(event_time) FILTER (WHERE event_type = 'add_to_cart') AS carted,\n           min(event_time) FILTER (WHERE event_type = 'checkout')    AS checked_out,\n           min(event_time) FILTER (WHERE event_type = 'payment')     AS paid\n    FROM events\n    GROUP BY 1, 2\n)\nSELECT count(viewed)                                                    AS page_view,\n       count(*) FILTER (WHERE carted > viewed)                          AS add_to_cart,\n       count(*) FILTER (WHERE checked_out > carted AND carted > viewed) AS checkout,\n       count(*) FILTER (WHERE paid > checked_out AND checked_out > carted\n                          AND carted > viewed)                          AS payment\nFROM units",
+   "sql": "WITH funnel_steps AS (SELECT event_type, COUNT(DISTINCT visitor_id) AS visitor_count FROM events WHERE event_type IN ('order_purchase', 'order_approved', 'order_delivered_customer') GROUP BY event_type), funnel_sequence AS (SELECT 'order_purchase' AS step, visitor_count FROM funnel_steps WHERE event_type = 'order_purchase' UNION ALL SELECT 'order_approved' AS step, visitor_count FROM funnel_steps WHERE event_type = 'order_approved' UNION ALL SELECT 'order_delivered_customer' AS step, visitor_count FROM funnel_steps WHERE event_type = 'order_delivered_customer'), funnel_chain AS (SELECT fs1.step AS step1, fs2.step AS step2, fs1.visitor_count AS visitors_step1, fs2.visitor_count AS visitors_step2 FROM funnel_sequence AS fs1 JOIN funnel_sequence AS fs2 ON fs1.step = 'order_purchase' AND fs2.step = 'order_approved' AND fs1.visitor_count >= fs2.visitor_count UNION ALL SELECT fs1.step AS step1, fs2.step AS step2, fs1.visitor_count AS visitors_step1, fs2.visitor_count AS visitors_step2 FROM funnel_sequence AS fs1 JOIN funnel_sequence AS fs2 ON fs1.step = 'order_approved' AND fs2.step = 'order_delivered_customer' AND fs1.visitor_count >= fs2.visitor_count), funnel_result AS (SELECT step1 AS step, visitors_step1 AS visitor_count FROM funnel_chain WHERE step2 IS NULL UNION ALL SELECT step1 AS step, visitors_step1 - visitors_step2 AS visitor_count FROM funnel_chain WHERE step2 = 'order_approved' UNION ALL SELECT step1 AS step, visitors_step1 - visitors_step2 AS visitor_count FROM funnel_chain WHERE step2 = 'order_delivered_customer') SELECT step, visitor_count FROM funnel_result ORDER BY step",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "0 rows, the verified answer has 1",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 21.233,
+   "db_seconds": 0.4899,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 2.5951,
+   "prompt_hash": "08a445cf9555",
+   "rows": 0,
+   "verified_rows": 1,
+   "columns": [
+    "step",
+    "visitor_count"
+   ],
+   "verified_columns": [
+    "page_view",
+    "add_to_cart",
+    "checkout",
+    "payment"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "513580",
+     "86621",
+     "43619",
+     "25293"
+    ]
+   ]
+  },
+  {
+   "name": "payments_and_revenue_month_device_rollup",
+   "folder": "043-funnels-and-pivots",
+   "question": "How many payments and how much revenue did each month bring on each device, with a subtotal for each month and a grand total?",
+   "verified_sql": "WITH paid AS (\n    SELECT date_trunc('month', e.event_time AT TIME ZONE 'America/Sao_Paulo')::date AS month,\n           e.device,\n           p.paid_value\n    FROM events AS e\n    JOIN (SELECT order_id, sum(payment_value) AS paid_value\n          FROM order_payments GROUP BY order_id) AS p USING (order_id)\n    WHERE e.event_type = 'payment'\n)\nSELECT CASE WHEN GROUPING(month) = 1 THEN 'all months' ELSE month::text END AS month,\n       CASE WHEN GROUPING(device) = 1 THEN 'all devices' ELSE device END    AS device,\n       count(*)                                                             AS payments,\n       round(sum(paid_value), 2)                                            AS revenue\nFROM paid\nGROUP BY ROLLUP (month, device)\nORDER BY GROUPING(month), 1, GROUPING(device), 2",
+   "sql": "SELECT TO_CHAR(event_time, 'YYYY-MM') AS month, device, COUNT(*) AS payment_count, SUM(payment_value) AS revenue, SUM(payment_value) OVER (PARTITION BY TO_CHAR(event_time, 'YYYY-MM')) AS monthly_total, SUM(payment_value) OVER () AS grand_total FROM events JOIN order_payments ON events.order_id = order_payments.order_id WHERE event_type = 'payment' GROUP BY month, device ORDER BY month, device",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column \"order_payments.payment_value\" must appear in the GROUP BY clause or be u)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function",
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function",
+    "column \"order_payments.payment_value\" must appear in the GROUP BY clause or be used in an aggregate function"
+   ],
+   "cached": true,
+   "model_seconds": 17.02,
+   "db_seconds": 0.006,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.4642,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 17,
+   "columns": [],
+   "verified_columns": [
+    "month",
+    "device",
+    "payments",
+    "revenue"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "desktop",
+     "2170",
+     "349888.96"
+    ],
+    [
+     "2018-04-01",
+     "mobile",
+     "4284",
+     "722079.06"
+    ],
+    [
+     "2018-04-01",
+     "tablet",
+     "485",
+     "88817.46"
+    ]
+   ]
+  },
+  {
+   "name": "payments_per_month_per_device_and_total",
+   "folder": "043-funnels-and-pivots",
+   "question": "How many payments did the shop get per month, per device, and in all, in one query?",
+   "verified_sql": "SELECT date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date AS month,\n       device,\n       count(*)                                                            AS payments,\n       GROUPING(date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date,\n                device)                                                    AS grouping_bits\nFROM events\nWHERE event_type = 'payment'\nGROUP BY GROUPING SETS ((1), (device), ())\nORDER BY grouping_bits, 1, 2",
+   "sql": "SELECT TO_CHAR(event_time, 'YYYY-MM') AS month, device, COUNT(*) AS payments_per_device FROM events WHERE event_type = 'payment' GROUP BY 1, 2 UNION ALL SELECT TO_CHAR(event_time, 'YYYY-MM') AS month, 'all' AS device, COUNT(*) AS payments_per_device FROM events WHERE event_type = 'payment' GROUP BY 1 ORDER BY 1",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "20 rows, the verified answer has 8",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.965,
+   "db_seconds": 0.6791,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.3147,
+   "prompt_hash": "08a445cf9555",
+   "rows": 20,
+   "verified_rows": 8,
+   "columns": [
+    "month",
+    "device",
+    "payments_per_device"
+   ],
+   "verified_columns": [
+    "month",
+    "device",
+    "payments",
+    "grouping_bits"
+   ],
+   "sample": [
+    [
+     "2018-04",
+     "desktop",
+     "2166"
+    ],
+    [
+     "2018-04",
+     "mobile",
+     "4265"
+    ],
+    [
+     "2018-04",
+     "tablet",
+     "483"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "None",
+     "6939",
+     "1"
+    ],
+    [
+     "2018-05-01",
+     "None",
+     "6516",
+     "1"
+    ],
+    [
+     "2018-06-01",
+     "None",
+     "6167",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "visitors_per_month_and_in_all",
+   "folder": "043-funnels-and-pivots",
+   "question": "How many different visitors came in each month, and in the four months together?",
+   "verified_sql": "SELECT coalesce(date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date::text,\n                'all months')                     AS month,\n       count(DISTINCT visitor_id)                 AS visitors\nFROM events\nGROUP BY ROLLUP (date_trunc('month', event_time AT TIME ZONE 'America/Sao_Paulo')::date)\nORDER BY 1",
+   "sql": "SELECT TO_CHAR(event_time, 'YYYY-MM') AS month, COUNT(DISTINCT visitor_id) AS unique_visitors FROM events GROUP BY 1 UNION ALL SELECT 'Total', SUM(unique_visitors) FROM (SELECT TO_CHAR(event_time, 'YYYY-MM') AS month, COUNT(DISTINCT visitor_id) AS unique_visitors FROM events GROUP BY 1) AS sub",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "6 rows, the verified answer has 5",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.636,
+   "db_seconds": 13.3686,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 9.4694,
+   "prompt_hash": "08a445cf9555",
+   "rows": 6,
+   "verified_rows": 5,
+   "columns": [
+    "month",
+    "unique_visitors"
+   ],
+   "verified_columns": [
+    "month",
+    "visitors"
+   ],
+   "sample": [
+    [
+     "2018-04",
+     "44222"
+    ],
+    [
+     "2018-05",
+     "54101"
+    ],
+    [
+     "2018-06",
+     "57902"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "44497"
+    ],
+    [
+     "2018-05-01",
+     "54010"
+    ],
+    [
+     "2018-06-01",
+     "57792"
+    ]
+   ]
+  },
+  {
+   "name": "longest_streaks",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "question": "Which ten streaks of active days in a row were the longest, whose were they, and when did they start and end?",
+   "verified_sql": "WITH days AS (\n    SELECT DISTINCT visitor_id, (event_time AT TIME ZONE 'America/Sao_Paulo')::date AS d\n    FROM events\n),\nislands AS (\n    SELECT visitor_id, d, d - (row_number() OVER (PARTITION BY visitor_id ORDER BY d))::int AS island\n    FROM days\n)\nSELECT visitor_id, min(d) AS first_day, max(d) AS last_day, count(*) AS days\nFROM islands\nGROUP BY visitor_id, island\nORDER BY days DESC, first_day, visitor_id\nLIMIT 10",
+   "sql": "WITH daily_activity AS (SELECT DISTINCT ON (visitor_id) visitor_id, CAST(event_time AS DATE) AS event_date FROM events ORDER BY visitor_id, event_time), streaks AS (SELECT visitor_id, event_date, ROW_NUMBER() OVER (ORDER BY event_date) - ROW_NUMBER() OVER (PARTITION BY visitor_id ORDER BY event_date) AS grp FROM daily_activity), grouped_streaks AS (SELECT visitor_id, MIN(event_date) AS start_date, MAX(event_date) AS end_date, COUNT(*) AS streak_length FROM streaks GROUP BY visitor_id, grp ORDER BY streak_length DESC), top_streaks AS (SELECT * FROM grouped_streaks ORDER BY streak_length DESC LIMIT 10) SELECT * FROM top_streaks",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no generated column has the values of 'visitor_id'",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 9.014,
+   "db_seconds": 0.9373,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 2.0643,
+   "prompt_hash": "08a445cf9555",
+   "rows": 10,
+   "verified_rows": 10,
+   "columns": [
+    "visitor_id",
+    "start_date",
+    "end_date",
+    "streak_length"
+   ],
+   "verified_columns": [
+    "visitor_id",
+    "first_day",
+    "last_day",
+    "days"
+   ],
+   "sample": [
+    [
+     "v0090684",
+     "2018-05-05",
+     "2018-05-05",
+     "1"
+    ],
+    [
+     "334fed5abcee3aa96c13f1432703e1fd",
+     "2018-05-04",
+     "2018-05-04",
+     "1"
+    ],
+    [
+     "b067aedc3cb45dd6fbc704365059764a",
+     "2018-04-10",
+     "2018-04-10",
+     "1"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "v0091220",
+     "2018-05-23",
+     "2018-06-10",
+     "19"
+    ],
+    [
+     "v0014627",
+     "2018-06-09",
+     "2018-06-27",
+     "19"
+    ],
+    [
+     "67283a7be640fb3ce5d7df48a2dc074b",
+     "2018-04-15",
+     "2018-05-01",
+     "17"
+    ]
+   ]
+  },
+  {
+   "name": "peak_concurrent_sessions",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "question": "What was the largest number of sessions open at the same moment, and when was it first reached?",
+   "verified_sql": "WITH marked AS (\n    SELECT visitor_id, event_id, event_time,\n           CASE WHEN event_time - lag(event_time) OVER w <= interval '30 minutes'\n                THEN 0 ELSE 1 END AS is_new\n    FROM events\n    WINDOW w AS (PARTITION BY visitor_id ORDER BY event_time, event_id)\n),\nnumbered AS (\n    SELECT visitor_id, event_time,\n           sum(is_new) OVER (PARTITION BY visitor_id ORDER BY event_time, event_id) AS session_no\n    FROM marked\n),\nsessions AS (\n    SELECT min(event_time) AS started_at, max(event_time) AS ended_at\n    FROM numbered\n    GROUP BY visitor_id, session_no\n),\nchanges AS (\n    -- the event sweep: +1 when a session starts, -1 when it ends\n    SELECT started_at AS t, +1 AS change FROM sessions\n    UNION ALL\n    SELECT ended_at, -1 FROM sessions\n),\nrunning AS (\n    -- at the same moment, starts (+1) go before ends (-1): the sessions are closed intervals\n    SELECT t, sum(change) OVER (ORDER BY t, change DESC ROWS UNBOUNDED PRECEDING) AS open_sessions\n    FROM changes\n)\nSELECT t AS moment, t AT TIME ZONE 'America/Sao_Paulo' AS shop_time, open_sessions\nFROM running\nORDER BY open_sessions DESC, t\nLIMIT 1",
+   "sql": "WITH sessions AS (SELECT COUNT(DISTINCT visitor_id) AS concurrent_sessions, EXTRACT(EPOCH FROM event_time) AS timestamp FROM events WHERE event_type = 'session_start' GROUP BY 2), max_sessions AS (SELECT MAX(concurrent_sessions) AS max_sessions FROM sessions), first_reach AS (SELECT timestamp AS first_time FROM sessions WHERE concurrent_sessions = (SELECT max_sessions FROM max_sessions) ORDER BY timestamp LIMIT 1) SELECT max_sessions AS largest_sessions, first_time AS first_reached_time FROM max_sessions, first_reach LIMIT 1",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "0 rows, the verified answer has 1",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 6.722,
+   "db_seconds": 0.4754,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 9.1298,
+   "prompt_hash": "08a445cf9555",
+   "rows": 0,
+   "verified_rows": 1,
+   "columns": [
+    "largest_sessions",
+    "first_reached_time"
+   ],
+   "verified_columns": [
+    "moment",
+    "shop_time",
+    "open_sessions"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "2018-07-21 00:17:59+00:00",
+     "2018-07-20 21:17:59",
+     "68"
+    ]
+   ]
+  },
+  {
+   "name": "sessions_by_gap_10_30_60",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "question": "How many sessions are there if a new session starts after more than 10, 30 or 60 quiet minutes?",
+   "verified_sql": "WITH marked AS (\n    -- the gap to the same visitor's event before; NULL on the visitor's first event\n    SELECT event_time - lag(event_time) OVER (PARTITION BY visitor_id\n                                              ORDER BY event_time, event_id) AS gap\n    FROM events\n)\nSELECT count(*) FILTER (WHERE gap IS NULL OR gap > interval '10 minutes') AS sessions_10_min,\n       count(*) FILTER (WHERE gap IS NULL OR gap > interval '30 minutes') AS sessions_30_min,\n       count(*) FILTER (WHERE gap IS NULL OR gap > interval '60 minutes') AS sessions_60_min\nFROM marked",
+   "sql": "SELECT COUNT(*) FROM (SELECT event_id, LEAD(event_time, 1) OVER (PARTITION BY visitor_id ORDER BY event_time) - event_time AS time_diff FROM events) AS sub WHERE time_diff > INTERVAL '10 MINUTES' OR time_diff > INTERVAL '30 MINUTES' OR time_diff > INTERVAL '60 MINUTES'",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "1 columns, the verified answer has 3",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.316,
+   "db_seconds": 1.3032,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 5.5962,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 1,
+   "columns": [
+    "count"
+   ],
+   "verified_columns": [
+    "sessions_10_min",
+    "sessions_30_min",
+    "sessions_60_min"
+   ],
+   "sample": [
+    [
+     "499165"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "672287",
+     "606021",
+     "599952"
+    ]
+   ]
+  },
+  {
+   "name": "visitors_with_3_day_streak",
+   "folder": "044-sessions-streaks-and-overlaps",
+   "question": "Which visitors were active on at least three days in a row, and what was the longest streak of each?",
+   "verified_sql": "WITH days AS (\n    -- one row per visitor and active day\n    SELECT DISTINCT visitor_id, (event_time AT TIME ZONE 'America/Sao_Paulo')::date AS d\n    FROM events\n),\nislands AS (\n    -- day minus row number: the same date for every day of one streak (gaps and islands)\n    SELECT visitor_id, d, d - (row_number() OVER (PARTITION BY visitor_id ORDER BY d))::int AS island\n    FROM days\n),\nstreaks AS (\n    SELECT visitor_id, count(*) AS days FROM islands GROUP BY visitor_id, island\n)\nSELECT visitor_id, max(days) AS longest_streak\nFROM streaks\nGROUP BY visitor_id\nHAVING max(days) >= 3\nORDER BY longest_streak DESC, visitor_id",
+   "sql": "WITH event_dates AS (SELECT DISTINCT visitor_id, DATE(event_time) AS event_day FROM events), streaks AS (SELECT visitor_id, event_day, ROW_NUMBER() OVER (PARTITION BY visitor_id ORDER BY event_day) - ROW_NUMBER() OVER (PARTITION BY visitor_id, DATE(event_day) ORDER BY event_day) AS grp FROM event_dates), grouped_streaks AS (SELECT visitor_id, COUNT(*) AS streak_length FROM streaks GROUP BY visitor_id, grp) SELECT visitor_id, MAX(streak_length) AS longest_streak FROM grouped_streaks GROUP BY visitor_id HAVING COUNT(*) >= 3 ORDER BY visitor_id",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "cut at the row limit",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 7.769,
+   "db_seconds": 1.9119,
+   "wall_seconds": 0.01,
+   "verified_db_seconds": 2.1509,
+   "prompt_hash": "08a445cf9555",
+   "rows": 20000,
+   "verified_rows": 8980,
+   "columns": [
+    "visitor_id",
+    "longest_streak"
+   ],
+   "verified_columns": [
+    "visitor_id",
+    "longest_streak"
+   ],
+   "sample": [
+    [
+     "0000b849f77a49e4a4ce2b2a4ca5be3f",
+     "1"
+    ],
+    [
+     "0004bd2a26a76fe21f786e4fbd80607f",
+     "1"
+    ],
+    [
+     "000949456b182f53c18b68d6babc79c1",
+     "1"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "v0014627",
+     "19"
+    ],
+    [
+     "v0091220",
+     "19"
+    ],
+    [
+     "67283a7be640fb3ce5d7df48a2dc074b",
+     "17"
+    ]
+   ]
+  },
+  {
+   "name": "attribution_first_and_last_touch_by_channel",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "For each traffic channel, how many sales and how much money does it get when the credit goes to the visitor's first touch, and when it goes to the last touch (the visit that paid)?",
+   "verified_sql": "WITH touches AS (\n    SELECT p.order_id, f.channel AS first_touch, p.channel AS last_touch\n    FROM events AS p\n    CROSS JOIN LATERAL (\n        SELECT e.channel FROM events AS e\n        WHERE e.visitor_id = p.visitor_id\n        ORDER BY e.event_time, e.event_id\n        LIMIT 1\n    ) AS f\n    WHERE p.event_type = 'payment'\n),\nmoney AS (\n    SELECT order_id, sum(payment_value) AS revenue FROM order_payments GROUP BY order_id\n),\ncredit AS (\n    SELECT 'first' AS rule, first_touch AS channel, order_id FROM touches\n    UNION ALL\n    SELECT 'last', last_touch, order_id FROM touches\n)\nSELECT c.channel,\n       count(*) FILTER (WHERE c.rule = 'first')              AS first_touch_sales,\n       count(*) FILTER (WHERE c.rule = 'last')               AS last_touch_sales,\n       round(sum(m.revenue) FILTER (WHERE c.rule = 'first')) AS first_touch_revenue,\n       round(sum(m.revenue) FILTER (WHERE c.rule = 'last'))  AS last_touch_revenue\nFROM credit AS c\nLEFT JOIN money AS m ON m.order_id = c.order_id\nGROUP BY c.channel\nORDER BY first_touch_sales DESC",
+   "sql": "WITH first_touch AS (SELECT e.channel, SUM(op.payment_value) AS first_touch_sales FROM events AS e JOIN orders AS o ON e.visitor_id = o.customer_id JOIN order_payments AS op ON o.order_id = op.order_id WHERE e.event_type = 'page_view' AND o.order_status = 'delivered' AND e.event_time = (SELECT MIN(event_time) FROM events AS e2 WHERE e2.visitor_id = e.visitor_id) GROUP BY e.channel), last_touch AS (SELECT e.channel, SUM(op.payment_value) AS last_touch_sales FROM events AS e JOIN orders AS o ON e.visitor_id = o.customer_id JOIN order_payments AS op ON o.order_id = op.order_id WHERE e.event_type = 'page_view' AND o.order_status = 'delivered' AND e.event_time = (SELECT MAX(event_time) FROM events AS e2 WHERE e2.visitor_id = e.visitor_id AND e2.order_id = o.order_id) GROUP BY e.channel) SELECT ft.channel, ft.first_touch_sales, lt.last_touch_sales FROM first_touch AS ft LEFT JOIN last_touch AS lt ON ft.channel = lt.channel",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "0 rows, the verified answer has 5",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 13.209,
+   "db_seconds": 4.9174,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.8821,
+   "prompt_hash": "08a445cf9555",
+   "rows": 0,
+   "verified_rows": 5,
+   "columns": [
+    "channel",
+    "first_touch_sales",
+    "last_touch_sales"
+   ],
+   "verified_columns": [
+    "channel",
+    "first_touch_sales",
+    "last_touch_sales",
+    "first_touch_revenue",
+    "last_touch_revenue"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "search",
+     "9209",
+     "6132",
+     "1546754",
+     "1037035"
+    ],
+    [
+     "ads",
+     "6532",
+     "3766",
+     "1099171",
+     "632084"
+    ],
+    [
+     "social",
+     "4083",
+     "2943",
+     "675999",
+     "488529"
+    ]
+   ]
+  },
+  {
+   "name": "daily_events_with_empty_days",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "How many events and different visitors did the shop see on each of its days from 1 April to 31 July 2018, with 0 on the days without any events?",
+   "verified_sql": "WITH daily AS (\n    SELECT (event_time AT TIME ZONE 'America/Sao_Paulo')::date AS day,\n           count(*)                   AS events,\n           count(DISTINCT visitor_id) AS visitors\n    FROM events\n    GROUP BY 1\n)\nSELECT g.d::date AS day,\n       COALESCE(d.events, 0)   AS events,\n       COALESCE(d.visitors, 0) AS visitors\nFROM generate_series(timestamp '2018-04-01', timestamp '2018-07-31', interval '1 day') AS g(d)\nLEFT JOIN daily AS d ON d.day = g.d::date\nORDER BY 1",
+   "sql": "SELECT DATE_TRUNC('DAY', event_time) AS day, COUNT(*) AS total_events, COUNT(DISTINCT visitor_id) AS unique_visitors FROM events WHERE event_time >= '2018-04-01' AND event_time <= '2018-07-31' GROUP BY DATE_TRUNC('DAY', event_time) ORDER BY day",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "121 rows, the verified answer has 122",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.824,
+   "db_seconds": 4.559,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 5.0054,
+   "prompt_hash": "08a445cf9555",
+   "rows": 121,
+   "verified_rows": 122,
+   "columns": [
+    "day",
+    "total_events",
+    "unique_visitors"
+   ],
+   "verified_columns": [
+    "day",
+    "events",
+    "visitors"
+   ],
+   "sample": [
+    [
+     "2018-04-01 00:00:00+00:00",
+     "7944",
+     "1806"
+    ],
+    [
+     "2018-04-02 00:00:00+00:00",
+     "9329",
+     "2098"
+    ],
+    [
+     "2018-04-03 00:00:00+00:00",
+     "9621",
+     "2088"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-04-01",
+     "9935",
+     "2133"
+    ],
+    [
+     "2018-04-02",
+     "9356",
+     "1973"
+    ],
+    [
+     "2018-04-03",
+     "9213",
+     "1947"
+    ]
+   ]
+  },
+  {
+   "name": "daily_orders_per_state_july_2018",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "How many orders did each customer state place on each day of July 2018, with 0 where a state had none?",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, c.customer_state AS state, count(*) AS orders\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    WHERE o.order_purchase_timestamp >= '2018-07-01' AND o.order_purchase_timestamp < '2018-08-01'\n    GROUP BY 1, 2\n)\nSELECT g.d::date AS day, st.state, COALESCE(d.orders, 0) AS orders\nFROM generate_series(timestamp '2018-07-01', timestamp '2018-07-31', interval '1 day') AS g(d)\nCROSS JOIN (SELECT DISTINCT customer_state AS state FROM customers) AS st\nLEFT JOIN daily AS d ON d.day = g.d::date AND d.state = st.state\nORDER BY 1, 2",
+   "sql": "SELECT geolocation_state AS state, DATE_TRUNC('DAY', order_purchase_timestamp) AS day, COUNT(DISTINCT orders.order_id) AS order_count FROM orders JOIN customers ON orders.customer_id = customers.customer_id JOIN geolocation ON customers.customer_zip_code_prefix = geolocation.geolocation_zip_code_prefix WHERE DATE_TRUNC('DAY', order_purchase_timestamp) BETWEEN '2018-07-01' AND '2018-07-31' GROUP BY geolocation_state, DATE_TRUNC('DAY', order_purchase_timestamp) ORDER BY geolocation_state, DATE_TRUNC('DAY', order_purchase_timestamp)",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "622 rows, the verified answer has 837",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 7.723,
+   "db_seconds": 1.5628,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.056,
+   "prompt_hash": "08a445cf9555",
+   "rows": 622,
+   "verified_rows": 837,
+   "columns": [
+    "state",
+    "day",
+    "order_count"
+   ],
+   "verified_columns": [
+    "day",
+    "state",
+    "orders"
+   ],
+   "sample": [
+    [
+     "AC",
+     "2018-07-05 00:00:00",
+     "1"
+    ],
+    [
+     "AC",
+     "2018-07-13 00:00:00",
+     "1"
+    ],
+    [
+     "AC",
+     "2018-07-17 00:00:00",
+     "1"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2018-07-01",
+     "AC",
+     "0"
+    ],
+    [
+     "2018-07-01",
+     "AL",
+     "0"
+    ],
+    [
+     "2018-07-01",
+     "AM",
+     "2"
+    ]
+   ]
+  },
+  {
+   "name": "events_on_another_date_in_utc",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "How many events fall on a different date when the day is taken on the UTC clock instead of the shop's clock?",
+   "verified_sql": "SELECT count(*) FILTER (WHERE (event_time AT TIME ZONE 'UTC')::date\n                           <> (event_time AT TIME ZONE 'America/Sao_Paulo')::date) AS events_on_another_date,\n       count(*) AS events\nFROM events",
+   "sql": "SELECT COUNT(*) FROM events WHERE EXTRACT(DATE FROM event_time AT TIME ZONE 'UTC') <> EXTRACT(DATE FROM event_time AT TIME ZONE CAST(CAST('UTC' AS TEXT) AS regtimezone))",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: type \"regtimezone\" does not exist)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "unit \"date\" not recognized for type timestamp without time zone",
+    "invalid input syntax for type timestamp: \"UTC\"",
+    "type \"regtimezone\" does not exist"
+   ],
+   "cached": true,
+   "model_seconds": 7.564,
+   "db_seconds": 0.0066,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 1.1345,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 1,
+   "columns": [],
+   "verified_columns": [
+    "events_on_another_date",
+    "events"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "439240",
+     "2254178"
+    ]
+   ]
+  },
+  {
+   "name": "orders_placed_on_summer_time",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "How many Olist orders were placed while Sao Paulo was on summer time (UTC-2), and how many of them land on another UTC date if every order is shifted by a fixed 3 hours?",
+   "verified_sql": "WITH o AS (\n    SELECT order_purchase_timestamp AT TIME ZONE 'America/Sao_Paulo' AS named_zone,\n           order_purchase_timestamp + interval '3 hours'             AS fixed_offset_utc\n    FROM orders\n)\nSELECT count(*) FILTER (WHERE named_zone <> fixed_offset_utc AT TIME ZONE 'UTC') AS on_summer_time,\n       count(*) FILTER (WHERE (named_zone AT TIME ZONE 'UTC')::date <> fixed_offset_utc::date)\n                                                                              AS on_another_utc_date\nFROM o",
+   "sql": "SELECT COUNT(*) AS orders_in_sao_paulo_summer_time, SUM(CASE WHEN EXTRACT(HOUR FROM (order_purchase_timestamp + INTERVAL '3 HOURS')) < 24 THEN 1 ELSE 0 END) AS orders_shifted_to_other_utc_date FROM orders JOIN customers ON orders.customer_id = customers.customer_id JOIN geolocation ON customers.customer_zip_code_prefix = geolocation.geolocation_zip_code_prefix WHERE geolocation.geolocation_city = 'Sao Paulo' AND geolocation.geolocation_state = 'SP' AND EXTRACT(HOUR FROM order_purchase_timestamp AT TIME ZONE 'UTC-2') BETWEEN 10 AND 18",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no generated column has the values of 'on_summer_time'",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 2,
+   "repaired": true,
+   "stops": [
+    "database error",
+    ""
+   ],
+   "errors": [
+    "missing FROM-clause entry for table \"customers\""
+   ],
+   "cached": true,
+   "model_seconds": 15.067,
+   "db_seconds": 0.1664,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.0855,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 1,
+   "columns": [
+    "orders_in_sao_paulo_summer_time",
+    "orders_shifted_to_other_utc_date"
+   ],
+   "verified_columns": [
+    "on_summer_time",
+    "on_another_utc_date"
+   ],
+   "sample": [
+    [
+     "0",
+     "None"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "28953",
+     "1779"
+    ]
+   ]
+  },
+  {
+   "name": "page_views_paid_within_10_minutes",
+   "folder": "045-time-dates-and-missing-days",
+   "question": "Of all page views, how many were followed by a payment of the same visitor within ten minutes (later than the view, and at most ten minutes later)?",
+   "verified_sql": "SELECT (SELECT count(*) FROM events WHERE event_type = 'page_view') AS page_views,\n       (SELECT count(*)\n        FROM events AS v\n        WHERE v.event_type = 'page_view'\n          AND EXISTS (SELECT 1 FROM events AS p\n                      WHERE p.visitor_id = v.visitor_id\n                        AND p.event_type = 'payment'\n                        AND p.event_time >  v.event_time\n                        AND p.event_time <= v.event_time + interval '10 minutes')) AS followed_by_a_payment",
+   "sql": "SELECT COUNT(DISTINCT e1.visitor_id) FROM events AS e1 JOIN events AS e2 ON e1.visitor_id = e2.visitor_id AND e2.event_type = 'payment' AND e2.event_time >= e1.event_time AND e2.event_time - e1.event_time <= INTERVAL '10 MINUTES' WHERE e1.event_type = 'page_view'",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no generated column has the values of 'followed_by_a_payment'",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 4.711,
+   "db_seconds": 1.5304,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 1.4032,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 1,
+   "columns": [
+    "count"
+   ],
+   "verified_columns": [
+    "page_views",
+    "followed_by_a_payment"
+   ],
+   "sample": [
+    [
+     "22176"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2094359",
+     "52161"
+    ]
+   ]
+  },
+  {
+   "name": "contacts_per_interest",
+   "folder": "046-messy-data-in-sql",
+   "question": "How many contacts name each interest, after cutting the typed lists at commas, semicolons and slashes and tidying each piece?",
+   "verified_sql": "SELECT interest, count(DISTINCT c.contact_id) AS contacts\nFROM customer_contacts AS c\nCROSS JOIN unnest(regexp_split_to_array(c.interests, '[,;/]')) AS raw\nCROSS JOIN LATERAL (SELECT regexp_replace(lower(trim(raw)), '\\s+', '_', 'g') AS interest) AS t\nWHERE interest <> ''\nGROUP BY interest\nORDER BY contacts DESC, interest",
+   "sql": "SELECT COUNT(*) AS total_contacts, UNNEST(STRING_TO_ARRAY(STRING_TO_ARRAY(STRING_TO_ARRAY(interests, ';'), '/'), ',')) AS interest FROM customer_contacts GROUP BY interest",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: function string_to_array(text[], unknown) does not exist (hint: You might need t)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "function string_to_array(text[], unknown) does not exist (hint: You might need to add explicit type casts.)",
+    "function string_to_array(text[], unknown) does not exist (hint: You might need to add explicit type casts.)",
+    "function string_to_array(text[], unknown) does not exist (hint: You might need to add explicit type casts.)"
+   ],
+   "cached": true,
+   "model_seconds": 7.983,
+   "db_seconds": 0.0052,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.0523,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 64,
+   "columns": [],
+   "verified_columns": [
+    "interest",
+    "contacts"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "bed_bath_table",
+     "676"
+    ],
+    [
+     "sports_leisure",
+     "676"
+    ],
+    [
+     "health_beauty",
+     "661"
+    ]
+   ]
+  },
+  {
+   "name": "median_order_value_per_category",
+   "folder": "046-messy-data-in-sql",
+   "question": "What is the median order value in each product category, counting for each order only its items in that category?",
+   "verified_sql": "WITH order_category AS (\n    SELECT coalesce(t.product_category_name_english, p.product_category_name, '(none)')\n               AS category,\n           i.order_id,\n           sum(i.price) AS order_value\n    FROM order_items AS i\n    JOIN products AS p ON p.product_id = i.product_id\n    LEFT JOIN category_translation AS t ON t.product_category_name = p.product_category_name\n    GROUP BY 1, 2\n)\nSELECT category,\n       count(*) AS orders,\n       round(percentile_cont(0.5) WITHIN GROUP (ORDER BY order_value)::numeric, 2) AS median,\n       round(avg(order_value), 2) AS average\nFROM order_category\nGROUP BY category\nORDER BY orders DESC, category",
+   "sql": "WITH category_order_values AS (SELECT ct.product_category_name, o.order_id, SUM(oi.price) AS total_order_value FROM orders AS o JOIN order_items AS oi ON o.order_id = oi.order_id JOIN products AS p ON oi.product_id = p.product_id JOIN category_translation AS ct ON p.product_category_name = ct.product_category_name GROUP BY ct.product_category_name, o.order_id), category_order_values_filtered AS (SELECT product_category_name, total_order_value FROM category_order_values WHERE total_order_value > 0) SELECT product_category_name, PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY total_order_value) AS median_order_value FROM category_order_values_filtered GROUP BY product_category_name",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "71 rows, the verified answer has 74",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 2,
+   "repaired": true,
+   "stops": [
+    "database error",
+    ""
+   ],
+   "errors": [
+    "missing FROM-clause entry for table \"c\""
+   ],
+   "cached": true,
+   "model_seconds": 16.871,
+   "db_seconds": 0.6499,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.567,
+   "prompt_hash": "08a445cf9555",
+   "rows": 71,
+   "verified_rows": 74,
+   "columns": [
+    "product_category_name",
+    "median_order_value"
+   ],
+   "verified_columns": [
+    "category",
+    "orders",
+    "median",
+    "average"
+   ],
+   "sample": [
+    [
+     "agro_industria_e_comercio",
+     "344.9"
+    ],
+    [
+     "alimentos",
+     "56.97"
+    ],
+    [
+     "alimentos_bebidas",
+     "40.8"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "bed_bath_table",
+     "9417",
+     "88.00",
+     "110.12"
+    ],
+    [
+     "health_beauty",
+     "8836",
+     "84.99",
+     "142.45"
+    ],
+    [
+     "sports_leisure",
+     "7720",
+     "89.90",
+     "127.99"
+    ]
+   ]
+  },
+  {
+   "name": "newsletter_subscribers_per_device",
+   "folder": "046-messy-data-in-sql",
+   "question": "Per device in the profile, how many contacts want the newsletter, reading both true and the text \"yes\" as a yes?",
+   "verified_sql": "SELECT profile ->> 'device' AS device,\n       count(*) AS contacts,\n       count(*) FILTER (WHERE profile -> 'newsletter' IN ('true', '\"yes\"')) AS want_newsletter\nFROM customer_contacts\nGROUP BY 1\nORDER BY contacts DESC",
+   "sql": "SELECT device, COUNT(*) AS count FROM customer_contacts WHERE profile @> '{",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (check: the query could not be parsed: Error tokenizing 'S count FROM customer_contacts )",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "check",
+    "check",
+    "check"
+   ],
+   "errors": [
+    "the query could not be parsed: Error tokenizing 'S count FROM customer_contacts WHERE profile @> ''",
+    "the query could not be parsed: Error tokenizing 'S count FROM customer_contacts WHERE profile @> ''",
+    "the query could not be parsed: Error tokenizing 'S count FROM customer_contacts WHERE profile @> ''"
+   ],
+   "cached": true,
+   "model_seconds": 4.185,
+   "db_seconds": 0.0,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.0101,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 3,
+   "columns": [],
+   "verified_columns": [
+    "device",
+    "contacts",
+    "want_newsletter"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "mobile",
+     "3149",
+     "1259"
+    ],
+    [
+     "desktop",
+     "1509",
+     "645"
+    ],
+    [
+     "tablet",
+     "342",
+     "146"
+    ]
+   ]
+  },
+  {
+   "name": "people_you_may_know",
+   "folder": "046-messy-data-in-sql",
+   "question": "For each contact with friends, who is the one person they are not friends with yet who shares the most mutual friends with them (the smallest id among equals)?",
+   "verified_sql": "WITH edges AS (\n    SELECT c.contact_id AS person, friend\n    FROM customer_contacts AS c\n    CROSS JOIN unnest(c.friends) AS friend\n),\ncandidates AS (\n    SELECT a.person, b.person AS other, count(*) AS mutual_friends\n    FROM edges AS a\n    JOIN edges AS b ON b.friend = a.friend AND b.person <> a.person\n    WHERE NOT EXISTS (SELECT 1 FROM edges AS e WHERE e.person = a.person AND e.friend = b.person)\n    GROUP BY 1, 2\n)\nSELECT DISTINCT ON (person) person, other, mutual_friends\nFROM candidates\nORDER BY person, mutual_friends DESC, other",
+   "sql": "WITH friend_counts AS (SELECT contact_id, friends, JSONB_OBJECT_KEYS(CAST(friends AS JSONB)) AS friend_id FROM customer_contacts WHERE friends IS NOT NULL AND JSONB_ARRAY_LENGTH(friends) > 0), mutual_friends AS (SELECT f1.contact_id, f1.friend_id, COUNT(*) AS mutual_count FROM friend_counts AS f1 JOIN friend_counts AS f2 ON f1.friend_id = f2.contact_id AND f1.contact_id = f2.friend_id GROUP BY f1.contact_id, f1.friend_id), max_mutual AS (SELECT contact_id, friend_id, mutual_count, ROW_NUMBER() OVER (PARTITION BY contact_id ORDER BY mutual_count DESC, friend_id) AS rn FROM mutual_friends), result AS (SELECT contact_id, friend_id FROM max_mutual WHERE rn = 1) SELECT contact_id, friend_id FROM result",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: cannot cast type integer[] to jsonb)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "function jsonb_object_keys(integer[]) does not exist (hint: You might need to add explicit type casts.)",
+    "function jsonb_object_keys(integer[]) does not exist (hint: You might need to add explicit type casts.)",
+    "cannot cast type integer[] to jsonb"
+   ],
+   "cached": true,
+   "model_seconds": 30.897,
+   "db_seconds": 0.0062,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.1898,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 4488,
+   "columns": [],
+   "verified_columns": [
+    "person",
+    "other",
+    "mutual_friends"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "1",
+     "415",
+     "1"
+    ],
+    [
+     "2",
+     "2372",
+     "2"
+    ],
+    [
+     "3",
+     "106",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "price_outliers_per_category",
+   "folder": "046-messy-data-in-sql",
+   "question": "In each category, how many items cost more than the category's own upper Tukey fence?",
+   "verified_sql": "WITH items AS (\n    SELECT coalesce(t.product_category_name_english, p.product_category_name, '(none)')\n               AS category,\n           i.price\n    FROM order_items AS i\n    JOIN products AS p ON p.product_id = i.product_id\n    LEFT JOIN category_translation AS t ON t.product_category_name = p.product_category_name\n),\nfences AS (\n    SELECT category,\n           percentile_cont(0.75) WITHIN GROUP (ORDER BY price)\n           + 1.5 * (percentile_cont(0.75) WITHIN GROUP (ORDER BY price)\n                    - percentile_cont(0.25) WITHIN GROUP (ORDER BY price)) AS upper_fence\n    FROM items\n    GROUP BY category\n)\nSELECT f.category,\n       round(f.upper_fence::numeric, 2) AS upper_fence,\n       count(*) FILTER (WHERE i.price > f.upper_fence) AS outliers,\n       count(*) AS items\nFROM items AS i\nJOIN fences AS f ON f.category = i.category\nGROUP BY f.category, f.upper_fence\nORDER BY outliers DESC, f.category",
+   "sql": "WITH category_fences AS (SELECT product_category_name, PERCENTILE_CONT(0.75) WITHIN GROUP (ORDER BY price) AS q3, PERCENTILE_CONT(0.25) WITHIN GROUP (ORDER BY price) AS q1 FROM order_items JOIN products ON order_items.product_id = products.product_id GROUP BY product_category_name), fences AS (SELECT product_category_name, q1, q3, (q3 - q1) * 1.5 AS iqr FROM category_fences), upper_fences AS (SELECT product_category_name, q3 + iqr AS upper_fence FROM fences), counts AS (SELECT product_category_name, COUNT(*) AS count FROM order_items JOIN products ON order_items.product_id = products.product_id WHERE price > (SELECT upper_fence FROM upper_fences AS u WHERE u.product_category_name = order_items.product_category_name) GROUP BY product_category_name) SELECT product_category_name, count FROM counts",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no result (database error: column order_items.product_category_name does not exist)",
+   "matched": "",
+   "pairs": [],
+   "ran": false,
+   "tries": 3,
+   "repaired": false,
+   "stops": [
+    "database error",
+    "database error",
+    "database error"
+   ],
+   "errors": [
+    "column \"upper_fence\" does not exist",
+    "column \"upper_fence\" does not exist",
+    "column order_items.product_category_name does not exist"
+   ],
+   "cached": true,
+   "model_seconds": 32.25,
+   "db_seconds": 0.0072,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.3797,
+   "prompt_hash": "08a445cf9555",
+   "rows": null,
+   "verified_rows": 74,
+   "columns": [],
+   "verified_columns": [
+    "category",
+    "upper_fence",
+    "outliers",
+    "items"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "health_beauty",
+     "264.77",
+     "1174",
+     "9670"
+    ],
+    [
+     "telephony",
+     "89.52",
+     "789",
+     "4545"
+    ],
+    [
+     "furniture_decor",
+     "189.90",
+     "712",
+     "8334"
+    ]
+   ]
+  },
+  {
+   "name": "share_of_contacts_who_bought_an_interest",
+   "folder": "046-messy-data-in-sql",
+   "question": "Of the contacts who named interests, how many named at least one category they really bought?",
+   "verified_sql": "WITH bought AS (\n    SELECT DISTINCT cu.customer_unique_id AS person, t.product_category_name_english AS category\n    FROM customers AS cu\n    JOIN orders AS o ON o.customer_id = cu.customer_id\n    JOIN order_items AS i ON i.order_id = o.order_id\n    JOIN products AS p ON p.product_id = i.product_id\n    JOIN category_translation AS t ON t.product_category_name = p.product_category_name\n),\nnamed AS (\n    SELECT DISTINCT c.contact_id, c.person,\n           regexp_replace(lower(trim(raw)), '\\s+', '_', 'g') AS interest\n    FROM customer_contacts AS c\n    CROSS JOIN unnest(regexp_split_to_array(c.interests, '[,;/]')) AS raw\n    WHERE trim(raw) <> ''\n)\nSELECT count(DISTINCT n.contact_id) AS contacts_with_interests,\n       count(DISTINCT n.contact_id) FILTER (WHERE b.person IS NOT NULL) AS named_one_they_bought\nFROM named AS n\nLEFT JOIN bought AS b ON b.person = n.person AND b.category = n.interest",
+   "sql": "SELECT COUNT(DISTINCT contact_id) FROM customer_contacts WHERE interests IS NOT NULL AND CAST(contact_id AS TEXT) IN (SELECT DISTINCT visitor_id FROM events WHERE event_type = 'purchase')",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "no generated column has the values of 'named_one_they_bought'",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 2,
+   "repaired": true,
+   "stops": [
+    "database error",
+    ""
+   ],
+   "errors": [
+    "operator does not exist: integer = text (hint: You might need to add explicit type casts.)"
+   ],
+   "cached": true,
+   "model_seconds": 5.003,
+   "db_seconds": 0.4899,
+   "wall_seconds": 0.001,
+   "verified_db_seconds": 0.4821,
+   "prompt_hash": "08a445cf9555",
+   "rows": 1,
+   "verified_rows": 1,
+   "columns": [
+    "count"
+   ],
+   "verified_columns": [
+    "contacts_with_interests",
+    "named_one_they_bought"
+   ],
+   "sample": [
+    [
+     "0"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "4504",
+     "2881"
+    ]
+   ]
+  },
+  {
+   "name": "revenue_vs_usual_weekday",
+   "folder": "047-why-did-the-number-drop",
+   "question": "For each day, how did revenue compare with the median of the same weekday in the four weeks before? The change is unknown when none of those four days had a sale.",
+   "verified_sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n),\nwith_usual AS (\n    -- A correlated subquery: a median cannot be a window function in PostgreSQL.\n    SELECT d.day,\n           d.revenue,\n           (SELECT percentile_cont(0.5) WITHIN GROUP (ORDER BY p.revenue)\n            FROM daily AS p\n            WHERE p.day IN (d.day - 7, d.day - 14, d.day - 21, d.day - 28))::numeric AS usual\n    FROM daily AS d\n)\nSELECT day,\n       to_char(day, 'Dy') AS weekday,\n       revenue,\n       round(usual, 2) AS usual_median,\n       round(100 * (revenue - usual) / NULLIF(usual, 0), 1) AS change_pct\nFROM with_usual\nORDER BY day",
+   "sql": "WITH daily_revenue AS (SELECT DATE(order_purchase_timestamp) AS order_date, SUM(payment_value) AS revenue FROM orders JOIN order_payments ON orders.order_id = order_payments.order_id GROUP BY 1), weekly_median AS (SELECT DATE_PART('week', order_date) AS week_number, EXTRACT(DOW FROM order_date) AS weekday, PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY revenue) AS median_revenue FROM daily_revenue GROUP BY 1, 2), daily_comparison AS (SELECT d.order_date, d.revenue, wm.median_revenue FROM daily_revenue AS d JOIN weekly_median AS wm ON DATE_PART('week', d.order_date) = wm.week_number AND EXTRACT(DOW FROM d.order_date) = wm.weekday) SELECT order_date, revenue, median_revenue, (revenue - median_revenue) AS revenue_change FROM daily_comparison",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "633 rows, the verified answer has 616",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 10.685,
+   "db_seconds": 0.1048,
+   "wall_seconds": 0.002,
+   "verified_db_seconds": 0.3856,
+   "prompt_hash": "08a445cf9555",
+   "rows": 633,
+   "verified_rows": 616,
+   "columns": [
+    "order_date",
+    "revenue",
+    "median_revenue",
+    "revenue_change"
+   ],
+   "verified_columns": [
+    "day",
+    "weekday",
+    "revenue",
+    "usual_median",
+    "change_pct"
+   ],
+   "sample": [
+    [
+     "2017-06-13",
+     "16894.89",
+     "31828.66",
+     "-14933.77"
+    ],
+    [
+     "2017-09-06",
+     "28821.83",
+     "28821.83",
+     "0.0"
+    ],
+    [
+     "2016-09-04",
+     "136.23",
+     "15543.505",
+     "-15407.275"
+    ]
+   ],
+   "verified_sample": [
+    [
+     "2016-09-04",
+     "Sun",
+     "72.89",
+     "None",
+     "None"
+    ],
+    [
+     "2016-09-05",
+     "Mon",
+     "59.50",
+     "None",
+     "None"
+    ],
+    [
+     "2016-09-15",
+     "Thu",
+     "134.97",
+     "None",
+     "None"
+    ]
+   ]
+  },
+  {
+   "name": "busiest_week_per_state_2018",
+   "folder": "048-review-the-sql-round",
+   "question": "For every customer state, on which day of 1 January to 31 July 2018 was the seven-day moving average of orders highest, and what was it? Every order counts, days without orders count as zero, the seven days may reach back into December 2017, and every tied day is shown.",
+   "verified_sql": "WITH spine AS (\n    SELECT g.d::date AS day\n    FROM generate_series(timestamp '2017-12-26', timestamp '2018-07-31', interval '1 day') AS g(d)\n),\nstates AS (\n    SELECT DISTINCT customer_state AS state FROM customers\n),\ndaily AS (\n    SELECT c.customer_state AS state,\n           o.order_purchase_timestamp::date AS day,\n           count(*) AS orders\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    WHERE o.order_purchase_timestamp >= timestamp '2017-12-26'\n      AND o.order_purchase_timestamp <  timestamp '2018-08-01'\n    GROUP BY 1, 2\n),\ngrid AS (\n    SELECT s.state, sp.day, COALESCE(d.orders, 0) AS orders\n    FROM states AS s\n    CROSS JOIN spine AS sp\n    LEFT JOIN daily AS d ON d.state = s.state AND d.day = sp.day\n),\nmoving AS (\n    SELECT state, day,\n           sum(orders) OVER (PARTITION BY state ORDER BY day\n                             ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) / 7.0 AS avg7\n    FROM grid\n),\nranked AS (\n    SELECT state, day, avg7,\n           rank() OVER (PARTITION BY state ORDER BY avg7 DESC) AS place\n    FROM moving\n    WHERE day >= date '2018-01-01'\n)\nSELECT state, day, round(avg7, 2) AS avg_orders_7d\nFROM ranked\nWHERE place = 1\nORDER BY state, day",
+   "sql": "WITH daily_orders AS (SELECT DATE(order_purchase_timestamp) AS order_date, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2017-12-01' AND order_purchase_timestamp <= '2018-07-31' GROUP BY DATE(order_purchase_timestamp)), moving_avg AS (SELECT order_date, AVG(order_count) OVER (ORDER BY order_date ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS seven_day_avg FROM daily_orders), max_avg AS (SELECT MAX(seven_day_avg) AS max_avg FROM moving_avg), result AS (SELECT order_date, seven_day_avg FROM moving_avg, max_avg WHERE seven_day_avg = max_avg ORDER BY seven_day_avg DESC) SELECT customers.customer_state, result.order_date, result.seven_day_avg FROM result JOIN customers ON customers.customer_id = (SELECT customer_id FROM orders WHERE order_purchase_timestamp = result.order_date ORDER BY order_id DESC LIMIT 1) GROUP BY customers.customer_state, result.order_date, result.seven_day_avg ORDER BY customers.customer_state",
+   "strict": false,
+   "lenient": false,
+   "exact": false,
+   "reason": "0 rows, the verified answer has 43",
+   "matched": "",
+   "pairs": [],
+   "ran": true,
+   "tries": 1,
+   "repaired": false,
+   "stops": [
+    ""
+   ],
+   "errors": [],
+   "cached": true,
+   "model_seconds": 12.595,
+   "db_seconds": 0.0722,
+   "wall_seconds": 0.0,
+   "verified_db_seconds": 0.1509,
+   "prompt_hash": "08a445cf9555",
+   "rows": 0,
+   "verified_rows": 43,
+   "columns": [
+    "customer_state",
+    "order_date",
+    "seven_day_avg"
+   ],
+   "verified_columns": [
+    "state",
+    "day",
+    "avg_orders_7d"
+   ],
+   "sample": [],
+   "verified_sample": [
+    [
+     "AC",
+     "2018-01-14",
+     "0.57"
+    ],
+    [
+     "AC",
+     "2018-01-15",
+     "0.57"
+    ],
+    [
+     "AC",
+     "2018-01-16",
+     "0.57"
+    ]
+   ]
+  }
+ ]
+}

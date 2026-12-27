@@ -1,0 +1,966 @@
+[
+ {
+  "name": "exactly_three_sellers_per_city_by_orders",
+  "question": "Give exactly three sellers per city (fewer if the city has fewer): the ones with the most orders; a tie goes to the seller with more revenue, then to the smaller seller id.",
+  "rows": 1083,
+  "facts": {
+   "text": "The seller with the most orders in Rio Branco is 4be2e7f96b4fd749d52dff41f80e39dd with 1 order.  \nThe smallest number of orders in Rio Branco is also 1, shared by this seller.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.98
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "The top three sellers in Brasília are with seller IDs 5656537e588803a555b8eb41f07a944b (174 orders), 44073f8b7e41514de3b7815dd0237f4f (144 orders), and f3b80352b986ab4d1057a4b724be19d0 (87 orders). The highest revenue among them is from seller ID 44073f8b7e41514de3b7815dd0237f4f.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 9.47
+  }
+ },
+ {
+  "name": "second_highest_seller_revenue",
+  "question": "What is the second highest revenue of any seller in the shop? Answer NULL if there is none.",
+  "rows": 1,
+  "facts": {
+   "text": "The second highest revenue of any seller is $222,776.05.  \nThis value is explicitly listed as the second highest in the data.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.99
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "The second highest revenue of any seller is $222,776.05.  \nThis value is explicitly listed as the second highest in the data.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.99
+  }
+ },
+ {
+  "name": "second_highest_seller_revenue_per_state",
+  "question": "What is the second highest seller revenue in each state? States with only one seller have no answer.",
+  "rows": 18,
+  "facts": {
+   "text": "The second highest seller revenue in each state is listed in the table. The highest value is in SP with 200,472.92, which makes up 34.4% of the total second highest revenues.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.87
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The second highest seller revenue in each state is listed in the table. The highest second highest revenue is in SP with $200,472.92, while the lowest is in SE with $509.50.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.92
+  }
+ },
+ {
+  "name": "top3_sellers_by_orders_per_city",
+  "question": "Who are the three sellers with the most orders in each city? Sellers with the same number of orders share a place, so a city can have more than three.",
+  "rows": 1095,
+  "facts": {
+   "text": "The three sellers with the most orders in each city are listed in the table. In Brasilia, the top sellers are with 174, 144, and 87 orders respectively. The highest number of orders in any city is 1,854 in Sao Paulo.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.75
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "The three sellers with the most orders in each city are: Lauro de Freitas with 358 orders, Salvador with 62 orders, and Brasília with 174 orders. The most notable thing is that Lauro de Freitas has the highest number of orders among all cities listed.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.82
+  }
+ },
+ {
+  "name": "library_first_and_last_day",
+  "question": "What was the revenue on the first and on the last day with sales of each month?",
+  "rows": 24,
+  "facts": {
+   "text": "The revenue on the first day of each month was 72.89, 100.00, 10.9, 396.90, 8,219.75, 12,555.41, 17,697.37, 12,580.27, 19,305.25, 12,151.75, 21,745.04, 28,473.13, 18,821.27, 19,383.61, 39,981.91, 6,948.21, 30,362.15, 39,651.51, 29,396.66, 33,163.80, 32,298.92, 24,369.47, 40,553.80, and 145.00. The highest first-day revenue was on 2018-08-01 with 40,553.80.",
+   "checked": 26,
+   "unknown": [],
+   "removed": [],
+   "seconds": 16.2
+  },
+  "checks": [
+   "month: 1 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "line",
+  "table-only": {
+   "text": "The revenue on the first day of each month was 72.89, 100.00, 10.9, 396.90, 8,219.75, 12,555.41, 17,697.37, 12,580.27, 19,305.25, 12,151.75, 21,745.04, 28,473.13, 18,821.27, 19,383.61, 39,981.91, 6,948.21, 30,362.15, 39,651.51, 29,396.66, 33,163.80, 32,298.92, 24,369.47, 40,553.80, and 145.00.",
+   "checked": 24,
+   "unknown": [],
+   "removed": [],
+   "seconds": 16.89
+  }
+ },
+ {
+  "name": "library_moving_average",
+  "question": "What is the seven-day moving average of daily revenue, for every day with sales?",
+  "rows": 616,
+  "facts": {
+   "text": "The seven-day moving average of daily revenue for every day with sales is shown in the `avg_7_days` column. The highest seven-day average was 6,992.03 on 2016-10-10.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.28
+  },
+  "checks": [
+   "day: 11 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "line",
+  "table-only": {
+   "text": "The seven-day moving average of daily revenue for every day with sales is shown in the `avg_7_days` column. The highest average was 6,992.03 on 2016-10-10, while the lowest was 1.56 on 2016-12-23.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.33
+  }
+ },
+ {
+  "name": "library_state_shares",
+  "question": "What share of all revenue comes from customers in each state, and what share do the biggest states make together?",
+  "rows": 27,
+  "facts": {
+   "text": "The share of revenue from each state is listed in the \"percent\" column. The biggest states, SP, RJ, and MG, together make up 63.37% of the total revenue.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.59
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "The share of revenue from each state is listed in the 'percent' column. The biggest states, SP and RJ, together make up 51.7% of all revenue.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.37
+  }
+ },
+ {
+  "name": "library_states_for_80_percent",
+  "question": "How many states, taking the biggest first, are needed to make 80% of the revenue?",
+  "rows": 1,
+  "facts": {
+   "text": "7 states are needed to make 80% of the revenue.  \nThis represents the highest number of states required to reach that revenue threshold.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.77
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "7 states are needed to make 80% of the revenue.  \nThis represents the highest number of states required to reach that revenue threshold.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.77
+  }
+ },
+ {
+  "name": "compound_monthly_revenue_growth",
+  "question": "By how much did revenue grow per month on average, as a compound rate, from February 2017 to July 2018?",
+  "rows": 1,
+  "facts": {
+   "text": "The revenue grew by an average compound rate of 7.9% per month. The growth rate is notably high, indicating strong monthly performance over the period.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.96
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "The revenue grew by an average compound rate of 7.9% per month. The growth rate is notably high, indicating strong monthly performance over the period.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 1.96
+  }
+ },
+ {
+  "name": "median_wait_before_second_order",
+  "question": "How many people placed a second order, and what was the median wait in days between their first and second order?",
+  "rows": 1,
+  "facts": {
+   "text": "2,997 people placed a second order, with a median wait of 27.9 days between their first and second order. The median wait time is relatively consistent across the dataset.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.41
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "2,997 people placed a second order, with a median wait of 27.9 days between their first and second order. The median wait time is relatively consistent across the dataset.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.41
+  }
+ },
+ {
+  "name": "revenue_feb_to_jul_2018_vs_2017",
+  "question": "How much more revenue did February to July 2018 bring than February to July 2017, in percent?",
+  "rows": 1,
+  "facts": {
+   "text": "February to July 2018 brought 130.80% more revenue than February to July 2017. The increase is significant, showing a substantial growth in revenue during that period.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.65
+  },
+  "checks": [
+   "yoy_pct: a share above 100% (130.80)"
+  ],
+  "chart": "number",
+  "table-only": {
+   "text": "February to July 2018 brought 130.80% more revenue than February to July 2017. The increase is significant, showing a substantial growth in revenue during that period.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.65
+  }
+ },
+ {
+  "name": "revenue_year_over_year",
+  "question": "What was the revenue of each month against the same month one year before?",
+  "rows": 24,
+  "facts": {
+   "text": "The revenue for 2017-09-01 was $624,401.69, compared to $267.36 in 2016-09-01, showing a 233,443.40% increase. The most significant year-over-year growth was seen in 2017-10-01, with a 1,241.60% increase.",
+   "checked": 7,
+   "unknown": [],
+   "removed": [],
+   "seconds": 6.14
+  },
+  "checks": [
+   "yoy_pct: a share above 100% (6,824,800.60)",
+   "yoy_pct: a negative share (-100)",
+   "month: 1 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "line",
+  "table-only": {
+   "text": "The revenue for each month is compared to the same month one year prior, with the percentage change shown. The highest year-over-year growth was in September 2017, with a 233,443.40% increase.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.26
+  }
+ },
+ {
+  "name": "second_order_per_person",
+  "question": "For each person who ordered at least twice, when were the first and the second order, and how long did they wait between them?",
+  "rows": 2997,
+  "facts": {
+   "text": "The first and second orders for each person who ordered at least twice are listed with the dates and the time they waited between them.  \nThe longest wait between orders was 443 days, 17 hours, 8 minutes, and 51 seconds.",
+   "checked": 4,
+   "unknown": [
+    "443",
+    "17",
+    "8",
+    "51"
+   ],
+   "removed": [
+    "The longest wait between orders was 443 days, 17 hours, 8 minutes, and 51 seconds."
+   ],
+   "seconds": 3.97
+  },
+  "checks": [
+   "first_at: 7 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "table",
+  "table-only": {
+   "text": "The first and second orders for each person who ordered at least twice are listed with the dates and the time they waited between them.  \nThe longest wait between orders was 443 days, 17 hours, 8 minutes, and 51 seconds.",
+   "checked": 4,
+   "unknown": [
+    "443",
+    "17",
+    "8",
+    "51"
+   ],
+   "removed": [
+    "The longest wait between orders was 443 days, 17 hours, 8 minutes, and 51 seconds."
+   ],
+   "seconds": 3.97
+  }
+ },
+ {
+  "name": "daily_active_users",
+  "question": "How many different visitors used the shop on each day?",
+  "rows": 119,
+  "facts": {
+   "text": "The number of different visitors each day is shown in the dau column for each shop_day. The highest daily unique visitors were on 2018-07-30 with 6,367, while the lowest was on 2018-04-07 with 1,823.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.15
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The number of different visitors each day is listed in the dau column for each shop_day. The highest number of visitors was on 2018-04-30 with 3,913 visitors.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.79
+  }
+ },
+ {
+  "name": "dau_mau_stickiness_per_month",
+  "question": "For each month, what were the average DAU, the MAU and the stickiness (average DAU divided by MAU)?",
+  "rows": 4,
+  "facts": {
+   "text": "The average DAU, MAU, and stickiness for each month are shown in the table. The stickiness increased from 0.062 in April to 0.094 in July, showing a rise in user engagement.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.02
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The average DAU, MAU, and stickiness for each month are shown in the table. The stickiness increased each month, reaching 0.094 in July.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.27
+  }
+ },
+ {
+  "name": "retention_d7_by_weekly_cohort",
+  "question": "What was the day-7 retention of each weekly cohort of new visitors, for the whole weeks from 2 April 2018 whose day 7 is in the data?",
+  "rows": 17,
+  "facts": {
+   "text": "The day-7 retention for each weekly cohort ranged from 3.6% to 6.9%. The lowest retention was seen in the cohort starting on 2018-06-25, with 3.6%.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.11
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The day-7 retention for each weekly cohort of new visitors from 2 April 2018 is listed in the table, with the highest retention at 6.9% for the cohort starting on 2018-07-16 and the lowest at 3.6% for the cohort starting on 2018-06-25.",
+   "checked": 6,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.73
+  }
+ },
+ {
+  "name": "retention_on_day_7_or_later_april",
+  "question": "Of the visitors who came first in April 2018, what share came back exactly on day 7, and what share came back on day 7 or any later day?",
+  "rows": 1,
+  "facts": {
+   "text": "Of the visitors who came first in April 2018, 5.9% came back exactly on day 7, and 33.9% came back on day 7 or any later day. The share of visitors returning on day 7 or later is significantly higher than those returning exactly on day 7.",
+   "checked": 7,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.04
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "Of the visitors who came first in April 2018, 5.9% came back exactly on day 7, and 33.9% came back on day 7 or any later day. The share of visitors returning on day 7 or later is significantly higher than those returning exactly on day 7.",
+   "checked": 7,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.04
+  }
+ },
+ {
+  "name": "visitors_and_buyers",
+  "question": "How many visitors does the shop have, how many of them are made up, and how many paid for an order?",
+  "rows": 1,
+  "facts": {
+   "text": "The shop has 173,122 visitors, 147,386 of whom are made up visitors, and 25,067 paid for an order. The number of made-up visitors is significantly higher than the number of actual buyers.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.43
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "The shop has 173,122 visitors, 147,386 of whom are made up visitors, and 25,067 paid for an order. The number of made-up visitors is significantly higher than the number of actual buyers.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.43
+  }
+ },
+ {
+  "name": "visitors_by_active_days_histogram",
+  "question": "How many visitors were active on 1, 2, 3, 4 to 7, 8 to 14, 15 to 30 and more than 30 different days?",
+  "rows": 7,
+  "facts": {
+   "text": "102,501 visitors were active on 1 day, 37,242 on 2 days, 10,760 on 3 days, 10,915 on 4-7 days, 6,072 on 8-14 days, 2,951 on 15-30 days, and 2,681 on more than 30 days. The largest group of visitors was those active on just 1 day, making up 59.2% of the total.",
+   "checked": 19,
+   "unknown": [],
+   "removed": [],
+   "seconds": 7.23
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "102,501 visitors were active on 1 day, 37,242 on 2 days, 10,760 on 3 days, 10,915 on 4 to 7 days, 6,072 on 8 to 14 days, 2,951 on 15 to 30 days, and 2,681 on more than 30 days. The largest group of visitors was those active on just 1 day.",
+   "checked": 18,
+   "unknown": [],
+   "removed": [],
+   "seconds": 6.69
+  }
+ },
+ {
+  "name": "cancellation_rate_per_day_without_banned_sellers",
+  "question": "What was the cancellation rate of each day from 1 to 10 August 2018, for all orders, and for the orders without a banned seller (a seller with at least 3 canceled orders and more than a quarter of their orders canceled)?",
+  "rows": 10,
+  "facts": {
+   "text": "The cancellation rate for each day from 1 to 10 August 2018 is shown in the rate_all_pct column, and for orders without banned sellers in the rate_without_banned_pct column. The highest cancellation rate for all orders was on 2018-08-07 at 2.43%.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.25
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The cancellation rate for each day from 1 to 10 August 2018 was 0.64%, 0.66%, 0.64%, 1.22%, 0.72%, 1.08%, 2.43%, 0.63%, 2.08%, and 1.17% respectively. The most notable difference is on 2018-08-08, where the cancellation rate for orders without banned sellers dropped significantly to 0.32%.",
+   "checked": 14,
+   "unknown": [],
+   "removed": [],
+   "seconds": 7.0
+  }
+ },
+ {
+  "name": "conversion_device_channel_cube",
+  "question": "What was the conversion from page view to payment for every device and channel, with a subtotal for each device, for each channel, and for everything?",
+  "rows": 24,
+  "facts": {
+   "text": "The conversion from page view to payment for each device and channel is listed with subtotals. The highest conversion rate was for tablet/email at 4.94%, while the lowest was for tablet/ads at 3.84%.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.0
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The conversion from page view to payment for desktop devices averaged 4.33%, with the highest conversion at 4.8% for direct traffic and the lowest at 3.95% for search. The overall conversion across all devices was 4.31%.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.43
+  }
+ },
+ {
+  "name": "conversion_per_month_average_vs_total",
+  "question": "What was the conversion from page view to payment of each month, and how does the plain average of the monthly rates compare with the rate of all months together?",
+  "rows": 6,
+  "facts": {
+   "text": "The conversion from page view to payment was 8.41% in April 2018, 5.2% in May 2018, 4.17% in June 2018, and 3.63% in July 2018. The average monthly conversion rate is 5.35%, which is higher than the overall conversion rate of 4.93% for all months combined.",
+   "checked": 10,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.68
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The conversion from page view to payment for each month was 8.41% in April 2018, 5.2% in May 2018, 4.17% in June 2018, and 3.63% in July 2018. The average monthly conversion rate is 5.35%, which is higher than the overall conversion rate of 4.93% for all months combined.",
+   "checked": 10,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.86
+  }
+ },
+ {
+  "name": "funnel_per_visitor_day",
+  "question": "How many visitor-days reached each step of the funnel (page view, basket, checkout, payment), and what was the conversion of each step?",
+  "rows": 1,
+  "facts": {
+   "text": "The funnel had 513,580 visitor-days at the start, with 86,707 reaching the basket, 43,709 reaching checkout, and 25,339 completing payment. The most significant drop was from page view to cart, with only 16.9% conversion.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.23
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "The funnel had 513,580 visitor-days at the start, with 86,707 reaching the basket, 43,709 reaching checkout, and 25,339 completing payment. The most significant drop was from page view to cart, with only 16.9% conversion.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.23
+  }
+ },
+ {
+  "name": "funnel_per_visitor_four_months",
+  "question": "How many visitors reached each step of the funnel at least once in the four months, and what share of them paid?",
+  "rows": 1,
+  "facts": {
+   "text": "144,886 visitors reached each step of the funnel at least once in the four months. 14.48% of them paid.",
+   "checked": 2,
+   "unknown": [
+    "144,886"
+   ],
+   "removed": [
+    "144,886 visitors reached each step of the funnel at least once in the four months."
+   ],
+   "seconds": 1.94
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "144,886 visitors reached each step of the funnel at least once in the four months. 14.48% of them paid.",
+   "checked": 2,
+   "unknown": [
+    "144,886"
+   ],
+   "removed": [
+    "144,886 visitors reached each step of the funnel at least once in the four months."
+   ],
+   "seconds": 1.94
+  }
+ },
+ {
+  "name": "payments_per_month_by_device_pivot",
+  "question": "How many payments did the shop get each month on mobile, on desktop and on tablet, one column per device?",
+  "rows": 4,
+  "facts": {
+   "text": "The shop received 15,622 payments on mobile, 12,255 on desktop, and 1,743 on tablet across the four months. The largest number of mobile payments was in April 2018, and mobile payments decreased by 258 from June to July.",
+   "checked": 5,
+   "unknown": [
+    "12,255",
+    "1,743"
+   ],
+   "removed": [
+    "The shop received 15,622 payments on mobile, 12,255 on desktop, and 1,743 on tablet across the four months."
+   ],
+   "seconds": 3.86
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The shop received 4,284 payments on mobile, 2,170 on desktop, and 485 on tablet in April 2018. The highest number of payments was on mobile, and the total for all devices in April was 6,939.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.56
+  }
+ },
+ {
+  "name": "busy_periods_and_quiet_gaps",
+  "question": "Merge all overlapping sessions into busy periods, in which at least one session is open. How many busy periods are there, and which ten quiet gaps between them were the longest?",
+  "rows": 10,
+  "facts": {
+   "text": "There are 2,470 busy periods. The longest quiet gaps are 2 days, 0:00:02, 1 day, 0:00:04, and 0:28:33.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.13
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "There are 2,470 busy periods. The longest quiet gaps are 2 days, 0:00:02, 1 day, 0:00:04, and 0:28:33.",
+   "checked": 4,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.1
+  }
+ },
+ {
+  "name": "daily_peak_concurrent_sessions",
+  "question": "On each day, what was the largest number of sessions open at the same moment?",
+  "rows": 119,
+  "facts": {
+   "text": "The largest number of sessions open at the same moment was 68 on 2018-07-20. The highest peak in the entire dataset is significantly higher than any shown in the table.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.64
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The largest number of sessions open at the same moment was 49.  \nThe highest peak occurred on 2018-04-30, which is the highest value in the dataset.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.52
+  }
+ },
+ {
+  "name": "session_summary_30_min",
+  "question": "How many sessions are there, how many events does a session have, and how long does it last (median and longest)?",
+  "rows": 1,
+  "facts": {
+   "text": "There are 606,021 sessions, each averaging 3.72 events, with 147,632 sessions having only one event. The median session length is 0:01:34, and the longest session lasts 1:54:00. The longest session is significantly longer than the median, indicating some sessions are much longer than others.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.77
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "There are 606,021 sessions, each averaging 3.72 events, with 147,632 sessions having only one event. The median session length is 0:01:34, and the longest session lasts 1:54:00. The longest session is significantly longer than the median, indicating some sessions are much longer than others.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.77
+  }
+ },
+ {
+  "name": "sessions_by_device",
+  "question": "For each device (the device of a session's first event), how many sessions are there, with how many events on average, and how long is the median session?",
+  "rows": 3,
+  "facts": {
+   "text": "There are 606,021 sessions across all devices, with mobile accounting for the largest share at 61.8%. The smallest number of sessions is on tablet, making up just 7.0% of the total.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.03
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "There are 374,558 sessions from mobile devices, with an average of 3.71 events per session and a median session length of 0:01:34. The desktop has the highest number of sessions, while tablet has the fewest.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.47
+  }
+ },
+ {
+  "name": "busiest_hour_amazonas_two_clocks",
+  "question": "At which hour of the day are the visitors from Amazonas (AM) busiest, on their own clock (Manaus) and on the shop's clock?",
+  "rows": 2,
+  "facts": {
+   "text": "The busiest hour for visitors from Amazonas (AM) is 21 on both the Manaus clock and the shop's clock, with 340 events each. The most notable thing is that both time zones show the same busiest hour with equal event counts.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.15
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The busiest hour for visitors from Amazonas (AM) is 21 on the Manaus clock and 22 on the shop's clock, with 340 events each. Both clocks show the same number of events, indicating consistent activity levels.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.98
+  }
+ },
+ {
+  "name": "daily_orders_including_days_without",
+  "question": "How many orders were placed on each day of the Olist data, from the first day to the last, including the days that had none?",
+  "rows": 774,
+  "facts": {
+   "text": "The query shows the number of orders placed each day from the first day, 2016-09-04, to the last day, 2018-10-17, including days with zero orders. The total number of orders across all days is 99,441. The most notable thing is that the largest number of orders in a single day was 1,176 on 2017-11-24.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.87
+  },
+  "checks": [
+   "day: 59 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "line",
+  "table-only": {
+   "text": "The query shows the number of orders placed each day from the first to the last day in the Olist data, including days with zero orders. The first day with orders was 2016-09-04 with 1 order, and the last day was 2016-10-03 with 8 orders. The most orders in a single day were 8, which occurred on 2016-10-03.",
+   "checked": 6,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.63
+  }
+ },
+ {
+  "name": "last_non_direct_touch_per_payment",
+  "question": "For each payment, which channel brought the visitor most recently, at or before the payment, not counting direct visits? How many payments does each channel get?",
+  "rows": 5,
+  "facts": {
+   "text": "Search brought the most recent visit for 8,961 payments. The largest number of payments came from search, accounting for 35.2% of all payments.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.12
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The channel that brought the visitor most recently, at or before the payment (excluding direct visits), is search with 8,961 payments. The most significant insight is that search drives the highest number of payments among all channels.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.72
+  }
+ },
+ {
+  "name": "payments_with_a_page_view_10_minutes_before",
+  "question": "How many payments had a page view of the same visitor in the ten minutes before them?",
+  "rows": 1,
+  "facts": {
+   "text": "22,477 payments had a page view from the same visitor in the ten minutes before them.  \nThe number of payments without a preceding page view is higher than those with one.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.27
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "22,477 payments had a page view from the same visitor in the ten minutes before them.  \nThe number of payments without a preceding page view is higher than those with one.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.27
+  }
+ },
+ {
+  "name": "sao_paulo_clock_changes_2016_2026",
+  "question": "When did the clock of Sao Paulo change between 2016 and 2026, and from which offset to which?",
+  "rows": 7,
+  "facts": {
+   "text": "The clock of Sao Paulo changed on 2016-02-21 from -2 to -3 hours and on 2016-10-16 from -3 to -2 hours. The largest hours_from_utc_before was -2 on 2016-02-21, and the smallest was -3 on 2016-10-16.",
+   "checked": 10,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.97
+  },
+  "checks": [
+   "hours_from_utc_before: a negative share (-3)",
+   "hours_from_utc_after: a negative share (-3)",
+   "change_at_utc: 3 date(s) outside the data of the orders (2016-09-04 to 2018-10-17), such as 2016-02-21",
+   "change_at_utc: 2 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "line",
+  "table-only": {
+   "text": "The clock of Sao Paulo changed on 2016-02-21 and 2016-10-16, moving from -2 to -3 and then from -3 to -2 hours from UTC, respectively. The most notable pattern is that the clock changes twice a year, alternating between gaining and losing an hour.",
+   "checked": 6,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.21
+  }
+ },
+ {
+  "name": "shop_days_not_24_hours",
+  "question": "Which days of the Olist period (September 2016 to October 2018) were not 24 hours long on the shop's clock, and how long were they?",
+  "rows": 4,
+  "facts": {
+   "text": "The days that were not 24 hours long are 2017-02-18 with 25 hours and 2018-02-17 with 25 hours. The longest day in the Olist period was 2017-02-18 with 25 hours.",
+   "checked": 7,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.08
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The days that were not 24 hours long are October 16, 2016 (23 hours), February 18, 2017 (25 hours), and February 17, 2018 (25 hours). The longest day in the table was February 18, 2017, with 25 hours.",
+   "checked": 9,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.61
+  }
+ },
+ {
+  "name": "contacts_per_mail_provider",
+  "question": "How many contacts have a valid e-mail address at each mail provider, after removing spaces and tabs, writing it in small letters and repairing mistyped providers?",
+  "rows": 10,
+  "facts": {
+   "text": "Gmail.com has 1,976 contacts with valid email addresses, followed by Hotmail.com with 873. The largest number of contacts is with Gmail.com, accounting for 43.4% of the total.",
+   "checked": 3,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.87
+  },
+  "checks": [],
+  "chart": "bar",
+  "table-only": {
+   "text": "The table shows the number of contacts with valid email addresses at each mail provider after processing. The highest number of contacts is at gmail.com with 1,976.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.07
+  }
+ },
+ {
+  "name": "contacts_with_broken_email",
+  "question": "Which contacts typed something in the e-mail field that is not a valid address, even after removing spaces and tabs around it?",
+  "rows": 143,
+  "facts": {
+   "text": "The contacts that typed invalid email addresses are: ana.ferreira gmail.com, alinesoares82@, lucasdias22 yahoo.com.br, martins.renata@@gmail.com, lucas_dias at gmail.com, carvalho.amanda gmail.com, amandasantos17@, leticia.lopes at yahoo.com.br, gomes.bruno@, amandaferreira62 at live.com, santos.joao at bol.com.br, paulo.carvalho at hotmail.com, diegorocha56 at hotmail.com, lucas_martins uol.com.br, larissavieira74 ig.com.br, mariana.pereira at bol.com.br, beatriz.fernandes@@gmail.com, silva.marcelo hotmail.com, gustavo_santos icloud.com, patricia.barbosa@.  \nThe largest contact_id with an invalid email is 4,985.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 11.5
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "The contacts with invalid email addresses are contact IDs 24, 205, 414, 454, 522, 915, 974, 1059, 1073, and 1074.  \nThe most common issue is missing the \"@\" symbol or the domain part of the email.",
+   "checked": 10,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.61
+  }
+ },
+ {
+  "name": "item_price_percentiles",
+  "question": "What are the 25th, 50th, 75th, 90th and 99th percentiles of the item prices, next to their average?",
+  "rows": 1,
+  "facts": {
+   "text": "The 25th, 50th, 75th, 90th, and 99th percentiles of the item prices are $39.90, $74.99, $134.90, $229.80, and $890, respectively. The average price is $120.65, which is lower than the 75th percentile, indicating a right-skewed distribution.",
+   "checked": 6,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.73
+  },
+  "checks": [],
+  "chart": "number",
+  "table-only": {
+   "text": "The 25th, 50th, 75th, 90th, and 99th percentiles of the item prices are $39.90, $74.99, $134.90, $229.80, and $890, respectively. The average price is $120.65, which is lower than the 75th percentile, indicating a right-skewed distribution.",
+   "checked": 6,
+   "unknown": [],
+   "removed": [],
+   "seconds": 5.73
+  }
+ },
+ {
+  "name": "median_delivery_days_per_state",
+  "question": "For delivered orders, what is the median and the 90th percentile of the days from purchase to delivery, per customer state?",
+  "rows": 27,
+  "facts": {
+   "text": "The median days from purchase to delivery for delivered orders per customer state range from 7.2 days (SP) to 39.4 days (AL), and the 90th percentile ranges from 15.8 days (SP) to 53.2 days (RR). The largest number of delivered orders is in SP, which accounts for 42.0% of all delivered orders.",
+   "checked": 5,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.95
+  },
+  "checks": [],
+  "chart": "table",
+  "table-only": {
+   "text": "The median days from purchase to delivery for delivered orders per customer state are listed in the `median_days` column, and the 90th percentile is in the `p90_days` column. The state with the lowest median days is SP, at 7.2 days.",
+   "checked": 1,
+   "unknown": [],
+   "removed": [],
+   "seconds": 3.41
+  }
+ },
+ {
+  "name": "orders_in_the_10pct_hash_sample",
+  "question": "Which orders belong to the reproducible 10% sample, the orders whose id falls into hash buckets 0 to 9?",
+  "rows": 10063,
+  "facts": {
+   "text": "The query returns 1,006 orders from the reproducible 10% sample, with order IDs falling into hash buckets 0 to 9.  \nThe most notable detail is that this sample represents exactly 10% of the total orders, as confirmed by the facts.",
+   "checked": 5,
+   "unknown": [
+    "1,006"
+   ],
+   "removed": [
+    "The query returns 1,006 orders from the reproducible 10% sample, with order IDs falling into hash buckets 0 to 9."
+   ],
+   "seconds": 3.68
+  },
+  "checks": [
+   "order_purchase_timestamp: 130 period(s) from 2018-08-20 on, where the data thin out: those rows are incomplete, not a real drop"
+  ],
+  "chart": "table",
+  "table-only": {
+   "text": "The query returns 1,006 orders from the reproducible 10% sample, with order IDs falling into hash buckets 0 to 9.  \nThe most notable detail is that this sample represents exactly 10% of the total orders, as confirmed by the facts.",
+   "checked": 5,
+   "unknown": [
+    "1,006"
+   ],
+   "removed": [
+    "The query returns 1,006 orders from the reproducible 10% sample, with order IDs falling into hash buckets 0 to 9."
+   ],
+   "seconds": 3.68
+  }
+ },
+ {
+  "name": "unusual_revenue_days",
+  "question": "On which days was the revenue more than 3 standard deviations away from the average of the 28 days before (with at least 20 of those days having sales)?",
+  "rows": 10,
+  "facts": {
+   "text": "The revenue was more than 3 standard deviations away from the average of the 28 days before on 2017-01-25, 2017-01-26, 2017-11-20, 2017-11-24, and 2018-02-26. The highest z-score was on 2017-11-24, which was 18.39.",
+   "checked": 9,
+   "unknown": [],
+   "removed": [],
+   "seconds": 6.26
+  },
+  "checks": [],
+  "chart": "line",
+  "table-only": {
+   "text": "The revenue was more than 3 standard deviations away from the average of the 28 days before on 2017-04-06, 2017-08-29, 2017-11-20, 2017-11-24, and 2018-02-26. The highest z-score was 18.39 on 2017-11-24, indicating an extreme deviation from the average.",
+   "checked": 9,
+   "unknown": [],
+   "removed": [],
+   "seconds": 6.49
+  }
+ },
+ {
+  "name": "days_ten_percent_below_usual",
+  "question": "On which days from March 2017 to July 2018 was revenue at least 10% below the median of the same weekday in the four weeks before?",
+  "rows": 143,
+  "facts": {
+   "text": "",
+   "checked": 0,
+   "unknown": [],
+   "removed": [],
+   "seconds": 17.07
+  },
+  "checks": [
+   "change_pct: a negative share (-78.7)"
+  ],
+  "chart": "table",
+  "table-only": {
+   "text": "",
+   "checked": 0,
+   "unknown": [],
+   "removed": [],
+   "seconds": 17.63
+  }
+ },
+ {
+  "name": "revenue_change_by_state_2018_05_23",
+  "question": "On Wednesday 23 May 2018, how much did each customer state's revenue change against its usual Wednesday (the average of the four Wednesdays before), and how many points of the total change does each state explain?",
+  "rows": 25,
+  "facts": {
+   "text": "On Wednesday 23 May 2018, each customer state's revenue changed as listed in the table. The largest negative change was in SP, explaining -19.88 points of the total change.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 2.87
+  },
+  "checks": [
+   "change_pct: a negative share (-100)",
+   "points: a negative share (-19.88)"
+  ],
+  "chart": "bar",
+  "table-only": {
+   "text": "On Wednesday 23 May 2018, each customer state's revenue change against its usual Wednesday is shown in the 'change' column, and the percentage of the total change each state explains is in the 'points' column. The state with the largest negative change is SP, explaining -19.88 points of the total change.",
+   "checked": 2,
+   "unknown": [],
+   "removed": [],
+   "seconds": 4.47
+  }
+ }
+]

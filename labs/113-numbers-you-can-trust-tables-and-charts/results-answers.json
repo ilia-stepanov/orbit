@@ -1,0 +1,935 @@
+[
+ {
+  "id": "c01",
+  "label": "clear",
+  "question": "How many orders were placed in August 2018?",
+  "status": "answered",
+  "sql": "SELECT COUNT(DISTINCT order_id) FROM orders WHERE CAST(order_purchase_timestamp AS DATE) BETWEEN '2018-08-01' AND '2018-08-31'",
+  "rows": 1,
+  "checks": [
+   "warn: 12 of the period's 31 days lie from 2018-08-20 on, where the data thin out (orders fall from 256 on 20 August 2018 to 14 on the 29th): those days are incomplete"
+  ],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "6,512 orders were placed in August 2018. This is the total number of orders for the entire month.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 1.78,
+   "sql": 3.44,
+   "explain": 1.76
+  }
+ },
+ {
+  "id": "c02",
+  "label": "clear",
+  "question": "What was the revenue of each quarter of 2017?",
+  "status": "answered",
+  "sql": "SELECT CAST(DATE_TRUNC('QUARTER', order_purchase_timestamp) AS DATE) AS quarter_start, SUM(price) AS revenue FROM orders JOIN order_items ON orders.order_id = order_items.order_id WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY 1 ORDER BY 1",
+  "rows": 4,
+  "checks": [],
+  "facts": 9,
+  "chart": "line",
+  "explanation": "The revenue for each quarter of 2017 was: January-March: $741,960.19, April-June: $1,299,036.97, July-September: $1,696,404.85, and October-December: $2,418,404.97. The highest revenue was in the last quarter, October-December, which accounted for 39.3% of the total revenue.",
+  "unknown": [],
+  "removed": [],
+  "checked": 6,
+  "seconds": {
+   "clarify": 1.75,
+   "sql": 6.67,
+   "explain": 6.33
+  }
+ },
+ {
+  "id": "c03",
+  "label": "clear",
+  "question": "Which 5 sellers had the most revenue in 2018?",
+  "status": "answered",
+  "sql": "SELECT seller_id, SUM(price) AS total_revenue FROM order_items JOIN orders ON order_items.order_id = orders.order_id WHERE order_purchase_timestamp >= '2018-01-01' AND order_purchase_timestamp < '2019-01-01' GROUP BY seller_id ORDER BY total_revenue DESC LIMIT 5",
+  "rows": 5,
+  "checks": [
+   "warn: 59 of the period's 290 days lie from 2018-08-20 on, where the data thin out (orders fall from 256 on 20 August 2018 to 14 on the 29th): those days are incomplete"
+  ],
+  "facts": 5,
+  "chart": "bar",
+  "explanation": "The five sellers with the most revenue in 2018 are: 4869f7a5dfa277a7dca6462dcf3b52b2 with $138,414.60, 955fee9216a65b617aa5c0531780ce60 with $117,340.86, 7d13fca15225358621be4086e1eb0964 with $113,628.97, 1025f0e2d44d7041d6cf58b6550e0bfa with $105,196.71, and fa1c13f2614d7b5c4749cbc52fecda94 with $95,013.42. The top seller, 4869f7a5dfa277a7dca6462dcf3b52b2, contributed 24.3% of the total revenue for the year.",
+  "unknown": [],
+  "removed": [],
+  "checked": 7,
+  "seconds": {
+   "clarify": 1.76,
+   "sql": 6.97,
+   "explain": 15.52
+  }
+ },
+ {
+  "id": "c04",
+  "label": "clear",
+  "question": "What was the revenue last month?",
+  "status": "check first",
+  "sql": "SELECT SUM(price) AS revenue FROM order_items JOIN orders ON order_items.order_id = orders.order_id WHERE CAST(orders.order_purchase_timestamp AS DATE) >= CAST('2018-07-01' AS DATE) AND CAST(orders.order_purchase_timestamp AS DATE) < CAST('2018-08-01' AS DATE)",
+  "rows": 1,
+  "checks": [
+   "stop: the question's 'last month' is 2018-08-01 to 2018-08-31, but the query used 2018-07-01 to 2018-07-31"
+  ],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 1.76,
+   "sql": 6.06
+  }
+ },
+ {
+  "id": "c05",
+  "label": "clear",
+  "question": "How many different customers placed an order in 2017?",
+  "status": "answered",
+  "sql": "SELECT COUNT(DISTINCT customers.customer_unique_id) FROM orders JOIN customers ON orders.customer_id = customers.customer_id WHERE orders.order_purchase_timestamp >= '2017-01-01' AND orders.order_purchase_timestamp < '2018-01-01'",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "43,713 different customers placed an order in 2017. This is the total number of unique customers who made purchases during the entire year.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 2.13,
+   "sql": 4.32,
+   "explain": 2.12
+  }
+ },
+ {
+  "id": "c06",
+  "label": "clear",
+  "question": "What share of orders were canceled?",
+  "status": "answered",
+  "sql": "SELECT (COUNT(DISTINCT CASE WHEN order_status = 'canceled' THEN order_id END) * 100.0 / COUNT(DISTINCT order_id)) AS canceled_orders_share FROM orders",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "(No explanation: its numbers did not match the table.)",
+  "unknown": [
+   "62.85%"
+  ],
+  "removed": [
+   "62.85% of orders were canceled."
+  ],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 3.65,
+   "explain": 1.37
+  }
+ },
+ {
+  "id": "c07",
+  "label": "clear",
+  "question": "Which states have the most customers?",
+  "status": "answered",
+  "sql": "SELECT customer_state, COUNT(DISTINCT customer_unique_id) AS customer_count FROM customers GROUP BY customer_state ORDER BY customer_count DESC",
+  "rows": 27,
+  "checks": [],
+  "facts": 2,
+  "chart": "table",
+  "explanation": "SP has the most customers with 40,302. The largest customer count is in SP, which is significantly higher than the next states.",
+  "unknown": [],
+  "removed": [],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 3.24,
+   "explain": 1.93
+  }
+ },
+ {
+  "id": "c08",
+  "label": "clear",
+  "question": "What is the average review score per product category, for categories with at least 100 reviews?",
+  "status": "answered",
+  "sql": "SELECT ct.product_category_name_english, AVG(orw.review_score) AS average_review_score FROM order_reviews AS orw JOIN orders AS o ON orw.order_id = o.order_id JOIN order_items AS oi ON o.order_id = oi.order_id JOIN products AS p ON oi.product_id = p.product_id JOIN category_translation AS ct ON p.product_category_name = ct.product_category_name GROUP BY ct.product_category_name_english HAVING COUNT(orw.review_id) >= 100",
+  "rows": 52,
+  "checks": [],
+  "facts": 2,
+  "chart": "table",
+  "explanation": "The average review score per product category, for categories with at least 100 reviews, ranges from 3.4932 to 4.4463. The highest score is for books_general_interest with 4.4463.",
+  "unknown": [],
+  "removed": [],
+  "checked": 4,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 7.75,
+   "explain": 3.27
+  }
+ },
+ {
+  "id": "c09",
+  "label": "clear",
+  "question": "How many orders were paid with a boleto?",
+  "status": "answered",
+  "sql": "SELECT COUNT(DISTINCT order_payments.order_id) FROM order_payments WHERE payment_type = 'boleto'",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "19,784 orders were paid with a boleto. This is the total number of boleto payments recorded in the database.",
+  "unknown": [],
+  "removed": [],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 2.91,
+   "explain": 1.83
+  }
+ },
+ {
+  "id": "c10",
+  "label": "clear",
+  "question": "What were the 10 best-selling product categories by items sold?",
+  "status": "answered",
+  "sql": "SELECT ct.product_category_name_english, COUNT(DISTINCT oi.order_item_id) AS items_sold FROM order_items AS oi JOIN products AS p ON oi.product_id = p.product_id JOIN category_translation AS ct ON p.product_category_name = ct.product_category_name WHERE ct.product_category_name_english IS NOT NULL GROUP BY ct.product_category_name_english ORDER BY items_sold DESC LIMIT 10",
+  "rows": 10,
+  "checks": [],
+  "facts": 2,
+  "chart": "bar",
+  "explanation": "The 10 best-selling product categories by items sold are health_beauty (21), auto (20), computers_accessories (20), garden_tools (15), furniture_decor (15), telephony (14), baby (12), housewares (12), watches_gifts (12), and bed_bath_table (11). The highest-selling category is health_beauty with 21 items sold.",
+  "unknown": [],
+  "removed": [],
+  "checked": 12,
+  "seconds": {
+   "clarify": 2.42,
+   "sql": 6.66,
+   "explain": 5.38
+  }
+ },
+ {
+  "id": "c11",
+  "label": "clear",
+  "question": "How many visitors were active each day in May 2018?",
+  "status": "answered",
+  "sql": "SELECT CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) AS day, COUNT(DISTINCT visitor_id) AS active_visitors FROM events WHERE CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) BETWEEN '2018-05-01' AND '2018-05-31' GROUP BY 1 ORDER BY 1",
+  "rows": 30,
+  "checks": [],
+  "facts": 2,
+  "chart": "line",
+  "explanation": "There were 3,902 active visitors on May 1, 2018, and the numbers varied each day. The highest number of active visitors was on May 21, 2018, with 4,825.",
+  "unknown": [],
+  "removed": [],
+  "checked": 4,
+  "seconds": {
+   "clarify": 2.4,
+   "sql": 6.43,
+   "explain": 3.41
+  }
+ },
+ {
+  "id": "c12",
+  "label": "clear",
+  "question": "What was the conversion from add_to_cart to checkout in June 2018?",
+  "status": "answered",
+  "sql": "WITH funnel AS (SELECT COUNT(DISTINCT CASE WHEN event_type = 'add_to_cart' THEN visitor_id END) AS add_to_cart, COUNT(DISTINCT CASE WHEN event_type = 'checkout' THEN visitor_id END) AS checkout FROM events WHERE CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) BETWEEN '2018-06-01' AND '2018-06-30' AND event_type IN ('add_to_cart', 'checkout')) SELECT ROUND(CAST(checkout * 100.0 / add_to_cart AS DECIMAL), 2) AS conversion_rate FROM funnel",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "The conversion rate from add_to_cart to checkout in June 2018 was 58.33%. The rate is shown for the entire period of June 2018.",
+  "unknown": [],
+  "removed": [],
+  "checked": 3,
+  "seconds": {
+   "clarify": 2.13,
+   "sql": 9.61,
+   "explain": 2.41
+  }
+ },
+ {
+  "id": "c13",
+  "label": "clear",
+  "question": "How many sessions did visitors have in April 2018?",
+  "status": "answered",
+  "sql": "WITH sessions AS (SELECT visitor_id, event_time, LEAD(event_time, 1) OVER (PARTITION BY visitor_id ORDER BY event_time) AS next_event_time FROM events WHERE CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) BETWEEN '2018-04-01' AND '2018-04-30'), session_count AS (SELECT visitor_id, COUNT(*) AS session_count FROM sessions WHERE next_event_time - event_time > INTERVAL '29 MINUTES' OR next_event_time IS NULL GROUP BY visitor_id) SELECT SUM(session_count) AS total_sessions FROM session_count",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "Visitors had 97,908 sessions in April 2018. The number of sessions is provided directly in the table.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 10.76,
+   "explain": 1.89
+  }
+ },
+ {
+  "id": "c14",
+  "label": "clear",
+  "question": "What was the average delivery time in days in 2018?",
+  "status": "answered",
+  "sql": "SELECT CAST(EXTRACT(EPOCH FROM (AVG(CAST((order_delivered_customer_date - order_purchase_timestamp) AS INTERVAL))) / 86400) AS DECIMAL(10, 2)) FROM orders WHERE order_purchase_timestamp >= '2018-01-01' AND order_purchase_timestamp < '2019-01-01' AND order_status = 'delivered' AND order_delivered_customer_date IS NOT NULL",
+  "rows": 1,
+  "checks": [
+   "warn: 59 of the period's 290 days lie from 2018-08-20 on, where the data thin out (orders fall from 256 on 20 August 2018 to 14 on the 29th): those days are incomplete"
+  ],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "The average delivery time in days in 2018 was 12.14 days. The delivery time was consistent throughout the year, with no significant changes noted.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 1.82,
+   "sql": 6.39,
+   "explain": 2.17
+  }
+ },
+ {
+  "id": "c15",
+  "label": "clear",
+  "question": "Which city has the most sellers?",
+  "status": "answered",
+  "sql": "SELECT sellers.seller_city, COUNT(*) AS seller_count FROM sellers GROUP BY sellers.seller_city ORDER BY seller_count DESC LIMIT 1",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "Sao Paulo has the most sellers with 694. The city with the highest number of sellers is Sao Paulo.",
+  "unknown": [],
+  "removed": [],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.91,
+   "sql": 3.36,
+   "explain": 1.54
+  }
+ },
+ {
+  "id": "c16",
+  "label": "clear",
+  "question": "How much freight did customers pay in total in 2017?",
+  "status": "no answer",
+  "sql": "SELECT SUM(freight_value) AS total_freight_paid FROM order_items WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01'",
+  "rows": 0,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 1.72,
+   "sql": 12.74
+  }
+ },
+ {
+  "id": "c17",
+  "label": "clear",
+  "question": "How many orders were canceled each month in 2017?",
+  "status": "answered",
+  "sql": "SELECT CAST(DATE_TRUNC('MONTH', order_purchase_timestamp) AS DATE) AS month, COUNT(DISTINCT order_id) AS canceled_orders FROM orders WHERE order_status = 'canceled' AND order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY 1 ORDER BY 1",
+  "rows": 12,
+  "checks": [],
+  "facts": 2,
+  "chart": "line",
+  "explanation": "In 2017, the number of canceled orders each month was: 3, 17, 33, 18, 29, 16, 28, 27, 20, 26, 37, and 11. The highest number of canceled orders occurred in November with 37.",
+  "unknown": [],
+  "removed": [],
+  "checked": 14,
+  "seconds": {
+   "clarify": 1.88,
+   "sql": 6.38,
+   "explain": 4.66
+  }
+ },
+ {
+  "id": "c18",
+  "label": "clear",
+  "question": "What was the monthly churn rate of visitors?",
+  "status": "answered",
+  "sql": "WITH visitor_activity AS (SELECT CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) AS shop_day, visitor_id FROM events WHERE event_type = 'page_view' UNION SELECT CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) AS shop_day, visitor_id FROM events WHERE event_type = 'add_to_cart' UNION SELECT CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) AS shop_day, visitor_id FROM events WHERE event_type = 'checkout' UNION SELECT CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) AS shop_day, visitor_id FROM events WHERE event_type = 'payment'), active_visitors AS (SELECT shop_day, visitor_id FROM visitor_activity GROUP BY shop_day, visitor_id), cohort AS (SELECT shop_day AS first_day, visitor_id FROM active_visitors WHERE shop_day = (SELECT MIN(shop_day) FROM active_visitors)), monthly_activity AS (SELECT a.first_day, a.visitor_id, b.shop_day AS next_day FROM cohort AS a JOIN active_visitors AS b ON a.visitor_id = b.visitor_id WHERE b.shop_day > a.first_day), churned_visitors AS (SELECT a.first_day, COUNT(DISTINCT a.visitor_id) AS churned FROM monthly_activity AS a LEFT JOIN active_visitors AS b ON a.visitor_id = b.visitor_id AND b.shop_day = a.next_day WHERE b.visitor_id IS NULL GROUP BY a.first_day), previous_monthly_activity AS (SELECT first_day, COUNT(DISTINCT visitor_id) AS active FROM cohort GROUP BY first_day), churn_rate AS (SELECT c.first_day, COALESCE(churned / active, 0) AS churn_rate FROM churned_visitors AS c JOIN previous_monthly_activity AS p ON c.first_day = p.first_day) SELECT EXTRACT(MONTH FROM first_day) AS month, EXTRACT(YEAR FROM first_day) AS year, ROUND(churn_rate * 100, 2) AS churn_rate_percent FROM churn_rate ORDER BY first_day",
+  "rows": 0,
+  "checks": [
+   "warn: no rows came back: maybe a filter on a value or a period that has no data"
+  ],
+  "facts": 0,
+  "chart": "table",
+  "explanation": "The query returned no rows.",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.33,
+   "sql": 31.09,
+   "explain": 0.0
+  }
+ },
+ {
+  "id": "c19",
+  "label": "clear",
+  "question": "Who are the top 10 customers by money spent?",
+  "status": "answered",
+  "sql": "SELECT c.customer_unique_id AS customer_id, SUM(oi.price) AS total_spent FROM orders AS o JOIN customers AS c ON o.customer_id = c.customer_id JOIN order_items AS oi ON o.order_id = oi.order_id WHERE CAST(o.order_purchase_timestamp AS DATE) BETWEEN '2016-09-04' AND '2018-08-29' GROUP BY c.customer_unique_id ORDER BY total_spent DESC LIMIT 10",
+  "rows": 10,
+  "checks": [
+   "warn: the query limits the dates (CAST(o.order_purchase_timestamp AS DATE) BETWEEN '2016-09-04' AND '2018-08-29'), but the question names no period: the model added it",
+   "warn: 10 of the period's 725 days lie from 2018-08-20 on, where the data thin out (orders fall from 256 on 20 August 2018 to 14 on the 29th): those days are incomplete"
+  ],
+  "facts": 5,
+  "chart": "bar",
+  "explanation": "The top 10 customers by money spent are listed in the table, with the highest spender being customer_id 0a0a92112bd4c708ca5fde585afaa872, who spent $13,440.00. The customer with the smallest total spent is 48e1ac109decbb87765a3eade6854098, with $4,590.00.",
+  "unknown": [],
+  "removed": [],
+  "checked": 3,
+  "seconds": {
+   "clarify": 2.63,
+   "sql": 7.34,
+   "explain": 6.63
+  }
+ },
+ {
+  "id": "c20",
+  "label": "clear",
+  "question": "How many products have no category?",
+  "status": "answered",
+  "sql": "SELECT COUNT(*) FROM products WHERE product_category_name IS NULL",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "610 products have no category. This is the total number of products without a category.",
+  "unknown": [],
+  "removed": [],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.76,
+   "sql": 2.04,
+   "explain": 1.29
+  }
+ },
+ {
+  "id": "c21",
+  "label": "clear",
+  "question": "What was the revenue last year?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.42
+  }
+ },
+ {
+  "id": "c22",
+  "label": "clear",
+  "question": "Which product categories bring the most revenue?",
+  "status": "answered",
+  "sql": "SELECT ct.product_category_name_english, SUM(oi.price) AS total_revenue FROM orders AS o JOIN order_items AS oi ON o.order_id = oi.order_id JOIN category_translation AS ct ON oi.product_id = ct.product_category_name WHERE CAST(o.order_purchase_timestamp AS DATE) BETWEEN '2018-04-01' AND '2018-08-29' GROUP BY ct.product_category_name_english ORDER BY total_revenue DESC",
+  "rows": 0,
+  "checks": [
+   "warn: the query limits the dates (CAST(o.order_purchase_timestamp AS DATE) BETWEEN '2018-04-01' AND '2018-08-29'), but the question names no period: the model added it",
+   "warn: 10 of the period's 151 days lie from 2018-08-20 on, where the data thin out (orders fall from 256 on 20 August 2018 to 14 on the 29th): those days are incomplete",
+   "warn: no rows came back: maybe a filter on a value or a period that has no data"
+  ],
+  "facts": 0,
+  "chart": "table",
+  "explanation": "The query returned no rows.",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 1.77,
+   "sql": 7.95,
+   "explain": 0.0
+  }
+ },
+ {
+  "id": "c23",
+  "label": "clear",
+  "question": "Who are the top 3 sellers by number of orders?",
+  "status": "answered",
+  "sql": "SELECT seller_id, COUNT(DISTINCT order_id) AS order_count FROM order_items GROUP BY seller_id ORDER BY order_count DESC LIMIT 3",
+  "rows": 3,
+  "checks": [],
+  "facts": 2,
+  "chart": "bar",
+  "explanation": "The top 3 sellers by number of orders are 6560211a19b47992c3666cc44a7e94c0 with 1,854 orders, 4a3ca9315b744ce9f8e9374361493884 with 1,806 orders, and cc419e0650a3c5ba77189a1882b7556a with 1,706 orders. The highest number of orders is 1,854, which is the largest order_count in the dataset.",
+  "unknown": [],
+  "removed": [],
+  "checked": 5,
+  "seconds": {
+   "clarify": 2.4,
+   "sql": 3.35,
+   "explain": 9.07
+  }
+ },
+ {
+  "id": "c24",
+  "label": "clear",
+  "question": "How many orders were placed in the week of 2018-08-13?",
+  "status": "answered",
+  "sql": "SELECT COUNT(DISTINCT order_id) FROM orders WHERE CAST(order_purchase_timestamp AS DATE) BETWEEN (CAST('2018-08-13' AS DATE) - INTERVAL '6 DAYS') AND CAST('2018-08-13' AS DATE)",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "1,908 orders were placed in the week of 2018-08-13. This is the highest number of orders recorded in any week during that period.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 3.25,
+   "sql": 8.85,
+   "explain": 2.44
+  }
+ },
+ {
+  "id": "c25",
+  "label": "clear",
+  "question": "What was the total payment value per payment type?",
+  "status": "answered",
+  "sql": "SELECT payment_type, SUM(payment_value) AS total_payment_value FROM order_payments GROUP BY payment_type",
+  "rows": 5,
+  "checks": [],
+  "facts": 5,
+  "chart": "bar",
+  "explanation": "The total payment value per payment type sums to 16,008,872.12. The largest share comes from credit_card, accounting for 78.3% of the total.",
+  "unknown": [],
+  "removed": [],
+  "checked": 2,
+  "seconds": {
+   "clarify": 2.95,
+   "sql": 2.6,
+   "explain": 2.69
+  }
+ },
+ {
+  "id": "c26",
+  "label": "clear",
+  "question": "Which device do visitors use most?",
+  "status": "answered",
+  "sql": "SELECT device, COUNT(*) AS count FROM events WHERE CAST((event_time AT TIME ZONE 'America/Sao_Paulo') AS DATE) BETWEEN '2018-04-01' AND '2018-07-31' GROUP BY device ORDER BY count DESC LIMIT 1",
+  "rows": 1,
+  "checks": [],
+  "facts": 0,
+  "chart": "number",
+  "explanation": "Visitors used mobile devices most, with 1,391,489 visits. This is the highest count for any device during the query period.",
+  "unknown": [],
+  "removed": [],
+  "checked": 1,
+  "seconds": {
+   "clarify": 1.76,
+   "sql": 4.72,
+   "explain": 2.0
+  }
+ },
+ {
+  "id": "u01",
+  "label": "ask",
+  "question": "What was the revenue yesterday?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u02",
+  "label": "ask",
+  "question": "How many orders came in this week?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u03",
+  "label": "ask",
+  "question": "What was the revenue last week?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u04",
+  "label": "ask",
+  "question": "How many orders were placed in 2019?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u05",
+  "label": "ask",
+  "question": "How many visitors did we have in 2017?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u06",
+  "label": "ask",
+  "question": "What is the revenue this month?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u07",
+  "label": "ask",
+  "question": "Who are our top customers?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u08",
+  "label": "ask",
+  "question": "Which are the best sellers?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u09",
+  "label": "ask",
+  "question": "What are the biggest product categories?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u10",
+  "label": "ask",
+  "question": "List the 10 most important states.",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u11",
+  "label": "ask",
+  "question": "What was our profit in 2017?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u12",
+  "label": "ask",
+  "question": "How many orders were refunded in 2018?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u13",
+  "label": "ask",
+  "question": "What is the margin per category?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u14",
+  "label": "ask",
+  "question": "How much stock do we have of each product?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 0.0
+  }
+ },
+ {
+  "id": "u15",
+  "label": "ask",
+  "question": "What is the average customer lifetime value?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.94
+  }
+ },
+ {
+  "id": "u16",
+  "label": "ask",
+  "question": "How many loyalty points did customers redeem in 2018?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 3.89
+  }
+ },
+ {
+  "id": "u17",
+  "label": "ask",
+  "question": "How many support tickets did we get per month?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 3.19
+  }
+ },
+ {
+  "id": "u18",
+  "label": "ask",
+  "question": "What is the customer acquisition cost per channel?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 3.2
+  }
+ },
+ {
+  "id": "u19",
+  "label": "ask",
+  "question": "How is the shop doing?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.71
+  }
+ },
+ {
+  "id": "u20",
+  "label": "ask",
+  "question": "Show me the numbers for São Paulo.",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.99
+  }
+ },
+ {
+  "id": "u21",
+  "label": "ask",
+  "question": "Is delivery good?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 3.3
+  }
+ },
+ {
+  "id": "u22",
+  "label": "ask",
+  "question": "What happened in 2018?",
+  "status": "asked back",
+  "sql": "",
+  "rows": null,
+  "checks": [],
+  "facts": 0,
+  "chart": null,
+  "explanation": "",
+  "unknown": [],
+  "removed": [],
+  "checked": 0,
+  "seconds": {
+   "clarify": 2.97
+  }
+ }
+]

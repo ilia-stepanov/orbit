@@ -1,0 +1,45 @@
+{
+  "about": "Ten questions that tempt a model to write another dialect of SQL (date differences, month names, TOP, IFNULL, string aggregation). Only whether the query runs is measured; there are no reference answers.",
+  "questions": [
+    {
+      "id": "p01",
+      "question": "How many days passed between the first and the last order in the shop?"
+    },
+    {
+      "id": "p02",
+      "question": "How many orders were placed in each month of 2018? Write the month as YYYY-MM."
+    },
+    {
+      "id": "p03",
+      "question": "Show the 3 most expensive order items with their price."
+    },
+    {
+      "id": "p04",
+      "question": "Which five orders took the longest to deliver, in days?"
+    },
+    {
+      "id": "p05",
+      "question": "How many orders were placed on a Saturday or a Sunday?"
+    },
+    {
+      "id": "p06",
+      "question": "How many orders were placed in each quarter of 2017?"
+    },
+    {
+      "id": "p07",
+      "question": "Show the 5 most common review comment titles, writing 'none' where the title is missing."
+    },
+    {
+      "id": "p08",
+      "question": "On average, how many hours pass between the purchase and the approval of an order?"
+    },
+    {
+      "id": "p09",
+      "question": "For each seller state, list its seller cities in one text, separated by commas. Show 3 states."
+    },
+    {
+      "id": "p10",
+      "question": "How many orders were placed in the week of 2018-05-14, day by day?"
+    }
+  ]
+}

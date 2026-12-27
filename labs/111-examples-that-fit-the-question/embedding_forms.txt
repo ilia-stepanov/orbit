@@ -1,0 +1,20 @@
+
+examples half (dev, leave-one-out): 43 questions, pool of 43
+  form                                                same folder @1     @3
+  question as query -> question as document                    0.698  0.550
+  question as query -> question as query                       0.721  0.519
+  question as document -> question as document                 0.721  0.550
+  question as query -> SQL as document                         0.628  0.481
+  question as query -> question + SQL as document              0.721  0.566
+  word overlap (examples.pick_words)                           0.674  0.395
+  chance (a random example)                                    0.099  0.099
+
+exam half: 44 questions, pool of 43
+  form                                                same folder @1     @3
+  question as query -> question as document                    0.750  0.598
+  question as query -> question as query                       0.659  0.568
+  question as document -> question as document                 0.750  0.583
+  question as query -> SQL as document                         0.591  0.508
+  question as query -> question + SQL as document              0.591  0.545
+  word overlap (examples.pick_words)                           0.523  0.417
+  chance (a random example)                                    0.119  0.119

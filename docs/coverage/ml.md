@@ -50,9 +50,9 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 38 | Word Search (backtracking) | 6% | [569](../../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) |
 | 39 | Subsets/Permutations/Combination Sum | 7% | [569](../../iterations/phase-45-search-and-ads/README.md#569--drill-every-combination) |
 | 40 | Longest Palindromic Substring | 5% | [655](../../iterations/phase-54-coding-gym/README.md#655--drill-palindromes-inside-a-text) |
-| 41 | Edit Distance | 7% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
-| 42 | Longest Increasing Subsequence | 5% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
-| 43 | Coin Change / knapsack | 6% | [114](../../iterations/phase-10-text-to-sql/README.md#114--drill-did-you-mean-edit-distance-) |
+| 41 | Edit Distance | 7% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
+| 42 | Longest Increasing Subsequence | 5% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
+| 43 | Coin Change / knapsack | 6% | [114](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) |
 | 44 | Decode String | 5% | [289](../../iterations/phase-24-training-deep-nets/README.md#289--drill-brackets-and-stacks-) |
 | 45 | Meeting Rooms II | 8% | [139](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) |
 | 46 | Task Scheduler | 5% | [554](../../iterations/phase-44-living-recommender/README.md#554--drill-group-and-count) |
@@ -594,7 +594,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 491 | Недавняя статья: о чём и чем понравилась | 10% (Labs/RU research 25%) | [026](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) |
 | 492 | Взгляд на AI safety / responsible AI | 6% (Anthropic 60%) | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-), [474](../../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety) |
 | 493 | Первые 90 дней | 8% | [630](../../iterations/phase-51-platform-at-scale/README.md#630--a-platform-in-ninety-days), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
-| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-), [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md), [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
 | 495 | Deep dive: как измерили эффект, A/B | 35% | [621](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) |
 | 496 | Deep dive: что бы сделали иначе, что при 10× масштабе | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [640](../../iterations/phase-52-scale/README.md#640--ten-times-bigger), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
 | 497 | Технический долг / миграция, которую вели | 10% | [629](../../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-), [641](../../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration) |

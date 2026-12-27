@@ -887,7 +887,7 @@ Every number below is quoted from the page in brackets, where its command is. Sc
 ---
 
 <!-- nav:start -->
-**Previous:** [104 · Drill: metrics from a blank file](104-drill-metrics-from-a-blank-file.md) · **Next:** *Documents or database?* (planned) · [Phase 09: Is the model any good?](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [104 · Drill: metrics from a blank file](104-drill-metrics-from-a-blank-file.md) · **Next:** [106 · Documents or database?](../phase-10-text-to-sql/106-documents-or-database.md) · [Phase 09: Is the model any good?](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *You ask a question in plain English and get back a table.* (Text-to-SQL, version one, in 3 iterations)
 <!-- nav:end -->

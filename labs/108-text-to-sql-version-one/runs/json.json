@@ -1,0 +1,508 @@
+[
+ {
+  "id": "q01",
+  "question": "How many orders does the shop have in total?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(DISTINCT order_id) FROM orders",
+  "rows": [
+   [
+    99441.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(DISTINCT order_id) FROM orders",
+    "reply": "{\"sql\": \"SELECT COUNT(DISTINCT order_id) FROM orders;\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.11,
+    "db_seconds": 0.028,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q02",
+  "question": "How many orders have the status delivered?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_status = 'delivered'",
+  "rows": [
+   [
+    96478.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE order_status = 'delivered'",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM orders WHERE order_status = 'delivered';\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.18,
+    "db_seconds": 0.026,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q03",
+  "question": "How many different people have ever placed an order?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT COUNT(DISTINCT visitor_id) FROM events WHERE event_type = 'order_purchase'",
+  "rows": [
+   [
+    0.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(DISTINCT visitor_id) FROM events WHERE event_type = 'order_purchase'",
+    "reply": "{\"sql\": \"SELECT COUNT(DISTINCT visitor_id) FROM events WHERE event_type = 'order_purchase';\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.46,
+    "db_seconds": 0.355,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q04",
+  "question": "How many sellers are there in the state of Sao Paulo?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(*) FROM sellers WHERE seller_state = 'SP'",
+  "rows": [
+   [
+    1849.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM sellers WHERE seller_state = 'SP'",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM sellers WHERE seller_state = 'SP';\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.12,
+    "db_seconds": 0.006,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q05",
+  "question": "What is the average review score?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT AVG(review_score) FROM order_reviews",
+  "rows": [
+   [
+    4.09
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT AVG(review_score) FROM order_reviews",
+    "reply": "{\"sql\": \"SELECT AVG(review_score) FROM order_reviews;\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 0.92,
+    "db_seconds": 0.022,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q06",
+  "question": "Which payment type is used most often, and in how many payments?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT payment_type, COUNT(*) AS count FROM order_payments GROUP BY payment_type ORDER BY count DESC LIMIT 1",
+  "rows": [
+   [
+    "credit_card",
+    76795.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT payment_type, COUNT(*) AS count FROM order_payments GROUP BY payment_type ORDER BY count DESC LIMIT 1",
+    "reply": "{\"sql\": \"SELECT payment_type, COUNT(*) AS count FROM order_payments GROUP BY payment_type ORDER BY count DESC LIMIT 1\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.66,
+    "db_seconds": 0.047,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q07",
+  "question": "What are the five product categories, by their English names, with the most items sold?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT category_translation.product_category_name_english, COUNT(*) AS item_count FROM products JOIN category_translation ON products.product_category_name = category_translation.product_category_name GROUP BY category_translation.product_category_name_english ORDER BY item_count DESC LIMIT 5",
+  "rows": [
+   [
+    "bed_bath_table",
+    3029.0
+   ],
+   [
+    "sports_leisure",
+    2867.0
+   ],
+   [
+    "furniture_decor",
+    2657.0
+   ],
+   [
+    "health_beauty",
+    2444.0
+   ],
+   [
+    "housewares",
+    2335.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT category_translation.product_category_name_english, COUNT(*) AS item_count FROM products JOIN category_translation ON products.product_category_name = category_translation.product_category_name GROUP BY category_translation.product_category_name_english ORDER BY item_count DESC LIMIT 5",
+    "reply": "{\"sql\": \"SELECT category_translation.product_category_name_english, COUNT(*) AS item_count FROM products JOIN category_translation ON products.product_category_name = category_translation.product_category_name GROUP BY category_translation.product_category_name_english ORDER BY item_count DESC LIMIT 5\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 3.08,
+    "db_seconds": 0.024,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q08",
+  "question": "How many orders were placed last month?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= '2018-08-01' AND order_purchase_timestamp < '2018-09-01'",
+  "rows": [
+   [
+    6512.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= '2018-08-01' AND order_purchase_timestamp < '2018-09-01'",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= '2018-08-01' AND order_purchase_timestamp < '2018-09-01'\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 2.62,
+    "db_seconds": 0.019,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q09",
+  "question": "How many orders were placed in the last 7 days?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= CURRENT_TIMESTAMP - INTERVAL '7 DAYS' AND order_purchase_timestamp < CURRENT_TIMESTAMP",
+  "rows": [
+   [
+    0.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= CURRENT_TIMESTAMP - INTERVAL '7 DAYS' AND order_purchase_timestamp < CURRENT_TIMESTAMP",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM orders WHERE order_purchase_timestamp >= NOW() - INTERVAL '7 days' AND order_purchase_timestamp < NOW()\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.84,
+    "db_seconds": 0.068,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q10",
+  "question": "What is the total of the item prices of the orders placed in 2017?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT SUM(price) FROM order_items WHERE order_id IN (SELECT order_id FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01')",
+  "rows": [
+   [
+    6155806.98
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT SUM(price) FROM order_items WHERE order_id IN (SELECT order_id FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01')",
+    "reply": "{\"sql\": \"SELECT SUM(price) FROM order_items WHERE order_id IN (SELECT order_id FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01')\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 3.3,
+    "db_seconds": 0.09,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q11",
+  "question": "On average, how many days pass between the purchase and the delivery to the customer, for delivered orders?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT EXTRACT(DAY FROM AVG(CAST((order_delivered_customer_date - order_purchase_timestamp) AS INTERVAL))) AS avg_days FROM orders WHERE order_status = 'delivered'",
+  "rows": [
+   [
+    12.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT EXTRACT(DAY FROM AVG(CAST((order_delivered_customer_date - order_purchase_timestamp) AS INTERVAL))) AS avg_days FROM orders WHERE order_status = 'delivered'",
+    "reply": "{\"sql\": \"SELECT EXTRACT(DAY FROM AVG((order_delivered_customer_date - order_purchase_timestamp)::interval)) AS avg_days FROM orders WHERE order_status = 'delivered';\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 2.29,
+    "db_seconds": 0.043,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q12",
+  "question": "Which five customer cities placed the most orders?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT geolocation_city, COUNT(DISTINCT orders.order_id) AS order_count FROM orders JOIN customers ON orders.customer_id = customers.customer_id JOIN geolocation ON customers.customer_zip_code_prefix = geolocation.geolocation_zip_code_prefix GROUP BY geolocation_city ORDER BY order_count DESC LIMIT 5",
+  "rows": [
+   [
+    "sao paulo",
+    15586.0
+   ],
+   [
+    "são paulo",
+    15406.0
+   ],
+   [
+    "rio de janeiro",
+    6923.0
+   ],
+   [
+    "belo horizonte",
+    2789.0
+   ],
+   [
+    "brasilia",
+    1951.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT geolocation_city, COUNT(DISTINCT orders.order_id) AS order_count FROM orders JOIN customers ON orders.customer_id = customers.customer_id JOIN geolocation ON customers.customer_zip_code_prefix = geolocation.geolocation_zip_code_prefix GROUP BY geolocation_city ORDER BY order_count DESC LIMIT 5",
+    "reply": "{\"sql\": \"SELECT geolocation_city, COUNT(DISTINCT orders.order_id) AS order_count FROM orders JOIN customers ON orders.customer_id = customers.customer_id JOIN geolocation ON customers.customer_zip_code_prefix = geolocation.geolocation_zip_code_prefix GROUP BY geolocation_city ORDER BY order_count DESC LIMIT 5\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 3.77,
+    "db_seconds": 21.438,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q13",
+  "question": "How many orders contain more than one item?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_id IN (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(*) > 1)",
+  "rows": [
+   [
+    9803.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE order_id IN (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(*) > 1)",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM orders WHERE order_id IN (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(*) > 1)\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 2.05,
+    "db_seconds": 0.105,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q14",
+  "question": "What percentage of orders were canceled?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT (COUNT(CASE WHEN order_status = 'canceled' THEN 1 END) * 100.0 / COUNT(*)) AS canceled_percentage FROM orders",
+  "rows": [
+   [
+    0.63
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT (COUNT(CASE WHEN order_status = 'canceled' THEN 1 END) * 100.0 / COUNT(*)) AS canceled_percentage FROM orders",
+    "reply": "{\"sql\": \"SELECT (COUNT(CASE WHEN order_status = 'canceled' THEN 1 END) * 100.0 / COUNT(*)) AS canceled_percentage FROM orders;\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 2.44,
+    "db_seconds": 0.017,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q15",
+  "question": "Which month of 2017 had the most orders, and how many?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY month ORDER BY order_count DESC LIMIT 1",
+  "rows": [
+   [
+    11.0,
+    7544.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT CAST(EXTRACT(MONTH FROM order_purchase_timestamp) AS INT) AS month, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY month ORDER BY order_count DESC LIMIT 1",
+    "reply": "{\"sql\": \"SELECT EXTRACT(MONTH FROM order_purchase_timestamp)::integer AS month, COUNT(*) AS order_count FROM orders WHERE order_purchase_timestamp >= '2017-01-01' AND order_purchase_timestamp < '2018-01-01' GROUP BY month ORDER BY order_count DESC LIMIT 1\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 4.19,
+    "db_seconds": 0.052,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q16",
+  "question": "Which three customer states pay the highest average freight value per item?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT customers.customer_state, AVG(order_items.freight_value) AS avg_freight_value FROM customers JOIN orders ON customers.customer_id = orders.customer_id JOIN order_items ON orders.order_id = order_items.order_id WHERE orders.order_status = 'delivered' GROUP BY customers.customer_state ORDER BY avg_freight_value DESC LIMIT 3",
+  "rows": [
+   [
+    "PB",
+    43.09
+   ],
+   [
+    "RR",
+    43.09
+   ],
+   [
+    "RO",
+    41.33
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT customers.customer_state, AVG(order_items.freight_value) AS avg_freight_value FROM customers JOIN orders ON customers.customer_id = orders.customer_id JOIN order_items ON orders.order_id = order_items.order_id WHERE orders.order_status = 'delivered' GROUP BY customers.customer_state ORDER BY avg_freight_value DESC LIMIT 3",
+    "reply": "{\"sql\": \"SELECT customers.customer_state, AVG(order_items.freight_value) AS avg_freight_value FROM customers JOIN orders ON customers.customer_id = orders.customer_id JOIN order_items ON orders.order_id = order_items.order_id WHERE orders.order_status = 'delivered' GROUP BY customers.customer_state ORDER BY avg_freight_value DESC LIMIT 3\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 4.09,
+    "db_seconds": 0.201,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q17",
+  "question": "How many reviews with a score of 1 have a written comment?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT COUNT(*) FROM order_reviews WHERE review_score = 1 AND review_comment_message IS NOT NULL",
+  "rows": [
+   [
+    8745.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM order_reviews WHERE review_score = 1 AND review_comment_message IS NOT NULL",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM order_reviews WHERE review_score = 1 AND review_comment_message IS NOT NULL;\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.56,
+    "db_seconds": 0.019,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q18",
+  "question": "Which seller has earned the most from item prices, and how much?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT seller_id, SUM(price) AS total_earnings FROM order_items GROUP BY seller_id ORDER BY total_earnings DESC LIMIT 1",
+  "rows": [
+   [
+    "4869f7a5dfa277a7dca6462dcf3b52b2",
+    229472.63
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT seller_id, SUM(price) AS total_earnings FROM order_items GROUP BY seller_id ORDER BY total_earnings DESC LIMIT 1",
+    "reply": "{\"sql\": \"SELECT seller_id, SUM(price) AS total_earnings FROM order_items GROUP BY seller_id ORDER BY total_earnings DESC LIMIT 1\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 2.07,
+    "db_seconds": 0.087,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q19",
+  "question": "How many orders arrived after their estimated delivery date?",
+  "ran": true,
+  "auto_right": false,
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date",
+  "rows": [
+   [
+    7827.0
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date",
+    "reply": "{\"sql\": \"SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.39,
+    "db_seconds": 0.022,
+    "cached": false
+   }
+  ]
+ },
+ {
+  "id": "q20",
+  "question": "What is the average number of installments for credit card payments?",
+  "ran": true,
+  "auto_right": true,
+  "sql": "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card'",
+  "rows": [
+   [
+    3.51
+   ]
+  ],
+  "attempts": [
+   {
+    "sql": "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card'",
+    "reply": "{\"sql\": \"SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card';\"}",
+    "error": "",
+    "stopped_by": "",
+    "model_seconds": 1.38,
+    "db_seconds": 0.029,
+    "cached": false
+   }
+  ]
+ }
+]

@@ -1,4 +1,4 @@
-"""orbit.evals: the exam of the handbook assistant ('Prove it works').
+"""orbit.evals: the exams of the assistant ('Prove it works', 'Ask the data').
 
 The golden set itself lives in the top folder evals/; the code that loads it, scores the
 search and the answers, grades with a model and gates a change lives here. The list of
@@ -19,4 +19,9 @@ judge    grade the saved answers with a second model call: rubrics correctness (
 harness  the whole exam in one command (search, answers, code checks, grader) with a
          versioned scorecard and a reply cache; compare two scorecards; the gate with the
          rules of evals/gate.toml ('The eval harness and the gate')
+sql_exam the SQL exam of the data questions: the question library split once into an exam
+         half (44) and an examples half (43) in evals/sql_split.json, result sets compared by
+         written rules (strict and lenient, notes in evals/sql_exam_notes.json), exact match
+         for contrast, named variants and two caches, reports in
+         evals/reports/sql-exam-<name>.json ('An exam made of your own queries')
 """

@@ -1,0 +1,296 @@
+{
+ "about": "Notes of the SQL exam ('An exam made of your own queries'), per exam question: 'asked' lists the verified columns the question asks for (one list per acceptable way; the other verified columns are helpers a generated answer may show or leave out); 'accepted' holds other queries for a question that can honestly be read two ways; 'labels' allows that many columns of free labels; 'ordered' (none so far) makes row order count. Written before any later page tuned a prompt; a change here changes the notes hash in every report.",
+ "entries": {
+  "sellers_with_top3_order_counts_per_city": {
+   "asked": [
+    [
+     "seller_city",
+     "seller_id"
+    ]
+   ],
+   "why": "asks which sellers; the state, the orders and the place help a person check"
+  },
+  "top3_sellers_by_revenue_per_city": {
+   "asked": [
+    [
+     "seller_city",
+     "seller_id"
+    ]
+   ],
+   "why": "asks who the sellers are; state, revenue and place are helper columns"
+  },
+  "states_with_fewest_sellers": {
+   "asked": [
+    [
+     "seller_state"
+    ]
+   ],
+   "why": "asks which states; the number of sellers is a helper column"
+  },
+  "top_category_per_customer_state": {
+   "asked": [
+    [
+     "customer_state",
+     "category"
+    ]
+   ],
+   "why": "asks which category per state; the items are a helper column"
+  },
+  "library_category_share_of_month": {
+   "asked": [
+    [
+     "month",
+     "percent_of_month"
+    ]
+   ],
+   "why": "asks the share; the category's revenue is a helper column"
+  },
+  "library_half_of_revenue": {
+   "asked": [
+    [
+     "day"
+    ]
+   ],
+   "why": "asks on which day; the running and grand totals are helper columns"
+  },
+  "library_year_to_date": {
+   "asked": [
+    [
+     "day",
+     "year_to_date"
+    ]
+   ],
+   "why": "asks the revenue since 1 January; the day's own revenue is a helper column"
+  },
+  "average_revenue_per_weekday": {
+   "asked": [
+    [
+     "weekday",
+     "average_revenue"
+    ],
+    [
+     "weekday_number",
+     "average_revenue"
+    ]
+   ],
+   "why": "the weekday by name or by its ISO number (Monday 1); the other is a helper"
+  },
+  "revenue_day_over_day": {
+   "asked": [
+    [
+     "day",
+     "revenue",
+     "dod_pct"
+    ]
+   ],
+   "accepted": [
+    {
+     "sql": "WITH daily AS (\n    SELECT o.order_purchase_timestamp::date AS day, sum(i.price) AS revenue\n    FROM orders AS o\n    JOIN order_items AS i ON i.order_id = o.order_id\n    GROUP BY 1\n)\nSELECT day,\n       revenue,\n       CASE WHEN lag(day) OVER w = day - 1 THEN revenue - lag(revenue) OVER w END AS change\nFROM daily\nWINDOW w AS (ORDER BY day)",
+     "why": "'how did it change' can be read as the change in reais as well as in percent"
+    }
+   ],
+   "why": "the change in percent (verified) or in reais (accepted); the day before is a helper"
+  },
+  "revenue_same_day_last_week": {
+   "asked": [
+    [
+     "day",
+     "revenue",
+     "same_day_last_week"
+    ],
+    [
+     "day",
+     "revenue",
+     "wow_pct"
+    ]
+   ],
+   "why": "'against the same weekday one week before': show that day's revenue, or the change in percent"
+  },
+  "share_of_people_who_ordered_again": {
+   "asked": [
+    [
+     "ordered_again",
+     "ordered_again_pct"
+    ]
+   ],
+   "why": "asks how many and what share; the number of all people is a helper column"
+  },
+  "customers_by_number_of_orders": {
+   "accepted": [
+    {
+     "sql": "WITH per_person AS (\n    SELECT c.customer_unique_id, count(*) AS orders\n    FROM orders AS o\n    JOIN customers AS c ON c.customer_id = o.customer_id\n    GROUP BY c.customer_unique_id\n)\nSELECT count(*) FILTER (WHERE orders = 1) AS one_order,\n       count(*) FILTER (WHERE orders = 2) AS two_orders,\n       count(*) FILTER (WHERE orders >= 3) AS three_or_more\nFROM per_person",
+     "why": "'1, 2, 3 or more orders' can be read as three groups (1, 2, 3 or more) as well as one row per number of orders"
+    }
+   ],
+   "why": "two honest readings: every number of orders (verified), or three groups (accepted)"
+  },
+  "monthly_churn": {
+   "asked": [
+    [
+     "month",
+     "churned_next_month",
+     "churn_pct"
+    ]
+   ],
+   "why": "asks how many and what share churned; the active visitors are a helper column"
+  },
+  "monthly_new_retained_resurrected_churned": {
+   "asked": [
+    [
+     "month",
+     "new",
+     "retained",
+     "resurrected",
+     "churned"
+    ]
+   ],
+   "why": "the monthly active visitors (mau) are a helper column"
+  },
+  "order_cohorts_2017_repeat_months": {
+   "asked": [
+    [
+     "cohort",
+     "m1_pct",
+     "m2_pct",
+     "m3_pct",
+     "m6_pct"
+    ]
+   ],
+   "why": "asks the shares; the size of each cohort is a helper column"
+  },
+  "page_dwell_time_histogram": {
+   "asked": [
+    [
+     "page_views"
+    ]
+   ],
+   "labels": 1,
+   "why": "the buckets can be named in any words, so their labels are not checked; the counts are; the percent is a helper"
+  },
+  "retention_d1_d7_d30_by_monthly_cohort": {
+   "asked": [
+    [
+     "cohort",
+     "d1_pct",
+     "d7_pct",
+     "d30_pct"
+    ]
+   ],
+   "why": "the size of each cohort is a helper column"
+  },
+  "funnel_by_channel": {
+   "asked": [
+    [
+     "channel",
+     "page_view",
+     "add_to_cart",
+     "checkout",
+     "payment",
+     "overall_pct"
+    ]
+   ],
+   "why": "the conversion of each step can be read from the step before or from the first step: the counts and the overall conversion are checked, the step rates either way are helpers"
+  },
+  "funnel_by_device": {
+   "asked": [
+    [
+     "device",
+     "page_view",
+     "add_to_cart",
+     "checkout",
+     "payment",
+     "overall_pct"
+    ]
+   ],
+   "why": "as funnel_by_channel"
+  },
+  "payments_per_month_per_device_and_total": {
+   "asked": [
+    [
+     "month",
+     "device",
+     "payments"
+    ]
+   ],
+   "why": "grouping_bits is a helper column that tells the kinds of rows apart"
+  },
+  "peak_concurrent_sessions": {
+   "asked": [
+    [
+     "moment",
+     "open_sessions"
+    ],
+    [
+     "shop_time",
+     "open_sessions"
+    ]
+   ],
+   "why": "the moment on the UTC clock or on the shop's clock; the other is a helper"
+  },
+  "events_on_another_date_in_utc": {
+   "asked": [
+    [
+     "events_on_another_date"
+    ]
+   ],
+   "why": "asks how many; the number of all events is a helper column"
+  },
+  "page_views_paid_within_10_minutes": {
+   "asked": [
+    [
+     "followed_by_a_payment"
+    ]
+   ],
+   "why": "asks how many; the number of all page views is a helper column"
+  },
+  "median_order_value_per_category": {
+   "asked": [
+    [
+     "category",
+     "median"
+    ]
+   ],
+   "why": "asks the median; the orders and the average are helper columns"
+  },
+  "newsletter_subscribers_per_device": {
+   "asked": [
+    [
+     "device",
+     "want_newsletter"
+    ]
+   ],
+   "why": "asks how many want the newsletter; all contacts per device are a helper column"
+  },
+  "price_outliers_per_category": {
+   "asked": [
+    [
+     "category",
+     "outliers"
+    ]
+   ],
+   "why": "asks how many items; the fence and all items are helper columns"
+  },
+  "share_of_contacts_who_bought_an_interest": {
+   "asked": [
+    [
+     "named_one_they_bought"
+    ]
+   ],
+   "why": "asks how many; the contacts with interests are a helper column"
+  },
+  "revenue_vs_usual_weekday": {
+   "asked": [
+    [
+     "day",
+     "revenue",
+     "usual_median"
+    ],
+    [
+     "day",
+     "change_pct"
+    ]
+   ],
+   "why": "'how did revenue compare': both numbers side by side, or the change in percent"
+  }
+ }
+}

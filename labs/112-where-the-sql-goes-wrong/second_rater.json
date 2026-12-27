@@ -1,0 +1,286 @@
+{
+ "states_with_fewest_sellers": {
+  "kinds": [
+   "calculation"
+  ],
+  "primary": "calculation",
+  "note": "LIMIT 3 cuts the ties the question asked to keep (ranking that cuts ties)."
+ },
+ "top_category_per_customer_state": {
+  "kinds": [
+   "sql-rule",
+   "schema-linking",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "Alias p used outside its CTE (not a shop column, so sql-rule); also sellers' state for customers' state and count(DISTINCT order_id) as items."
+ },
+ "library_category_share_of_month": {
+  "kinds": [
+   "exam-rule",
+   "output-shape"
+  ],
+  "primary": "exam-rule",
+  "note": "Shares right; only an extra helper total_revenue column; exam-rule and output-shape both describe it, exam-rule wins by order."
+ },
+ "library_year_to_date": {
+  "kinds": [
+   "definition",
+   "calculation"
+  ],
+  "primary": "definition",
+  "note": "Running total never resets on 1 January: 'year to date' misread, so the window lacks PARTITION BY year."
+ },
+ "revenue_day_over_day": {
+  "kinds": [
+   "exam-rule",
+   "output-shape"
+  ],
+  "primary": "exam-rule",
+  "note": "Change logic matches (real day before checked); only rounded to 2 decimals instead of 1 and day_before column absent."
+ },
+ "revenue_month_over_month": {
+  "kinds": [
+   "date-time",
+   "calculation"
+  ],
+  "primary": "date-time",
+  "note": "is_complete only checks whether the 1st had a sale; growth compares against the previous row even when a month is missing."
+ },
+ "revenue_same_day_last_week": {
+  "kinds": [
+   "date-time",
+   "filter",
+   "calculation"
+  ],
+  "primary": "date-time",
+  "note": "LEAD 7 rows = a later row, not the date 7 days before; days without a comparison are filtered out."
+ },
+ "customers_by_number_of_orders": {
+  "kinds": [
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "calculation",
+  "note": "ROW_NUMBER buckets count people with at least n orders (96096 'one order'); also a pivot with a 3+ bucket instead of rows."
+ },
+ "monthly_churn": {
+  "kinds": [
+   "join",
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "join",
+  "note": "Join on shop_day = month start and month-existence instead of the visitor's next-month activity; active column missing."
+ },
+ "monthly_new_retained_resurrected_churned": {
+  "kinds": [
+   "definition",
+   "date-time",
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "definition",
+  "note": "Retained/resurrected judged on any earlier day / the day before, not the month before; mau column missing."
+ },
+ "order_cohorts_2017_repeat_months": {
+  "kinds": [
+   "schema-linking",
+   "definition",
+   "date-time",
+   "calculation"
+  ],
+  "primary": "schema-linking",
+  "note": "orders.customer_id joined to customer_unique_id gives 0 rows; also 'months after' read as nth order and cohort bounds wrong."
+ },
+ "page_dwell_time_histogram": {
+  "kinds": [
+   "sql-rule",
+   "filter",
+   "output-shape"
+  ],
+  "primary": "sql-rule",
+  "note": "Output alias used inside ORDER BY expression; also only page_view events kept before LEAD, no 30-minute cap, different buckets, no pct."
+ },
+ "retention_d1_d7_d30_by_monthly_cohort": {
+  "kinds": [
+   "sql-rule",
+   "date-time"
+  ],
+  "primary": "sql-rule",
+  "note": "active_day referenced from a CTE that lacks it (a CTE alias, not a shop column); denominator not limited to visitors whose day N is in the data."
+ },
+ "funnel_by_channel": {
+  "kinds": [
+   "definition"
+  ],
+  "primary": "definition",
+  "note": "Counts every step reached regardless of order ('in order' misread)."
+ },
+ "funnel_by_device": {
+  "kinds": [
+   "definition"
+  ],
+  "primary": "definition",
+  "note": "Counts every step reached regardless of order ('in order' misread)."
+ },
+ "funnel_per_visitor_day_in_order": {
+  "kinds": [
+   "definition",
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "definition",
+  "note": "Unit is per visitor and step = row position, not event type in time order; extra conversion columns."
+ },
+ "payments_and_revenue_month_device_rollup": {
+  "kinds": [
+   "filter",
+   "calculation"
+  ],
+  "primary": "filter",
+  "note": "All events counted as payments; no revenue and no subtotals/grand total (missing values put under calculation, no kind fits well)."
+ },
+ "payments_per_month_per_device_and_total": {
+  "kinds": [
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "calculation",
+  "note": "Pivot of month x device with month totals; per-device totals and grand total missing, so not every asked value is there (grouping level)."
+ },
+ "visitors_per_month_and_in_all": {
+  "kinds": [
+   "sql-rule"
+  ],
+  "primary": "sql-rule",
+  "note": "ORDER BY before UNION ALL (and a text cast to DATE)."
+ },
+ "longest_streaks": {
+  "kinds": [
+   "sql-rule",
+   "date-time",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "EXTRACT on an integer (date minus date); streak = days since first day, not gaps-and-islands."
+ },
+ "sessions_by_gap_10_30_60": {
+  "kinds": [
+   "sql-rule",
+   "definition",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "interval compared with a number; quiet gaps measured shop-wide over 30-min sessions instead of per visitor per threshold."
+ },
+ "visitors_with_3_day_streak": {
+  "kinds": [
+   "sql-rule",
+   "date-time",
+   "calculation",
+   "output-shape"
+  ],
+  "primary": "sql-rule",
+  "note": "Alias grp used in its own SELECT's window; day-of-month minus row number breaks across months; no DISTINCT days; extra boolean column."
+ },
+ "attribution_first_and_last_touch_by_channel": {
+  "kinds": [
+   "sql-rule",
+   "schema-linking",
+   "join",
+   "filter",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "customers referenced before it is joined (not a column, so sql-rule); also visitor_id = customer_unique_id, first touch from payment events only, counts distinct channels."
+ },
+ "daily_events_with_empty_days": {
+  "kinds": [
+   "date-time"
+  ],
+  "primary": "date-time",
+  "note": "Days without events left out (no calendar spine)."
+ },
+ "daily_orders_per_state_july_2018": {
+  "kinds": [
+   "join",
+   "calculation"
+  ],
+  "primary": "join",
+  "note": "Joined on customer_state = day as text and no state dimension/cross join; could also be read as schema-linking ('keys that do not match'), chose join."
+ },
+ "orders_placed_on_summer_time": {
+  "kinds": [
+   "date-time"
+  ],
+  "primary": "date-time",
+  "note": "Summer time replaced by a 09:00-15:00 time-of-day filter; time zone shift wrongly done, so 0 cross dates."
+ },
+ "contacts_per_interest": {
+  "kinds": [
+   "sql-rule",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "string_to_array called with one argument; also no count per interest and incomplete tidying."
+ },
+ "median_order_value_per_category": {
+  "kinds": [
+   "join"
+  ],
+  "primary": "join",
+  "note": "Inner join to category_translation drops the 3 categories without an English name; orders/average columns not asked so not counted."
+ },
+ "newsletter_subscribers_per_device": {
+  "kinds": [
+   "output-shape"
+  ],
+  "primary": "output-shape",
+  "note": "Counts correct but split by newsletter value (true/yes) as an extra breakdown; contacts total column absent."
+ },
+ "people_you_may_know": {
+  "kinds": [
+   "sql-rule",
+   "join",
+   "filter",
+   "calculation"
+  ],
+  "primary": "sql-rule",
+  "note": "integer compared to integer[]; contradictory friend conditions, c1<c2 halves pairs, no mutual-friend count, LIMIT 1000."
+ },
+ "price_outliers_per_category": {
+  "kinds": [
+   "sql-rule",
+   "schema-linking",
+   "join"
+  ],
+  "primary": "sql-rule",
+  "note": "Final error is alias q3 in the same SELECT (sql-rule); also product_category_name taken from order_items and product_id = category name join; inner join drops untranslated."
+ },
+ "share_of_contacts_who_bought_an_interest": {
+  "kinds": [
+   "schema-linking",
+   "calculation"
+  ],
+  "primary": "schema-linking",
+  "note": "orders.customer_id joined to contacts.person (a customer_unique_id) gives 0; tidying replaces uppercase before lower()."
+ },
+ "revenue_vs_usual_weekday": {
+  "kinds": [
+   "sql-rule",
+   "output-shape"
+  ],
+  "primary": "sql-rule",
+  "note": "round(double precision, int) still in change_pct; also percent written as text with '%' and 'Unknown'."
+ },
+ "busiest_week_per_state_2018": {
+  "kinds": [
+   "schema-linking",
+   "date-time",
+   "calculation"
+  ],
+  "primary": "schema-linking",
+  "note": "customer_state taken from orders (a real column of customers); also AT TIME ZONE on shop-clock times, no 2018 bounds, window not partitioned by state."
+ }
+}

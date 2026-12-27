@@ -8,6 +8,7 @@ What you write for the interview itself, in the Review iterations:
 - `explain-*.md`: one-minute explanations of a model or a choice for someone who does not build models, each with your numbers, its limits and the questions they may ask back.
 - `numpy-cheat-sheet.md`: one page of NumPy idioms, shape rules and costs for the ML coding round, with a part for your own traps.
 - `questions-for-the-interviewer.md`: your questions for the end of an interview, grouped by what they reveal, with what not to ask and your career goals in three sentences.
+- `project-deep-dive.md`: the follow-up questions of a project deep dive (your role, why this way and not another, ablations, the hardest problem), as one ladder for any project, filled in for the SQL assistant.
 - `papers/`: one note for each paper you read: three passes, what you would question, and a three-minute retelling.
 - `mocks/`: your notes after each mock round: what went well, and the three weakest moments.
 

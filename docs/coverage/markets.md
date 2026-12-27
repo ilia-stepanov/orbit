@@ -23,7 +23,7 @@ These 40 iterations carry 34% of the questions you can expect there.
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.37 |
 | 098 | [Rare classes](../../iterations/phase-09-measuring-models/098-rare-classes.md) | Lab | 09 · Is the model any good? | 0.32 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.68 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.44 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 0.44 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/README.md#139--drill-intervals-and-stacks-in-python-) | Drill | 12 · Tables built for questions | 0.35 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/README.md#140--review-the-data-modeling-round-) | Review | 12 · Tables built for questions | 0.28 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) | Drill | 13 · Trees, forests and boosting | 0.29 |
@@ -72,7 +72,7 @@ These 40 iterations carry 35% of the questions you can expect there.
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) | Scratch | 07 · Lines and curves: linear models by hand | 0.40 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) | Review | 08 · The first pipeline | 0.50 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) | Scratch | 09 · Is the model any good? | 0.39 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.40 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 0.40 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.40 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
 | 229 | [K-means](../../iterations/phase-20-classic-toolbox/README.md#229--k-means-) | Scratch | 20 · The rest of the classic toolbox | 0.40 |
@@ -124,7 +124,7 @@ These 40 iterations carry 31% of the questions you can expect there.
 | 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) | Lab | 09 · Is the model any good? | 0.30 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) | Lab | 09 · Is the model any good? | 0.30 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) | Lab | 09 · Is the model any good? | 0.90 |
-| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/README.md#115--review-text-to-sql-) | Review | 10 · Ask the data | 0.36 |
+| 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) | Review | 10 · Ask the data | 0.36 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | 13 · Trees, forests and boosting | 0.36 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) | Review | 14 · From chat to agent | 0.36 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.36 |

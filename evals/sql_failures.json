@@ -1,0 +1,658 @@
+{
+ "about": "The failed questions of the product (shots-embed-3) sorted by kind, by hand, on both halves ('Where the SQL goes wrong'). 'kinds' lists every kind that applies to a failure; 'primary' is the first of them in the order of 'order' (the decision rule). Reports: evals/reports/sql-exam-shots-embed-3.json (exam) and sql-exam-dev-shots-embed-3.json (examples half).",
+ "kinds": {
+  "exam-rule": "The generated result answers the question, read by a person, but the exam's comparison rules fail it (a helper column the notes do not mark as optional, a list shown as columns, a number rounded twice). Not a mistake of the model.",
+  "ambiguous": "The question can honestly be read two ways, and the query is right for the reading the verified query did not take.",
+  "sql-rule": "No query ran: PostgreSQL refused the last try because it breaks a rule of the language (a name used where it is not visible, an alias of another step, types that do not fit, a reserved word, ORDER BY inside a UNION, a column outside GROUP BY), and the repair loop did not fix it.",
+  "schema-linking": "A wrong table or column: a column taken from a table that does not have it, a table that does not hold what the question means (the sellers' state for the customers' state), or two tables joined on keys that do not match (visitor_id = customer_id).",
+  "definition": "A word of the question or a business definition of the data dictionary read wrongly: 'in order', churn, retained, year to date, a compound rate, the unit of a funnel (visitor-days).",
+  "date-time": "A mistake with the calendar or the clock: the bounds of a period, days without data left out, N rows taken for N days, the month before that is not really the month before, a time zone, date arithmetic.",
+  "join": "A join that loses rows that should stay (an inner join that drops categories without an English name), multiplies rows (one order counted once per item), or joins on a wrong condition.",
+  "filter": "A missing or wrong row condition that is not about dates (all events counted as payments, empty e-mails kept).",
+  "calculation": "The numbers are computed wrongly: the aggregate, the window, the grouping level, a ranking that cuts ties, count(*) that counts an empty day as 1, a wrong formula.",
+  "output-shape": "Every asked value is there and right, but laid out differently: an extra or a missing column, a pivot instead of rows, an extra breakdown, a percent written as text."
+ },
+ "order": [
+  "exam-rule",
+  "ambiguous",
+  "sql-rule",
+  "schema-linking",
+  "definition",
+  "date-time",
+  "join",
+  "filter",
+  "calculation",
+  "output-shape"
+ ],
+ "order_rule": "Give a failure every kind that applies; exam-rule and ambiguous only when a person would accept the result (under the other reading). Its primary kind is the first kind of 'order' that it has. When no query ran, the final error decides between sql-rule and schema-linking: schema-linking when it names a real column of the shop taken from a table that does not have it, sql-rule for every other refusal.",
+ "entries": [
+  {
+   "report": "shots-embed-3",
+   "name": "states_with_fewest_sellers",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "LIMIT 3 cuts the ties the question asks to keep (FETCH FIRST 3 ROWS WITH TIES)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "top_category_per_customer_state",
+   "kinds": [
+    "sql-rule",
+    "schema-linking",
+    "calculation"
+   ],
+   "note": "Alias p used in a CTE that does not name it (3 times); also the sellers' state instead of the customers', and distinct orders instead of items."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "library_category_share_of_month",
+   "kinds": [
+    "output-shape"
+   ],
+   "note": "Right shares, plus a column with the month's total revenue: lenient pass, strict fail."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "library_year_to_date",
+   "kinds": [
+    "definition"
+   ],
+   "note": "A running total over all days: 'since 1 January' needs it to start again every year (PARTITION BY year)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "revenue_day_over_day",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right query; the percent rounded to 2 decimals, then the exam rounds it again to the verified 1 decimal: 81.8459 -> 81.85 -> 81.9 against 81.8 (37 of 616 rows)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "revenue_month_over_month",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "'Complete' tested as 'a sale on the 1st' instead of every day of the month; growth computed against the month before even when that month had no sales."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "revenue_same_day_last_week",
+   "kinds": [
+    "date-time",
+    "filter"
+   ],
+   "note": "LEAD(revenue, 7): seven rows ahead, not the same weekday a week before; days without a week before dropped (609 rows)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "customers_by_number_of_orders",
+   "kinds": [
+    "calculation",
+    "output-shape"
+   ],
+   "note": "Counts people by their order NUMBER (everybody has a first order: 96,096 'with one order'); plus a total column."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "monthly_churn",
+   "kinds": [
+    "definition",
+    "join"
+   ],
+   "note": "Compares counts of months instead of following the same visitors into the next month; a join on the first day of the month."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "monthly_new_retained_resurrected_churned",
+   "kinds": [
+    "definition"
+   ],
+   "note": "Labels days instead of months; retained and resurrected computed the same way."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "order_cohorts_2017_repeat_months",
+   "kinds": [
+    "schema-linking",
+    "definition"
+   ],
+   "note": "Joins orders.customer_id to customer_unique_id (0 rows); 'n months after' read as the n-th order."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "page_dwell_time_histogram",
+   "kinds": [
+    "sql-rule",
+    "definition"
+   ],
+   "note": "Alias dwell_time_bucket used inside ORDER BY CASE; dwell measured only between page views (the question does not give the bucket edges either)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "retention_d1_d7_d30_by_monthly_cohort",
+   "kinds": [
+    "sql-rule",
+    "date-time"
+   ],
+   "note": "WHERE active_day on a step that has no such column; the 'day N in the data' rule missing."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "funnel_by_channel",
+   "kinds": [
+    "definition"
+   ],
+   "note": "Counts every step reached on the day, in any order; the question says in order (27,355 baskets on desktop instead of 27,330 in the device twin)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "funnel_by_device",
+   "kinds": [
+    "definition"
+   ],
+   "note": "Same as funnel_by_channel: the example's 'any order' kept, the question's 'in order' ignored."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "funnel_per_visitor_day_in_order",
+   "kinds": [
+    "definition"
+   ],
+   "note": "Numbers each visitor's rows by day instead of checking that each step follows the step before."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "payments_and_revenue_month_device_rollup",
+   "kinds": [
+    "filter",
+    "calculation",
+    "output-shape"
+   ],
+   "note": "Counts all events as payments; no ROLLUP subtotals; no revenue column."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "payments_per_month_per_device_and_total",
+   "kinds": [
+    "calculation",
+    "output-shape"
+   ],
+   "note": "A pivot of month x device with a month total; the per-device totals and the grand total of GROUPING SETS missing."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "visitors_per_month_and_in_all",
+   "kinds": [
+    "sql-rule"
+   ],
+   "note": "ORDER BY before UNION ALL (3 times); the logic was right."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "longest_streaks",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "EXTRACT(DAY FROM date - date): date - date is already an integer; the streak logic is wrong too."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "sessions_by_gap_10_30_60",
+   "kinds": [
+    "sql-rule",
+    "definition"
+   ],
+   "note": "interval compared with a number; and it counts quiet gaps between busy periods instead of sessions per gap."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "visitors_with_3_day_streak",
+   "kinds": [
+    "sql-rule",
+    "date-time",
+    "output-shape"
+   ],
+   "note": "Alias grp used in a window of the same SELECT; day of the month minus row number is not a streak key; an extra yes/no column."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "attribution_first_and_last_touch_by_channel",
+   "kinds": [
+    "sql-rule",
+    "schema-linking",
+    "output-shape"
+   ],
+   "note": "Table customers used before it is joined; visitor_id joined to customer_unique_id; rows per rule instead of per channel."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "daily_events_with_empty_days",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "No date spine: the 3 days without events are missing (119 rows, not 122)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "daily_orders_per_state_july_2018",
+   "kinds": [
+    "join",
+    "output-shape"
+   ],
+   "note": "Joins the state to the day as text; the state column and the grid of states missing."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "orders_placed_on_summer_time",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "'Summer time' read as orders between 09:00 and 15:00."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "contacts_per_interest",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "string_to_array with one argument (3 times); no count per interest."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "median_order_value_per_category",
+   "kinds": [
+    "join"
+   ],
+   "note": "Inner join to category_translation drops the 3 categories without an English name (71, not 74)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "newsletter_subscribers_per_device",
+   "kinds": [
+    "output-shape"
+   ],
+   "note": "Right counts split by the newsletter's raw value as well (6 rows: true and yes per device)."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "people_you_may_know",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "integer = integer[] (3 times); the logic asks for pairs that are friends and not friends at once."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "price_outliers_per_category",
+   "kinds": [
+    "sql-rule",
+    "schema-linking"
+   ],
+   "note": "Alias q3 used in the same SELECT; product_id joined to a category name."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "share_of_contacts_who_bought_an_interest",
+   "kinds": [
+    "schema-linking"
+   ],
+   "note": "orders.customer_id joined to the contact's person (a customer_unique_id): 0."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "revenue_vs_usual_weekday",
+   "kinds": [
+    "sql-rule",
+    "output-shape"
+   ],
+   "note": "round(double precision, 2) (3 times), a near copy of its sibling otherwise; the change written as text with '%'."
+  },
+  {
+   "report": "shots-embed-3",
+   "name": "busiest_week_per_state_2018",
+   "kinds": [
+    "schema-linking",
+    "date-time",
+    "calculation"
+   ],
+   "note": "customer_state taken from orders (3 times); orders shifted to another clock; the window not per state."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "exactly_three_sellers_per_city_by_orders",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "HAVING count(*) <= 3 on equal counts instead of row_number() <= 3."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "second_highest_seller_revenue_per_state",
+   "kinds": [
+    "schema-linking",
+    "calculation"
+   ],
+   "note": "seller_state taken from order_items (3 times); row_number instead of dense_rank."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "top3_sellers_by_orders_per_city",
+   "kinds": [
+    "calculation",
+    "output-shape"
+   ],
+   "note": "Ranks per city name only, so same-named cities of two states are merged; no state column."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "library_first_and_last_day",
+   "kinds": [
+    "definition",
+    "output-shape"
+   ],
+   "note": "Gives first and last order times and the month's revenue, not the revenue of the first and last day."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "library_moving_average",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "ROWS 6 PRECEDING: seven rows, not seven days, and the average of the days with sales instead of the sum / 7."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "library_state_shares",
+   "kinds": [
+    "sql-rule"
+   ],
+   "note": "total.revenue: the step total_revenue has a column total, and no alias total (3 times)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "library_states_for_80_percent",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "ORDER BY a column outside the aggregate (3 times); counting states up to 80% misses the one that crosses it."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "compound_monthly_revenue_growth",
+   "kinds": [
+    "definition",
+    "output-shape"
+   ],
+   "note": "Not a compound rate: an average of ratios per row, 18 rows instead of one number."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "revenue_feb_to_jul_2018_vs_2017",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "February to December 2017 against February to July 2018."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "revenue_year_over_year",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "Joins 2017 months to 2018 months on the same date: 0 rows; 'one year before' is month - interval '1 year'."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "second_order_per_person",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "min and max over the second order only: first = second, waited 0."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "dau_mau_stickiness_per_month",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "shop_day used in a step that reads events, where it does not exist (3 times)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "retention_d7_by_weekly_cohort",
+   "kinds": [
+    "sql-rule",
+    "definition"
+   ],
+   "note": "f.active_day on a step without it (3 times); the first day not taken as the minimum."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "retention_on_day_7_or_later_april",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "count(*) OVER () mixed with a filtered count: 261,800%."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "visitors_and_buyers",
+   "kinds": [
+    "schema-linking",
+    "definition"
+   ],
+   "note": "events.visitor_id joined to orders.customer_id: 0; buyers read as payment types."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "visitors_by_active_days_histogram",
+   "kinds": [
+    "sql-rule"
+   ],
+   "note": "Alias day_range inside ORDER BY CASE (twice); its labels '4 to 7' would not match '4-7' either (the examples half has no notes)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "cancellation_rate_per_day_without_banned_sellers",
+   "kinds": [
+    "definition",
+    "join"
+   ],
+   "note": "The banned seller rule of the question rewritten; orders counted once per item (347 > 311)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "conversion_device_channel_cube",
+   "kinds": [
+    "definition",
+    "calculation"
+   ],
+   "note": "Visitors instead of visitor-days, and only the subtotals of the cube."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "conversion_per_month_average_vs_total",
+   "kinds": [
+    "definition",
+    "output-shape"
+   ],
+   "note": "Counts events instead of visitor-days; no row for the average of months."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "funnel_per_visitor_day",
+   "kinds": [
+    "output-shape"
+   ],
+   "note": "Right visitor-days, but one row per day (119) instead of one total."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "payments_per_month_by_device_pivot",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right; the verified query also shows a total column the question does not ask for, and the examples half has no notes."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "busy_periods_and_quiet_gaps",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "end used as a column name (3 times)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "daily_peak_concurrent_sessions",
+   "kinds": [
+    "sql-rule",
+    "calculation"
+   ],
+   "note": "event_time read from a step that does not have it (3 times); counts sessions started, not open at once."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "session_summary_30_min",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right; the verified query also shows the one-event sessions, a helper."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "sessions_by_device",
+   "kinds": [
+    "sql-rule"
+   ],
+   "note": "session_no read from events, where it does not exist (3 times)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "busiest_hour_amazonas_two_clocks",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "Every day and hour listed (738 rows), no busiest picked (and visitors counted where the verified query counts events)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "daily_orders_including_days_without",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "count(*) after a LEFT JOIN counts an empty day as 1."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "last_non_direct_touch_per_payment",
+   "kinds": [
+    "schema-linking",
+    "definition"
+   ],
+   "note": "visitor_id taken from order_payments (3 times); channels counted, not payments."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "payments_with_a_page_view_10_minutes_before",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right (22,477); the verified query also shows all payments, a helper."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "sao_paulo_clock_changes_2016_2026",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "Compares clock readings day by day instead of the UTC offset hour by hour."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "shop_days_not_24_hours",
+   "kinds": [
+    "date-time",
+    "filter"
+   ],
+   "note": "Days of the calendar without a time zone, every day listed."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "contacts_per_mail_provider",
+   "kinds": [
+    "calculation"
+   ],
+   "note": "Replaces @ with a dot instead of taking the part after @; one typo of seven repaired."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "contacts_with_broken_email",
+   "kinds": [
+    "filter",
+    "output-shape"
+   ],
+   "note": "No trim and no lower case before the test, empty fields kept; no contact_id."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "item_price_percentiles",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right values as five columns; the verified query gives one list (array)."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "median_delivery_days_per_state",
+   "kinds": [
+    "exam-rule"
+   ],
+   "note": "Right medians; the verified query also counts the delivered orders, a helper."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "orders_in_the_10pct_hash_sample",
+   "kinds": [
+    "sql-rule",
+    "definition"
+   ],
+   "note": "An md5 text cast to an integer (and hash() before it); buckets of 100 read as % 10."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "unusual_revenue_days",
+   "kinds": [
+    "date-time",
+    "filter"
+   ],
+   "note": "27 days instead of 28 before; the 'at least 20 days with sales' rule replaced."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "days_ten_percent_below_usual",
+   "kinds": [
+    "date-time"
+   ],
+   "note": "The data cut at March 2017, so the first weeks have no four weeks before."
+  },
+  {
+   "report": "dev-shots-embed-3",
+   "name": "revenue_change_by_state_2018_05_23",
+   "kinds": [
+    "date-time",
+    "join",
+    "calculation"
+   ],
+   "note": "States without sales that day dropped; the usual Wednesday averaged over the days with sales, not over 4."
+  }
+ ]
+}
