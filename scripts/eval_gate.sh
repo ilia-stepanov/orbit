@@ -12,7 +12,9 @@
 #        for machine learning code'): linter, data tests, training-code tests and behavior
 #        tests, 10 to 15 seconds, no model server needed. If that check fails (1) or cannot
 #        run because the shop's database is down (2), the gate stops here with the same
-#        status, before the slower exam.
+#        status, before the slower exam. With ORBIT_GATE_NO_DB=1 it runs the check with
+#        --no-db instead: the tests that need the database are skipped and listed at the
+#        end, and the gate goes on to the exam.
 #     1. It goes to the project folder and checks that the model server answers.
 #     2. It runs the exam with the harness and writes the candidate's scorecard into
 #        data/evals/ (git ignores that folder, so a candidate never lands in a commit).
@@ -32,6 +34,8 @@
 # Settings, as environment variables (each has a default):
 #     ORBIT_EVAL_SERVER   the model server (default http://127.0.0.1:8000)
 #     ORBIT_EVAL_GPU      the graphics card for the embedding model of the search (default 0)
+#     ORBIT_GATE_NO_DB    1 = check the model without the shop's database, on purpose, for a
+#                         day when it is stopped (default: not set, the database must answer)
 
 set -euo pipefail
 
@@ -39,8 +43,9 @@ set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
 # 0. The model's own check, before anything that needs the model server. set -e stops the
-#    gate here when it fails, and the shell gives back its status (1 or 2).
-scripts/check_model.sh
+#    gate here when it fails, and the shell gives back its status (1 or 2). ${VAR:+x} gives
+#    x only when VAR is set and not empty, so the check gets --no-db only on request.
+scripts/check_model.sh ${ORBIT_GATE_NO_DB:+--no-db}
 
 # 1. (continued) Check the server.
 SERVER="${ORBIT_EVAL_SERVER:-http://127.0.0.1:8000}"
