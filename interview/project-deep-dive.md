@@ -24,6 +24,8 @@ This file has two parts. **The ladder** is the same for any project: eight kinds
 | 7 | "What would you do differently?" "What breaks at ten times the size?" | Judgment after the fact | Two or three changes, each tied to a measured weakness, not to a wish |
 | 8 | "What did tools or AI assistants do?" | That you can stand behind the work | What you handed over, how you checked it, what you would not hand over |
 
+For rung 4, build the table first: [`ablation-table.md`](ablation-table.md) has the template, one change per row against a baseline, with the late-delivery model as a worked example.
+
 **Timing.** About 30 to 60 seconds per answer, then stop; the interviewer asks for more. A number in every answer. "I do not know; here is how I would find out" is a fair answer; silence and invention are not.
 
 **Scoring yourself** (the rule of the mock rounds): 2 points if the answer had its shape and a correct number; 1 if the core was right but the number, the alternative or the limit was missing; 0 if it was vague, wrong or invented.

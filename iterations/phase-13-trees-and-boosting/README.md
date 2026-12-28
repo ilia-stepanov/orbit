@@ -4,9 +4,9 @@
 
 `ML` · iterations 141–154 · about 7 hours
 
-On tables of data, such as orders, payments and customers, the strongest models are still built from decision trees: chains of yes-or-no questions. In interviews for the Russian-speaking market, 'compare boosting with a random forest' is asked in every second interview. You build a tree, a forest and gradient boosting by hand, then race your versions against the famous libraries and let the winner replace your first model.
+On tables of data, such as orders, payments and customers, the strongest models are still built from decision trees: chains of yes-or-no questions. In interviews for the Russian-speaking market, 'compare boosting with a random forest' is asked in every second interview. You build a tree, a forest and gradient boosting by hand, then race your versions against the famous libraries and let the winner try to replace your first model, on the same exam.
 
-**What works at the end:** Your own decision tree, random forest and gradient boosting in `scratch`, a LightGBM model in the product, and an ablation table that shows what each improvement was worth.
+**What works at the end:** Your own decision tree, random forest and gradient boosting in `scratch`, a LightGBM challenger in the product that answers in the shadow of the first model, and an ablation table that shows what each improvement was worth.
 
 **Do this phase after:** [09 · Is the model any good?](../phase-09-measuring-models/README.md). One iteration, 'A stronger model takes over', puts the new model into the service and the registry of 'Ship the first model', and uses the honest range around a score from 'Is the difference real?'.
 
@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 141 · A decision tree: the best question
+### 141 · [A decision tree: the best question](141-a-decision-tree-the-best-question.md)
 
 `Scratch` · A tree asks a chain of yes-or-no questions, such as 'is the distance more than 500 km?'. Write the part that tries every possible question and picks the one that separates late orders from on-time orders most cleanly.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 85 (8%)
 
-### 142 · Grow the tree, then stop it
+### 142 · [Grow the tree, then stop it](142-grow-the-tree-then-stop-it.md)
 
 `Scratch` · Apply the best question again and again until a full tree stands. Left alone, it learns the training data by heart. Add the brakes, grow a tree that predicts a number instead of a class, and cut branches that do not pay for themselves.
 
@@ -34,7 +34,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 127 (12%)
 
-### 143 · Drill: trees level by level ★
+### 143 · [Drill: trees level by level](143-drill-trees-level-by-level.md) ★
 
 `Drill` · Interview tasks on trees of the other kind, the data structure: read a tree level by level. Then see how the same loop answers three more questions: what you would see from the right side of the tree, which nodes fall into the same column, and how long the longest path between two nodes is.
 
@@ -43,7 +43,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 180 (<5%) · [AI](../../docs/coverage/ai.md) 413 (30%) · [ML](../../docs/coverage/ml.md) 13 (10%), 14 (7%), 16 (7%)
 
-### 144 · A forest of random trees ★
+### 144 · [A forest of random trees](144-a-forest-of-random-trees.md) ★
 
 `Scratch` · One tree is unstable: change a few rows and it changes shape. Grow a hundred trees, each on a random sample of the rows and with a new random choice of columns at every question, and let them vote. Get a free validation score from the rows each tree never saw.
 
@@ -52,7 +52,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 126 (18%)
 
-### 145 · Boosting on stumps
+### 145 · [Boosting on stumps](145-boosting-on-stumps.md)
 
 `Scratch` · The opposite idea: build tiny trees with a single question, one after another, each one trained on the mistakes that are still left. Watch the error fall step by step, and see what the step size does.
 
@@ -61,7 +61,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes.
 - **Question bank:** [ML](../../docs/coverage/ml.md) 112 (4%)
 
-### 146 · Gradient boosting for any loss ★
+### 146 · [Gradient boosting for any loss](146-gradient-boosting-for-any-loss.md) ★
 
 `Scratch` · Why is it called gradient boosting? Because each new tree learns the slope of the loss. Extend your version to predict probabilities, add row sampling, and compare it with your forest on the same data: accuracy, speed and how each one fails.
 
@@ -70,7 +70,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 124 (30%)
 
-### 147 · XGBoost, LightGBM and CatBoost
+### 147 · [XGBoost, LightGBM and CatBoost](147-xgboost-lightgbm-and-catboost.md)
 
 `Lab` · Race the three famous libraries and your own boosting on Orbit's orders. Then open them up: how each one grows its trees, finds splits quickly and deals with categories, and which settings matter most.
 
@@ -79,16 +79,16 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 125 (15%)
 
-### 148 · A stronger model takes over
+### 148 · [A stronger model takes over](148-a-stronger-model-takes-over.md)
 
-`Evolve` · The late-delivery model moves from logistic regression to boosted trees. Do it as a real replacement: same exam, same service, a new version in the registry, and a written decision with the numbers that justify it, including an honest range around the difference between the two models.
+`Evolve` · Try to move the late-delivery model from logistic regression to boosted trees, as a real replacement: the rule written before the exam, the same exam, the same service, a new version in the registry, a challenger that answers in the shadow of the champion, and a written decision with the numbers, including an honest range around the difference between the two models. The boosted trees win the earlier months and lose the summer exam, so the gate keeps the old model: that is the gate doing its job.
 
-- **What changes in the product:** The late-delivery model: logistic regression is replaced by LightGBM, served through the same API.
-- **New words:** model replacement, like-for-like comparison, regression test for a model, decision record
+- **What changes in the product:** The late-delivery model: LightGBM joins as a challenger, registered and scored in the shadow of the logistic regression through the same API; the logistic regression stays the champion, because the challenger lost the same exam.
+- **New words:** model replacement, like-for-like comparison, regression test for a model, champion and challenger, shadow deployment, decision record
 - **Interview question:** You have a new model that scores better offline. What do you check before replacing the old one?
 - **In interviews:** none. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 
-### 149 · Tuning without fooling yourself
+### 149 · [Tuning without fooling yourself](149-tuning-without-fooling-yourself.md)
 
 `Lab` · Every model has settings that you choose. Search for good ones in four ways, from trying everything to a search that learns where to look, and see how a model can overfit to the validation set when you search for too long. If the tuned model wins on the same exam, it becomes the next version in the registry.
 
@@ -97,7 +97,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **No**. A later iteration builds on it. Named in [A search on eight GPUs](../../iterations/phase-26-gpus-and-training-runs/README.md#312--a-search-on-eight-gpus).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 155 (10%)
 
-### 150 · Which features matter
+### 150 · [Which features matter](150-which-features-matter.md)
 
 `Lab` · Ask the model which columns it relies on, in three different ways, and watch the three answers disagree. Learn what each one really measures and which one to trust for which purpose.
 
@@ -106,7 +106,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 138 (15%)
 
-### 151 · A model that must explain itself
+### 151 · [A model that must explain itself](151-a-model-that-must-explain-itself.md)
 
 `Lab` · Orbit Pay starts to lend money to the shop's sellers. It must tell a seller why a loan was refused, and the regulator may ask to see the model. Build a credit model twice on a public set of loans, as a black box and as one that a person can read, and measure what the clarity costs.
 
@@ -115,7 +115,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 162 (8%), 382 (4%)
 
-### 152 · Stacking and blending
+### 152 · [Stacking and blending](152-stacking-and-blending.md)
 
 `Lab` · Combine models that make different mistakes. Average them, then train a small model on top of their predictions, without letting any model see the answers to its own exam.
 
@@ -124,7 +124,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** low. **Can you skip it?** **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 156 (8%)
 
-### 153 · Drill: ancestors and trees as text
+### 153 · [Drill: ancestors and trees as text](153-drill-ancestors-and-trees-as-text.md)
 
 `Drill` · Two more tree tasks that come up again and again: find the nearest common ancestor of two nodes, and write a tree into a line of text and read it back without losing its shape.
 
@@ -133,7 +133,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%).
 - **Question bank:** [ML](../../docs/coverage/ml.md) 15 (10%), 17 (6%)
 
-### 154 · Review: trees and boosting
+### 154 · [Review: trees and boosting](154-review-trees-and-boosting.md)
 
 `Review` · A quiz on the whole phase and rapid questions on trees, including one that looks ahead: boosted trees or a neural network for a table of data? (You build neural networks later. Here you learn the short answer and the reason.) Then practice the deep-dive question on your own work: why this model, what did you compare it with, and what did each change bring? Build the table that answers it.
 

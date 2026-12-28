@@ -19,6 +19,8 @@ experiment' running and MLFLOW_TRACKING_URI set (see the page):
     uv run python -m orbit.models.delivery.registry register --alias champion
     uv run python -m orbit.models.delivery.registry register --alpha 100 \\
         --features distance_km,promised_days --alias challenger
+    uv run python -m orbit.models.delivery.registry register --model lightgbm \\
+        --alias challenger                     # boosted trees ('A stronger model takes over')
     uv run python -m orbit.models.delivery.registry list           # every version
     uv run python -m orbit.models.delivery.registry promote 1      # version 1 is in use
     uv run python -m orbit.models.delivery.registry show           # lineage of the champion
@@ -87,7 +89,8 @@ import pandas as pd
 from sklearn.pipeline import Pipeline
 
 from orbit.models.delivery.data import LABEL
-from orbit.models.delivery.settings import DEFAULTS, PROJECT, Settings
+from orbit.models.delivery.evaluate import count_text
+from orbit.models.delivery.settings import DEFAULTS, MODEL_KINDS, PROJECT, Settings
 from orbit.models.delivery.split import TIME_COLUMN
 from orbit.models.delivery.tracking import (
     EXPERIMENT,
@@ -113,10 +116,18 @@ SNAPSHOT_DIR = PROJECT / "data" / "snapshots" / "delivery"
 # Where downloaded versions and the pointer to the champion go (models/ is git-ignored).
 REGISTRY_CACHE = PROJECT / "models" / "delivery" / "registry"
 LOCAL_CHAMPION_NAME = "champion.json"
-# The libraries whose version can change the numbers of this model, and Python itself.
-LIBRARIES = ("numpy", "scipy", "scikit-learn", "pandas", "pyarrow", "joblib")
+# The libraries whose version can change the numbers of this model, and Python itself
+# (lightgbm since 'A stronger model takes over': it computes the boosted version).
+LIBRARIES = ("numpy", "scipy", "scikit-learn", "pandas", "pyarrow", "joblib", "lightgbm")
 # Said honestly in every version: there is no seed because nothing is random.
 SEED_NOTE = "none needed: no random step (split by date, lbfgs solver, no sampling)"
+# The same for the boosted version: LightGBM takes a seed, but no step that uses it is on.
+LIGHTGBM_SEED_NOTE = "random_state=0; no random step is on (no row or column sampling)"
+
+
+def seed_note(settings: Settings) -> str:
+    """What the version says about randomness, for its kind of model."""
+    return LIGHTGBM_SEED_NOTE if settings.model_kind == "lightgbm" else SEED_NOTE
 
 
 # --- 1. The data version: a snapshot with its SHA-256 -------------------------------------
@@ -255,7 +266,11 @@ def now() -> str:
 
 
 def version_tags(
-    git: GitState, snapshot: Snapshot, model_sha256: str, env: dict[str, str]
+    git: GitState,
+    snapshot: Snapshot,
+    model_sha256: str,
+    env: dict[str, str],
+    seed: str = SEED_NOTE,
 ) -> dict[str, str]:
     """The recipe of a version, as tags of the version (text): code, data, model, libraries.
 
@@ -272,7 +287,7 @@ def version_tags(
         "data.rows": str(snapshot.rows),
         "data.fingerprint": snapshot.fingerprint,
         "model.sha256": model_sha256,
-        "seed": SEED_NOTE,
+        "seed": seed,
     } | env
 
 
@@ -352,9 +367,12 @@ def register(
         used = pd.concat([trained.train, trained.test])  # every row the run used, in order
         snapshot = write_snapshot(used, settings.features, snapshot_dir)  # (2)
         model_sha = sha256_file(model_file)
+        recipe = f"alpha={settings.alpha:g}"
+        if settings.model_kind != "logistic":  # alpha means nothing to boosted trees
+            recipe = f"{settings.model_kind}, {trained.n_trees} trees"
         record = run_record(  # (3)
             result,
-            name=f"register: alpha={settings.alpha:g}, {','.join(settings.features)}",
+            name=f"register: {recipe}, {','.join(settings.features)}",
             git=git,
             extra_tags={"data.snapshot_sha256": snapshot.sha256, "registry.model": name},
         )
@@ -366,7 +384,7 @@ def register(
             name,
             source=f"runs:/{run_id}/{Path(MODEL_ARTIFACT).parent.name}",
             run_id=run_id,
-            tags=version_tags(git, snapshot, model_sha, environment()),
+            tags=version_tags(git, snapshot, model_sha, environment(), seed_note(settings)),
             description=note or None,
         )
         number = str(created.version)
@@ -649,7 +667,10 @@ def lineage_lines(line: Lineage) -> list[str]:
         f"commit {t.get('code.commit', '?')[:7]} ({dirty}), fingerprint {t.get('code.fingerprint')}"
     )
     data = f"{t.get('data.snapshot')}: {rows:,} orders, SHA-256 {sha}..."
-    settings = f"alpha={p.get('alpha')}, features={p.get('features')}, cut_date={p.get('cut_date')}"
+    settings = (
+        f"model_kind={p.get('model_kind', 'logistic')}, alpha={p.get('alpha')}, "
+        f"features={p.get('features')}, cut_date={p.get('cut_date')}"
+    )
     return [
         f"model    {line.name} version {line.version} ({aliases}), made {line.created}",
         f"run      {run}",
@@ -675,15 +696,20 @@ def list_lines(client: Registry | None = None, name: str = MODEL_NAME) -> list[s
     aliases: dict[str, list[str]] = {}
     for alias, number in aliases_of(client, name).items():
         aliases.setdefault(str(number), []).append(alias)
-    header = f"{'v':>3} {'alias':<11} {'alpha':>6} {'features':<38} {'AUC':>6} {'caught':>6}"
+    header = (
+        f"{'v':>3} {'alias':<11} {'model':<8} {'alpha':>6} {'features':<38} {'AUC':>6} "
+        f"{'caught':>6}"
+    )
     lines = [f"{header}  code     data"]
     for v in versions:
         run = client.get_run(v.run_id)
         p, m, t = run.data.params, run.data.metrics, v.tags
         marks = ",".join(f"@{a}" for a in aliases.get(str(v.version), [])) or "-"
+        kind = p.get("model_kind", "logistic")  # runs made before the field: logistic
         code = t.get("code.commit", "?")[:7] + ("+" if t.get("code.dirty") == "true" else "")
         lines.append(
-            f"{v.version:>3} {marks:<11} {p.get('alpha', '?'):>6} {p.get('features', '?'):<38}"
+            f"{v.version:>3} {marks:<11} {kind:<8}"
+            f" {p.get('alpha', '?') if kind == 'logistic' else '-':>6} {p.get('features', '?'):<38}"
             f" {m.get('auc', float('nan')):6.4f} {m.get('caught_in_top', 0):6.0f}"
             f"  {code:<8} {t.get('data.sha256', '?')[:12]}"
         )
@@ -729,7 +755,7 @@ class Rebuilt:
     comparisons: tuple[Comparison, ...]  # the parts of the model and the predictions
     same_file: bool  # the rebuilt model file has the registered file's SHA-256
     auc: tuple[float, float]  # (rebuilt, recorded) exam AUC
-    caught: tuple[int, int]  # (rebuilt, recorded) late orders on Leo's list
+    caught: tuple[float, float]  # (rebuilt, recorded) late orders on Leo's list
 
     @property
     def exact(self) -> bool:
@@ -738,7 +764,17 @@ class Rebuilt:
 
 
 def model_parts(model: Pipeline) -> dict[str, np.ndarray]:
-    """The numbers a fitted pipeline learned: medians, means, spreads, weights, intercept."""
+    """The numbers a fitted pipeline learned: medians, means, spreads, weights, intercept.
+
+    For the boosted trees ('A stronger model takes over'): the thresholds of every question
+    and the values of every leaf of every tree (LightGBM's trees_to_dataframe()).
+    """
+    if "fill" not in model.named_steps:  # the LightGBM pipeline has the one step "model"
+        trees = model.named_steps["model"].booster_.trees_to_dataframe()
+        return {
+            "thresholds (questions)": trees["threshold"].dropna().to_numpy(dtype=float),
+            "values (nodes and leaves)": trees["value"].to_numpy(dtype=float),
+        }
     return {
         "medians (fill)": model.named_steps["fill"].statistics_,
         "means (scale)": model.named_steps["scale"].mean_,
@@ -822,7 +858,7 @@ def rebuild(
         tuple(comparisons),
         same_file,
         (e.auc, float(m.get("auc", float("nan")))),
-        (e.caught_in_top, int(m.get("caught_in_top", -1))),
+        (e.caught_in_top, float(m.get("caught_in_top", -1))),
     )
 
 
@@ -834,9 +870,10 @@ def shown(path: Path) -> str:
 def rebuild_lines(r: Rebuilt) -> list[str]:
     """The printed report of a rebuild."""
     s = r.settings
+    recipe = f"alpha={s.alpha:g}" if s.model_kind == "logistic" else s.model_kind
     lines = [
         f"rebuilding {MODEL_NAME} version {r.version} from its record",
-        f"  settings  alpha={s.alpha:g}, features={','.join(s.features)}, cut {s.cut_date.date()}",
+        f"  settings  {recipe}, features={','.join(s.features)}, cut {s.cut_date.date()}",
         f"  data      {r.data_source}",
         "            "
         + (
@@ -856,7 +893,7 @@ def rebuild_lines(r: Rebuilt) -> list[str]:
             if not r.library_changes
             else ", ".join(f"{k} {a} -> {b}" for k, (a, b) in r.library_changes.items())
         ),
-        f"  seed      {SEED_NOTE}",
+        f"  seed      {seed_note(s)}",
         "rebuilt next to registered:",
     ]
     for c in r.comparisons:
@@ -872,7 +909,10 @@ def rebuild_lines(r: Rebuilt) -> list[str]:
     auc, recorded_auc = r.auc
     caught, recorded_caught = r.caught
     lines.append(f"  exam AUC {auc:.6f} (recorded {recorded_auc:.6f})")
-    lines.append(f"  Leo's list catches {caught} late orders (recorded {recorded_caught})")
+    lines.append(
+        f"  Leo's list catches {count_text(caught)} late orders"
+        f" (recorded {count_text(recorded_caught)})"
+    )
     verdict = "REBUILT EXACTLY" if r.exact else "NOT EXACT: see the differences above"
     lines.append(f"verdict: {verdict}")
     return lines
@@ -890,6 +930,9 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     commands = parser.add_subparsers(dest="command", required=True)
     new = commands.add_parser("register", help="train, record and register a new version")
     new.add_argument("--alpha", type=float, default=Settings.alpha, help="penalty strength")
+    new.add_argument(
+        "--model", choices=MODEL_KINDS, default=Settings.model_kind, help="kind of model"
+    )
     new.add_argument("--features", default=",".join(Settings.features), help="inputs, by comma")
     new.add_argument("--cut-date", default=str(Settings.cut_date.date()), help="first exam day")
     new.add_argument("--alias", help="also point this alias at the new version (e.g. champion)")
@@ -920,12 +963,16 @@ def register_command(args: argparse.Namespace) -> None:
         features=tuple(args.features.split(",")),
         cut_date=pd.Timestamp(args.cut_date),
         alpha=args.alpha,
+        model_kind=args.model,
     )
     client = make_client()
     done = register(settings, client=client, snapshot_dir=args.snapshot_dir, note=args.note)
     e, snap = done.result.evaluation, done.snapshot
     print(f"registered {MODEL_NAME} version {done.version} (run {done.run_id})")
-    print(f"  exam AUC {e.auc:.6f}, Leo's list catches {e.caught_in_top} of {e.late} late orders")
+    print(
+        f"  exam AUC {e.auc:.6f}, Leo's list catches {count_text(e.caught_in_top)} of {e.late}"
+        " late orders"
+    )
     print(f"  data snapshot {shown(snap.path)}: {snap.rows:,} orders")
     print(f"  data SHA-256 {snap.sha256[:16]}..., model file SHA-256 {done.model_sha256[:16]}...")
     if args.alias:

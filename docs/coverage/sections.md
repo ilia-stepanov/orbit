@@ -74,7 +74,7 @@ Questions 146–185. 23 iterations.
 | 103 | [Drill: binary search without mistakes](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) ★ | Drill | 09 · Is the model any good? | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 5 |
-| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
+| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 2 |
 | 228 | [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) ★ | Drill | 20 · The rest of the classic toolbox | 1 |
 | 264 | [Spark basics: lazy tables](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) ★ | Build | 23 · Big data: Spark | 1 |
@@ -564,7 +564,7 @@ Questions 266–315. 41 iterations.
 | 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) ★ | Lab | 09 · Is the model any good? | 1 |
-| 154 | [Review: trees and boosting](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) | Review | 13 · Trees, forests and boosting | 1 |
+| 154 | [Review: trees and boosting](../../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) | Review | 13 · Trees, forests and boosting | 1 |
 | 185 | [Wrong labels](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | 16 · Features and data | 1 |
 | 201 | [Bayes' rule: the medical test](../../iterations/phase-18-statistics/README.md#201--bayes-rule-the-medical-test) | Scratch | 18 · Chance, statistics and the first experiment | 1 |
 | 204 | [p-values and two kinds of error](../../iterations/phase-18-statistics/README.md#204--p-values-and-two-kinds-of-error-) ★ | Scratch | 18 · Chance, statistics and the first experiment | 1 |
@@ -686,7 +686,7 @@ Questions 411–450. 31 iterations.
 | 114 | [Drill: did you mean? Edit distance](../../iterations/phase-10-text-to-sql/114-drill-did-you-mean-edit-distance.md) ★ | Drill | 10 · Ask the data | 1 |
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 1 |
-| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 1 |
+| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 1 |
 | 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | 15 · Pipelines on a schedule | 1 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) ★ | Drill | 17 · Better search | 1 |
 | 333 | [Drill: islands on a grid](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) ★ | Drill | 28 · Pictures, sequences and embeddings | 1 |
@@ -779,8 +779,8 @@ Questions 1–70. 39 iterations.
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
 | 126 | [Code review: find the bugs](../../iterations/phase-11-ship-the-first-model/126-code-review-find-the-bugs.md) | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 3 |
-| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) ★ | Drill | 13 · Trees, forests and boosting | 3 |
-| 153 | [Drill: ancestors and trees as text](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) | Drill | 13 · Trees, forests and boosting | 2 |
+| 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 3 |
+| 153 | [Drill: ancestors and trees as text](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) | Drill | 13 · Trees, forests and boosting | 2 |
 | 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 1 |
 | 183 | [Duplicates at scale](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale) | Scratch | 16 · Features and data | 1 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) ★ | Drill | 17 · Better search | 4 |
@@ -823,8 +823,8 @@ Questions 71–115. 44 iterations.
 | 077 | [Many classes: softmax](../../iterations/phase-07-linear-models/077-many-classes-softmax.md) ★ | Scratch | 07 · Lines and curves: linear models by hand | 1 |
 | 094 | [Precision and recall](../../iterations/phase-09-measuring-models/094-precision-and-recall.md) ★ | Scratch | 09 · Is the model any good? | 1 |
 | 096 | [ROC-AUC by hand](../../iterations/phase-09-measuring-models/096-roc-auc-by-hand.md) | Scratch | 09 · Is the model any good? | 1 |
-| 141 | [A decision tree: the best question](../../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | 13 · Trees, forests and boosting | 1 |
-| 145 | [Boosting on stumps](../../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | 13 · Trees, forests and boosting | 1 |
+| 141 | [A decision tree: the best question](../../iterations/phase-13-trees-and-boosting/141-a-decision-tree-the-best-question.md) | Scratch | 13 · Trees, forests and boosting | 1 |
+| 145 | [Boosting on stumps](../../iterations/phase-13-trees-and-boosting/145-boosting-on-stumps.md) | Scratch | 13 · Trees, forests and boosting | 1 |
 | 191 | [How vector indexes work](../../iterations/phase-17-retrieval/README.md#191--how-vector-indexes-work-) ★ | Scratch | 17 · Better search | 1 |
 | 208 | [Statistics on a stream](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) | Scratch | 18 · Chance, statistics and the first experiment | 1 |
 | 209 | [Drill: fair random picks](../../iterations/phase-18-statistics/README.md#209--drill-fair-random-picks-) ★ | Drill | 18 · Chance, statistics and the first experiment | 1 |
@@ -882,15 +882,15 @@ Questions 116–165. 45 iterations.
 | 100 | [An honest exam: validation](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 101 | [Leakage: when the answer hides in the data](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) ★ | Lab | 09 · Is the model any good? | 1 |
 | 102 | [Overfitting, bias and variance](../../iterations/phase-09-measuring-models/102-overfitting-bias-and-variance.md) ★ | Lab | 09 · Is the model any good? | 2 |
-| 142 | [Grow the tree, then stop it](../../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | 13 · Trees, forests and boosting | 1 |
-| 144 | [A forest of random trees](../../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
-| 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
-| 147 | [XGBoost, LightGBM and CatBoost](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) | Lab | 13 · Trees, forests and boosting | 1 |
-| 149 | [Tuning without fooling yourself](../../iterations/phase-13-trees-and-boosting/README.md#149--tuning-without-fooling-yourself) | Lab | 13 · Trees, forests and boosting | 1 |
-| 150 | [Which features matter](../../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) | Lab | 13 · Trees, forests and boosting | 1 |
-| 151 | [A model that must explain itself](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | 13 · Trees, forests and boosting | 1 |
-| 152 | [Stacking and blending](../../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) | Lab | 13 · Trees, forests and boosting | 1 |
-| 154 | [Review: trees and boosting](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) | Review | 13 · Trees, forests and boosting | 1 |
+| 142 | [Grow the tree, then stop it](../../iterations/phase-13-trees-and-boosting/142-grow-the-tree-then-stop-it.md) | Scratch | 13 · Trees, forests and boosting | 1 |
+| 144 | [A forest of random trees](../../iterations/phase-13-trees-and-boosting/144-a-forest-of-random-trees.md) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
+| 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/146-gradient-boosting-for-any-loss.md) ★ | Scratch | 13 · Trees, forests and boosting | 1 |
+| 147 | [XGBoost, LightGBM and CatBoost](../../iterations/phase-13-trees-and-boosting/147-xgboost-lightgbm-and-catboost.md) | Lab | 13 · Trees, forests and boosting | 1 |
+| 149 | [Tuning without fooling yourself](../../iterations/phase-13-trees-and-boosting/149-tuning-without-fooling-yourself.md) | Lab | 13 · Trees, forests and boosting | 1 |
+| 150 | [Which features matter](../../iterations/phase-13-trees-and-boosting/150-which-features-matter.md) | Lab | 13 · Trees, forests and boosting | 1 |
+| 151 | [A model that must explain itself](../../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) | Lab | 13 · Trees, forests and boosting | 1 |
+| 152 | [Stacking and blending](../../iterations/phase-13-trees-and-boosting/152-stacking-and-blending.md) | Lab | 13 · Trees, forests and boosting | 1 |
+| 154 | [Review: trees and boosting](../../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) | Review | 13 · Trees, forests and boosting | 1 |
 | 179 | [Categories into numbers](../../iterations/phase-16-features-and-data/README.md#179--categories-into-numbers-) ★ | Scratch | 16 · Features and data | 1 |
 | 180 | [Gaps and wild values](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) ★ | Lab | 16 · Features and data | 2 |
 | 185 | [Wrong labels](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | 16 · Features and data | 1 |
@@ -1132,7 +1132,7 @@ Questions 366–395. 25 iterations.
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
 | 023 | [From a business goal to an ML task](../../iterations/phase-02-first-model/023-from-a-business-goal-to-an-ml-task.md) ★ | Review | 02 · One model, end to end | 2 |
-| 151 | [A model that must explain itself](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | 13 · Trees, forests and boosting | 1 |
+| 151 | [A model that must explain itself](../../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) | Lab | 13 · Trees, forests and boosting | 1 |
 | 186 | [Review: design the arrival-time service](../../iterations/phase-16-features-and-data/README.md#186--review-design-the-arrival-time-service) | Review | 16 · Features and data | 1 |
 | 234 | [Forecasting: next week's rides](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) | Build | 20 · The rest of the classic toolbox | 1 |
 | 236 | [Few labels: let the model ask](../../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask) | Lab | 20 · The rest of the classic toolbox | 1 |

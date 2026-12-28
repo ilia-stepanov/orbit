@@ -9,6 +9,9 @@ the shop loaded ('Meet the data: load the shop into Postgres'):
     uv run python -m orbit.models.delivery.train --help       # every option, explained
     uv run python -m orbit.models.delivery.train --track      # ... and record the run in
                                                   # MLflow ('Track every experiment')
+    uv run python -m orbit.models.delivery.train --model lightgbm --metrics
+                                    # boosted trees instead ('A stronger model takes over');
+                                    # written to models/delivery/lightgbm_model.joblib
 
 It takes about 3 seconds, only reads the database, and writes one file:
 models/delivery/first_model.joblib (the folder models/ at the top of the project is
@@ -29,7 +32,8 @@ What this file does (the life of a model; 'The first model, end to end' introduc
     2. Split     train(): the newest orders are set aside as the exam (split_by_time, cut
                  1 June 2018, or the cut date of the settings).
     3. Pipeline  build_pipeline(): fill the missing values, put the columns on one scale, a
-                 logistic regression.
+                 logistic regression. With Settings(model_kind="lightgbm"), the boosted trees
+                 of boosted.py instead ('A stronger model takes over').
     4. Train     train(): fits the pipeline on the training orders (scikit-learn: `fit`).
     5. Score     evaluate() of evaluate.py: every number of the exam as one Evaluation.
     6. Save      save_model(): writes the trained pipeline to a model file with joblib.
@@ -74,9 +78,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 from orbit.models.delivery.data import LABEL, load_orders
-from orbit.models.delivery.evaluate import Evaluation, evaluate
+from orbit.models.delivery.evaluate import Evaluation, count_text, evaluate, fair_caught
 from orbit.models.delivery.features import FEATURES, add_features, distance_km, load_features
-from orbit.models.delivery.settings import DEFAULTS, MODEL_FILE, PROJECT, Settings
+from orbit.models.delivery.settings import DEFAULTS, MODEL_FILE, MODEL_KINDS, PROJECT, Settings
 from orbit.models.delivery.split import split_by_time
 from orbit.models.delivery.threshold import CALL_SHARE
 
@@ -148,16 +152,30 @@ def late_probability(
     return np.asarray(model.predict_proba(orders[list(features)])[:, 1], dtype=float)
 
 
-def caught_in_top(labels: pd.Series, probabilities: np.ndarray, share: float) -> tuple[int, int]:
+def caught_in_top(
+    labels: pd.Series, probabilities: np.ndarray, share: float, ties: str = "table"
+) -> tuple[int, int | float]:
     """How many late orders are among the `share` of orders with the highest probability.
 
-    In:  the labels (1 = late), the model's probabilities (same order), and a share such as
-         0.05 for "the riskiest 5%".
+    In:  the labels (1 = late), the model's probabilities (same order), a share such as
+         0.05 for "the riskiest 5%", and what to do with orders tied at the cut:
+             "table"  take them in table order, the earlier order first (the rule of the
+                      earlier pages, kept as the default: the labs of 'Grow the tree, then
+                      stop it', 'A forest of random trees' and 'Boosting on stumps' print it
+                      on purpose, to show how unfair it is for trees)
+             "fair"   share them fairly: the expected count if they were called in a random
+                      order (fair_caught() of evaluate.py; what evaluate() uses since 'A
+                      stronger model takes over')
     Out: (flagged, caught): how many orders are in that top group, and how many of them were
          really late. Example: probabilities 0.9, 0.1, 0.5, 0.2 with labels 1, 0, 0, 1 and
-         share 0.5: the top two are the 0.9 (late) and the 0.5 (on time), so (2, 1).
+         share 0.5: the top two are the 0.9 (late) and the 0.5 (on time), so (2, 1). Without
+         ties both rules give the same whole number.
     """
     flagged = round(share * len(labels))
+    if ties == "fair":
+        return flagged, fair_caught(labels, probabilities, flagged)
+    if ties != "table":
+        raise ValueError(f'ties must be "table" or "fair", got {ties!r}')
     # argsort sorts positions from the smallest probability to the largest; on -probabilities
     # it gives the largest first. "stable" keeps ties in their original order, so the result
     # is the same on every run.
@@ -240,6 +258,7 @@ class Trained:
     train: pd.DataFrame  # the orders it learned from
     test: pd.DataFrame  # the exam orders, never seen in training
     fit_seconds: float  # how long fit() took, in seconds
+    n_trees: int | None = None  # boosted trees only: the number early stopping chose
 
 
 def load_examples() -> pd.DataFrame:
@@ -262,9 +281,15 @@ def train(settings: Settings = DEFAULTS, orders: pd.DataFrame | None = None) -> 
     if orders is None:
         orders = load_examples()
     train_part, test_part = split_by_time(orders, settings.cut_date)
-    model = build_pipeline(settings.alpha)
     columns = list(settings.features)
     start = time.perf_counter()  # a clock for short durations, in seconds
+    if settings.model_kind == "lightgbm":  # boosted trees ('A stronger model takes over')
+        from orbit.models.delivery.boosted import fit_lightgbm  # LightGBM only when asked
+
+        # the time includes choosing the number of trees (early stopping) and the refit
+        model, n_trees = fit_lightgbm(train_part, columns)
+        return Trained(settings, model, train_part, test_part, time.perf_counter() - start, n_trees)
+    model = build_pipeline(settings.alpha)
     model.fit(train_part[columns], train_part[LABEL])
     fit_seconds = time.perf_counter() - start
     return Trained(settings, model, train_part, test_part, fit_seconds)
@@ -328,6 +353,8 @@ def report_lines(result: EndToEnd, metrics: bool = False) -> list[str]:
     e, s, t = result.evaluation, result.trained.settings, result.trained
     share, right, on_time = s.call_share, e.right, e.orders - e.late
     lines = [f"trained on {len(t.train):,} orders in {t.fit_seconds * 1000:.0f} ms"]
+    if s.model_kind != "logistic":  # the logistic model's lines stay exactly as before
+        lines[0] += f" ({s.model_kind}, {t.n_trees} trees chosen by early stopping)"
     lines.append(f"exam: {e.orders:,} orders, {e.late} late ({e.late / e.orders:.2%})")
     lines.append(
         f"accuracy at threshold {e.threshold:g}: {right:,} of {e.orders:,} right"
@@ -336,7 +363,8 @@ def report_lines(result: EndToEnd, metrics: bool = False) -> list[str]:
     )
     lines.append(f"called late: {e.called}, of them really late: {e.caught}")
     lines.append(
-        f"riskiest {share:.0%} ({e.flagged} orders): {e.caught_in_top} of {e.late} late orders"
+        f"riskiest {share:.0%} ({e.flagged} orders): {count_text(e.caught_in_top)} of {e.late}"
+        " late orders"
         f"  (random pick of {e.flagged}: about {share * e.late:.1f})"
     )
     lines.append(f"average probability on the exam: {e.mean_probability:.2%}")
@@ -379,6 +407,12 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         "--metrics", action="store_true", help="also print ROC-AUC, cost and calibration"
     )
     parser.add_argument(
+        "--model",
+        choices=MODEL_KINDS,
+        default=Settings.model_kind,
+        help="the kind of model: logistic (the course's) or lightgbm (boosted trees)",
+    )
+    parser.add_argument(
         "--track",
         action="store_true",
         help="also record the run on the MLflow server named by MLFLOW_TRACKING_URI",
@@ -387,9 +421,22 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
 
 
 def settings_from_args(args: argparse.Namespace) -> Settings:
-    """Turn the parsed options into Settings; the other choices keep their defaults."""
+    """Turn the parsed options into Settings; the other choices keep their defaults.
+
+    A LightGBM run without --model-file is written to models/delivery/lightgbm_model.joblib,
+    so that it never overwrites the file of the course's model.
+    """
+    kind = getattr(args, "model", Settings.model_kind)
+    model_file = args.model_file
+    if kind == "lightgbm" and model_file == MODEL_FILE:
+        from orbit.models.delivery.boosted import FILE_NAME
+
+        model_file = MODEL_FILE.with_name(FILE_NAME)
     return Settings(
-        alpha=args.alpha, cut_date=pd.Timestamp(args.cut_date), model_file=args.model_file
+        alpha=args.alpha,
+        cut_date=pd.Timestamp(args.cut_date),
+        model_file=model_file,
+        model_kind=kind,
     )
 
 

@@ -121,7 +121,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 177 | pydantic/dataclasses для схем | 5% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 178 | Память pandas; polars | <5% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
 | 179 | Простой DAG executor | 5% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
-| 180 | Обход дерева (наследование) | <5% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
+| 180 | Обход дерева (наследование) | <5% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
 | 181 | Consistent hashing | <5% | [573](../../iterations/phase-46-backend-systems/README.md#573--from-our-own-store-to-redis) |
 | 182 | AI-раунд: multi-file код с ассистентом | 5% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
 | 183 | Scala для Spark | <5% | [264](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) |

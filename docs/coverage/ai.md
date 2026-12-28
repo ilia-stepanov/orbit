@@ -354,7 +354,7 @@ Questions 266–315. In one interview loop you can expect about 7.5 of them.
 | 307 | Activation functions: sigmoid→ReLU→GELU | 10% | [282](../../iterations/phase-24-training-deep-nets/README.md#282--activations) |
 | 308 | Dropout, batch norm | 10% | [284](../../iterations/phase-24-training-deep-nets/README.md#284--normalization-by-hand-), [285](../../iterations/phase-24-training-deep-nets/README.md#285--dropout-and-other-brakes-) |
 | 309 | ROC-AUC vs PR-AUC | 10% | [097](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) |
-| 310 | GBDT vs NN on tabular data | 8% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 310 | GBDT vs NN on tabular data | 8% | [154](../../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) |
 | 311 | Feature engineering vs representation learning | 8% | [342](../../iterations/phase-28-vision-sequences-embeddings/README.md#342--review-pictures-sequences-and-embeddings) |
 | 312 | Detecting data/concept drift | 15% | [601](../../iterations/phase-49-monitoring-and-retraining/README.md#601--the-world-moved-drift-by-hand-) |
 | 313 | Classic ML design: fraud detection | 15% | [591](../../iterations/phase-47-feature-platform/README.md#591--fraud-in-real-time) |
@@ -478,7 +478,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 |---|---|---|---|
 | 411 | LeetCode medium: arrays/hash maps | 60% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 412 | Graphs BFS/DFS (grid simulation) | 35% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
-| 413 | Trees and recursion | 30% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
+| 413 | Trees and recursion | 30% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
 | 414 | Heaps / top-k | 25% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 415 | Intervals, sorting, merging sorted lists | 20% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 416 | Implement a trie | 12% | [560](../../iterations/phase-45-search-and-ads/README.md#560--drill-a-trie-and-autocomplete) |

@@ -112,9 +112,10 @@ def test_evaluate_agrees_with_the_libraries_and_the_older_helpers(seed):
     assert result.calibration_error == pytest.approx(
         expected_calibration_error(y, p, 10, "quantile")
     )
-    # Leo's list is the list of caught_in_top() of train.py, ties included.
-    flagged, caught = caught_in_top(pd.Series(y), p, settings.call_share)
-    assert (result.flagged, result.caught_in_top) == (flagged, caught)
+    # Leo's list is caught_in_top() of train.py with the ties shared fairly (since 'A stronger
+    # model takes over'; these made-up probabilities have ties on purpose).
+    flagged, caught = caught_in_top(pd.Series(y), p, settings.call_share, ties="fair")
+    assert (result.flagged, result.caught_in_top) == (flagged, pytest.approx(caught))
     # At the threshold: the rule of predict(), "above 0.5".
     assert result.called == int((p > 0.5).sum())
     # Its cost is total_cost() of threshold.py on the four boxes.

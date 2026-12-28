@@ -382,12 +382,12 @@ steps = [
 
 [[chain]]
 part = "The first product model: will this order be late?"
-why = "The simplest guess sets the bar, and every later model must beat the one before on the same exam. On tables of data, boosted trees win."
+why = "The simplest guess sets the bar, and every later model must beat the one before on the same exam. On tables of data boosted trees usually win, but not always: ours win the earlier months and lose the summer exam, so they wait as the challenger."
 steps = [
   ["the guess 'always on time'", "The first prediction"],
   ["a ready-made logistic regression on three columns", "The first model, end to end"],
   ["the same model written by hand, to see inside it (the product keeps the library's version)", "Logistic regression by hand"],
-  ["boosted trees, from the LightGBM library", "A stronger model takes over"],
+  ["boosted trees from the LightGBM library, as a challenger in the shadow of the champion (they lose the summer exam, so the logistic regression stays)", "A stronger model takes over"],
 ]
 
 [[chain]]

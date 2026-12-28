@@ -74,5 +74,13 @@ From 'One feature, two codes: training-serving skew':
     checks.py    now also feature_differences() and check_same_features(): training inputs
                  against served inputs for the same orders, row by row (the consistency check)
 
+From 'A stronger model takes over':
+
+    boosted.py   the LightGBM version of the model behind the same interface (a one-step
+                 Pipeline): the backtest's best recipe, the number of trees by early stopping
+                 on the three months before the cut; Settings(model_kind="lightgbm"),
+                 `train --model lightgbm`, `registry register --model lightgbm`
+    evaluate.py  now counts Leo's list fairly when scores tie (fair_caught(), count_text())
+
 Later iterations make the model better.
 """

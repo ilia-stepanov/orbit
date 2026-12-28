@@ -18,6 +18,12 @@ trained once on them (about 0.1 s); the whole file takes about 3 s.
 Every size in the asserts is about a third of what was measured on 27 December 2026, so a
 model that still behaves sensibly passes after new data or a new library version, and a model
 whose rule broke fails. The measured values are in the comments.
+
+The same tests judge a candidate of another kind ('A stronger model takes over'): with the
+environment variable ORBIT_MODEL_KIND=lightgbm the fixture trains the boosted trees of
+boosted.py instead of the logistic regression, and the page shows which tests it fails:
+
+    ORBIT_MODEL_KIND=lightgbm uv run pytest tests/test_delivery_data_and_behavior.py
 """
 
 import os
@@ -54,8 +60,9 @@ def examples():
 
 @pytest.fixture(scope="module")
 def trained(examples):
-    """The model of the course (Settings()), trained once on the real examples."""
-    return train(Settings(), examples)
+    """The model of the course (Settings()), trained once on the real examples; or the kind
+    named by ORBIT_MODEL_KIND ("lightgbm"), to put a candidate through the same tests."""
+    return train(Settings(model_kind=os.environ.get("ORBIT_MODEL_KIND", "logistic")), examples)
 
 
 @pytest.fixture(scope="module")
@@ -155,7 +162,11 @@ def test_the_model_beats_a_model_that_knows_nothing(trained):
 
 def test_every_input_is_used(trained):
     # A weight of 0 would mean an input was lost (for example all NaN, filled with one value).
-    learned = trained.model.named_steps["model"].coef_[0]
+    model = trained.model.named_steps["model"]
+    if not hasattr(model, "coef_"):  # boosted trees: every input asks at least one question
+        assert (model.feature_importances_ > 0).all()
+        return
+    learned = model.coef_[0]
     assert dict(zip(FEATURES, np.abs(learned) > 0.01, strict=True)) == dict.fromkeys(
         FEATURES, True
     )  # measured: +0.50 distance, +0.087 weight, -0.45 promised days (scaled inputs)

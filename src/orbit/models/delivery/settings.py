@@ -38,6 +38,9 @@ Words used below:
     alpha           the strength of the penalty on large weights of the logistic regression;
                     scikit-learn's default is 1.0, and 0 means no penalty ('Regularization:
                     L1 and L2')
+    model kind      which kind of model is trained: "logistic" (the logistic regression of
+                    the course, the default) or "lightgbm" (boosted trees, boosted.py; from
+                    'A stronger model takes over')
 """
 
 from dataclasses import dataclass
@@ -53,6 +56,8 @@ from orbit.models.delivery.threshold import CALL_SHARE
 # src/orbit/models/delivery/settings.py, so the project folder is four levels up.
 PROJECT = Path(__file__).resolve().parents[4]
 MODEL_FILE = PROJECT / "models" / "delivery" / "first_model.joblib"
+# The kinds of model a run can train ('A stronger model takes over' added "lightgbm").
+MODEL_KINDS = ("logistic", "lightgbm")
 
 
 @dataclass(frozen=True)
@@ -83,6 +88,10 @@ class Settings:
     calibration_bins: int = 10
     # Where the trained model is written.
     model_file: Path = MODEL_FILE
+    # Which kind of model: "logistic" (the course's model) or "lightgbm" (boosted trees, with
+    # the recipe of boosted.py; alpha then plays no part). Added last, so that every older
+    # Settings(...) call and every older run record means what it meant before.
+    model_kind: str = "logistic"
 
     def __post_init__(self) -> None:
         """Refuse settings that cannot make a sensible run, with a message that says why.
@@ -100,6 +109,8 @@ class Settings:
             raise ValueError(f"call_share must be above 0 and at most 1, got {self.call_share}")
         if self.calibration_bins < 1:
             raise ValueError(f"calibration_bins must be at least 1, got {self.calibration_bins}")
+        if self.model_kind not in MODEL_KINDS:
+            raise ValueError(f"model_kind must be one of {MODEL_KINDS}, got {self.model_kind!r}")
 
 
 # The settings of the model of the course, made once. Functions use it as their default

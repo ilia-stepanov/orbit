@@ -43,11 +43,11 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 112 | [Where the SQL goes wrong](../iterations/phase-10-text-to-sql/112-where-the-sql-goes-wrong.md) | Lab | low | AI 207 (12%) |
 | 124 | [Threads, processes and async](../iterations/phase-11-ship-the-first-model/124-threads-processes-and-async.md) | Lab | none | nothing |
 | 127 | [Review: ship the first model](../iterations/phase-11-ship-the-first-model/127-review-ship-the-first-model.md) | Review | none | nothing |
-| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | low | ML 85 (8%) |
-| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | low | ML 127 (12%) |
-| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | low | ML 112 (4%) |
-| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | low | ML 162 (8%), ML 382 (4%) |
-| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) | Lab | low | ML 156 (8%) |
+| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/141-a-decision-tree-the-best-question.md) | Scratch | low | ML 85 (8%) |
+| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/142-grow-the-tree-then-stop-it.md) | Scratch | low | ML 127 (12%) |
+| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/145-boosting-on-stumps.md) | Scratch | low | ML 112 (4%) |
+| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) | Lab | low | ML 162 (8%), ML 382 (4%) |
+| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/152-stacking-and-blending.md) | Lab | low | ML 156 (8%) |
 | 185 | [Wrong labels](../iterations/phase-16-features-and-data/README.md#185--wrong-labels) | Lab | low | AI 315 (8%), ML 160 (8%) |
 | 186 | [Review: design the arrival-time service](../iterations/phase-16-features-and-data/README.md#186--review-design-the-arrival-time-service) | Review | low | ML 373 (6%) |
 | 200 | [Drill: dice, coins and expected values](../iterations/phase-18-statistics/README.md#200--drill-dice-coins-and-expected-values) | Drill | low | ML 147 (12%) |
@@ -443,20 +443,20 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes. |
-| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes. |
-| 143 | [Drill: trees level by level](../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more. |
-| 144 | [A forest of random trees](../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes. |
-| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes. |
-| 146 | [Gradient boosting for any loss](../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) | Scratch | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%). |
-| 147 | [XGBoost, LightGBM and CatBoost](../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%). |
-| 148 | [A stronger model takes over](../iterations/phase-13-trees-and-boosting/README.md#148--a-stronger-model-takes-over) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
-| 149 | [Tuning without fooling yourself](../iterations/phase-13-trees-and-boosting/README.md#149--tuning-without-fooling-yourself) | Lab | ML | low | **No**. A later iteration builds on it. Named in [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#312--a-search-on-eight-gpus). |
-| 150 | [Which features matter](../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%). |
-| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%). |
-| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%). |
-| 153 | [Drill: ancestors and trees as text](../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%). |
-| 154 | [Review: trees and boosting](../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 161 (10%), AI 310 (8%). |
+| 141 | [A decision tree: the best question](../iterations/phase-13-trees-and-boosting/141-a-decision-tree-the-best-question.md) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 85 (8%). The next hand-written piece of this phase may use what it writes. |
+| 142 | [Grow the tree, then stop it](../iterations/phase-13-trees-and-boosting/142-grow-the-tree-then-stop-it.md) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 127 (12%). The next hand-written piece of this phase may use what it writes. |
+| 143 | [Drill: trees level by level](../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) | Drill | DE, AI, ML | high ★ | **Yes**. You lose 5 questions that no other iteration teaches: AI 413 (30%), ML 13 (10%), ML 14 (7%) and 2 more. |
+| 144 | [A forest of random trees](../iterations/phase-13-trees-and-boosting/144-a-forest-of-random-trees.md) | Scratch | ML | medium ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 126 (18%). The next hand-written piece of this phase may use what it writes. |
+| 145 | [Boosting on stumps](../iterations/phase-13-trees-and-boosting/145-boosting-on-stumps.md) | Scratch | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 112 (4%). The next hand-written piece of this phase may use what it writes. |
+| 146 | [Gradient boosting for any loss](../iterations/phase-13-trees-and-boosting/146-gradient-boosting-for-any-loss.md) | Scratch | ML | high ★ | **Yes**. You lose 1 question that no other iteration teaches: ML 124 (30%). |
+| 147 | [XGBoost, LightGBM and CatBoost](../iterations/phase-13-trees-and-boosting/147-xgboost-lightgbm-and-catboost.md) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 125 (15%). |
+| 148 | [A stronger model takes over](../iterations/phase-13-trees-and-boosting/148-a-stronger-model-takes-over.md) | Evolve | — | none | **No**. It changes the product, and the iterations after it use the new version. |
+| 149 | [Tuning without fooling yourself](../iterations/phase-13-trees-and-boosting/149-tuning-without-fooling-yourself.md) | Lab | ML | low | **No**. A later iteration builds on it. Named in [A search on eight GPUs](../iterations/phase-26-gpus-and-training-runs/README.md#312--a-search-on-eight-gpus). |
+| 150 | [Which features matter](../iterations/phase-13-trees-and-boosting/150-which-features-matter.md) | Lab | ML | medium | **Yes**. You lose 1 question that no other iteration teaches: ML 138 (15%). |
+| 151 | [A model that must explain itself](../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) | Lab | ML | low | **Yes**. You lose 2 questions that no other iteration teaches: ML 162 (8%), ML 382 (4%). |
+| 152 | [Stacking and blending](../iterations/phase-13-trees-and-boosting/152-stacking-and-blending.md) | Lab | ML | low | **Yes**. You lose 1 question that no other iteration teaches: ML 156 (8%). |
+| 153 | [Drill: ancestors and trees as text](../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) | Drill | ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 15 (10%), ML 17 (6%). |
+| 154 | [Review: trees and boosting](../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) | Review | AI, ML | medium | **Yes**. You lose 2 questions that no other iteration teaches: ML 161 (10%), AI 310 (8%). |
 
 #### [Phase 14: From chat to agent](../iterations/phase-14-agents/README.md)
 

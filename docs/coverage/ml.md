@@ -22,11 +22,11 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 10 | Longest Substring Without Repeating Characters | 10% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
 | 11 | Minimum Window Substring | 7% | [198](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) |
 | 12 | Number of Islands (BFS/DFS) | 13% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
-| 13 | Binary Tree Right Side View / level order | 10% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
-| 14 | Binary Tree Vertical Order Traversal | 7% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
-| 15 | Lowest Common Ancestor (в т.ч. с parent) | 10% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) |
-| 16 | Diameter of Binary Tree | 7% | [143](../../iterations/phase-13-trees-and-boosting/README.md#143--drill-trees-level-by-level-) |
-| 17 | Serialize/Deserialize Binary Tree | 6% | [153](../../iterations/phase-13-trees-and-boosting/README.md#153--drill-ancestors-and-trees-as-text) |
+| 13 | Binary Tree Right Side View / level order | 10% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
+| 14 | Binary Tree Vertical Order Traversal | 7% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
+| 15 | Lowest Common Ancestor (в т.ч. с parent) | 10% | [153](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) |
+| 16 | Diameter of Binary Tree | 7% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
+| 17 | Serialize/Deserialize Binary Tree | 6% | [153](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) |
 | 18 | Course Schedule (topological sort) | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch), [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
 | 19 | Word Ladder | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
 | 20 | Clone Graph / Copy List with Random Pointer | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
@@ -101,7 +101,7 @@ Questions 71–115. In one interview loop you can expect about 4.3 of them.
 | 82 | Линейная регрессия (closed form + GD) | 15% | [069](../../iterations/phase-07-linear-models/069-linear-regression-in-one-formula.md) |
 | 83 | K-means (+k-means++, пустые кластеры) | 20% | [229](../../iterations/phase-20-classic-toolbox/README.md#229--k-means-) |
 | 84 | KNN с векторизованными расстояниями | 12% | [030](../../iterations/phase-03-rag-basics/030-search-by-meaning-in-numpy.md), [225](../../iterations/phase-20-classic-toolbox/README.md#225--nearest-neighbors) |
-| 85 | Split дерева по Gini/entropy | 8% | [141](../../iterations/phase-13-trees-and-boosting/README.md#141--a-decision-tree-the-best-question) |
+| 85 | Split дерева по Gini/entropy | 8% | [141](../../iterations/phase-13-trees-and-boosting/141-a-decision-tree-the-best-question.md) |
 | 86 | Naive Bayes | 5% | [226](../../iterations/phase-20-classic-toolbox/README.md#226--naive-bayes-) |
 | 87 | Backprop двухслойного MLP вручную | 12% | [253](../../iterations/phase-22-backprop-and-autograd/README.md#253--a-two-layer-network-by-hand) |
 | 88 | Backprop через matmul и softmax | 8% | [254](../../iterations/phase-22-backprop-and-autograd/README.md#254--gradients-of-matrix-multiply-and-softmax) |
@@ -128,7 +128,7 @@ Questions 71–115. In one interview loop you can expect about 4.3 of them.
 | 109 | Gradient check конечными разностями | 4% | [255](../../iterations/phase-22-backprop-and-autograd/README.md#255--check-your-gradients) |
 | 110 | InfoNCE / contrastive loss | 5% | [338](../../iterations/phase-28-vision-sequences-embeddings/README.md#338--pull-together-push-apart), [339](../../iterations/phase-28-vision-sequences-embeddings/README.md#339--fine-tune-the-search-model) |
 | 111 | PCA через SVD | 6% | [231](../../iterations/phase-20-classic-toolbox/README.md#231--pca-by-hand) |
-| 112 | Gradient boosting на пнях | 4% | [145](../../iterations/phase-13-trees-and-boosting/README.md#145--boosting-on-stumps) |
+| 112 | Gradient boosting на пнях | 4% | [145](../../iterations/phase-13-trees-and-boosting/145-boosting-on-stumps.md) |
 | 113 | Forward LoRA-слоя | 4% | [459](../../iterations/phase-38-post-training/README.md#459--lora-by-hand-) |
 | 114 | Int8-квантизация тензора (scale/zero-point) | 4% | [350](../../iterations/phase-29-generative-and-small-models/README.md#350--fewer-bits-quantization-by-hand) |
 | 115 | FLOPs/сложность операций в PyTorch-файле | 5% | [404](../../iterations/phase-34-our-own-gpt/README.md#404--count-the-work-flops-and-the-6nd-rule) |
@@ -147,10 +147,10 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 121 | ROC-AUC vs PR-AUC | 25% | [097](../../iterations/phase-09-measuring-models/097-roc-or-precision-recall.md) |
 | 122 | Data leakage: примеры и поиск | 25% | [101](../../iterations/phase-09-measuring-models/101-leakage-when-the-answer-hides-in-the-data.md) |
 | 123 | Кросс-валидация, time/group split | 25% | [100](../../iterations/phase-09-measuring-models/100-an-honest-exam-validation.md) |
-| 124 | Gradient boosting vs random forest | 30% (RU 50%) | [146](../../iterations/phase-13-trees-and-boosting/README.md#146--gradient-boosting-for-any-loss-) |
-| 125 | XGBoost vs LightGBM vs CatBoost | 15% (RU 35%) | [147](../../iterations/phase-13-trees-and-boosting/README.md#147--xgboost-lightgbm-and-catboost) |
-| 126 | Random forest: bagging, OOB | 18% | [144](../../iterations/phase-13-trees-and-boosting/README.md#144--a-forest-of-random-trees-) |
-| 127 | Деревья: критерии, прунинг | 12% | [142](../../iterations/phase-13-trees-and-boosting/README.md#142--grow-the-tree-then-stop-it) |
+| 124 | Gradient boosting vs random forest | 30% (RU 50%) | [146](../../iterations/phase-13-trees-and-boosting/146-gradient-boosting-for-any-loss.md) |
+| 125 | XGBoost vs LightGBM vs CatBoost | 15% (RU 35%) | [147](../../iterations/phase-13-trees-and-boosting/147-xgboost-lightgbm-and-catboost.md) |
+| 126 | Random forest: bagging, OOB | 18% | [144](../../iterations/phase-13-trees-and-boosting/144-a-forest-of-random-trees.md) |
+| 127 | Деревья: критерии, прунинг | 12% | [142](../../iterations/phase-13-trees-and-boosting/142-grow-the-tree-then-stop-it.md) |
 | 128 | Логрегрессия: loss, интерпретация коэффициентов | 25% | [074](../../iterations/phase-07-linear-models/074-what-the-weights-mean.md) |
 | 129 | Предпосылки линрегрессии, мультиколлинеарность | 15% | [071](../../iterations/phase-07-linear-models/071-what-a-straight-line-assumes.md) |
 | 130 | SVM: margin, kernel trick | 10% (RU 20%) | [227](../../iterations/phase-20-classic-toolbox/README.md#227--margins-the-support-vector-machine) |
@@ -161,7 +161,7 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 135 | Кодирование категорий, утечка в target encoding | 18% | [179](../../iterations/phase-16-features-and-data/README.md#179--categories-into-numbers-) |
 | 136 | Пропуски в данных | 15% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
 | 137 | Устойчивость к выбросам | 10% | [180](../../iterations/phase-16-features-and-data/README.md#180--gaps-and-wild-values-) |
-| 138 | Важность признаков: gain vs permutation vs SHAP | 15% | [150](../../iterations/phase-13-trees-and-boosting/README.md#150--which-features-matter) |
+| 138 | Важность признаков: gain vs permutation vs SHAP | 15% | [150](../../iterations/phase-13-trees-and-boosting/150-which-features-matter.md) |
 | 139 | Калибровка (Platt, isotonic) и зачем она рекламе | 15% | [099](../../iterations/phase-09-measuring-models/099-is-70-really-70-calibration.md) |
 | 140 | MSE vs MAE vs Huber; log loss | 15% | [072](../../iterations/phase-07-linear-models/072-losses-how-a-model-is-punished.md) |
 | 141 | Quantile regression (P90 времени доставки) | 6% | [072](../../iterations/phase-07-linear-models/072-losses-how-a-model-is-punished.md) |
@@ -178,14 +178,14 @@ Questions 116–165. In one interview loop you can expect about 7.5 of them.
 | 152 | AIC/BIC, путь регуляризации | 4% | [075](../../iterations/phase-07-linear-models/075-regularization-l1-and-l2.md) |
 | 153 | Варианты градиентного спуска и learning rate | 20% | [054](../../iterations/phase-05-numbers-and-gradients/054-gradient-descent-by-hand.md) |
 | 154 | Выпуклые vs невыпуклые задачи | 6% | [055](../../iterations/phase-05-numbers-and-gradients/055-batches-noise-and-bumpy-ground.md) |
-| 155 | Тюнинг: grid/random/Bayesian/successive halving | 10% | [149](../../iterations/phase-13-trees-and-boosting/README.md#149--tuning-without-fooling-yourself) |
-| 156 | Stacking/blending | 8% | [152](../../iterations/phase-13-trees-and-boosting/README.md#152--stacking-and-blending) |
+| 155 | Тюнинг: grid/random/Bayesian/successive halving | 10% | [149](../../iterations/phase-13-trees-and-boosting/149-tuning-without-fooling-yourself.md) |
+| 156 | Stacking/blending | 8% | [152](../../iterations/phase-13-trees-and-boosting/152-stacking-and-blending.md) |
 | 157 | Anomaly detection (isolation forest и др.) | 8% | [233](../../iterations/phase-20-classic-toolbox/README.md#233--unusual-things-anomaly-detection) |
 | 158 | Прогноз временных рядов: сезонность, лаги, утечки | 10% (UAE/RU 20%) | [234](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) |
 | 159 | Semi-supervised и active learning | 6% | [236](../../iterations/phase-20-classic-toolbox/README.md#236--few-labels-let-the-model-ask) |
 | 160 | Шумные метки | 8% | [185](../../iterations/phase-16-features-and-data/README.md#185--wrong-labels) |
-| 161 | Выбор модели при малых и больших данных | 10% | [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
-| 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
+| 161 | Выбор модели при малых и больших данных | 10% | [154](../../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) |
+| 162 | Интерпретируемость vs качество (банки, регуляторы) | 8% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) |
 | 163 | Survival analysis / отток | 5% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
 | 164 | Метрика при асимметричной цене ошибок | 8% | [095](../../iterations/phase-09-measuring-models/095-the-threshold-is-a-business-decision.md) |
 | 165 | Объясните модель нетехническому стейкхолдеру | 15% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md), [027](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md) |
@@ -454,7 +454,7 @@ Questions 366–395. In one interview loop you can expect about 3.5 of them.
 | 379 | LLM-ассистент/чат-бот (GenAI design) | 18% | [501](../../iterations/phase-40-product/README.md#501--the-support-assistant-), [562](../../iterations/phase-45-search-and-ads/README.md#562--the-assistant-goes-shopping) |
 | 380 | Eval-платформа для релизов моделей | 8% (Labs 20%) | [426](../../iterations/phase-35-online-evals/README.md#426--review-quality-in-production-) |
 | 381 | Предсказание оттока и удержание | 6% | [237](../../iterations/phase-20-classic-toolbox/README.md#237--who-leaves-and-when) |
-| 382 | Кредитный скоринг | 4% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/README.md#151--a-model-that-must-explain-itself) |
+| 382 | Кредитный скоринг | 4% (банки 20%) | [151](../../iterations/phase-13-trees-and-boosting/151-a-model-that-must-explain-itself.md) |
 | 383 | Прогноз спроса | 6% (RU/UAE 15%) | [234](../../iterations/phase-20-classic-toolbox/README.md#234--forecasting-next-weeks-rides) |
 | 384 | Голосовой ассистент/ASR | 3% | [504](../../iterations/phase-40-product/README.md#504--voice-), [648](../../iterations/phase-53-ml-system-design/README.md#648--design-voice-and-translation) |
 | 385 | ML-typeahead | 6% | [561](../../iterations/phase-45-search-and-ads/README.md#561--typeahead-with-a-model), [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
@@ -594,7 +594,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 491 | Недавняя статья: о чём и чем понравилась | 10% (Labs/RU research 25%) | [026](../../iterations/phase-02-first-model/026-how-to-read-a-paper.md) |
 | 492 | Взгляд на AI safety / responsible AI | 6% (Anthropic 60%) | [301](../../iterations/phase-25-ai-security/README.md#301--review-safety-), [474](../../iterations/phase-38-post-training/README.md#474--your-view-on-ai-safety) |
 | 493 | Первые 90 дней | 8% | [630](../../iterations/phase-51-platform-at-scale/README.md#630--a-platform-in-ninety-days), [666](../../iterations/phase-55-stories/README.md#666--why-us) |
-| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md), [154](../../iterations/phase-13-trees-and-boosting/README.md#154--review-trees-and-boosting) |
+| 494 | Deep dive: почему эта модель, какие абляции | 40% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md), [154](../../iterations/phase-13-trees-and-boosting/154-review-trees-and-boosting.md) |
 | 495 | Deep dive: как измерили эффект, A/B | 35% | [621](../../iterations/phase-50-experiments/README.md#621--review-design-an-experimentation-platform-) |
 | 496 | Deep dive: что бы сделали иначе, что при 10× масштабе | 30% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-), [640](../../iterations/phase-52-scale/README.md#640--ten-times-bigger), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
 | 497 | Технический долг / миграция, которую вели | 10% | [629](../../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-), [641](../../iterations/phase-52-scale/README.md#641--paying-back-a-debt-a-migration) |

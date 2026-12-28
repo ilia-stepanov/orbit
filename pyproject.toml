@@ -26,6 +26,11 @@ dependencies = [
     "threadpoolctl>=3.8.0",
     "sqlglot>=30.41.0",
     "mlflow-skinny>=3.19.0",
+    "lightgbm>=4.7.0",
+    "xgboost>=3.5.0",
+    "catboost>=1.2.10",
+    "optuna>=5.1.0",
+    "shap>=0.54.1",
 ]
 
 [dependency-groups]

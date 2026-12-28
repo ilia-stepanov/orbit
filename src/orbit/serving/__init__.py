@@ -10,4 +10,9 @@ The first one is `llm_server.py`, a small server for the language model (iterati
     delivery_consistency.py  the consistency check ('One feature, two codes: training-serving
                          skew'): the service's inputs against the training inputs for the same
                          real orders; `python -m orbit.serving.delivery_consistency`
+    delivery_shadow.py  shadow scoring ('A stronger model takes over'): with
+                         ORBIT_SHADOW_ALIAS=challenger the service also scores every order
+                         with the challenger and logs both answers to data/shadow/; never
+                         changes the answer; `python -m orbit.serving.delivery_shadow`
+                         compares the two on orders whose outcome is known
 """

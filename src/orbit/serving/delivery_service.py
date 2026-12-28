@@ -43,6 +43,13 @@ What the program does:
        took inside the service ("app"), and for /predict how long the features, the model
        and the answer took, so that a client can tell the time spent in our code from the
        time spent in FastAPI and on the way.
+    6. Shadow scoring (from 'A stronger model takes over'; off unless ORBIT_SHADOW_ALIAS is
+       set, for example to "challenger"): a second version judges every order too, with the
+       same inputs; both probabilities go to a log (delivery_shadow.py), and the answer stays
+       the champion's, unchanged. Its time is the "shadow" part of Server-Timing.
+
+           ORBIT_SHADOW_ALIAS=challenger uv run uvicorn orbit.serving.delivery_service:app \\
+               --port 8120
 
 Words used below:
     API          application programming interface: the agreed way in which one program asks
@@ -88,6 +95,7 @@ from orbit.models.delivery.features import (
 )
 from orbit.models.delivery.registry import InUse, load_in_use
 from orbit.models.delivery.train import late_probability
+from orbit.serving.delivery_shadow import Shadow, load_shadow
 
 # uvicorn (the program that runs the service) writes its messages through this logger; ours go
 # through it too, so they appear in the same terminal in the same style ("INFO: ...").
@@ -288,15 +296,37 @@ def order_features(orders: Sequence[Order], zips: ZipMap) -> pd.DataFrame:
     return features.reindex(range(len(orders)))  # back to the order of the request
 
 
-def notes_for(row: pd.Series, medians: dict[str, float]) -> list[str]:
-    """What is unusual about one order's inputs, in words, for the answer's `notes`."""
+def fill_values(model: Any) -> dict[str, float]:
+    """The medians the pipeline's fill step learned from the training orders, by input name.
+
+    A model without a fill step (the LightGBM pipeline of 'A stronger model takes over', which
+    handles unknown values itself) gives {}.
+    """
+    if "fill" not in model.named_steps:
+        return {}
+    used = list(model.feature_names_in_)
+    return dict(zip(used, model.named_steps["fill"].statistics_, strict=True))
+
+
+def notes_for(
+    row: pd.Series, medians: dict[str, float], used: Sequence[str] | None = None
+) -> list[str]:
+    """What is unusual about one order's inputs, in words, for the answer's `notes`.
+
+    `used` names the inputs the model reads (None = the inputs that have a median, as before).
+    """
+    used = list(medians) if used is None else used
     notes = []
     for name in FEATURES:
-        if name in medians and math.isnan(row[name]):
+        if name not in used or not math.isnan(row[name]):
+            continue
+        if name in medians:
             notes.append(
                 f"{name} is unknown; the model used the median of its training orders, "
                 f"{medians[name]:,.1f}"
             )
+        else:  # boosted trees: each question learned which side unknown values go to
+            notes.append(f"{name} is unknown; the model sends unknown values its own way")
     distance = row["distance_km"]
     low, high = LIMIT["distance_km"]
     if not math.isnan(distance) and not low <= distance <= high:
@@ -308,13 +338,15 @@ def notes_for(row: pd.Series, medians: dict[str, float]) -> list[str]:
 
 
 def score(
-    orders: Sequence[Order], in_use: InUse, zips: ZipMap
+    orders: Sequence[Order], in_use: InUse, zips: ZipMap, shadow: Shadow | None = None
 ) -> tuple[list[Prediction], dict[str, float]]:
     """Judge valid orders: the only path from a request to a probability.
 
-    In:  valid orders, the model in use, the zip map.
+    In:  valid orders, the model in use, the zip map, and the shadow model (None = off).
     Out: one Prediction per order, and how many milliseconds each step took
-         ({"features": 0.9, "model": 1.6}) for the Server-Timing header.
+         ({"features": 0.9, "model": 1.6}) for the Server-Timing header. With a shadow,
+         also "shadow": the time the second model and its log line took. The predictions
+         are the champion's in every case.
     """
     start = time.perf_counter()  # a clock for short durations, in seconds
     features = order_features(orders, zips)  # steps a and b
@@ -325,7 +357,7 @@ def score(
     probabilities = late_probability(in_use.model, features, used)  # step c
     predicted = time.perf_counter()
     # The medians the pipeline's fill step learned from the training orders, for the notes.
-    medians = dict(zip(used, in_use.model.named_steps["fill"].statistics_, strict=True))
+    medians = fill_values(in_use.model)
     stamp = in_use.stamp()
     answers = []
     for order, (_, row), probability in zip(
@@ -336,15 +368,19 @@ def score(
                 order_id=order.order_id,
                 late_probability=float(probability),
                 inputs=Inputs(**{name: none_if_nan(row[name]) for name in FEATURES}),
-                notes=notes_for(row, medians),
+                notes=notes_for(row, medians, used),
                 model=stamp,
             )
         )
+    answered = time.perf_counter()
     timings = {
         "features": (computed - start) * 1000,
         "model": (predicted - computed) * 1000,
-        "answer": (time.perf_counter() - predicted) * 1000,
+        "answer": (answered - predicted) * 1000,
     }
+    if shadow is not None:  # the same inputs, a second model, a log line; the answers stay
+        shadow.score([order.order_id for order in orders], features, probabilities, in_use)
+        timings["shadow"] = (time.perf_counter() - answered) * 1000
     return answers, timings
 
 
@@ -402,13 +438,18 @@ class TimeEachRequest:
 
 
 def create_app(
-    in_use: InUse | None = None, zips: pd.DataFrame | None = None, warm_up: bool = True
+    in_use: InUse | None = None,
+    zips: pd.DataFrame | None = None,
+    warm_up: bool = True,
+    shadow: Shadow | None = None,
 ) -> FastAPI:
     """Build the service.
 
     In:  in_use   the model (None = load the champion with load_in_use() at start)
          zips     the zip positions (None = load them from the database at start)
          warm_up  judge one made-up order at start, before the first real request
+         shadow   a second model that judges every order in silence (None = load the one
+                  named by ORBIT_SHADOW_ALIAS at start, or none if it is not set)
     Out: the FastAPI app. The tests pass a small model and a small zip map; uvicorn passes
          nothing, so the real service loads the champion and the zip map when it starts.
     """
@@ -421,11 +462,17 @@ def create_app(
         model_seconds = time.perf_counter() - start
         app.state.zips = zip_map(zips if zips is not None else load_zip_positions())
         app.state.loaded_seconds = time.perf_counter() - start
+        # The shadow model is loaded after the champion; if it fails, there is no shadow.
+        app.state.shadow = shadow if shadow is not None else load_shadow()
         if warm_up:
             # The first prediction in a fresh Python is slow: scikit-learn imports 32 more of
             # its modules on its first predict_proba (about 30 ms, measured on the page). Pay
             # it here, not on the first customer's request.
             score([WARM_UP_ORDER], app.state.in_use, app.state.zips)
+            if app.state.shadow is not None:  # warm the shadow model too, without a log line
+                found = app.state.shadow.in_use.model
+                features = order_features([WARM_UP_ORDER], app.state.zips)
+                late_probability(found, features, list(found.feature_names_in_))
         app.state.started_at = datetime.now().astimezone().isoformat(timespec="seconds")
         found = app.state.in_use
         log.info(
@@ -464,6 +511,16 @@ def create_app(
             "zip_areas": len(state.zips),
             "loaded_in_s": round(state.loaded_seconds, 3),
             "started_at": state.started_at,
+            # the silent second model, if any: its stamp and how many lines it logged
+            "shadow": None
+            if state.shadow is None
+            else {
+                **state.shadow.in_use.stamp(),
+                "alias": state.shadow.in_use.alias,
+                "log": str(state.shadow.path),
+                "written": state.shadow.written,
+                "failed": state.shadow.failed,
+            },
         }
 
     # async def, so the work runs in the event loop itself, one request after another.
@@ -477,14 +534,16 @@ def create_app(
     @app.post("/predict")
     async def predict(order: Order, request: Request, response: Response) -> Prediction:
         """Judge one order. FastAPI has already checked it against Order (else 422)."""
-        answers, timings = score([order], request.app.state.in_use, request.app.state.zips)
+        state = request.app.state
+        answers, timings = score([order], state.in_use, state.zips, state.shadow)
         response.headers["Server-Timing"] = server_timing(timings)
         return answers[0]
 
     @app.post("/predict/batch")
     async def predict_batch(batch: Batch, request: Request, response: Response) -> BatchPredictions:
         """Judge up to MAX_BATCH orders in one request, with the same path as /predict."""
-        answers, timings = score(batch.orders, request.app.state.in_use, request.app.state.zips)
+        state = request.app.state
+        answers, timings = score(batch.orders, state.in_use, state.zips, state.shadow)
         response.headers["Server-Timing"] = server_timing(timings)
         return BatchPredictions(predictions=answers)
 

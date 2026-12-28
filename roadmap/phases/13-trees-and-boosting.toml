@@ -5,9 +5,9 @@ title = "Trees, forests and boosting"
 track = "ML"
 stage = 2
 story = """
-On tables of data, such as orders, payments and customers, the strongest models are still built from decision trees: chains of yes-or-no questions. In interviews for the Russian-speaking market, 'compare boosting with a random forest' is asked in every second interview. You build a tree, a forest and gradient boosting by hand, then race your versions against the famous libraries and let the winner replace your first model.
+On tables of data, such as orders, payments and customers, the strongest models are still built from decision trees: chains of yes-or-no questions. In interviews for the Russian-speaking market, 'compare boosting with a random forest' is asked in every second interview. You build a tree, a forest and gradient boosting by hand, then race your versions against the famous libraries and let the winner try to replace your first model, on the same exam.
 """
-outcome = "Your own decision tree, random forest and gradient boosting in `scratch`, a LightGBM model in the product, and an ablation table that shows what each improvement was worth."
+outcome = "Your own decision tree, random forest and gradient boosting in `scratch`, a LightGBM challenger in the product that answers in the shadow of the first model, and an ablation table that shows what each improvement was worth."
 needs = ["measuring-models"]
 needs_note = "One iteration, 'A stronger model takes over', puts the new model into the service and the registry of 'Ship the first model', and uses the honest range around a score from 'Is the difference real?'."
 paper = "Tianqi Chen and Carlos Guestrin, *XGBoost: A Scalable Tree Boosting System* (2016)."
@@ -71,10 +71,10 @@ bank = "ML 125"
 [[iteration]]
 title = "A stronger model takes over"
 type = "Evolve"
-do = "The late-delivery model moves from logistic regression to boosted trees. Do it as a real replacement: same exam, same service, a new version in the registry, and a written decision with the numbers that justify it, including an honest range around the difference between the two models."
-terms = "model replacement, like-for-like comparison, regression test for a model, decision record"
+do = "Try to move the late-delivery model from logistic regression to boosted trees, as a real replacement: the rule written before the exam, the same exam, the same service, a new version in the registry, a challenger that answers in the shadow of the champion, and a written decision with the numbers, including an honest range around the difference between the two models. The boosted trees win the earlier months and lose the summer exam, so the gate keeps the old model: that is the gate doing its job."
+terms = "model replacement, like-for-like comparison, regression test for a model, champion and challenger, shadow deployment, decision record"
 ask = "You have a new model that scores better offline. What do you check before replacing the old one?"
-change = "The late-delivery model: logistic regression is replaced by LightGBM, served through the same API."
+change = "The late-delivery model: LightGBM joins as a challenger, registered and scored in the shadow of the logistic regression through the same API; the logistic regression stays the champion, because the challenger lost the same exam."
 
 [[iteration]]
 title = "Tuning without fooling yourself"
