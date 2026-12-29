@@ -64,6 +64,11 @@ What this file does:
        the requests inside the text-to-SQL tool) and every tool call, and the checks of this
        file (invented citations and numbers) on the root span. --redact masks order ids.
        Without tracer, nothing changes.
+    7. A query whose date filter reaches the first day of the next month (BETWEEN
+       '2018-08-01' AND '2018-09-01', or <= '2018-09-01') goes back to the model as bad
+       arguments, with the fix: a month is day >= its first day AND day < the first day of
+       the next month (period_notes(); added with the dictionary's rule for the month of a
+       late delivery rate: a note beside the result was ignored, an error gets repaired).
 
 Words used below:
     agentic RAG       retrieval used as a tool: the model decides when to search, what to
@@ -367,6 +372,40 @@ class DataAnswer:
 # ------------------------------------------------------------------ safe SQL as tool errors
 
 
+def period_notes(sql: str) -> list[str]:
+    """Notes about date filters that take in the first day of the next month by mistake.
+
+    In:  the SQL of a query that ran.
+    Out: one note per filter such as BETWEEN '2018-08-01' AND '2018-09-01' or
+         day <= '2018-09-01': an end that is the first day of a month, included. BETWEEN
+         includes both of its ends, so "August" written that way also counts September 1st
+         (on our shop: 559 late of 8,320 delivered instead of 553 of 8,314). The SQL tool
+         sends the notes back as an error with the fix; a period that really ends on a first
+         day can always be written half-open too (day < the day after it).
+    """
+    from orbit.text_to_sql.answer import literal_day  # reads '2018-09-01', DATE '...', ...::date
+
+    try:
+        trees = [tree for tree in sqlglot.parse(sql, read="postgres") if tree is not None]
+    except (ParseError, TokenError):
+        return []
+    notes = []
+    for tree in trees:
+        for node in tree.find_all(exp.Between, exp.LTE):
+            if isinstance(node, exp.Between):
+                first, end = literal_day(node.args["low"]), literal_day(node.args["high"])
+            else:  # column <= day: day included
+                first, end = None, literal_day(node.expression)
+            if end is None or end.day != 1 or (first is not None and first >= end):
+                continue
+            notes.append(
+                f"The filter {node.sql('postgres')} includes {end}, the first day of the next "
+                "month (BETWEEN and <= include their end). A month is filtered as day >= its "
+                "first day AND day < the first day of the next month."
+            )
+    return notes
+
+
 def would_write(sql: str) -> bool:
     """Would this SQL change data, if it ran? True for INSERT, UPDATE, DELETE, DROP, ... and
     for anything with such a part (a DELETE inside a WITH), in any of its statements.
@@ -556,6 +595,14 @@ class DataAgent:
         def query_database(sql: str) -> dict:
             result = self.runner(sql, timeout_s=SQL_TIMEOUT_S, limit=SQL_ROW_LIMIT)
             self.record(done, sql, result)
+            notes = period_notes(sql) if result.ok else []
+            if notes:  # a period one day too long: an error the model repairs, not a note
+                raise BadArguments(
+                    " ".join(notes),
+                    fix="Write every period as day >= its first day AND day < the day after "
+                    "its last day, and call query_database again.",
+                    code="period_end",
+                )
             if result.ok:
                 return {"sql": result.sql, "table": result.as_text(SHOW_ROWS)}
             hint = self.hints(sql, result.error) if self.hints and result.error else ""

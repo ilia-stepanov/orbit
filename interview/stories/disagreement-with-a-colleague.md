@@ -95,12 +95,12 @@ _**This story never happened.** It is invented from the course project to show t
 - **Settled:** a third way: fixed paths for the kinds of message we knew, and the agent for the rest (a "hybrid"). It kept her goal and Sam's cost.
 - **Result:** the hybrid was right on 29 of 34 checked messages, found the most of the facts on the open messages (0.68 of them, against 0.42 for the best fixed design and 0.43 for the agent alone), and paid the agent's price on 3 messages of 36 (39,508 tokens per run of all 36, against 80,152 for the agent alone). Ines presented the hybrid at the release meeting. What I learned: agree on how to decide before arguing, and show the other person the data first, in private, including where they were right.
 
-_A second made-up sketch, for "a disagreement over a definition", with an honest unfinished result:_
+_A second made-up sketch, for "a disagreement over a definition", with a result checked before it was called done:_
 
 - _The data agent answered "Did we keep our delivery promise last month?" with 393 late of 6,351 delivered (6.19%). The handbook counts late deliveries by the **month of the delivery**: 553 of 8,314 (6.65%). The cause, found in the trace: the data dictionary that every SQL prompt reads says "the day of an order is order_purchase_timestamp::date", and says nothing about the month of a delivery ('The data agent, version one', 'See what the agent did: tracing')._
 - _The disagreement (made up): the owner of the dictionary did not want the rule changed, because order counts everywhere use the purchase date; the owner of the handbook said the promise is counted by delivery. Both were right for their own number._
 - _The way out: one definition per number, written the same in both places (order counts by purchase date; the late delivery rate by delivery month), as a shared change, followed by a rerun of the exam of phase 10 that every prompt change must pass. A ninth rule in the agent's prompt was tried and changed nothing (21 of 28 both times)._
-- _The honest result: **not done yet.** In a story, "we agreed on the fix, it needs a shared change and a rerun, and it has an owner" is a real result; saying it was fixed when it was not would fall apart at the first follow-up question._
+- _The result: the shared change was made, and the exam ran before and after it: 11 of 44, then 10 of 44, a difference the sign test calls luck (p = 1.000). The promise question now gives 553 of 8,314 (6.65%) ([ADR 0006](../../docs/decisions/0006-late-delivery-rate-by-the-month-of-delivery.md)). Until that exam had run, the honest answer was "agreed, not done yet": saying it was fixed before then would fall apart at the first follow-up question._
 
 ---
 

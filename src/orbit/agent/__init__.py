@@ -41,7 +41,9 @@ builds it piece by piece, in plain Python. Each file names the iteration that wr
                 (predictor=, --service, the default; --no-model) it gets a third tool and
                 SYSTEM_WITH_MODEL ('The agent asks a model'); with tracer= (--trace,
                 --redact) every question is one trace with its checks on the root span ('See
-                what the agent did: tracing')
+                what the agent did: tracing'); a date filter that reaches the first day of the
+                next month goes back to the model as an error with the fix (period_notes(),
+                docs/decisions/0006)
     model_tool.py  the agent asks a model: the late-delivery prediction service as a third
                 tool (predict_late_delivery: order ids or a day in, never the model's inputs;
                 the facts looked up read-only; POST /predict/batch; chances with the model's

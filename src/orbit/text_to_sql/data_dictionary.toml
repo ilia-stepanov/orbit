@@ -172,13 +172,13 @@ source = "Time, dates and missing days"
 
 [[definitions]]
 term = "months and weeks"
-rule = "A month is shown as its first day, date_trunc('month', day)::date (2018-04-01), not as a month number; a week starts on Monday (date_trunc('week', day)::date)."
+rule = "A month is shown as its first day, date_trunc('month', day)::date (2018-04-01), not as a month number; a week starts on Monday (date_trunc('week', day)::date). A period is a half-open range: a month is filtered as day >= its first day AND day < the first day of the next month (BETWEEN includes both ends, so it would add the next month's first day)."
 source = "Window functions: running totals; Time, dates and missing days"
 
 [[definitions]]
 term = "delivery and late"
-rule = "A delivered order has order_status = 'delivered' and an order_delivered_customer_date. An order is late when it was delivered on a later DAY than promised: order_delivered_customer_date::date > order_estimated_delivery_date::date. Days between two times count with fractions, EXTRACT(EPOCH FROM later - earlier) / 86400, unless a question asks for calendar days."
-source = "The first prediction; Messy data in SQL"
+rule = "A delivered order has order_status = 'delivered' and an order_delivered_customer_date. An order is late when it was delivered on a later DAY than promised: order_delivered_customer_date::date > order_estimated_delivery_date::date. The late delivery rate of a period (late deliveries / delivered orders) counts the orders DELIVERED in that period: both are dated by order_delivered_customer_date::date, the month of the delivery, not by the purchase. Days between two times count with fractions, EXTRACT(EPOCH FROM later - earlier) / 86400, unless a question asks for calendar days."
+source = "The first prediction; Messy data in SQL; the handbook page How Orbit defines its numbers (late delivery rate: counted in the month of the delivery)"
 
 [[definitions]]
 term = "active visitors, DAU and MAU"

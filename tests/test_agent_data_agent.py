@@ -21,6 +21,7 @@ from orbit.agent.data_agent import (
     DataAgent,
     Meter,
     default_limits,
+    period_notes,
     sql_failure,
     would_write,
 )
@@ -290,3 +291,43 @@ def test_meter_and_limits():
 def test_an_unknown_database_tool_is_refused():
     with pytest.raises(ValueError):
         DataAgent(lambda p, b: {}, fake_search, "nosql")
+
+
+DELIVERED = "SELECT count(*) FROM orders WHERE order_delivered_customer_date::date "
+JULY_END = "order_delivered_customer_date::date < '2018-08-01'"
+
+
+@pytest.mark.parametrize(
+    "sql, noted",
+    [
+        (DELIVERED + "BETWEEN '2018-08-01' AND '2018-09-01'", True),
+        ("SELECT count(*) FROM orders WHERE order_purchase_timestamp <= '2018-09-01'", True),
+        (
+            DELIVERED + ">= '2018-08-01' AND order_delivered_customer_date::date < '2018-09-01'",
+            False,
+        ),
+        (DELIVERED + "BETWEEN '2018-08-01' AND '2018-08-31'", False),
+        ("SELECT count(*) FROM orders", False),
+        ("not sql at all (", False),
+    ],
+)
+def test_a_month_that_takes_in_the_next_first_day_gets_a_note(sql, noted):
+    """BETWEEN and <= include their end: a month that ends on the next first day is noted."""
+    notes = period_notes(sql)
+    assert bool(notes) == noted
+    if noted:
+        assert "day < the first day of the next month" in notes[0]
+
+
+def test_a_month_one_day_too_long_goes_back_as_an_error_and_is_repaired():
+    """The query ran, but its result is not shown: the model gets the fix and asks again."""
+    model = ScriptedModel(
+        asks("query_database", sql=DELIVERED + "BETWEEN '2018-07-01' AND '2018-08-01'"),
+        asks("query_database", sql=DELIVERED + ">= '2018-07-01' AND " + JULY_END),
+        says("Done."),
+    )
+    done = agent(model, FakeDatabase()).ask("Delivered in July?")
+    error = json.loads(model.bodies[1]["messages"][-1]["content"])["error"]
+    assert "includes 2018-08-01" in error and "day < the day after its last day" in error
+    assert "table" not in model.bodies[1]["messages"][-1]["content"]
+    assert len(done.queries) == 2 and done.run.answer == "Done."
