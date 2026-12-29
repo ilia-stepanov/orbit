@@ -99,7 +99,7 @@ Open a phase to see each of its iterations in detail. An iteration whose title i
 | 2 · First products | [11 · Ship the first model](phase-11-ship-the-first-model/README.md) | Platform | 116–127 | 12 of 12 |
 | 2 · First products | [12 · Tables built for questions](phase-12-data-modeling/README.md) | DE | 128–140 | 13 of 13 |
 | 2 · First products | [13 · Trees, forests and boosting](phase-13-trees-and-boosting/README.md) | ML | 141–154 | 14 of 14 |
-| 2 · First products | [14 · From chat to agent](phase-14-agents/README.md) | AI | 155–165 | 0 of 11 |
+| 2 · First products | [14 · From chat to agent](phase-14-agents/README.md) | AI | 155–165 | 11 of 11 |
 | 3 · The core of each job | [15 · Pipelines on a schedule](phase-15-orchestration-dbt/README.md) | DE | 166–178 | 0 of 13 |
 | 3 · The core of each job | [16 · Features and data](phase-16-features-and-data/README.md) | ML | 179–186 | 0 of 8 |
 | 3 · The core of each job | [17 · Better search](phase-17-retrieval/README.md) | AI | 187–199 | 0 of 13 |

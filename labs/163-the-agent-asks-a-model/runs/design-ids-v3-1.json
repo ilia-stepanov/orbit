@@ -1,0 +1,330 @@
+{
+ "set": "design-ids-v3",
+ "run": 1,
+ "rows": [
+  {
+   "id": "design-1",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order 3e734ad65fdbca928a1a4de48d096ce4 arrives late is a 36.3% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order being late based on historical data and other factors, but it is not a promise or guarantee. The model's chances are not always accurate, and the actual outcome depends on various factors. The promised delivery date for this order is 2018-09-03.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"3e734ad65fdbca928a1a4de48d096ce4\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"3e734ad65fdbca928a1a4de48d096ce4\", \"chance_late\": \"36.3%\", \"bought_at\": \"2018-08-21 10:35\", \"promised_date\": \"2018-09-03\", \"items\": 1, \"model_saw\": \"2,272 km, 0.35 kg, 13 days promised\"}], \"how_to_read\": \"chance_late is the"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "3e734ad65fdbca928a1a4de48d096ce4": 0.3627941176007561
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "36.3%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8562,
+   "seconds": 12.280267082853243,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.04863446718081832,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "design-2",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order f8cc09140951893d329b6f1bb9106ab3 arrives late is a 17.1% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order being late based on historical data and other factors, but it is not a promise or guarantee. The model's chances are not always accurate, and the actual outcome depends on various factors. The promised delivery date for this order is 2018-08-30.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"f8cc09140951893d329b6f1bb9106ab3\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"f8cc09140951893d329b6f1bb9106ab3\", \"chance_late\": \"17.1%\", \"bought_at\": \"2018-08-21 11:15\", \"promised_date\": \"2018-08-30\", \"items\": 2, \"model_saw\": \"452 km, 17.6 kg, 9 days promised\"}], \"how_to_read\": \"chance_late is the mo"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "f8cc09140951893d329b6f1bb9106ab3": 0.17118319764213707
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "17.1%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8574,
+   "seconds": 13.274643522920087,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.05315765901468694,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "design-3",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order 4cf8e5fafb46ec3ef4e9b76e9eb2bf25 arrives late is a 4.8% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order arriving late based on historical data and other factors, but it is not a promise or guarantee. The model's version and its limitations are described in the tool response.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"4cf8e5fafb46ec3ef4e9b76e9eb2bf25\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"4cf8e5fafb46ec3ef4e9b76e9eb2bf25\", \"chance_late\": \"4.8%\", \"bought_at\": \"2018-08-21 07:07\", \"promised_date\": \"2018-09-19\", \"items\": 1, \"model_saw\": \"distance unknown, 0.725 kg, 29 days promised\", \"notes\": [\"distance_km is un"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "4cf8e5fafb46ec3ef4e9b76e9eb2bf25": 0.048224910477626365
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "4.8%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8553,
+   "seconds": 10.585742328083143,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.05719741084612906,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "design-4",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order 4a7c656f502a83b8faeb608f3f1f9f46 arrives late is a 10.8% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order being late based on historical data and other factors, but it is not a promise or guarantee. The model's chances are not always accurate, and the actual outcome depends on various factors. The promised delivery date for this order is 2018-08-29.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"4a7c656f502a83b8faeb608f3f1f9f46\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"4a7c656f502a83b8faeb608f3f1f9f46\", \"chance_late\": \"10.8%\", \"bought_at\": \"2018-08-21 15:53\", \"promised_date\": \"2018-08-29\", \"items\": 1, \"model_saw\": \"105 km, 1.067 kg, 8 days promised\"}], \"how_to_read\": \"chance_late is the m"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "4a7c656f502a83b8faeb608f3f1f9f46": 0.10843207869109327
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "10.8%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8584,
+   "seconds": 12.604694403940812,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.062439515022560954,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "design-5",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order 7cfdf7265c9572fc7b7cbd3b9cc438b7 arrives late is a 2.2% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order being late based on historical data and other factors, but it is not a promise or guarantee. The model's chances are not always accurate, and the result should be used as a guide rather than a definitive prediction.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"7cfdf7265c9572fc7b7cbd3b9cc438b7\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"7cfdf7265c9572fc7b7cbd3b9cc438b7\", \"chance_late\": \"2.2%\", \"bought_at\": \"2018-08-21 12:20\", \"promised_date\": \"2018-10-02\", \"items\": 2, \"model_saw\": \"284 km, 2.1 kg, 42 days promised\"}], \"how_to_read\": \"chance_late is the mod"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "7cfdf7265c9572fc7b7cbd3b9cc438b7": 0.021676806164943233
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "2.2%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8543,
+   "seconds": 11.336726481793448,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.06362042506225407,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "design-6",
+   "kind": "design",
+   "design": "ids",
+   "reply": "The chance that order 133b607354fbff7447ce545c8a0fa407 arrives late is a 14.5% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This model estimates the likelihood of an order arriving late based on historical data and other factors, but it is not a promise or guarantee. The model's chances are not always accurate, and the actual outcome depends on various factors. The promised delivery date for this order is 2018-09-05.",
+   "tools": [
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"133b607354fbff7447ce545c8a0fa407\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"133b607354fbff7447ce545c8a0fa407\", \"chance_late\": \"14.5%\", \"bought_at\": \"2018-08-21 21:18\", \"promised_date\": \"2018-09-05\", \"items\": 2, \"model_saw\": \"772 km, 9.725 kg, 15 days promised\"}], \"how_to_read\": \"chance_late is the "
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "133b607354fbff7447ce545c8a0fa407": 0.14488794287952939
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "14.5%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 2,
+   "tokens": 8573,
+   "seconds": 13.548677190905437,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.0579856859985739,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  }
+ ]
+}

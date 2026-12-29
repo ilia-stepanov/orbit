@@ -331,8 +331,8 @@ Questions 266–300. In one interview loop you can expect about 3.9 of them.
 | 277 | Query rewriting / HyDE / multi-query | 8% | [194](../../iterations/phase-17-retrieval/README.md#194--rewrite-the-question) |
 | 278 | GraphRAG: когда | 5% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 279 | Длинный контекст vs RAG | 12% | [028](../../iterations/phase-03-rag-basics/028-what-rag-is-and-the-simplest-one.md) |
-| 280 | Агенты: ReAct, цикл tool use | 15% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
-| 281 | Сбои агентов, guardrails, лимит шагов | 10% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 280 | Агенты: ReAct, цикл tool use | 15% | [156](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) |
+| 281 | Сбои агентов, guardrails, лимит шагов | 10% | [158](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) |
 | 282 | Multi-agent оркестрация | 6% | [248](../../iterations/phase-21-agent-platform/README.md#248--a-team-of-agents) |
 | 283 | MCP и протоколы инструментов | 6% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
 | 284 | Prompt injection и защита | 10% | [291](../../iterations/phase-25-ai-security/README.md#291--prompt-injection-) |
@@ -574,7 +574,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 | 471 | Ваш самый значимый ML-проект (deep dive) | 75% | [027](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md), [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 472 | Самый сложный технический trade-off | 40% | [631](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |
 | 473 | Провал / инцидент в проде | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-), [366](../../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) |
-| 474 | Конфликт с коллегой/стейкхолдером | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-), [663](../../iterations/phase-55-stories/README.md#663--people) |
+| 474 | Конфликт с коллегой/стейкхолдером | 40% | [165](../../iterations/phase-14-agents/165-review-agents.md), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 475 | Не согласились с решением (disagree & commit) | 30% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |
 | 477 | Как вы сузили неопределённую задачу | 25% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md), [665](../../iterations/phase-55-stories/README.md#665--from-fog-to-plan-) |

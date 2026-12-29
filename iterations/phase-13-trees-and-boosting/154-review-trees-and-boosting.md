@@ -756,7 +756,7 @@ Every number below is quoted from the page in brackets, where its command is. Sc
 ---
 
 <!-- nav:start -->
-**Previous:** [153 · Drill: ancestors and trees as text](153-drill-ancestors-and-trees-as-text.md) · **Next:** *Function calling* (planned) · [Phase 13: Trees, forests and boosting](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [153 · Drill: ancestors and trees as text](153-drill-ancestors-and-trees-as-text.md) · **Next:** [155 · Function calling](../phase-14-agents/155-function-calling.md) · [Phase 13: Trees, forests and boosting](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *The assistant asks your own model about a delivery.* (The agent asks a model, in 9 iterations)
 <!-- nav:end -->

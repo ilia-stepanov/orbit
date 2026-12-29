@@ -322,7 +322,7 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 | 068 | [Review: evaluation](../../iterations/phase-06-evals/068-review-evaluation.md) | Review | 06 · Prove it works | 2 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
-| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
 | 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
 | 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | 15 · Pipelines on a schedule | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
@@ -380,7 +380,7 @@ Questions 1–60. 35 iterations.
 | 061 | [Search scores](../../iterations/phase-06-evals/061-search-scores.md) | Build | 06 · Prove it works | 1 |
 | 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 1 |
 | 106 | [Documents or database?](../../iterations/phase-10-text-to-sql/106-documents-or-database.md) | Lab | 10 · Ask the data | 2 |
-| 162 | [The data agent, version one](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | 14 · From chat to agent | 1 |
+| 162 | [The data agent, version one](../../iterations/phase-14-agents/162-the-data-agent-version-one.md) | Build | 14 · From chat to agent | 1 |
 | 187 | [Keyword search from scratch: BM25](../../iterations/phase-17-retrieval/README.md#187--keyword-search-from-scratch-bm25-) ★ | Scratch | 17 · Better search | 3 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
 | 189 | [Reranking](../../iterations/phase-17-retrieval/README.md#189--reranking-) ★ | Build | 17 · Better search | 4 |
@@ -450,15 +450,15 @@ Questions 116–165. 25 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 155 | [Function calling](../../iterations/phase-14-agents/README.md#155--function-calling-) ★ | Build | 14 · From chat to agent | 2 |
-| 156 | [The agent loop from scratch](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) ★ | Build | 14 · From chat to agent | 4 |
-| 157 | [Workflow or agent?](../../iterations/phase-14-agents/README.md#157--workflow-or-agent-) ★ | Lab | 14 · From chat to agent | 2 |
-| 158 | [Knowing when to stop](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) ★ | Build | 14 · From chat to agent | 4 |
-| 159 | [When tools fail](../../iterations/phase-14-agents/README.md#159--when-tools-fail) | Build | 14 · From chat to agent | 2 |
-| 160 | [Tools the model uses correctly](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) | Lab | 14 · From chat to agent | 3 |
-| 161 | [Think first or act first?](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first) | Lab | 14 · From chat to agent | 2 |
-| 164 | [See what the agent did: tracing](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) ★ | Build | 14 · From chat to agent | 3 |
-| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
+| 155 | [Function calling](../../iterations/phase-14-agents/155-function-calling.md) ★ | Build | 14 · From chat to agent | 2 |
+| 156 | [The agent loop from scratch](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) ★ | Build | 14 · From chat to agent | 4 |
+| 157 | [Workflow or agent?](../../iterations/phase-14-agents/157-workflow-or-agent.md) ★ | Lab | 14 · From chat to agent | 2 |
+| 158 | [Knowing when to stop](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) ★ | Build | 14 · From chat to agent | 4 |
+| 159 | [When tools fail](../../iterations/phase-14-agents/159-when-tools-fail.md) | Build | 14 · From chat to agent | 2 |
+| 160 | [Tools the model uses correctly](../../iterations/phase-14-agents/160-tools-the-model-uses-correctly.md) | Lab | 14 · From chat to agent | 3 |
+| 161 | [Think first or act first?](../../iterations/phase-14-agents/161-think-first-or-act-first.md) | Lab | 14 · From chat to agent | 2 |
+| 164 | [See what the agent did: tracing](../../iterations/phase-14-agents/164-see-what-the-agent-did-tracing.md) ★ | Build | 14 · From chat to agent | 3 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
 | 240 | [MCP: tools as servers](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) | Evolve | 21 · The agent platform | 2 |
 | 241 | [MCP over the network](../../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) | Build | 21 · The agent platform | 2 |
 | 242 | [Short-term memory](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) ★ | Build | 21 · The agent platform | 2 |
@@ -635,7 +635,7 @@ Questions 366–410. 30 iterations.
 |---|---|---|---|---|
 | 108 | [Text-to-SQL, version one](../../iterations/phase-10-text-to-sql/108-text-to-sql-version-one.md) | Build | 10 · Ask the data | 1 |
 | 113 | [Numbers you can trust: tables and charts](../../iterations/phase-10-text-to-sql/113-numbers-you-can-trust-tables-and-charts.md) ★ | Build | 10 · Ask the data | 1 |
-| 162 | [The data agent, version one](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | 14 · From chat to agent | 1 |
+| 162 | [The data agent, version one](../../iterations/phase-14-agents/162-the-data-agent-version-one.md) | Build | 14 · From chat to agent | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 1 |
 | 292 | [Defending against injection](../../iterations/phase-25-ai-security/README.md#292--defending-against-injection-) ★ | Build | 25 · Safety and security | 1 |
 | 298 | [Harmful and unfair output](../../iterations/phase-25-ai-security/README.md#298--harmful-and-unfair-output) | Lab | 25 · Safety and security | 1 |
@@ -716,7 +716,7 @@ Questions 451–500. 32 iterations.
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 3 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
-| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 2 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |
@@ -1025,8 +1025,8 @@ Questions 266–300. 33 iterations.
 | 060 | [Build a golden set](../../iterations/phase-06-evals/060-build-a-golden-set.md) ★ | Build | 06 · Prove it works | 1 |
 | 062 | [Answer scores](../../iterations/phase-06-evals/062-answer-scores.md) ★ | Build | 06 · Prove it works | 1 |
 | 063 | [A model as the grader](../../iterations/phase-06-evals/063-a-model-as-the-grader.md) ★ | Build | 06 · Prove it works | 1 |
-| 156 | [The agent loop from scratch](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) ★ | Build | 14 · From chat to agent | 1 |
-| 158 | [Knowing when to stop](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) ★ | Build | 14 · From chat to agent | 1 |
+| 156 | [The agent loop from scratch](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) ★ | Build | 14 · From chat to agent | 1 |
+| 158 | [Knowing when to stop](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) ★ | Build | 14 · From chat to agent | 1 |
 | 188 | [Hybrid search](../../iterations/phase-17-retrieval/README.md#188--hybrid-search) | Build | 17 · Better search | 1 |
 | 189 | [Reranking](../../iterations/phase-17-retrieval/README.md#189--reranking-) ★ | Build | 17 · Better search | 1 |
 | 190 | [Choosing an embedding model](../../iterations/phase-17-retrieval/README.md#190--choosing-an-embedding-model-) ★ | Lab | 17 · Better search | 2 |
@@ -1257,7 +1257,7 @@ Questions 471–500. 24 iterations.
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 1 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 1 |
-| 165 | [Review: agents](../../iterations/phase-14-agents/README.md#165--review-agents-) ★ | Review | 14 · From chat to agent | 1 |
+| 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
 | 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |
 | 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) ★ | Review | 21 · The agent platform | 1 |

@@ -41,7 +41,6 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # so that the lab's files import
 
 from credit_data import INPUTS, LABEL, PROTECTED, RAW_INPUTS, group_columns
-
 from models import (
     best_cutoff,
     black_box,
@@ -52,6 +51,7 @@ from models import (
     scores,
     tune_lightgbm,
 )
+
 from scratch.metrics.roc import roc_auc_by_ranks
 
 

@@ -1,0 +1,1671 @@
+{
+ "mode": "descriptions",
+ "settings": {
+  "temperature": 0.0,
+  "max_tokens": 400
+ },
+ "argv": [
+  "--server",
+  "http://127.0.0.1:8160",
+  "--descriptions",
+  "--variants",
+  "good",
+  "--shuffle",
+  "--save",
+  "desc_shuffled"
+ ],
+ "rows": [
+  {
+   "key": "book-1",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"return policy\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "search_handbook",
+     "{\"query\": \"return policy\"}",
+     true,
+     "{\"pages\": [{\"page\": \"returns-and-refunds.md\", \"text\": \"# Returns and refunds\\n\\n*Audience: everyone \u00b7 Owner: Customer support \u00b7 Last updated: 2026-03-02*\\n\\nThis page is about sending back an item fro"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The customer has **30 days after the delivery day** to return an item they no longer want. Day 30 still counts, meaning an item delivered on 10 April can be returned until the end of 10 May. The return period starts from the delivery date, not the order or payment date.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 5906,
+   "seconds": 9.133137830067426,
+   "prompt_tokens": 1898,
+   "step_usage": [
+    [
+     1898,
+     22,
+     2.4360732389613986,
+     0.0036565768532454967,
+     1
+    ],
+    [
+     3920,
+     66,
+     6.693250154843554,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "book-2",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery compensation\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery compensation\"}",
+     true,
+     "{\"pages\": [{\"page\": \"delivery-and-late-deliveries.md\", \"text\": \"# Delivery promise and late deliveries\\n\\n*Audience: everyone \u00b7 Owner: Logistics \u00b7 Last updated: 2026-06-30*\\n\\nThis page explains the d"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "When a delivery is 1 to 3 days late, Orbit gives back the **delivery fee** as **Orbit Credit**. \n\n- **Orbit Credit** is money kept in your Orbit account that can be used for future orders but cannot be taken out as cash. It expires after 6 months.\n- If the delivery was **free**, the credit is R$ 10 instead of the delivery fee.\n- This compensation is added automatically within 2 business days after the delivery.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 5913,
+   "seconds": 10.89761272794567,
+   "prompt_tokens": 1900,
+   "step_usage": [
+    [
+     1900,
+     23,
+     2.0789776439778507,
+     0.006618365179747343,
+     1
+    ],
+    [
+     3889,
+     101,
+     8.811866743024439,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "book-3",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"legal warranty electronics\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "search_handbook",
+     "{\"query\": \"legal warranty electronics\"}",
+     true,
+     "{\"pages\": [{\"page\": \"warranty.md\", \"text\": \"# Warranty\\n\\n*Audience: everyone \u00b7 Owner: Customer support \u00b7 Last updated: 2026-05-14*\\n\\nA **warranty** is a promise that an item will work for a certain "
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The legal warranty on electronics bought at Orbit is **90 days** from the delivery day. This is covered under Brazil's Consumer Defense Code, which ensures that durable goods like electronics are protected for this period. If an item develops a hidden defect within this time, the warranty starts from the day the defect is discovered. \n\nFor additional coverage beyond the legal warranty, Orbit offers an **Extended Warranty** for electronics and appliances priced over R$ 200. This can be purchased at checkout and extends the warranty period further.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 5663,
+   "seconds": 11.156872262014076,
+   "prompt_tokens": 1894,
+   "step_usage": [
+    [
+     1894,
+     23,
+     1.7035851259715855,
+     0.008986991131678224,
+     1
+    ],
+    [
+     3639,
+     107,
+     9.444130928022787,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "book-4",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"Orbit Stars usage\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "search_handbook",
+     "{\"query\": \"Orbit Stars usage\"}",
+     true,
+     "{\"pages\": [{\"page\": \"orbit-stars.md\", \"text\": \"# Orbit Stars\\n\\n*Audience: everyone \u00b7 Owner: Marketing \u00b7 Last updated: 2026-03-02*\\n\\n**Orbit Stars** is Orbit's loyalty program: you collect points, ca"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "To use Orbit Stars, you need at least **500 stars**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 5220,
+   "seconds": 5.397276723058894,
+   "prompt_tokens": 1895,
+   "step_usage": [
+    [
+     1895,
+     55,
+     3.5728627080097795,
+     0.010207449086010456,
+     1
+    ],
+    [
+     3253,
+     17,
+     1.8140089819207788,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "book-5",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"gift card validity\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "search_handbook",
+     "{\"query\": \"gift card validity\"}",
+     true,
+     "{\"pages\": [{\"page\": \"gift-cards.md\", \"text\": \"# Gift cards\\n\\n*Audience: everyone \u00b7 Owner: Marketing \u00b7 Last updated: 2025-12-01*\\n\\nAn **Orbit gift card** is a code worth an amount of money, which pay"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "An Orbit gift card is valid for **24 months** from the day it was bought. If it is not used within this period, the remaining balance is lost.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4618,
+   "seconds": 6.4318484659306705,
+   "prompt_tokens": 1891,
+   "step_usage": [
+    [
+     1891,
+     23,
+     1.7695056528318673,
+     0.010406723944470286,
+     1
+    ],
+    [
+     2669,
+     35,
+     4.651741853915155,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "status-1",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-09-13 08:59:02\", \"promised\": \"2017-09-29 00:00:00\", \"delivered\": \"2017-09-20 23:43:48\"}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The status of order `00010242fe8c5a6d1ba2dd792cb16214` is **delivered**. \n\n- **Date of purchase**: 2017-09-13\n- **Promised delivery date**: 2017-09-29\n- **Actual delivery date**: 2017-09-20\n\nThe order was delivered 9 days earlier than the promised date.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4136,
+   "seconds": 12.3526840088889,
+   "prompt_tokens": 1918,
+   "step_usage": [
+    [
+     1918,
+     48,
+     3.6895161860156804,
+     0.028805282898247242,
+     1
+    ],
+    [
+     2060,
+     110,
+     8.634195991093293,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "status-2",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order with ID `0030d783f979fbc5981e75613b057344` was delivered on **January 6, 2018**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4087,
+   "seconds": 8.272725597955287,
+   "prompt_tokens": 1919,
+   "step_usage": [
+    [
+     1919,
+     51,
+     3.356431690044701,
+     0.027770756045356393,
+     1
+    ],
+    [
+     2064,
+     53,
+     4.88832406909205,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "status-3",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-03-21 13:05:30\", \"promised\": \"2018-04-16 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order with ID `002f19a65a2ddd70a090297872e6d64e` has been shipped on March 21, 2018. It was promised to be delivered by April 16, 2018, but there is no record of it being delivered yet.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4092,
+   "seconds": 10.023704859893769,
+   "prompt_tokens": 1918,
+   "step_usage": [
+    [
+     1918,
+     50,
+     4.8208548640832305,
+     0.028012425871565938,
+     1
+    ],
+    [
+     2043,
+     81,
+     5.174667892977595,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "status-4",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 19:19:18\", \"promised\": \"2017-12-14 00:00:00\", \"delivered\": \"2017-12-22 18:37:40\"}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order was delivered on December 22, 2017. The promised delivery date was December 14, 2017. Therefore, it was delivered 8 days late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4063,
+   "seconds": 7.7199592790566385,
+   "prompt_tokens": 1916,
+   "step_usage": [
+    [
+     1916,
+     47,
+     3.135110600851476,
+     0.03001831891015172,
+     1
+    ],
+    [
+     2057,
+     43,
+     4.55466185300611,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "status-5",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-08-15 14:29:08\", \"promised\": \"2018-08-29 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The promised delivery date for order `00310b0c75bb13015ec4d82d341865a4` was August 29, 2018. However, the order was canceled and was not delivered.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4081,
+   "seconds": 9.30769605585374,
+   "prompt_tokens": 1922,
+   "step_usage": [
+    [
+     1922,
+     50,
+     3.9944147430360317,
+     0.02850480400957167,
+     1
+    ],
+    [
+     2047,
+     62,
+     5.284605802036822,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "items-1",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"items\": [{\"category\": \"housewares\", \"price\": 60.6, \"freight\": 17.67, \"seller_id\": \"8e6cc767478edae941d9bd9eb778d77a\"}], \"number_of_items\": 1, \"items_total\": 60.6, \"freight_total\": 17.67}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The product bought in order `0030d783f979fbc5981e75613b057344` was in the **housewares** category.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4102,
+   "seconds": 7.691495542181656,
+   "prompt_tokens": 1923,
+   "step_usage": [
+    [
+     1923,
+     51,
+     3.494830250972882,
+     0.04072111006826162,
+     1
+    ],
+    [
+     2080,
+     48,
+     4.155758221866563,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "items-2",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}",
+     true,
+     "{\"items\": [{\"category\": \"pet_shop\", \"price\": 239.9, \"freight\": 19.93, \"seller_id\": \"dd7ddc04e1b6c2c614352b383efe2d36\"}], \"number_of_items\": 1, \"items_total\": 239.9, \"freight_total\": 19.93}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The delivery fee (freight) for order `00018f77f2f0320c557190d7a144bdd3` was **R$ 19.93**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4107,
+   "seconds": 8.561849877005443,
+   "prompt_tokens": 1922,
+   "step_usage": [
+    [
+     1922,
+     50,
+     4.801665893057361,
+     0.03120733005926013,
+     1
+    ],
+    [
+     2081,
+     54,
+     3.728792323032394,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "items-3",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The customer of order `000229ec398224ef6ca0657da4fc703e` bought one item from the category **furniture_decor**. The price of the item was **R$199.00**, and the freight (delivery fee) was **R$17.87**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4130,
+   "seconds": 11.237271816004068,
+   "prompt_tokens": 1924,
+   "step_usage": [
+    [
+     1924,
+     47,
+     4.368138255085796,
+     0.036964501021429896,
+     1
+    ],
+    [
+     2079,
+     80,
+     6.83198443101719,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "items-4",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}",
+     true,
+     "{\"items\": [{\"category\": \"office_furniture\", \"price\": 124.99, \"freight\": 21.88, \"seller_id\": \"7c67e1448b00f6e969d365cea6b010ab\"}], \"number_of_items\": 1, \"items_total\": 124.99, \"freight_total\": 21.88}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The seller who sold the item in order `00e7ee1b050b8499577073aeb2a297a1` is **seller_id: 7c67e1448b00f6e969d365cea6b010ab**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4133,
+   "seconds": 10.229047317057848,
+   "prompt_tokens": 1921,
+   "step_usage": [
+    [
+     1921,
+     50,
+     4.388166812015697,
+     0.03099989308975637,
+     1
+    ],
+    [
+     2084,
+     78,
+     5.809700394049287,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "days-1",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}",
+     true,
+     "167"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "There are 167 days from March 1 to August 15, 2018.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3934,
+   "seconds": 5.764085382921621,
+   "prompt_tokens": 1903,
+   "step_usage": [
+    [
+     1903,
+     44,
+     3.924199301050976,
+     6.572902202606201e-05,
+     1
+    ],
+    [
+     1963,
+     24,
+     1.839671676978469,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "days-2",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}",
+     true,
+     "31"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The number of days between Black Friday 2017 (November 24) and Christmas Day 2017 (December 25) is 31 days.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3960,
+   "seconds": 8.715487317880616,
+   "prompt_tokens": 1909,
+   "step_usage": [
+    [
+     1909,
+     44,
+     3.4878624049015343,
+     6.336299702525139e-05,
+     1
+    ],
+    [
+     1968,
+     39,
+     5.227407745784149,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "days-3",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}",
+     true,
+     "18"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order took 18 days to arrive.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3944,
+   "seconds": 5.374641755130142,
+   "prompt_tokens": 1915,
+   "step_usage": [
+    [
+     1915,
+     44,
+     4.33525724010542,
+     6.244517862796783e-05,
+     1
+    ],
+    [
+     1974,
+     11,
+     1.039175988174975,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "days-4",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}",
+     true,
+     "8"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "There are 8 days between 14/12/2017 and 22/12/2017.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3957,
+   "seconds": 6.682157195173204,
+   "prompt_tokens": 1912,
+   "step_usage": [
+    [
+     1912,
+     44,
+     3.3722554279956967,
+     6.343401037156582e-05,
+     1
+    ],
+    [
+     1970,
+     31,
+     3.3096887229476124,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "rate-1",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}",
+     true,
+     "{\"month\": \"2018-03\", \"state\": \"all of Brazil\", \"delivered_orders\": 6824, \"late_orders\": 897, \"late_percent\": 13.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In March 2018, 13.1% of the orders delivered arrived late across all of Brazil.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3938,
+   "seconds": 4.0974218510091305,
+   "prompt_tokens": 1898,
+   "step_usage": [
+    [
+     1898,
+     27,
+     1.9315490170847625,
+     0.0847253028769046,
+     1
+    ],
+    [
+     1987,
+     26,
+     2.0810005830135196,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "rate-2",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"SP\", \"delivered_orders\": 3859, \"late_orders\": 358, \"late_percent\": 9.3}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In August 2018, 9.3% of the deliveries to customers in S\u00e3o Paulo were late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3954,
+   "seconds": 6.161332760937512,
+   "prompt_tokens": 1902,
+   "step_usage": [
+    [
+     1902,
+     33,
+     4.184842586982995,
+     0.10146239213645458,
+     1
+    ],
+    [
+     1994,
+     25,
+     1.8748469459824264,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "rate-3",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}",
+     true,
+     "{\"month\": \"2018-02\", \"state\": \"RJ\", \"delivered_orders\": 733, \"late_orders\": 91, \"late_percent\": 12.4}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In Rio de Janeiro, 12.4% of the orders delivered in February 2018 came after the promised date.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3970,
+   "seconds": 7.225997786037624,
+   "prompt_tokens": 1907,
+   "step_usage": [
+    [
+     1907,
+     34,
+     3.9030247549526393,
+     0.09251277591101825,
+     1
+    ],
+    [
+     2000,
+     29,
+     3.230272469110787,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "rate-4",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}",
+     true,
+     "{\"month\": \"2017-11\", \"state\": \"BA\", \"delivered_orders\": 152, \"late_orders\": 16, \"late_percent\": 10.5}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In November 2017, deliveries to Bahia were late in 10.5% of cases. Out of 152 delivered orders, 16 were late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3960,
+   "seconds": 6.237311402102932,
+   "prompt_tokens": 1898,
+   "step_usage": [
+    [
+     1898,
+     33,
+     2.4070344229694456,
+     0.08221255615353584,
+     1
+    ],
+    [
+     1989,
+     40,
+     3.7478887629695237,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "rate-5",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}",
+     true,
+     "{\"month\": \"2018-05\", \"state\": \"MG\", \"delivered_orders\": 758, \"late_orders\": 17, \"late_percent\": 2.2}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The late delivery rate for customers in Minas Gerais in May 2018 was 2.2%. Out of 758 delivered orders, 17 were late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3963,
+   "seconds": 7.3308213201817125,
+   "prompt_tokens": 1900,
+   "step_usage": [
+    [
+     1900,
+     33,
+     2.3907831020187587,
+     0.09302357095293701,
+     1
+    ],
+    [
+     1990,
+     40,
+     4.846834969939664,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "count-1",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"canceled\", \"orders\": 34}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In January 2018, there were 34 orders that were canceled.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3913,
+   "seconds": 4.25410201982595,
+   "prompt_tokens": 1895,
+   "step_usage": [
+    [
+     1895,
+     33,
+     2.214331599883735,
+     0.040089046116918325,
+     1
+    ],
+    [
+     1966,
+     19,
+     1.999510627007112,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "count-2",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}",
+     true,
+     "{\"month\": \"2017-11\", \"status\": \"any\", \"orders\": 7544}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In November 2017, there were 7,544 orders bought.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3901,
+   "seconds": 4.931484614033252,
+   "prompt_tokens": 1895,
+   "step_usage": [
+    [
+     1895,
+     26,
+     3.2970626188907772,
+     0.06391670694574714,
+     1
+    ],
+    [
+     1960,
+     20,
+     1.5703401200007647,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "count-3",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}",
+     true,
+     "{\"month\": \"2018-06\", \"status\": \"shipped\", \"orders\": 43}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In June 2018, there were 43 orders that are still on their way to the customer.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3933,
+   "seconds": 6.7886798300314695,
+   "prompt_tokens": 1902,
+   "step_usage": [
+    [
+     1902,
+     33,
+     2.987890341086313,
+     0.044089530827477574,
+     1
+    ],
+    [
+     1973,
+     25,
+     3.7565203581470996,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "count-4",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}",
+     true,
+     "{\"month\": \"2018-08\", \"status\": \"delivered\", \"orders\": 6351}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In August 2018, 6,351 orders were delivered.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3923,
+   "seconds": 5.761995256179944,
+   "prompt_tokens": 1899,
+   "step_usage": [
+    [
+     1899,
+     33,
+     2.335832183016464,
+     0.06632793601602316,
+     1
+    ],
+    [
+     1972,
+     19,
+     3.35965843196027,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "count-5",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}",
+     true,
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\", \"orders\": 5}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In April 2018, there were 5 orders that could not be filled because the product was unavailable.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3932,
+   "seconds": 6.447375652845949,
+   "prompt_tokens": 1902,
+   "step_usage": [
+    [
+     1902,
+     33,
+     2.671437009004876,
+     0.04461494297720492,
+     1
+    ],
+    [
+     1972,
+     25,
+     3.731157128000632,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "sales-1",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}",
+     true,
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\", \"items_sold\": 770, \"revenue_brl\": 96460.36}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In May 2018, we sold 770 health and beauty items, generating a revenue of 96,460.36 Brazilian reais.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3961,
+   "seconds": 7.155547744827345,
+   "prompt_tokens": 1899,
+   "step_usage": [
+    [
+     1899,
+     34,
+     2.826005920069292,
+     0.11201931117102504,
+     1
+    ],
+    [
+     1990,
+     38,
+     4.217338955961168,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "sales-2",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}",
+     true,
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\", \"items_sold\": 430, \"revenue_brl\": 97861.08}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In March 2018, the \"watches_gifts\" category brought in a revenue of 97,861.08 Brazilian reais.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3956,
+   "seconds": 6.473097240086645,
+   "prompt_tokens": 1896,
+   "step_usage": [
+    [
+     1896,
+     35,
+     2.3960024940315634,
+     0.0898338439874351,
+     1
+    ],
+    [
+     1989,
+     36,
+     3.987081728177145,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "sales-3",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}",
+     true,
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\", \"items_sold\": 707, \"revenue_brl\": 83257.45}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In January 2018, 707 computer accessories were sold, generating a revenue of 83,257.45 Brazilian reais.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3956,
+   "seconds": 6.534740207018331,
+   "prompt_tokens": 1896,
+   "step_usage": [
+    [
+     1896,
+     35,
+     2.3984731840901077,
+     0.12115904199890792,
+     1
+    ],
+    [
+     1989,
+     36,
+     4.0149309078697115,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "sales-4",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}",
+     true,
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\", \"items_sold\": 975, \"revenue_brl\": 89412.54}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In November 2017, the sales for bed, bath, and table products totaled 975 items, generating a revenue of 89,412.54 Brazilian reais.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 3974,
+   "seconds": 7.586848709033802,
+   "prompt_tokens": 1901,
+   "step_usage": [
+    [
+     1901,
+     35,
+     4.049874946009368,
+     0.10200932901352644,
+     1
+    ],
+    [
+     1994,
+     44,
+     3.434780343202874,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "none-1",
+   "kind": "none",
+   "calls": [],
+   "every_call": [],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "Hello! I am a helpful assistant designed to provide information and support related to orders, product categories, delivery rates, and other policies. How can I assist you today?",
+   "right_answer": null,
+   "stop_reason": "answer",
+   "steps": 1,
+   "first_calls": 0,
+   "failed": 0,
+   "promise": false,
+   "tokens": 1923,
+   "seconds": 4.040925968904048,
+   "prompt_tokens": 1888,
+   "step_usage": [
+    [
+     1888,
+     35,
+     4.040863601025194,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "none-2",
+   "kind": "none",
+   "calls": [],
+   "every_call": [],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "15% of 80 is calculated as follows:\n\n$$\n15\\% \\times 80 = 0.15 \\times 80 = 12\n$$\n\nSo, 15% of 80 is **12**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 1,
+   "first_calls": 0,
+   "failed": 0,
+   "promise": false,
+   "tokens": 1951,
+   "seconds": 4.192012770101428,
+   "prompt_tokens": 1893,
+   "step_usage": [
+    [
+     1893,
+     58,
+     4.1919523840770125,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "none-3",
+   "kind": "none",
+   "calls": [],
+   "every_call": [],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "\"Obrigado pela sua encomenda.\"",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 1,
+   "first_calls": 0,
+   "failed": 0,
+   "promise": false,
+   "tokens": 1904,
+   "seconds": 2.6742809750139713,
+   "prompt_tokens": 1893,
+   "step_usage": [
+    [
+     1893,
+     11,
+     2.6742180259898305,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  },
+  {
+   "key": "none-4",
+   "kind": "none",
+   "calls": [],
+   "every_call": [],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "Welcome to Orbit! We're excited to have you on board and look forward to seeing your amazing products shine in our marketplace.",
+   "right_answer": null,
+   "stop_reason": "answer",
+   "steps": 1,
+   "first_calls": 0,
+   "failed": 0,
+   "promise": false,
+   "tokens": 1920,
+   "seconds": 2.7783007740508765,
+   "prompt_tokens": 1894,
+   "step_usage": [
+    [
+     1894,
+     26,
+     2.778244461864233,
+     0.0,
+     0
+    ]
+   ],
+   "variant": "good (shuffled)",
+   "run": 1
+  }
+ ]
+}

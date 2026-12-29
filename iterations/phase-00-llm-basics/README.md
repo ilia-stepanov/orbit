@@ -93,7 +93,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** reasoning model, test-time compute, thinking tokens, benchmark, model license, latency, cost per token
 - **Interview question:** How do you choose a model for a product?
-- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first).
+- **In interviews:** high. **Can you skip it?** **No**. A later iteration builds on it. Named in [Think first or act first?](../../iterations/phase-14-agents/161-think-first-or-act-first.md).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 81 (35%), 262 (15%), 360 (35%) · [ML](../../docs/coverage/ml.md) 226 (12%), 235 (15%)
 
 ### 009 · [Review: talking to a model](009-review-talking-to-a-model.md) ★

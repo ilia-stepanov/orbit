@@ -1,7 +1,9 @@
 """serving: the programs that keep a model loaded and answer requests from other programs.
 
 The first one is `llm_server.py`, a small server for the language model (iteration
-'Serve the model as an API'). Orbit's own models get their services here:
+'Serve the model as an API'; tools and tool calls in OpenAI's shape since 'Function
+calling'; thinking switched on per request with chat_template_kwargs, the reasoning returned
+apart, since 'Think first or act first?'). Orbit's own models get their services here:
 
     delivery_service.py  the late-delivery model as a web service ('A prediction service'):
                          POST /predict and /predict/batch (raw order facts in, inputs

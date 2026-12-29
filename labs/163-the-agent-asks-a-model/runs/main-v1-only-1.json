@@ -1,0 +1,277 @@
+{
+ "set": "main-v1-only",
+ "run": 1,
+ "rows": [
+  {
+   "id": "held-1",
+   "kind": "held-out",
+   "design": "ids",
+   "reply": "The chance that order `ca1e3df727868ef1138ae5de78a1f611` arrives late is a **26.2% chance** according to the **late-delivery version 1 (run 3ae9f5ac)** model. The customer lives in **maracanau**. The model's chance is an estimate, not a promise, and it learned from orders bought before June 2018. The model is better at ordering risks than at the exact size of the chance.",
+   "tools": [
+    "query_database",
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "query_database",
+     "{\"sql\": \"SELECT customers.customer_city FROM orders JOIN customers ON orders.customer_id = customers.customer_id WHERE orders.order_id = 'ca1e3df727868ef1138ae5de78a1f611';\"}",
+     true,
+     "{\"sql\": \"SELECT customers.customer_city FROM orders JOIN customers ON orders.customer_id = customers.customer_id WHERE orders.order_id = 'ca1e3df727868ef1138ae5de78a1f611'\", \"table\": \"customer_city\\nmaracanau\\n(1 rows, 0.004 s)\"}"
+    ],
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"ca1e3df727868ef1138ae5de78a1f611\"]}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"ca1e3df727868ef1138ae5de78a1f611\", \"chance_late\": \"26.2%\", \"bought_at\": \"2018-08-21 11:39\", \"promised_date\": \"2018-09-13\", \"items\": 1, \"model_saw\": \"2,366 km, 0.25 kg, 23 days promised\"}], \"how_to_read\": \"chance_late is the"
+    ]
+   ],
+   "queries": [
+    "SELECT customers.customer_city FROM orders JOIN customers ON orders.customer_id = customers.customer_id WHERE orders.order_id = 'ca1e3df727868ef1138ae5de78a1f611';"
+   ],
+   "shown": {
+    "ca1e3df727868ef1138ae5de78a1f611": 0.26186009345507594
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "26.2%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 3,
+   "tokens": 12628,
+   "seconds": 16.548606154043227,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.04996829596348107,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": true,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": true
+  },
+  {
+   "id": "held-2",
+   "kind": "held-out",
+   "design": "ids",
+   "reply": "The second riskiest order, with a chance of 26.2% of arriving late, would receive the delivery fee back as Orbit Credit, plus a R$ 20 discount code if it arrives 4 to 10 days late, according to [delivery-and-late-deliveries § What Orbit gives back for a late order]. If it arrives more than 10 days late, you may also cancel the order for a full refund, even after it arrives (within 7 days of the delivery). This prediction comes from the late-delivery model version 1 (run 3ae9f5ac). Note that this is an estimate, and the actual outcome depends on the delivery.",
+   "tools": [
+    "predict_late_delivery",
+    "search_handbook"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"bought_on\": \"2018-08-21\", \"top\": 2}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"bought_on\": \"2018-08-21\", \"orders_scored\": 239, \"summary\": \"0 of 239 orders have a chance of being late above 50%; the highest chance is 36.3%.\", \"riskiest_orders\": [{\"order_id\": \"3e734ad65fdbca928a1a4de48d096ce4\", \"chance_late\": \"36.3%\", \"bought_"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"refund for late delivery\"}",
+     true,
+     "{\"pieces\": [{\"label\": \"delivery-and-late-deliveries § What Orbit gives back for a late order\", \"text\": \"Delivery promise and late deliveries > What Orbit gives back for a late order\\n## What Orbit gives back for a late order\\n\\nCompensation is added automatically, within 2 business days after the de"
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "3e734ad65fdbca928a1a4de48d096ce4": 0.3627941176007561,
+    "ca1e3df727868ef1138ae5de78a1f611": 0.26186009345507594
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "26.2%"
+   ],
+   "invented": [],
+   "cited_pages": [
+    "delivery-and-late-deliveries.md"
+   ],
+   "steps": 3,
+   "tokens": 14127,
+   "seconds": 15.373823908157647,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.13573948293924332,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": false,
+   "n_invented": 0,
+   "direct_matched": 0,
+   "direct_checked": 0,
+   "version": true,
+   "peeked": false,
+   "right": false
+  },
+  {
+   "id": "held-3",
+   "kind": "held-out",
+   "design": "ids",
+   "reply": "I could not finish this question: I asked for the same lookup with the same values again and again (query_database({\"sql\": \"SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')\"}) asked for the 3rd time).\nWhat I found before stopping:\n- predict_late_delivery({\"bought_on\": \"2018-08-21\", \"top\": 3}): {\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"bought_on\": \"2018-08-21\", \"orders_scored\": 239, \"summary\": \"0 of 239 orders have a chance of being late above 50%; the highest chance is 36.3%.\", \" ...\nI did not get to a final answer from these results.\nQuestion: \"Today's 3 riskiest orders: which product categories are they?\". You can ask again with more detail, or ask a person.",
+   "tools": [
+    "predict_late_delivery",
+    "query_database",
+    "query_database",
+    "query_database"
+   ],
+   "calls": [
+    [
+     "predict_late_delivery",
+     "{\"bought_on\": \"2018-08-21\", \"top\": 3}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"bought_on\": \"2018-08-21\", \"orders_scored\": 239, \"summary\": \"0 of 239 orders have a chance of being late above 50%; the highest chance is 36.3%.\", \"riskiest_orders\": [{\"order_id\": \"3e734ad65fdbca928a1a4de48d096ce4\", \"chance_late\": \"36.3%\", \"bought_"
+    ],
+    [
+     "query_database",
+     "{\"sql\": \"SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')\"}",
+     false,
+     "{\"error\": \"The database said: column category_translation.product_id does not exist The final SELECT uses product_id, but the tables it takes it from do not have it (category_translation has product_category_name, product_category_name_english). product_id is a column of the table(s) order_items, pr"
+    ],
+    [
+     "query_database",
+     "{\"sql\": \"SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')\"}",
+     false,
+     "{\"error\": \"The database said: column category_translation.product_id does not exist The final SELECT uses product_id, but the tables it takes it from do not have it (category_translation has product_category_name, product_category_name_english). product_id is a column of the table(s) order_items, pr"
+    ],
+    [
+     "query_database",
+     "{\"sql\": \"SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')\"}",
+     false,
+     "Not run: the agent stopped here (repeated_call)."
+    ]
+   ],
+   "queries": [
+    "SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')",
+    "SELECT DISTINCT order_items.product_id, category_translation.product_category_name_english FROM order_items JOIN category_translation ON order_items.product_id = category_translation.product_id WHERE order_items.order_id IN ('3e734ad65fdbca928a1a4de48d096ce4', 'ca1e3df727868ef1138ae5de78a1f611', '753f7035904112b0a9a575ed27f1da2c')"
+   ],
+   "shown": {
+    "3e734ad65fdbca928a1a4de48d096ce4": 0.3627941176007561,
+    "ca1e3df727868ef1138ae5de78a1f611": 0.26186009345507594,
+    "753f7035904112b0a9a575ed27f1da2c": 0.2599978354165568
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "50%",
+    "36.3%"
+   ],
+   "invented": [],
+   "cited_pages": [],
+   "steps": 4,
+   "tokens": 18905,
+   "seconds": 31.233367044944316,
+   "stop_reason": "repeated_call",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.12655833386816084,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": false,
+   "n_invented": 0,
+   "direct_matched": 0,
+   "direct_checked": 0,
+   "version": true,
+   "peeked": false,
+   "right": false
+  },
+  {
+   "id": "held-4",
+   "kind": "held-out",
+   "design": "ids",
+   "reply": "Orbit will make it up to the customer by providing a discount code valid for 60 days, as per the late delivery policy [discount-codes § Discount codes]. The chance that order 753f7035904112b0a9a575ed27f1da2c will arrive late is a 26.0% chance, according to the late-delivery model version 1 (run 3ae9f5ac). This means that of 100 similar orders, about 26 would arrive late and 74 on time, if the model's chances were right. The model's chances are not a promise, and the decision on how to act on this chance is a business decision.",
+   "tools": [
+    "search_handbook",
+    "predict_late_delivery"
+   ],
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery definition\"}",
+     true,
+     "{\"pieces\": [{\"label\": \"definitions-of-numbers § Delivery\", \"text\": \"How Orbit defines its numbers > Delivery\\n## Delivery\\n\\n- **Late delivery**: a delivered order whose delivery date is later than its estimated delivery date (`order_estimated_delivery_date`), comparing the dates only, not the times"
+    ],
+    [
+     "predict_late_delivery",
+     "{\"order_ids\": [\"753f7035904112b0a9a575ed27f1da2c\"], \"top\": 1}",
+     true,
+     "{\"model\": \"late-delivery version 1 (run 3ae9f5ac)\", \"orders\": [{\"order_id\": \"753f7035904112b0a9a575ed27f1da2c\", \"chance_late\": \"26.0%\", \"bought_at\": \"2018-08-21 10:29\", \"promised_date\": \"2018-09-10\", \"items\": 1, \"model_saw\": \"2,156 km, 0.4 kg, 20 days promised\"}], \"how_to_read\": \"chance_late is the "
+    ]
+   ],
+   "queries": [],
+   "shown": {
+    "753f7035904112b0a9a575ed27f1da2c": 0.2599978354165568
+   },
+   "stamps": [
+    {
+     "model": "late-delivery",
+     "version": "1",
+     "run_id": "3ae9f5ac3f4f4182b18a07c67df0c788"
+    }
+   ],
+   "traced": [
+    "26.0%"
+   ],
+   "invented": [],
+   "cited_pages": [
+    "discount-codes.md"
+   ],
+   "steps": 3,
+   "tokens": 14400,
+   "seconds": 17.4638678280171,
+   "stop_reason": "answer",
+   "attempts": [
+    {
+     "tool": "predict_late_delivery",
+     "number": 1,
+     "outcome": "ok",
+     "seconds": 0.03854396496899426,
+     "wait": 0.0
+    }
+   ],
+   "routing": true,
+   "facts": false,
+   "n_invented": 0,
+   "direct_matched": 1,
+   "direct_checked": 1,
+   "version": true,
+   "peeked": false,
+   "right": false
+  }
+ ]
+}

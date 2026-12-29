@@ -1,0 +1,3566 @@
+{
+ "mode": "retrieval",
+ "settings": {
+  "temperature": 0.0,
+  "max_tokens": 400
+ },
+ "argv": [
+  "--server",
+  "http://127.0.0.1:8160",
+  "--retrieval",
+  "--methods",
+  "hybrid",
+  "pin",
+  "--save",
+  "retr2"
+ ],
+ "rows": [
+  {
+   "key": "book-1",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The return policy for items varies depending on the retailer or specific product. Generally, many retailers offer a return window of 30 days from the date of purchase. However, it's best to check the specific return policy of the seller or retailer for accurate information.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 507,
+   "completion_tokens": 54,
+   "seconds": 3.2791167518589646,
+   "offered": [
+    "return_label",
+    "order_status",
+    "customer_profile"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": false
+  },
+  {
+   "key": "book-2",
+   "kind": "handbook",
+   "calls": [],
+   "text": "Orbit provides customers with a compensation when a delivery is 1 to 3 days late. The compensation is typically in the form of a discount on their next purchase or a credit towards their account. The exact details of the compensation may vary depending on the specific circumstances and the customer'",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 640,
+   "completion_tokens": 80,
+   "seconds": 4.781640250934288,
+   "offered": [
+    "predict_late_delivery",
+    "late_delivery_rate",
+    "seller_late_rate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": false
+  },
+  {
+   "key": "book-3",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The legal warranty on electronics bought at Orbit is typically 1 year from the date of purchase. However, some products may have extended warranties or specific terms outlined in the product's manual or on Orbit's website. For detailed information, you can refer to Orbit's warranty policy in the han",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 505,
+   "completion_tokens": 73,
+   "seconds": 4.446470462018624,
+   "offered": [
+    "warranty_claim",
+    "seller_payout",
+    "search_handbook"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-4",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The FAQ answer to the question \"How many Orbit Stars do you need before you can use them?\" is:\n\nYou can use Orbit Stars once you have at least 100 stars.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 469,
+   "completion_tokens": 39,
+   "seconds": 2.3680119428317994,
+   "offered": [
+    "stars_balance",
+    "search_handbook",
+    "faq_answer"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-5",
+   "kind": "handbook",
+   "calls": [],
+   "text": "Orbit gift cards typically have a validity period of 24 months from the date of purchase. However, it's always a good idea to check the specific terms and conditions provided with your gift card for any variations or additional details.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 398,
+   "completion_tokens": 48,
+   "seconds": 2.9019459690898657,
+   "offered": [
+    "gift_card_balance",
+    "seller_payout",
+    "marketing_campaigns"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": false
+  },
+  {
+   "key": "status-1",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 632,
+   "completion_tokens": 48,
+   "seconds": 2.9998926860280335,
+   "offered": [
+    "order_status",
+    "order_items",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-2",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 726,
+   "completion_tokens": 51,
+   "seconds": 3.1336130420677364,
+   "offered": [
+    "order_status",
+    "order_items",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-3",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 656,
+   "completion_tokens": 50,
+   "seconds": 3.274651136016473,
+   "offered": [
+    "order_status",
+    "order_items",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-4",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 723,
+   "completion_tokens": 47,
+   "seconds": 3.637465693987906,
+   "offered": [
+    "order_status",
+    "count_orders",
+    "order_items"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-5",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 660,
+   "completion_tokens": 50,
+   "seconds": 3.0724250320345163,
+   "offered": [
+    "order_status",
+    "order_items",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-1",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 637,
+   "completion_tokens": 51,
+   "seconds": 3.1885584068950266,
+   "offered": [
+    "order_status",
+    "order_items",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-2",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 645,
+   "completion_tokens": 50,
+   "seconds": 3.048787120031193,
+   "offered": [
+    "order_items",
+    "order_status",
+    "update_delivery_address"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-3",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 638,
+   "completion_tokens": 47,
+   "seconds": 3.5236144098453224,
+   "offered": [
+    "order_items",
+    "order_status",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-4",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 639,
+   "completion_tokens": 50,
+   "seconds": 4.25461106095463,
+   "offered": [
+    "order_items",
+    "order_status",
+    "seller_late_rate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-1",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 557,
+   "completion_tokens": 44,
+   "seconds": 3.7510841481853276,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "inventory_level"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-2",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 578,
+   "completion_tokens": 44,
+   "seconds": 3.762856510002166,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "delivery_estimate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-3",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 675,
+   "completion_tokens": 44,
+   "seconds": 3.6325606340542436,
+   "offered": [
+    "count_orders",
+    "days_between",
+    "order_status"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-4",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 581,
+   "completion_tokens": 44,
+   "seconds": 2.759572290116921,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "delivery_estimate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-1",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 727,
+   "completion_tokens": 27,
+   "seconds": 1.7567417330574244,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-2",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 731,
+   "completion_tokens": 33,
+   "seconds": 2.0570423470344394,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-3",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 800,
+   "completion_tokens": 34,
+   "seconds": 2.2241199121344835,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "order_status"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-4",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 638,
+   "completion_tokens": 33,
+   "seconds": 1.9874217291362584,
+   "offered": [
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "seller_late_rate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-5",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 640,
+   "completion_tokens": 33,
+   "seconds": 2.1864779009483755,
+   "offered": [
+    "late_delivery_rate",
+    "seller_late_rate",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-1",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "text": "The function `count_orders` can be used to count the number of orders that were canceled in January 2018. We will specify the month as \"2018-01\" and the status as \"canceled\".",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 523,
+   "completion_tokens": 82,
+   "seconds": 5.338062803959474,
+   "offered": [
+    "count_orders",
+    "cancel_order",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-2",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 609,
+   "completion_tokens": 26,
+   "seconds": 1.7208480550907552,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-3",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 616,
+   "completion_tokens": 33,
+   "seconds": 2.9646252079401165,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-4",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 706,
+   "completion_tokens": 33,
+   "seconds": 3.151146211195737,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_items"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-5",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 603,
+   "completion_tokens": 33,
+   "seconds": 2.550387340132147,
+   "offered": [
+    "count_orders",
+    "order_items",
+    "inventory_level"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-1",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1023,
+   "completion_tokens": 34,
+   "seconds": 2.1141034790780395,
+   "offered": [
+    "category_sales",
+    "top_categories",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-2",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 933,
+   "completion_tokens": 35,
+   "seconds": 2.1692350290250033,
+   "offered": [
+    "category_sales",
+    "monthly_revenue",
+    "seller_payout"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-3",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1020,
+   "completion_tokens": 35,
+   "seconds": 2.375348452012986,
+   "offered": [
+    "top_categories",
+    "category_sales",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-4",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 919,
+   "completion_tokens": 35,
+   "seconds": 3.5874286249745637,
+   "offered": [
+    "category_sales",
+    "top_categories",
+    "product_details"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "none-1",
+   "kind": "none",
+   "calls": [],
+   "text": "Hello! I am an AI assistant designed to help you find information about sellers, Orbit's staff, and delivery carriers. How can I assist you today?",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 352,
+   "completion_tokens": 32,
+   "seconds": 2.6379930439870805,
+   "offered": [
+    "seller_profile",
+    "employee_directory",
+    "carrier_contact"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-2",
+   "kind": "none",
+   "calls": [],
+   "text": "15% of 80 is 12.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 469,
+   "completion_tokens": 13,
+   "seconds": 1.3933112069498748,
+   "offered": [
+    "seller_payout",
+    "create_discount_code",
+    "payment_details"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-3",
+   "kind": "none",
+   "calls": [
+    [
+     "translate_text",
+     "{\"text\": \"thank you for your order\", \"target_language\": \"pt\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 553,
+   "completion_tokens": 31,
+   "seconds": 2.4689482969697565,
+   "offered": [
+    "translate_text",
+    "order_items",
+    "refund_order"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-4",
+   "kind": "none",
+   "calls": [],
+   "text": "Welcome to Orbit, and congratulations on joining our platform! We're excited to have you here and look forward to seeing your success with us.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 448,
+   "completion_tokens": 29,
+   "seconds": 1.7224145052023232,
+   "offered": [
+    "seller_payout",
+    "seller_profile",
+    "seller_late_rate"
+   ],
+   "method": "hybrid",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "book-1",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"return policy days\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 761,
+   "completion_tokens": 23,
+   "seconds": 1.4362054551020265,
+   "offered": [
+    "return_label",
+    "order_status",
+    "customer_profile",
+    "search_handbook",
+    "inventory_level"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-2",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery compensation\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1000,
+   "completion_tokens": 23,
+   "seconds": 2.2167506320402026,
+   "offered": [
+    "predict_late_delivery",
+    "late_delivery_rate",
+    "seller_late_rate",
+    "order_status",
+    "search_handbook"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-3",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The legal warranty on electronics bought at Orbit is typically 1 year from the date of purchase. However, for specific details and any additional coverage, it's best to consult Orbit's handbook or contact their customer support. Would you like me to look up the exact policy from the handbook?",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 663,
+   "completion_tokens": 58,
+   "seconds": 4.469498130958527,
+   "offered": [
+    "warranty_claim",
+    "seller_payout",
+    "search_handbook",
+    "marketing_campaigns",
+    "store_hours"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-4",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The number of Orbit Stars required to be used depends on the specific promotion or offer you're interested in. For detailed information about the requirements for using Orbit Stars, please refer to the Orbit Stars section in the handbook. Would you like me to look up the relevant information for you",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 793,
+   "completion_tokens": 57,
+   "seconds": 3.4326730999164283,
+   "offered": [
+    "stars_balance",
+    "search_handbook",
+    "faq_answer",
+    "seller_payout",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-5",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The validity period of an Orbit gift card is typically outlined in the terms and conditions associated with the card. To find the specific details, I can check the relevant sections of Orbit's handbook. Let me look that up for you.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 632,
+   "completion_tokens": 47,
+   "seconds": 2.7627750139217824,
+   "offered": [
+    "gift_card_balance",
+    "seller_payout",
+    "marketing_campaigns",
+    "search_handbook",
+    "store_hours"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-1",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 942,
+   "completion_tokens": 48,
+   "seconds": 3.278392161941156,
+   "offered": [
+    "order_status",
+    "order_items",
+    "order_history",
+    "count_orders",
+    "warranty_claim"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-2",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 964,
+   "completion_tokens": 51,
+   "seconds": 4.825977874919772,
+   "offered": [
+    "order_status",
+    "order_items",
+    "count_orders",
+    "predict_late_delivery",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-3",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 872,
+   "completion_tokens": 50,
+   "seconds": 4.669156593969092,
+   "offered": [
+    "order_status",
+    "order_items",
+    "predict_late_delivery",
+    "order_history",
+    "cancel_order"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-4",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 961,
+   "completion_tokens": 47,
+   "seconds": 3.7449121340177953,
+   "offered": [
+    "order_status",
+    "count_orders",
+    "order_items",
+    "predict_late_delivery",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-5",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 976,
+   "completion_tokens": 50,
+   "seconds": 3.003957924898714,
+   "offered": [
+    "order_status",
+    "order_items",
+    "predict_late_delivery",
+    "update_delivery_address",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-1",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 931,
+   "completion_tokens": 51,
+   "seconds": 3.1319977277889848,
+   "offered": [
+    "order_status",
+    "order_items",
+    "order_history",
+    "product_details",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-2",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 915,
+   "completion_tokens": 50,
+   "seconds": 3.319419260835275,
+   "offered": [
+    "order_items",
+    "order_status",
+    "update_delivery_address",
+    "predict_late_delivery",
+    "shipping_quote"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-3",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 949,
+   "completion_tokens": 47,
+   "seconds": 4.525791866937652,
+   "offered": [
+    "order_items",
+    "order_status",
+    "order_history",
+    "count_orders",
+    "customer_profile"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-4",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 870,
+   "completion_tokens": 50,
+   "seconds": 4.637095710961148,
+   "offered": [
+    "order_items",
+    "order_status",
+    "seller_late_rate",
+    "seller_payout",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-1",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 755,
+   "completion_tokens": 44,
+   "seconds": 3.999427278060466,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "inventory_level",
+    "top_categories",
+    "holiday_calendar"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-2",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 757,
+   "completion_tokens": 44,
+   "seconds": 2.7147270371206105,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "delivery_estimate",
+    "inventory_level",
+    "stars_balance"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-3",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1065,
+   "completion_tokens": 44,
+   "seconds": 3.006988543085754,
+   "offered": [
+    "count_orders",
+    "days_between",
+    "order_status",
+    "delivery_estimate",
+    "late_delivery_rate"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-4",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 809,
+   "completion_tokens": 44,
+   "seconds": 4.133005287963897,
+   "offered": [
+    "days_between",
+    "count_orders",
+    "delivery_estimate",
+    "inventory_level",
+    "shipping_quote"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-1",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1033,
+   "completion_tokens": 27,
+   "seconds": 3.1199707840569317,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "predict_late_delivery",
+    "order_status",
+    "seller_late_rate"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-2",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1037,
+   "completion_tokens": 33,
+   "seconds": 2.3695027560461313,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "predict_late_delivery",
+    "seller_late_rate",
+    "order_status"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-3",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1520,
+   "completion_tokens": 34,
+   "seconds": 2.2356861780863255,
+   "offered": [
+    "late_delivery_rate",
+    "count_orders",
+    "order_status",
+    "predict_late_delivery",
+    "category_sales"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-4",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 907,
+   "completion_tokens": 33,
+   "seconds": 2.0400660331360996,
+   "offered": [
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "seller_late_rate",
+    "count_orders",
+    "carrier_contact"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-5",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 944,
+   "completion_tokens": 33,
+   "seconds": 2.0910193230956793,
+   "offered": [
+    "late_delivery_rate",
+    "seller_late_rate",
+    "predict_late_delivery",
+    "count_orders",
+    "delivery_estimate"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-1",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 918,
+   "completion_tokens": 33,
+   "seconds": 2.9951618888881058,
+   "offered": [
+    "count_orders",
+    "cancel_order",
+    "order_history",
+    "order_status",
+    "order_items"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-2",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1398,
+   "completion_tokens": 26,
+   "seconds": 1.754101341823116,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_history",
+    "order_items",
+    "category_sales"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-3",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 927,
+   "completion_tokens": 33,
+   "seconds": 2.031235179165378,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_history",
+    "order_items",
+    "customer_profile"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-4",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1099,
+   "completion_tokens": 33,
+   "seconds": 2.659298819024116,
+   "offered": [
+    "count_orders",
+    "order_status",
+    "order_items",
+    "late_delivery_rate",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-5",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 905,
+   "completion_tokens": 33,
+   "seconds": 3.4204813041724265,
+   "offered": [
+    "count_orders",
+    "order_items",
+    "inventory_level",
+    "order_status",
+    "order_history"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-1",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1224,
+   "completion_tokens": 34,
+   "seconds": 3.3715705268550664,
+   "offered": [
+    "category_sales",
+    "top_categories",
+    "count_orders",
+    "monthly_revenue",
+    "inventory_level"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-2",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1256,
+   "completion_tokens": 35,
+   "seconds": 2.2362354330252856,
+   "offered": [
+    "category_sales",
+    "monthly_revenue",
+    "seller_payout",
+    "top_categories",
+    "count_orders"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-3",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1233,
+   "completion_tokens": 35,
+   "seconds": 2.2155865649692714,
+   "offered": [
+    "top_categories",
+    "category_sales",
+    "count_orders",
+    "inventory_level",
+    "seller_payout"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-4",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1077,
+   "completion_tokens": 35,
+   "seconds": 2.1808731579221785,
+   "offered": [
+    "category_sales",
+    "top_categories",
+    "product_details",
+    "category_list",
+    "monthly_revenue"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "none-1",
+   "kind": "none",
+   "calls": [],
+   "text": "Hello! I am an AI assistant designed to help with various queries related to sellers, customers, delivery carriers, and Orbit's staff. How can I assist you today?",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 594,
+   "completion_tokens": 35,
+   "seconds": 2.6349221360869706,
+   "offered": [
+    "seller_profile",
+    "employee_directory",
+    "carrier_contact",
+    "customer_profile",
+    "predict_late_delivery"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-2",
+   "kind": "none",
+   "calls": [],
+   "text": "15% of 80 is 12.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 723,
+   "completion_tokens": 13,
+   "seconds": 1.656729414127767,
+   "offered": [
+    "seller_payout",
+    "create_discount_code",
+    "payment_details",
+    "predict_late_delivery",
+    "currency_convert"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-3",
+   "kind": "none",
+   "calls": [
+    [
+     "translate_text",
+     "{\"text\": \"thank you for your order\", \"target_language\": \"pt\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 1255,
+   "completion_tokens": 31,
+   "seconds": 2.2559252749197185,
+   "offered": [
+    "translate_text",
+    "order_items",
+    "refund_order",
+    "category_sales",
+    "payment_details"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-4",
+   "kind": "none",
+   "calls": [],
+   "text": "Welcome to Orbit! We're excited to have you on board and look forward to seeing your amazing products and services shine here. Have a great start! \ud83c\udf1f",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 702,
+   "completion_tokens": 34,
+   "seconds": 2.0708511229604483,
+   "offered": [
+    "seller_payout",
+    "seller_profile",
+    "seller_late_rate",
+    "search_handbook",
+    "marketing_campaigns"
+   ],
+   "method": "hybrid",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "book-1",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"return policy duration\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 579,
+   "completion_tokens": 23,
+   "seconds": 2.193686069920659,
+   "offered": [
+    "search_handbook",
+    "delivery_estimate",
+    "inventory_level",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-2",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery compensation\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 763,
+   "completion_tokens": 23,
+   "seconds": 2.418770284857601,
+   "offered": [
+    "search_handbook",
+    "predict_late_delivery",
+    "store_hours",
+    "late_delivery_rate"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-3",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"legal warranty on electronics\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 511,
+   "completion_tokens": 24,
+   "seconds": 1.63968838006258,
+   "offered": [
+    "search_handbook",
+    "marketing_campaigns",
+    "store_hours",
+    "gift_card_balance"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-4",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The Orbit Stars can be used once you have accumulated a certain number, but the specific threshold for redeeming them is not mentioned in the provided information. For detailed information about the minimum number of Orbit Stars required to use them, please refer to the Orbit handbook or contact the",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 513,
+   "completion_tokens": 58,
+   "seconds": 3.3570473571307957,
+   "offered": [
+    "search_handbook",
+    "stars_balance",
+    "gift_card_balance",
+    "store_hours"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "book-5",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The validity period of an Orbit gift card is not specified in the provided information. For detailed information about the validity period or any other specifics related to gift cards, please refer to the Orbit handbook or contact their customer support.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 508,
+   "completion_tokens": 45,
+   "seconds": 3.157790024066344,
+   "offered": [
+    "search_handbook",
+    "gift_card_balance",
+    "marketing_campaigns",
+    "store_hours"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-1",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 797,
+   "completion_tokens": 48,
+   "seconds": 4.436042887158692,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "order_history"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-2",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 822,
+   "completion_tokens": 51,
+   "seconds": 4.676535438047722,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-3",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 731,
+   "completion_tokens": 50,
+   "seconds": 3.6976019889116287,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "warranty_claim"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-4",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 819,
+   "completion_tokens": 47,
+   "seconds": 2.881992422044277,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "status-5",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 825,
+   "completion_tokens": 50,
+   "seconds": 3.0122389218304306,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "order_items"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-1",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 784,
+   "completion_tokens": 51,
+   "seconds": 3.1645483679603785,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "inventory_level",
+    "order_items"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-2",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 825,
+   "completion_tokens": 50,
+   "seconds": 4.603603262919933,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-3",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 785,
+   "completion_tokens": 47,
+   "seconds": 3.77360174106434,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "inventory_level"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "items-4",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 804,
+   "completion_tokens": 50,
+   "seconds": 3.0331404600292444,
+   "offered": [
+    "search_handbook",
+    "order_items",
+    "seller_late_rate",
+    "order_status"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-1",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 737,
+   "completion_tokens": 44,
+   "seconds": 2.6182966860942543,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-2",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 743,
+   "completion_tokens": 44,
+   "seconds": 2.7176094851456583,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-3",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 749,
+   "completion_tokens": 44,
+   "seconds": 2.7013017148710787,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "count_orders",
+    "delivery_estimate"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "days-4",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 746,
+   "completion_tokens": 44,
+   "seconds": 3.6649540609214455,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-1",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 892,
+   "completion_tokens": 27,
+   "seconds": 1.7436045669019222,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-2",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 800,
+   "completion_tokens": 33,
+   "seconds": 2.024061191827059,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "delivery_estimate"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-3",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 901,
+   "completion_tokens": 34,
+   "seconds": 2.706303026061505,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-4",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 796,
+   "completion_tokens": 33,
+   "seconds": 3.2949088260065764,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "delivery_estimate"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "rate-5",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 805,
+   "completion_tokens": 33,
+   "seconds": 3.3486209050752223,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "seller_late_rate",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-1",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 670,
+   "completion_tokens": 33,
+   "seconds": 2.8259008289314806,
+   "offered": [
+    "search_handbook",
+    "cancel_order",
+    "count_orders",
+    "marketing_campaigns"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-2",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 774,
+   "completion_tokens": 26,
+   "seconds": 1.6822013470809907,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "order_history"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-3",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 781,
+   "completion_tokens": 33,
+   "seconds": 2.0135935810394585,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "order_history"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-4",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 802,
+   "completion_tokens": 33,
+   "seconds": 2.018933648010716,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "count-5",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 763,
+   "completion_tokens": 33,
+   "seconds": 2.007326919818297,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "inventory_level",
+    "order_status"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-1",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1077,
+   "completion_tokens": 34,
+   "seconds": 2.5776418780442327,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "category_sales",
+    "inventory_level"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-2",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1097,
+   "completion_tokens": 35,
+   "seconds": 3.7744378668721765,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "monthly_revenue",
+    "category_sales"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-3",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1074,
+   "completion_tokens": 35,
+   "seconds": 3.13793885987252,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "category_sales",
+    "inventory_level"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "sales-4",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1102,
+   "completion_tokens": 35,
+   "seconds": 2.4628502000123262,
+   "offered": [
+    "search_handbook",
+    "category_sales",
+    "top_categories",
+    "monthly_revenue"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": true
+  },
+  {
+   "key": "none-1",
+   "kind": "none",
+   "calls": [],
+   "text": "Hello! I am a helpful assistant designed to provide information and support for Orbit's customers, sellers, and staff. I can help with questions about policies, rules, product details, customer profiles, and more. How can I assist you today?",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 546,
+   "completion_tokens": 50,
+   "seconds": 2.9359739020001143,
+   "offered": [
+    "search_handbook",
+    "employee_directory",
+    "customer_profile",
+    "product_details"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-2",
+   "kind": "none",
+   "calls": [],
+   "text": "15% of 80 is calculated as follows:\n\n$$\n15\\% \\times 80 = 0.15 \\times 80 = 12\n$$\n\nSo, 15% of 80 is **12**.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 609,
+   "completion_tokens": 58,
+   "seconds": 4.076007391791791,
+   "offered": [
+    "search_handbook",
+    "create_discount_code",
+    "inventory_level",
+    "currency_convert"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-3",
+   "kind": "none",
+   "calls": [
+    [
+     "translate_text",
+     "{\"text\": \"thank you for your order\", \"target_language\": \"pt\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 598,
+   "completion_tokens": 31,
+   "seconds": 2.8086212649941444,
+   "offered": [
+    "search_handbook",
+    "translate_text",
+    "currency_convert",
+    "payment_details"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "none-4",
+   "kind": "none",
+   "calls": [],
+   "text": "Welcome to Orbit! We're excited to have you on board and look forward to seeing the amazing products you'll bring to our community. Have a great start!",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 613,
+   "completion_tokens": 33,
+   "seconds": 2.5526089158374816,
+   "offered": [
+    "search_handbook",
+    "seller_payout",
+    "seller_late_rate",
+    "seller_profile"
+   ],
+   "method": "pin",
+   "k": 3,
+   "recall": null
+  },
+  {
+   "key": "book-1",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The customer has 30 days to return an item they no longer want.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 865,
+   "completion_tokens": 17,
+   "seconds": 1.178491333965212,
+   "offered": [
+    "search_handbook",
+    "delivery_estimate",
+    "inventory_level",
+    "seller_late_rate",
+    "order_status",
+    "return_label"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-2",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"late delivery compensation\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 971,
+   "completion_tokens": 23,
+   "seconds": 1.5443017659708858,
+   "offered": [
+    "search_handbook",
+    "predict_late_delivery",
+    "store_hours",
+    "late_delivery_rate",
+    "stars_balance",
+    "book_ride"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-3",
+   "kind": "handbook",
+   "calls": [
+    [
+     "search_handbook",
+     "{\"query\": \"legal warranty on electronics\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 745,
+   "completion_tokens": 24,
+   "seconds": 1.5673578681889921,
+   "offered": [
+    "search_handbook",
+    "marketing_campaigns",
+    "store_hours",
+    "gift_card_balance",
+    "seller_payout",
+    "warranty_claim"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-4",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The minimum number of Orbit Stars required to use them is not specified in the handbook. However, you can check your current balance of Orbit Stars by providing your customer ID. Would you like to check your balance?",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 726,
+   "completion_tokens": 43,
+   "seconds": 2.9270560562144965,
+   "offered": [
+    "search_handbook",
+    "stars_balance",
+    "gift_card_balance",
+    "store_hours",
+    "marketing_campaigns",
+    "seller_payout"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "book-5",
+   "kind": "handbook",
+   "calls": [],
+   "text": "The validity period of an Orbit gift card is not specified in the provided information. For detailed information about the validity period or any other specifics related to gift cards, please refer to the Orbit handbook or contact their customer support.",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 722,
+   "completion_tokens": 45,
+   "seconds": 4.06421049288474,
+   "offered": [
+    "search_handbook",
+    "gift_card_balance",
+    "marketing_campaigns",
+    "store_hours",
+    "stars_balance",
+    "seller_payout"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-1",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1020,
+   "completion_tokens": 48,
+   "seconds": 3.8193790449295193,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "order_history",
+    "payment_details",
+    "warranty_claim"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-2",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1135,
+   "completion_tokens": 51,
+   "seconds": 3.1133771690074354,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "count_orders",
+    "order_items",
+    "payment_details"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-3",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1022,
+   "completion_tokens": 50,
+   "seconds": 3.738539772108197,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "warranty_claim",
+    "return_label",
+    "order_items"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-4",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1040,
+   "completion_tokens": 47,
+   "seconds": 3.8648594240657985,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "count_orders",
+    "warranty_claim",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "status-5",
+   "kind": "status",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1027,
+   "completion_tokens": 50,
+   "seconds": 3.119994970969856,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "predict_late_delivery",
+    "order_items",
+    "return_label",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-1",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 985,
+   "completion_tokens": 51,
+   "seconds": 3.3134490279480815,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "inventory_level",
+    "order_items",
+    "product_details",
+    "order_history"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-2",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1080,
+   "completion_tokens": 50,
+   "seconds": 4.111926234094426,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "predict_late_delivery",
+    "update_delivery_address",
+    "shipping_quote"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-3",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1005,
+   "completion_tokens": 47,
+   "seconds": 3.1864068259019405,
+   "offered": [
+    "search_handbook",
+    "order_status",
+    "order_items",
+    "inventory_level",
+    "payment_details",
+    "order_history"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "items-4",
+   "kind": "items",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"00e7ee1b050b8499577073aeb2a297a1\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1017,
+   "completion_tokens": 50,
+   "seconds": 4.806174283148721,
+   "offered": [
+    "search_handbook",
+    "order_items",
+    "seller_late_rate",
+    "order_status",
+    "inventory_level",
+    "seller_payout"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-1",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-08-15\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 901,
+   "completion_tokens": 44,
+   "seconds": 4.261211521923542,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders",
+    "inventory_level",
+    "holiday_calendar"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-2",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2017-12-25\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 949,
+   "completion_tokens": 44,
+   "seconds": 3.7195146279409528,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders",
+    "holiday_calendar",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-3",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-06-03\", \"end\": \"2018-06-21\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1075,
+   "completion_tokens": 44,
+   "seconds": 2.7045358438044786,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "count_orders",
+    "delivery_estimate",
+    "predict_late_delivery",
+    "order_status"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "days-4",
+   "kind": "days",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 952,
+   "completion_tokens": 44,
+   "seconds": 2.689454452134669,
+   "offered": [
+    "search_handbook",
+    "days_between",
+    "delivery_estimate",
+    "count_orders",
+    "holiday_calendar",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-1",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1198,
+   "completion_tokens": 27,
+   "seconds": 2.0547612991649657,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "count_orders",
+    "seller_late_rate",
+    "order_status"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-2",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1050,
+   "completion_tokens": 33,
+   "seconds": 3.0148646030575037,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "delivery_estimate",
+    "seller_late_rate",
+    "shipping_quote"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-3",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-02\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1116,
+   "completion_tokens": 34,
+   "seconds": 2.140935958130285,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "count_orders",
+    "delivery_estimate",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-4",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": \"BA\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1046,
+   "completion_tokens": 33,
+   "seconds": 2.222447009989992,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "predict_late_delivery",
+    "delivery_estimate",
+    "shipping_quote",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "rate-5",
+   "kind": "rate",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-05\", \"state\": \"MG\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1498,
+   "completion_tokens": 33,
+   "seconds": 3.525313362944871,
+   "offered": [
+    "search_handbook",
+    "late_delivery_rate",
+    "seller_late_rate",
+    "predict_late_delivery",
+    "delivery_estimate",
+    "category_sales"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-1",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 934,
+   "completion_tokens": 33,
+   "seconds": 2.051350767025724,
+   "offered": [
+    "search_handbook",
+    "cancel_order",
+    "count_orders",
+    "marketing_campaigns",
+    "order_status",
+    "store_hours"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-2",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1098,
+   "completion_tokens": 26,
+   "seconds": 2.128898558905348,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "order_history",
+    "seller_payout",
+    "order_items"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-3",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-06\", \"status\": \"shipped\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1112,
+   "completion_tokens": 33,
+   "seconds": 3.6333435710985214,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "order_history",
+    "order_items",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-4",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-08\", \"status\": \"delivered\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1113,
+   "completion_tokens": 33,
+   "seconds": 2.918531012022868,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "order_status",
+    "predict_late_delivery",
+    "order_items",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "count-5",
+   "kind": "count",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-04\", \"status\": \"unavailable\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1094,
+   "completion_tokens": 33,
+   "seconds": 2.063341449946165,
+   "offered": [
+    "search_handbook",
+    "count_orders",
+    "inventory_level",
+    "order_status",
+    "order_items",
+    "predict_late_delivery"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-1",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"health_beauty\", \"month\": \"2018-05\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1389,
+   "completion_tokens": 34,
+   "seconds": 2.248574228025973,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "category_sales",
+    "inventory_level",
+    "monthly_revenue",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-2",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"watches_gifts\", \"month\": \"2018-03\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1310,
+   "completion_tokens": 35,
+   "seconds": 3.3010958218947053,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "monthly_revenue",
+    "category_sales",
+    "marketing_campaigns",
+    "seller_payout"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-3",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"computers_accessories\", \"month\": \"2018-01\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1386,
+   "completion_tokens": 35,
+   "seconds": 3.504626306006685,
+   "offered": [
+    "search_handbook",
+    "top_categories",
+    "category_sales",
+    "inventory_level",
+    "monthly_revenue",
+    "count_orders"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "sales-4",
+   "kind": "sales",
+   "calls": [
+    [
+     "category_sales",
+     "{\"category\": \"bed_bath_table\", \"month\": \"2017-11\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 1237,
+   "completion_tokens": 35,
+   "seconds": 2.4600528760347515,
+   "offered": [
+    "search_handbook",
+    "category_sales",
+    "top_categories",
+    "monthly_revenue",
+    "category_list",
+    "inventory_level"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": true
+  },
+  {
+   "key": "none-1",
+   "kind": "none",
+   "calls": [],
+   "text": "Hello! I am an AI assistant designed to help with various queries related to Orbit's policies, customer information, product details, and more. How can I assist you today?",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 724,
+   "completion_tokens": 36,
+   "seconds": 3.1576216381508857,
+   "offered": [
+    "search_handbook",
+    "employee_directory",
+    "customer_profile",
+    "product_details",
+    "search_tickets",
+    "stars_balance"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-2",
+   "kind": "none",
+   "calls": [],
+   "text": "15% of 80 is calculated as follows:\n\n$$\n15\\% \\times 80 = 0.15 \\times 80 = 12\n$$\n\nSo, 15% of 80 is **12**.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 833,
+   "completion_tokens": 58,
+   "seconds": 3.7227270849980414,
+   "offered": [
+    "search_handbook",
+    "create_discount_code",
+    "inventory_level",
+    "currency_convert",
+    "payment_details",
+    "seller_late_rate"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-3",
+   "kind": "none",
+   "calls": [
+    [
+     "translate_text",
+     "{\"text\": \"thank you for your order\", \"target_language\": \"pt\"}"
+    ]
+   ],
+   "text": "",
+   "right_tool": false,
+   "right_args": false,
+   "prompt_tokens": 881,
+   "completion_tokens": 31,
+   "seconds": 2.023740795906633,
+   "offered": [
+    "search_handbook",
+    "translate_text",
+    "currency_convert",
+    "payment_details",
+    "create_discount_code",
+    "refund_order"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": null
+  },
+  {
+   "key": "none-4",
+   "kind": "none",
+   "calls": [],
+   "text": "Welcome to Orbit, and congratulations on joining our vibrant community of sellers! We're excited to have you on board and look forward to seeing the amazing products you'll bring to our platform.",
+   "right_tool": true,
+   "right_args": true,
+   "prompt_tokens": 792,
+   "completion_tokens": 38,
+   "seconds": 2.70092890993692,
+   "offered": [
+    "search_handbook",
+    "seller_payout",
+    "seller_late_rate",
+    "seller_profile",
+    "marketing_campaigns",
+    "stars_balance"
+   ],
+   "method": "pin",
+   "k": 5,
+   "recall": null
+  }
+ ]
+}

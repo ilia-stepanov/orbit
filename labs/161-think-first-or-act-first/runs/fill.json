@@ -1,0 +1,5058 @@
+[
+ {
+  "design": "plan_fill",
+  "id": "order-01",
+  "group": "easy",
+  "right": true,
+  "answer": "Your order with ID 01443cd06ea8bce82c554a46f307459f has been shipped on January 3, 2018, and it was promised to be delivered by February 1, 2018. The delivery status is currently unknown.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1140,
+  "thinking": 0,
+  "seconds": 9.05,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01443cd06ea8bce82c554a46f307459f"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 875,
+    "thinking": 0,
+    "seconds": 3.97
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 5.07
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "order-01",
+  "group": "easy",
+  "right": true,
+  "answer": "Your order with ID 01443cd06ea8bce82c554a46f307459f has been shipped on January 3, 2018, and it was promised to be delivered by February 1, 2018. The delivery status is currently unknown.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1492,
+  "thinking": 355,
+  "seconds": 34.17,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01443cd06ea8bce82c554a46f307459f"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1227,
+    "thinking": 355,
+    "seconds": 29.33
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 4.81
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "order-02",
+  "group": "easy",
+  "right": true,
+  "answer": "The status of order 013e9c654a339d80b53513da3c1ea437 is canceled. It was bought on June 18, 2017, and the promised delivery date was July 7, 2017, but it was never delivered.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1150,
+  "thinking": 0,
+  "seconds": 9.26,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "013e9c654a339d80b53513da3c1ea437"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 879,
+    "thinking": 0,
+    "seconds": 4.36
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 271,
+    "thinking": 0,
+    "seconds": 4.87
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "order-02",
+  "group": "easy",
+  "right": true,
+  "answer": "The status of order 013e9c654a339d80b53513da3c1ea437 is canceled. It was bought on June 18, 2017, and the promised delivery date was July 7, 2017, but it was never delivered.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1354,
+  "thinking": 207,
+  "seconds": 24.46,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "013e9c654a339d80b53513da3c1ea437"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1083,
+    "thinking": 207,
+    "seconds": 19.68
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 271,
+    "thinking": 0,
+    "seconds": 4.76
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "order-03",
+  "group": "easy",
+  "right": true,
+  "answer": "Your order 017b1d6881222283afdc50baf3dcb0d5 was delivered on March 23, 2018, at 19:48:24.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1138,
+  "thinking": 0,
+  "seconds": 8.19,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "017b1d6881222283afdc50baf3dcb0d5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 873,
+    "thinking": 0,
+    "seconds": 4.48
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 3.69
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "order-03",
+  "group": "easy",
+  "right": true,
+  "answer": "Your order 017b1d6881222283afdc50baf3dcb0d5 was delivered on March 23, 2018, at 19:48:24.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1377,
+  "thinking": 242,
+  "seconds": 24.62,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "017b1d6881222283afdc50baf3dcb0d5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1112,
+    "thinking": 242,
+    "seconds": 20.78
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 3.82
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "order-04",
+  "group": "easy",
+  "right": true,
+  "answer": "The order with ID 00335b686d693c7d72deeb12f8e89227 was bought on July 17, 2017.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1145,
+  "thinking": 0,
+  "seconds": 7.93,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00335b686d693c7d72deeb12f8e89227"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 880,
+    "thinking": 0,
+    "seconds": 4.38
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 3.52
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "order-04",
+  "group": "easy",
+  "right": true,
+  "answer": "The order with ID 00335b686d693c7d72deeb12f8e89227 was bought on July 17, 2017.",
+  "path": [
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 1362,
+  "thinking": 220,
+  "seconds": 22.46,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00335b686d693c7d72deeb12f8e89227"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1097,
+    "thinking": 220,
+    "seconds": 19.13
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 265,
+    "thinking": 0,
+    "seconds": 3.3
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "handbook-01",
+  "group": "easy",
+  "right": true,
+  "answer": "The courier typically attempts to deliver a parcel up to three times. If the parcel is not delivered after these attempts, it may be returned to the sender or held at the nearest delivery point.",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 902,
+  "thinking": 0,
+  "seconds": 3.95,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 795,
+    "thinking": 0,
+    "seconds": 1.48
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 107,
+    "thinking": 0,
+    "seconds": 2.47
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "handbook-01",
+  "group": "easy",
+  "right": true,
+  "answer": "The courier tries to deliver a parcel 3 times, on 3 different business days. If all attempts fail, the parcel is sent to the nearest post office or Orbit drop point for collection.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2820,
+  "thinking": 248,
+  "seconds": 23.97,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "number of delivery attempts"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1072,
+    "thinking": 248,
+    "seconds": 20.44
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1748,
+    "thinking": 0,
+    "seconds": 3.52
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "handbook-02",
+  "group": "easy",
+  "right": true,
+  "answer": "Orbit declares a parcel lost if the tracking shows no new steps for 10 business days. Once declared lost, the customer can choose between a full refund or a resend with a new estimated date.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2568,
+  "thinking": 0,
+  "seconds": 5.96,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "lost parcel declaration"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 823,
+    "thinking": 0,
+    "seconds": 2.89
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1745,
+    "thinking": 0,
+    "seconds": 3.06
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "handbook-02",
+  "group": "easy",
+  "right": true,
+  "answer": "Orbit declares a parcel lost if the tracking shows no new steps for 10 business days. Once declared lost, the customer can choose between a full refund or a resend with a new estimated date.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2805,
+  "thinking": 241,
+  "seconds": 22.99,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "lost parcel declaration"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1060,
+    "thinking": 241,
+    "seconds": 20.12
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1745,
+    "thinking": 0,
+    "seconds": 2.86
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "handbook-03",
+  "group": "easy",
+  "right": false,
+  "answer": "Orbit Credit does not expire and can be used at any time. You can keep it indefinitely until you choose to use it for a purchase.",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 891,
+  "thinking": 0,
+  "seconds": 3.8,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 794,
+    "thinking": 0,
+    "seconds": 1.48
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 97,
+    "thinking": 0,
+    "seconds": 2.32
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "handbook-03",
+  "group": "easy",
+  "right": false,
+  "answer": "The information provided does not specify how long Orbit Credit can be kept before it expires. You may want to check your account settings or contact Orbit support for more details.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2178,
+  "thinking": 251,
+  "seconds": 23.95,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "Orbit Credit expiration"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1074,
+    "thinking": 251,
+    "seconds": 19.78
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1104,
+    "thinking": 0,
+    "seconds": 4.16
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "handbook-04",
+  "group": "easy",
+  "right": true,
+  "answer": "You can cancel an order within 1 hour of buying, and it will be cancelled at once. After 1 hour, cancellation is only possible while the order is still \"preparing,\" but the seller must respond within 1 business day.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2388,
+  "thinking": 0,
+  "seconds": 6.99,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "order cancellation policy"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 828,
+    "thinking": 0,
+    "seconds": 3.57
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1560,
+    "thinking": 0,
+    "seconds": 3.41
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "handbook-04",
+  "group": "easy",
+  "right": true,
+  "answer": "You can cancel an order within 1 hour of buying, and it will be cancelled at once. After 1 hour, cancellation is only possible while the order is still \"preparing,\" but the seller must respond within 1 business day.",
+  "path": [
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 1,
+  "tokens": 2802,
+  "thinking": 418,
+  "seconds": 36.99,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "order cancellation policy"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1242,
+    "thinking": 418,
+    "seconds": 32.48
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1560,
+    "thinking": 0,
+    "seconds": 4.5
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "none-01",
+  "group": "easy",
+  "right": null,
+  "answer": "Hello! Of course, I'm here to help. How can I assist you today?",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 870,
+  "thinking": 0,
+  "seconds": 1.68,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 788,
+    "thinking": 0,
+    "seconds": 0.52
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 82,
+    "thinking": 0,
+    "seconds": 1.16
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "none-01",
+  "group": "easy",
+  "right": null,
+  "answer": "Hello! Of course, I'm here to help. How can I assist you today?",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 1201,
+  "thinking": 334,
+  "seconds": 25.32,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1119,
+    "thinking": 334,
+    "seconds": 24.15
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 82,
+    "thinking": 0,
+    "seconds": 1.17
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "none-02",
+  "group": "easy",
+  "right": true,
+  "answer": "25% of 240 is 60.",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 875,
+  "thinking": 0,
+  "seconds": 1.62,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 793,
+    "thinking": 0,
+    "seconds": 0.55
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 82,
+    "thinking": 0,
+    "seconds": 1.07
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "none-02",
+  "group": "easy",
+  "right": true,
+  "answer": "25% of 240 is 60.",
+  "path": [],
+  "calls": 2,
+  "tools": 0,
+  "tokens": 1133,
+  "thinking": 261,
+  "seconds": 20.55,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   []
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1051,
+    "thinking": 261,
+    "seconds": 19.31
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 82,
+    "thinking": 0,
+    "seconds": 1.25
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "late-01",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 2 days late. According to Orbit's policy, you will receive the delivery fee back as Orbit Credit. If the delivery was free, you will receive R$ 10 as Orbit Credit. This compensation will be added to your account automatically within 2 business days.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3161,
+  "thinking": 0,
+  "seconds": 13.43,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "000e906b789b55f64edcb1f84030f90d"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 912,
+    "thinking": 0,
+    "seconds": 7.26
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2249,
+    "thinking": 0,
+    "seconds": 6.13
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "late-01",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 2 days late. According to Orbit's policy, you will receive the delivery fee back as Orbit Credit. If the delivery was free, you will receive R$ 10 as Orbit Credit. This compensation will be added to your account automatically within 2 business days.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3439,
+  "thinking": 281,
+  "seconds": 31.84,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "000e906b789b55f64edcb1f84030f90d"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1190,
+    "thinking": 281,
+    "seconds": 26.73
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2249,
+    "thinking": 0,
+    "seconds": 5.06
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "late-04",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order 0017afd5076e074a48f1f1a4c7bac9c5 was delivered on 2017-05-23, which is 4 days after the estimated delivery date. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code. This compensation is automatically added to your account within 2 business days.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3199,
+  "thinking": 0,
+  "seconds": 14.11,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0017afd5076e074a48f1f1a4c7bac9c5"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 911,
+    "thinking": 0,
+    "seconds": 6.61
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2288,
+    "thinking": 0,
+    "seconds": 7.46
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "late-04",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order 0017afd5076e074a48f1f1a4c7bac9c5 was delivered on 2017-05-23, which is 4 days after the estimated delivery date. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code. This compensation is automatically added to your account within 2 business days.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3635,
+  "thinking": 439,
+  "seconds": 45.94,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0017afd5076e074a48f1f1a4c7bac9c5"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1347,
+    "thinking": 439,
+    "seconds": 37.46
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2288,
+    "thinking": 0,
+    "seconds": 8.46
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "late-05",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 7 days late. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code. This compensation will be added automatically to your account within 2 business days.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3154,
+  "thinking": 0,
+  "seconds": 12.09,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00c00d5b36157595e21108ba1da2828f"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 912,
+    "thinking": 0,
+    "seconds": 7.07
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2242,
+    "thinking": 0,
+    "seconds": 5.0
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "late-05",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 7 days late. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code. This compensation will be added automatically to your account within 2 business days.",
+  "path": [
+   "order_status",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 3,
+  "tokens": 3452,
+  "thinking": 222,
+  "seconds": 29.01,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00c00d5b36157595e21108ba1da2828f"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1170,
+    "thinking": 222,
+    "seconds": 25.23
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2282,
+    "thinking": 0,
+    "seconds": 3.74
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "late-08",
+  "group": "multi",
+  "right": false,
+  "answer": "Your order 0032d07457ae9c806c79368d7d9ce96b was delivered on 2018-04-29, which is 12 days after the estimated delivery date. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code. This compensation is automatically added to your account within 2 business days after delivery.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3212,
+  "thinking": 0,
+  "seconds": 16.27,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0032d07457ae9c806c79368d7d9ce96b"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 915,
+    "thinking": 0,
+    "seconds": 7.87
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2297,
+    "thinking": 0,
+    "seconds": 8.37
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "late-08",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order 0032d07457ae9c806c79368d7d9ce96b was delivered 12 days after the promised date, which makes it more than 10 days late. According to Orbit's policy, you are entitled to the delivery fee back as Orbit Credit, plus a R$ 20 discount code, and you may cancel the order for a full refund within 7 days of delivery.",
+  "path": [
+   "order_status",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 3,
+  "tokens": 3596,
+  "thinking": 311,
+  "seconds": 39.37,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0032d07457ae9c806c79368d7d9ce96b"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1262,
+    "thinking": 311,
+    "seconds": 31.64
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2334,
+    "thinking": 0,
+    "seconds": 7.7
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "late-11",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order 00010242fe8c5a6d1ba2dd792cb16214 was delivered on 2017-09-20, which is before the promised delivery date of 2017-09-29. Therefore, it was not late. As a result, you do not qualify for any compensation.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3181,
+  "thinking": 0,
+  "seconds": 14.29,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00010242fe8c5a6d1ba2dd792cb16214"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 909,
+    "thinking": 0,
+    "seconds": 6.99
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2272,
+    "thinking": 0,
+    "seconds": 7.26
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "late-11",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order 00010242fe8c5a6d1ba2dd792cb16214 was delivered on 2017-09-20, which is before the promised delivery date of 2017-09-29. Therefore, it was not late. As a result, you do not qualify for any compensation.",
+  "path": [
+   "order_status",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 3,
+  "tokens": 3861,
+  "thinking": 604,
+  "seconds": 59.34,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00010242fe8c5a6d1ba2dd792cb16214"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1549,
+    "thinking": 604,
+    "seconds": 52.75
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2312,
+    "thinking": 0,
+    "seconds": 6.55
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "open-01",
+  "group": "multi",
+  "right": false,
+  "answer": "The order with ID **00e054d0da011d5016f31011af488f4f** was later than promised. \n\n- **Order 00bf1320ffb5fe47a845feca16c0e0b4**: Delivered 8 days late, so you get the delivery fee back as Orbit Credit.\n- **Order 00e054d0da011d5016f31011af488f4f**: Delivered 41 days late, so you get the delivery fee back as Orbit Credit plus a R$ 20 discount code.",
+  "path": [
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 5,
+  "tokens": 3670,
+  "thinking": 0,
+  "seconds": 27.59,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00bf1320ffb5fe47a845feca16c0e0b4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00e054d0da011d5016f31011af488f4f"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.promised",
+      "end": "#E2.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1083,
+    "thinking": 0,
+    "seconds": 15.2
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2587,
+    "thinking": 0,
+    "seconds": 12.33
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "open-01",
+  "group": "multi",
+  "right": false,
+  "answer": "Order 00bf1320ffb5fe47a845feca16c0e0b4 was delivered 8 days after the promised date, and order 00e054d0da011d5016f31011af488f4f was delivered 41 days after the promised date. \n\nFor order 00bf1320ffb5fe47a845feca16c0e0b4, since it was 8 days late, you would receive the delivery fee back as Orbit Credit. For order 00e054d0da011d5016f31011af488f4f, being 41 days late, you would receive the delivery fee back as Orbit Credit, plus a R$ 20 discount code.",
+  "path": [
+   "order_status",
+   "order_status",
+   "days_between",
+   "order_status",
+   "order_status",
+   "search_handbook",
+   "days_between",
+   "days_between"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 6512,
+  "thinking": 1426,
+  "seconds": 153.2,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "#E1.order_id"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "#E2.order_id"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.promised",
+      "end": "#E2.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "return policy"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00bf1320ffb5fe47a845feca16c0e0b4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00e054d0da011d5016f31011af488f4f"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery compensation"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.promised",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.promised",
+      "end": "#E5.delivered"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3761,
+    "thinking": 1426,
+    "seconds": 136.52
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2751,
+    "thinking": 0,
+    "seconds": 16.61
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "open-02",
+  "group": "multi",
+  "right": false,
+  "answer": "The order was delivered on 2018-03-27, which is after the estimated delivery date. Since the delivery was more than 10 days late, the customer may cancel the order for a full refund within 7 days of delivery. The customer's request for a full refund on 2018-04-10 is within this 7-day window, so they can still cancel the order for a full refund.",
+  "path": [
+   "order_status",
+   "search_handbook",
+   "days_between"
+  ],
+  "calls": 2,
+  "tools": 3,
+  "tokens": 2820,
+  "thinking": 0,
+  "seconds": 18.58,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "005e5166e99d1e4d0c4f808b0540ba94"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery refund"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "2018-04-10"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 975,
+    "thinking": 0,
+    "seconds": 9.78
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1845,
+    "thinking": 0,
+    "seconds": 8.76
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "open-02",
+  "group": "multi",
+  "right": false,
+  "answer": "The order was delivered on 2018-03-27, which is more than 10 days late. According to the policy, the customer may cancel the order for a full refund within 7 days of delivery. Since the customer is asking about a refund on 2018-04-10, which is 14 days after delivery, they are no longer eligible for a full refund.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3375,
+  "thinking": 642,
+  "seconds": 57.43,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "005e5166e99d1e4d0c4f808b0540ba94"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "late delivery refund full refund policy"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1572,
+    "thinking": 642,
+    "seconds": 50.78
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1803,
+    "thinking": 0,
+    "seconds": 6.62
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "open-03",
+  "group": "multi",
+  "right": true,
+  "answer": "The order that took the longest from purchase to delivery is **0030d783f979fbc5981e75613b057344**, which took **43 days**.",
+  "path": [
+   "order_status",
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 7,
+  "tokens": 2733,
+  "thinking": 0,
+  "seconds": 26.8,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "003a94f778ef8cfd50247c8c1b582257"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00130c0eee84a3d909e75bc08c5c3ca1"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0030d783f979fbc5981e75613b057344"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.bought",
+      "end": "#E2.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "longest order duration"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1211,
+    "thinking": 0,
+    "seconds": 22.02
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1522,
+    "thinking": 0,
+    "seconds": 4.71
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "open-03",
+  "group": "multi",
+  "right": true,
+  "answer": "The order that took the longest from purchase to delivery is **0030d783f979fbc5981e75613b057344**, which took **43 days**.",
+  "path": [
+   "order_status",
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "days_between"
+  ],
+  "calls": 2,
+  "tools": 6,
+  "tokens": 3453,
+  "thinking": 1563,
+  "seconds": 137.56,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "003a94f778ef8cfd50247c8c1b582257"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00130c0eee84a3d909e75bc08c5c3ca1"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0030d783f979fbc5981e75613b057344"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.bought",
+      "end": "#E2.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2741,
+    "thinking": 1563,
+    "seconds": 133.45
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 712,
+    "thinking": 0,
+    "seconds": 4.04
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "open-04",
+  "group": "multi",
+  "right": false,
+  "answer": "The order 0096668e5b0b8e9657a6f7209a4e58b4 was delivered on 2018-09-17, which is 27 days after the promised delivery date of 2018-07-19. Since the delivery was free, the customer receives R$ 10 in Orbit Credit as compensation for the late delivery.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3135,
+  "thinking": 0,
+  "seconds": 15.68,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0096668e5b0b8e9657a6f7209a4e58b4"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "free delivery and credit compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 928,
+    "thinking": 0,
+    "seconds": 7.07
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2207,
+    "thinking": 0,
+    "seconds": 8.58
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "open-04",
+  "group": "multi",
+  "right": false,
+  "answer": "The order 0096668e5b0b8e9657a6f7209a4e58b4 was delivered on 2018-09-17, which is 27 days after the promised delivery date of 2018-07-19. Since the delivery was free, the customer receives R$ 10 in Orbit Credit as compensation for the late delivery.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 4383,
+  "thinking": 1251,
+  "seconds": 101.16,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0096668e5b0b8e9657a6f7209a4e58b4"
+     }
+    },
+    {
+     "tool": "search_handbook",
+     "arguments": {
+      "query": "free delivery Orbit Credit compensation"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2176,
+    "thinking": 1251,
+    "seconds": 93.88
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2207,
+    "thinking": 0,
+    "seconds": 7.26
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "open-05",
+  "group": "multi",
+  "right": true,
+  "answer": "Order 00a379dfab816a83741012b71b264098 was 2 days late, and its promised delivery date was 2 days apart from its actual delivery date.  \n\nOrder 00b9e0f8f588d0406a3de447eb606970 was 2 days late, and its promised delivery date was 175 days apart from the other order's promised delivery date.",
+  "path": [
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "days_between"
+  ],
+  "calls": 2,
+  "tools": 5,
+  "tokens": 1718,
+  "thinking": 0,
+  "seconds": 23.49,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00a379dfab816a83741012b71b264098"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00b9e0f8f588d0406a3de447eb606970"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E2.promised"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.promised",
+      "end": "#E2.delivered"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1097,
+    "thinking": 0,
+    "seconds": 15.84
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 621,
+    "thinking": 0,
+    "seconds": 7.6
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "open-05",
+  "group": "multi",
+  "right": false,
+  "answer": "Order 00a379dfab816a83741012b71b264098 was 2 days late, and its promised delivery date was 2 days apart from order 00b9e0f8f588d0406a3de447eb606970's promised delivery date. Order 00b9e0f8f588d0406a3de447eb606970 was 2 days late as well.",
+  "path": [
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "days_between"
+  ],
+  "calls": 2,
+  "tools": 5,
+  "tokens": 4786,
+  "thinking": 3059,
+  "seconds": 252.33,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00a379dfab816a83741012b71b264098"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "00b9e0f8f588d0406a3de447eb606970"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E2.promised",
+      "end": "#E2.delivered"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.promised",
+      "end": "#E2.promised"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 4153,
+    "thinking": 3059,
+    "seconds": 244.12
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 633,
+    "thinking": 0,
+    "seconds": 8.16
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain2-1",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing both orders is 2017-07-05.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 3739,
+  "thinking": 0,
+  "seconds": 29.13,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01115c06246220def210911556bdc0e5"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011331376a4c6cc7a9e5bc165ec169d0"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.added",
+      "days": "#E4"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 2885,
+    "thinking": 0,
+    "seconds": 27.72
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 854,
+    "thinking": 0,
+    "seconds": 1.37
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain2-1",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing both orders is 2018-02-02.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 6,
+  "tokens": 2264,
+  "thinking": 484,
+  "seconds": 56.57,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01115c06246220def210911556bdc0e5"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011331376a4c6cc7a9e5bc165ec169d0"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1657,
+    "thinking": 484,
+    "seconds": 54.4
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 607,
+    "thinking": 0,
+    "seconds": 2.12
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain2-2",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date is 2018-07-31.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 3736,
+  "thinking": 0,
+  "seconds": 26.69,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011375f941b3695c3c3ee58bfe0d3655"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0113affd907a209209ab08413bb54226"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.added",
+      "days": "#E4"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 2886,
+    "thinking": 0,
+    "seconds": 25.46
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 850,
+    "thinking": 0,
+    "seconds": 1.16
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain2-2",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing both orders is 2018-02-05.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 6,
+  "tokens": 2522,
+  "thinking": 742,
+  "seconds": 75.59,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011375f941b3695c3c3ee58bfe0d3655"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0113affd907a209209ab08413bb54226"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 1915,
+    "thinking": 742,
+    "seconds": 74.11
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 607,
+    "thinking": 0,
+    "seconds": 1.42
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain2-3",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date is 2018-05-09.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 3714,
+  "thinking": 0,
+  "seconds": 27.54,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0113c9989fe6e5007795daec0633b405"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011405ae7b89def8ffb3468eb29c299d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.added",
+      "days": "#E4"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 2872,
+    "thinking": 0,
+    "seconds": 25.5
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 842,
+    "thinking": 0,
+    "seconds": 1.98
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain2-3",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing both orders is 2018-01-10.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 6,
+  "tokens": 3012,
+  "thinking": 1248,
+  "seconds": 112.1,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0113c9989fe6e5007795daec0633b405"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011405ae7b89def8ffb3468eb29c299d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2415,
+    "thinking": 1248,
+    "seconds": 109.89
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 597,
+    "thinking": 0,
+    "seconds": 2.16
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain2-4",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing both orders is 2017-09-04.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 3760,
+  "thinking": 0,
+  "seconds": 27.6,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01144cadcf64b6427f0a6580a3033220"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0114835d7f0b3f674b70a989411e31c1"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.add_days_result",
+      "days": "#E4"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 2899,
+    "thinking": 0,
+    "seconds": 26.13
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 861,
+    "thinking": 0,
+    "seconds": 1.41
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain2-4",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date is 2018-01-16.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 8,
+  "tokens": 6466,
+  "thinking": 2731,
+  "seconds": 232.27,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01144cadcf64b6427f0a6580a3033220"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0114835d7f0b3f674b70a989411e31c1"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E4",
+      "days": "#E5"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 5618,
+    "thinking": 2731,
+    "seconds": 231.0
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 848,
+    "thinking": 0,
+    "seconds": 1.21
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain3-1",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all orders is 2017-09-18.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 9,
+  "tokens": 4148,
+  "thinking": 0,
+  "seconds": 39.9,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01156b662f3f47b249b5a8881d205f08"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115abf6b892040abfdd5bdfcb6b2c51"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.add_days",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115d160c5fbd758a139ff90821db60d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2.add_days",
+      "days": "#E6"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115d160c5fbd758a139ff90821db60d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3137,
+    "thinking": 0,
+    "seconds": 38.38
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1011,
+    "thinking": 0,
+    "seconds": 1.44
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain3-1",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-03-01.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 9,
+  "tokens": 3726,
+  "thinking": 1545,
+  "seconds": 148.56,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01156b662f3f47b249b5a8881d205f08"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115abf6b892040abfdd5bdfcb6b2c51"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115d160c5fbd758a139ff90821db60d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2880,
+    "thinking": 1545,
+    "seconds": 146.23
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 846,
+    "thinking": 0,
+    "seconds": 2.25
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain3-2",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date is 2018-01-08.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 9,
+  "tokens": 4495,
+  "thinking": 0,
+  "seconds": 41.1,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115f8bb1dc16d3fac863ce1deb037b6"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011667ae100a333a3051c9a23e3f0283"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011724d1afbd91844302627f79a66800"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2",
+      "days": "#E6"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011724d1afbd91844302627f79a66800"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3328,
+    "thinking": 0,
+    "seconds": 38.53
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1167,
+    "thinking": 0,
+    "seconds": 2.48
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain3-2",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date is 2018-01-08.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 6,
+  "tokens": 8622,
+  "thinking": 4689,
+  "seconds": 391.43,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0115f8bb1dc16d3fac863ce1deb037b6"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011667ae100a333a3051c9a23e3f0283"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1_result",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011724d1afbd91844302627f79a66800"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2_result",
+      "days": "#E6"
+     }
+    }
+   ],
+   null
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 7749,
+    "thinking": 4689,
+    "seconds": 389.16
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 873,
+    "thinking": 0,
+    "seconds": 2.21
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain3-3",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all the orders is 2017-05-18.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 4,
+  "tools": 13,
+  "tokens": 6622,
+  "thinking": 0,
+  "seconds": 51.71,
+  "replans": 2,
+  "failed": 2,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0119e98feb97441cb456c010c25b04ff"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011a43bc9bb525517251ebb3ebc99b69"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.added",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011a56023faf5bbb9af634e20a85f7bc"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2.added",
+      "days": "#E6"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011a56023faf5bbb9af634e20a85f7bc"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E7"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E10"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E11",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E11",
+      "days": "#E12"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 3,
+    "tokens": 5286,
+    "thinking": 0,
+    "seconds": 50.11
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1336,
+    "thinking": 0,
+    "seconds": 1.53
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain3-3",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all the orders is 2018-01-15.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 9,
+  "tokens": 2854,
+  "thinking": 707,
+  "seconds": 84.38,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0119e98feb97441cb456c010c25b04ff"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011a43bc9bb525517251ebb3ebc99b69"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011a56023faf5bbb9af634e20a85f7bc"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E6.bought",
+      "end": "#E6.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2028,
+    "thinking": 707,
+    "seconds": 81.71
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 826,
+    "thinking": 0,
+    "seconds": 2.59
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain3-4",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date is 2018-01-11.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 9,
+  "tokens": 4512,
+  "thinking": 0,
+  "seconds": 40.41,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011abf147a69ba486bae3a74b6cd1814"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011af0959ebf2b09a062867811dc63b5"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011b142c9e082a5c1d10e0a88cd9c8e8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2",
+      "days": "#E6"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011b142c9e082a5c1d10e0a88cd9c8e8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3340,
+    "thinking": 0,
+    "seconds": 39.11
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1172,
+    "thinking": 0,
+    "seconds": 1.22
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain3-4",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-02-05.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 9,
+  "tokens": 3780,
+  "thinking": 1601,
+  "seconds": 150.48,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011abf147a69ba486bae3a74b6cd1814"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011af0959ebf2b09a062867811dc63b5"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011b142c9e082a5c1d10e0a88cd9c8e8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 2936,
+    "thinking": 1601,
+    "seconds": 148.02
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 844,
+    "thinking": 0,
+    "seconds": 2.38
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain4-1",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all the orders is 2018-04-11.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 12,
+  "tokens": 5048,
+  "thinking": 0,
+  "seconds": 57.4,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011b8dd4f8c36fd4fcf50643ce91d58a"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011bf86f1b7dacebda2c874333cf656b"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011c899816ea29773525bd3322dbb6aa"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2",
+      "days": "#E6"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011e6e76dd0cd56d26b5b0cb036e80a8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011c899816ea29773525bd3322dbb6aa"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011e6e76dd0cd56d26b5b0cb036e80a8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E9",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E9",
+      "days": "#E11"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3638,
+    "thinking": 0,
+    "seconds": 55.69
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1410,
+    "thinking": 0,
+    "seconds": 1.6
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain4-1",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-02-28.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 12,
+  "tokens": 4334,
+  "thinking": 1773,
+  "seconds": 174.33,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011b8dd4f8c36fd4fcf50643ce91d58a"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011bf86f1b7dacebda2c874333cf656b"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011c899816ea29773525bd3322dbb6aa"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011e6e76dd0cd56d26b5b0cb036e80a8"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E10.bought",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E9",
+      "days": "#E11"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 3261,
+    "thinking": 1773,
+    "seconds": 172.44
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1073,
+    "thinking": 0,
+    "seconds": 1.79
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain4-2",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all the orders is 2017-11-01.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 3,
+  "tools": 12,
+  "tokens": 5044,
+  "thinking": 0,
+  "seconds": 57.14,
+  "replans": 1,
+  "failed": 1,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011f9dff2545a2cf8ac1809faed3ec88"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011fcb4fabb3e142579ad63472b11227"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0120e3dd2696a3bbb68dc2860815f7f2"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2",
+      "days": "#E6"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01218a8a807fc187849529e6f12237a9"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0120e3dd2696a3bbb68dc2860815f7f2"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01218a8a807fc187849529e6f12237a9"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E9",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E9",
+      "days": "#E11"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 2,
+    "tokens": 3636,
+    "thinking": 0,
+    "seconds": 55.09
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1408,
+    "thinking": 0,
+    "seconds": 1.95
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain4-2",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-03-07.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 12,
+  "tokens": 4181,
+  "thinking": 1620,
+  "seconds": 165.51,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011f9dff2545a2cf8ac1809faed3ec88"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "011fcb4fabb3e142579ad63472b11227"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0120e3dd2696a3bbb68dc2860815f7f2"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01218a8a807fc187849529e6f12237a9"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E10.bought",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E9",
+      "days": "#E11"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 3108,
+    "thinking": 1620,
+    "seconds": 163.46
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1073,
+    "thinking": 0,
+    "seconds": 1.95
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain4-3",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing all orders is 2018-01-08.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 4,
+  "tools": 14,
+  "tokens": 8997,
+  "thinking": 0,
+  "seconds": 72.97,
+  "replans": 2,
+  "failed": 3,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0121cfa7c946e6589f50d7012d3eb5eb"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012219b6d6d034eb359fc74730a080db"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012248555cb0bf51df99199cef81d562"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E2",
+      "days": "#E6"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0122e81ff800460e44bb9c983ff2a2fd"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E8"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012248555cb0bf51df99199cef81d562"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0122e81ff800460e44bb9c983ff2a2fd"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E6",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0122e81ff800460e44bb9c983ff2a2fd"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E11",
+      "days": "#E12"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 3,
+    "tokens": 6371,
+    "thinking": 0,
+    "seconds": 70.87
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 2626,
+    "thinking": 0,
+    "seconds": 1.96
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain4-3",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-02-11.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 4,
+  "tools": 16,
+  "tokens": 11110,
+  "thinking": 3930,
+  "seconds": 377.34,
+  "replans": 2,
+  "failed": 2,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0121cfa7c946e6589f50d7012d3eb5eb"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012219b6d6d034eb359fc74730a080db"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E3.bought",
+      "end": "#E3.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.add_days_result",
+      "days": "#E4"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012248555cb0bf51df99199cef81d562"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E5.bought",
+      "end": "#E5.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.add_days_result",
+      "days": "#E6"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0122e81ff800460e44bb9c983ff2a2fd"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E1.add_days_result",
+      "days": "#E8"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3.result",
+      "days": "#E7.result"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "012248555cb0bf51df99199cef81d562"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E9.bought",
+      "end": "#E9.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E8.result",
+      "days": "#E10.result"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0122e81ff800460e44bb9c983ff2a2fd"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E11.bought",
+      "end": "#E11.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E10.result",
+      "days": "#E12.result"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E12.bought",
+      "end": "#E12.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E11.result",
+      "days": "#E15.result"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 3,
+    "tokens": 9682,
+    "thinking": 3930,
+    "seconds": 375.68
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1428,
+    "thinking": 0,
+    "seconds": 1.54
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill",
+  "id": "chain4-4",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-02-08.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 4,
+  "tools": 16,
+  "tokens": 7635,
+  "thinking": 0,
+  "seconds": 63.93,
+  "replans": 2,
+  "failed": 2,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0123098b96f3d4014545642be53d891c"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01235dc626dcf13283207ba7f36a959a"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01237c761ffb72594a466ed514518af0"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E6.bought",
+      "end": "#E6.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E7"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0123a055aa66357326dd6db066592a7d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E8.bought",
+      "end": "#E8.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E7",
+      "days": "#E9"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E10"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0123a055aa66357326dd6db066592a7d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E11.bought",
+      "end": "#E11.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E12",
+      "days": "#E13"
+     }
+    }
+   ],
+   [
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E12.bought",
+      "end": "#E12.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E11",
+      "days": "#E15"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 3,
+    "tokens": 6058,
+    "thinking": 0,
+    "seconds": 61.14
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1577,
+    "thinking": 0,
+    "seconds": 2.66
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "plan_fill_think",
+  "id": "chain4-4",
+  "group": "hard",
+  "right": true,
+  "answer": "The final date after processing all the orders is 2018-02-08.",
+  "path": [
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days",
+   "order_status",
+   "days_between",
+   "add_days"
+  ],
+  "calls": 2,
+  "tools": 12,
+  "tokens": 4907,
+  "thinking": 2328,
+  "seconds": 215.5,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [
+   [
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0123098b96f3d4014545642be53d891c"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E1.bought",
+      "end": "#E1.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "2018-01-01",
+      "days": "#E2"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01235dc626dcf13283207ba7f36a959a"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E4.bought",
+      "end": "#E4.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E3",
+      "days": "#E5"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "01237c761ffb72594a466ed514518af0"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E7.bought",
+      "end": "#E7.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E6",
+      "days": "#E8"
+     }
+    },
+    {
+     "tool": "order_status",
+     "arguments": {
+      "order_id": "0123a055aa66357326dd6db066592a7d"
+     }
+    },
+    {
+     "tool": "days_between",
+     "arguments": {
+      "start": "#E10.bought",
+      "end": "#E10.delivered"
+     }
+    },
+    {
+     "tool": "add_days",
+     "arguments": {
+      "start": "#E9",
+      "days": "#E11"
+     }
+    }
+   ]
+  ],
+  "roles": {
+   "plan": {
+    "calls": 1,
+    "tokens": 3826,
+    "thinking": 2328,
+    "seconds": 213.79
+   },
+   "answer": {
+    "calls": 1,
+    "tokens": 1081,
+    "thinking": 0,
+    "seconds": 1.6
+   }
+  },
+  "run": 1
+ }
+]

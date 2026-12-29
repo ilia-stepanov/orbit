@@ -1,0 +1,2372 @@
+{
+ "mode": "parallel",
+ "settings": {
+  "temperature": 0.0,
+  "max_tokens": 400
+ },
+ "argv": [
+  "--server",
+  "http://127.0.0.1:8160",
+  "--parallel",
+  "--runs",
+  "1",
+  "--save",
+  "par_steps"
+ ],
+ "rows": [
+  {
+   "key": "par-1",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00a99c50fdff7e36262caba33821875a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-05-09 14:14:06\", \"promised\": \"2018-05-17 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00a99c50fdff7e36262caba33821875a\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-08-17 16:25:04\", \"promised\": \"2018-09-18 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The statuses of the orders are as follows:\n\n- Order `00ae7a8b4936674ebb701d4a23719a79`: **Canceled**\n- Order `00a99c50fdff7e36262caba33821875a`: **Shipped**",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4316,
+   "seconds": 11.372583820018917,
+   "prompt_tokens": 1949,
+   "step_usage": [
+    [
+     1949,
+     97,
+     6.148851590929553,
+     0.03170770197175443,
+     2
+    ],
+    [
+     2188,
+     82,
+     5.191857564030215,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-2",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-09-13 08:59:02\", \"promised\": \"2017-09-29 00:00:00\", \"delivered\": \"2017-09-20 23:43:48\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-03-21 13:05:30\", \"promised\": \"2018-04-16 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-08-15 14:29:08\", \"promised\": \"2018-08-29 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The status of the orders is as follows:\n\n1. Order `00010242fe8c5a6d1ba2dd792cb16214` has been **delivered** on September 20, 2017.\n2. Order `002f19a65a2ddd70a090297872e6d64e` is **shipped** but has not been delivered yet.\n3. Order `00310b0c75bb13015ec4d82d341865a4` has been **canceled** and has not been delivered.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 3,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4639,
+   "seconds": 22.98962201201357,
+   "prompt_tokens": 1980,
+   "step_usage": [
+    [
+     1980,
+     148,
+     11.632551583927125,
+     0.07749265898019075,
+     3
+    ],
+    [
+     2356,
+     155,
+     11.279344943119213,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-3",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"SP\", \"delivered_orders\": 3859, \"late_orders\": 358, \"late_percent\": 9.3}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"RJ\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"RJ\", \"delivered_orders\": 959, \"late_orders\": 51, \"late_percent\": 5.3}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In August 2018, the share of late deliveries was 9.3% in S\u00e3o Paulo and 5.3% in Rio de Janeiro.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4089,
+   "seconds": 9.393243519822136,
+   "prompt_tokens": 1906,
+   "step_usage": [
+    [
+     1906,
+     67,
+     5.439763409085572,
+     0.1959428358823061,
+     2
+    ],
+    [
+     2082,
+     34,
+     3.7573115499690175,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-4",
+   "kind": "parallel",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-02\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"canceled\", \"orders\": 34}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-02\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-02\", \"status\": \"canceled\", \"orders\": 73}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In January 2018, there were 34 canceled orders, and in February 2018, there were 73 canceled orders.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4046,
+   "seconds": 8.941074036061764,
+   "prompt_tokens": 1906,
+   "step_usage": [
+    [
+     1906,
+     66,
+     5.18002436007373,
+     0.07719602109864354,
+     2
+    ],
+    [
+     2040,
+     34,
+     3.6836470591370016,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-5",
+   "kind": "parallel",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-05-01\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}",
+     true,
+     "59"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-05-01\"}",
+     true,
+     "61"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The number of days from 2018-01-01 to 2018-03-01 is **59 days**, and from 2018-03-01 to 2018-05-01 is **61 days**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4141,
+   "seconds": 12.238946381025016,
+   "prompt_tokens": 1938,
+   "step_usage": [
+    [
+     1938,
+     88,
+     6.841452925931662,
+     9.666080586612225e-05,
+     2
+    ],
+    [
+     2048,
+     67,
+     5.397210240131244,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-6",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"return policy change of mind\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-04-26 10:53:06\", \"promised\": \"2017-05-15 00:00:00\", \"delivered\": \"2017-05-12 16:04:24\"}"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"return policy change of mind\"}",
+     true,
+     "{\"pages\": [{\"page\": \"returns-and-refunds.md\", \"text\": \"# Returns and refunds\\n\\n*Audience: everyone \u00b7 Owner: Customer support \u00b7 Last updated: 2026-03-02*\\n\\nThis page is about sending back an item fro"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The status of order `00018f77f2f0320c557190d7a144bdd3` is **delivered**. It was bought on **2017-04-26** and was promised to be delivered by **2017-05-15**, but it was actually delivered on **2017-05-12**.\n\nRegarding the return policy, a customer has **30 days after the delivery day** to return an item for a change of mind. Day 30 still counts, meaning an item delivered on 10 April can be returned until the end of 10 May. The item must be unused, in its original packaging, and with all original labels (for clothes and shoes). \n\nAdditionally, a change-of-mind return costs **R$ 19.90** since 1 March 2026, unless the customer is a Gold member of Orbit Stars, in which case the return is free.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6335,
+   "seconds": 25.517951048910618,
+   "prompt_tokens": 1938,
+   "step_usage": [
+    [
+     1938,
+     75,
+     5.563434828072786,
+     0.0463778399862349,
+     2
+    ],
+    [
+     4099,
+     223,
+     19.907847341150045,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-7",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}",
+     true,
+     "{\"month\": \"2018-03\", \"state\": \"all of Brazil\", \"delivered_orders\": 6824, \"late_orders\": 897, \"late_percent\": 13.1}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\"}",
+     true,
+     "{\"month\": \"2018-04\", \"state\": \"all of Brazil\", \"delivered_orders\": 7850, \"late_orders\": 1340, \"late_percent\": 17.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": false,
+   "answer": "The late delivery rate for all of Brazil in March 2018 was 13.1%, with 897 out of 6,824 delivered orders being late. In April 2018, the late delivery rate increased to 17.1%, with 1,340 out of 7,850 delivered orders being late. This indicates a rise in late deliveries from March to April 2018.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 2,
+   "failed": 4,
+   "promise": false,
+   "tokens": 9805,
+   "seconds": 32.66505092708394,
+   "prompt_tokens": 1906,
+   "step_usage": [
+    [
+     1906,
+     64,
+     5.177807884989306,
+     0.00010176608338952065,
+     2
+    ],
+    [
+     2196,
+     116,
+     9.191197885898873,
+     9.990204125642776e-05,
+     2
+    ],
+    [
+     2538,
+     116,
+     10.234163678949699,
+     0.20546338590793312,
+     2
+    ],
+    [
+     2771,
+     98,
+     7.8558054538443685,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-8",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2018-01-14 14:33:31\", \"promised\": \"2018-02-05 00:00:00\", \"delivered\": \"2018-01-22 13:19:16\"}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order with ID `000229ec398224ef6ca0657da4fc703e` contained one item from the **furniture_decor** category, priced at **R$199.00**, with a delivery fee of **R$17.87**. The seller's ID is **5b51032eddd242adc84c38acab88f23d**.\n\nThe order status is **delivered**, and it was delivered on **January 22, 2018**, which was earlier than the promised delivery date of **February 5, 2018**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4377,
+   "seconds": 18.69183894712478,
+   "prompt_tokens": 1921,
+   "step_usage": [
+    [
+     1921,
+     94,
+     7.339017862919718,
+     0.05416381708346307,
+     2
+    ],
+    [
+     2209,
+     153,
+     11.29843366611749,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "dep-1",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 19:19:18\", \"promised\": \"2017-12-14 00:00:00\", \"delivered\": \"2017-12-22 18:37:40\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}",
+     true,
+     "8"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order was 8 days late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6191,
+   "seconds": 10.219116379041225,
+   "prompt_tokens": 1917,
+   "step_usage": [
+    [
+     1917,
+     47,
+     5.197070757858455,
+     0.028401084011420608,
+     1
+    ],
+    [
+     2058,
+     44,
+     2.967774797929451,
+     6.372202187776566e-05,
+     1
+    ],
+    [
+     2116,
+     9,
+     2.0255519789643586,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "dep-2",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2018-01-06\"}",
+     true,
+     "43"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order took 43 days from purchase to delivery.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6232,
+   "seconds": 9.564015445997939,
+   "prompt_tokens": 1925,
+   "step_usage": [
+    [
+     1925,
+     51,
+     4.851816106121987,
+     0.028426812030375004,
+     1
+    ],
+    [
+     2070,
+     44,
+     2.946187593974173,
+     6.235181353986263e-05,
+     1
+    ],
+    [
+     2129,
+     13,
+     1.7372660951223224,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "dep-3",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\"}",
+     true,
+     "{\"month\": \"2017-11\", \"state\": \"all of Brazil\", \"delivered_orders\": 4670, \"late_orders\": 190, \"late_percent\": 4.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The share of all deliveries that were late in the month of November 2017 was **4.1%**.",
+   "right_answer": false,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 1,
+   "failed": 1,
+   "promise": false,
+   "tokens": 8678,
+   "seconds": 13.816015410935506,
+   "prompt_tokens": 1930,
+   "step_usage": [
+    [
+     1930,
+     51,
+     4.431907547870651,
+     0.027884289855137467,
+     1
+    ],
+    [
+     2075,
+     32,
+     3.102510286960751,
+     6.515090353786945e-05,
+     1
+    ],
+    [
+     2224,
+     27,
+     4.081280214013532,
+     0.09300513006746769,
+     1
+    ],
+    [
+     2312,
+     27,
+     2.078997534001246,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "dep-4",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2023-10\", \"status\": \"delivered\"}",
+     true,
+     "{\"month\": \"2023-10\", \"status\": \"delivered\", \"orders\": 0}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The category of the item in order `000229ec398224ef6ca0657da4fc703e` is **furniture_decor**. However, no orders were delivered in the month of October 2023. Therefore, there are no items in the **furniture_decor** category sold during that month.",
+   "right_answer": false,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6327,
+   "seconds": 14.428705292055383,
+   "prompt_tokens": 1929,
+   "step_usage": [
+    [
+     1929,
+     47,
+     4.493526184000075,
+     0.029017350170761347,
+     1
+    ],
+    [
+     2084,
+     33,
+     2.3865680668968707,
+     0.06432084599509835,
+     1
+    ],
+    [
+     2154,
+     80,
+     7.454986599972472,
+     0.0,
+     0
+    ]
+   ],
+   "system": "none",
+   "run": 1
+  },
+  {
+   "key": "par-1",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-05-09 14:14:06\", \"promised\": \"2018-05-17 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00a99c50fdff7e36262caba33821875a\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-08-17 16:25:04\", \"promised\": \"2018-09-18 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The statuses of the orders are as follows:\n\n- Order `00ae7a8b4936674ebb701d4a23719a79` has a status of **canceled**.\n- Order `00a99c50fdff7e36262caba33821875a` has a status of **shipped**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6510,
+   "seconds": 16.398019490065053,
+   "prompt_tokens": 1983,
+   "step_usage": [
+    [
+     1983,
+     49,
+     4.928613021038473,
+     0.02857421711087227,
+     1
+    ],
+    [
+     2107,
+     48,
+     3.166408037999645,
+     0.027646766044199467,
+     1
+    ],
+    [
+     2230,
+     93,
+     8.246507815085351,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-2",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-09-13 08:59:02\", \"promised\": \"2017-09-29 00:00:00\", \"delivered\": \"2017-09-20 23:43:48\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-03-21 13:05:30\", \"promised\": \"2018-04-16 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-08-15 14:29:08\", \"promised\": \"2018-08-29 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The status of the orders is as follows:\n\n1. Order `00010242fe8c5a6d1ba2dd792cb16214` has been **delivered** on 2017-09-20.\n2. Order `002f19a65a2ddd70a090297872e6d64e` is **shipped** but has not been delivered yet.\n3. Order `00310b0c75bb13015ec4d82d341865a4` has been **canceled** and has not been delivered.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 9161,
+   "seconds": 27.673605646938086,
+   "prompt_tokens": 2014,
+   "step_usage": [
+    [
+     2014,
+     48,
+     5.12354340380989,
+     0.027994771022349596,
+     1
+    ],
+    [
+     2156,
+     50,
+     3.4712640380021185,
+     0.027550620958209038,
+     1
+    ],
+    [
+     2281,
+     50,
+     5.085585667053238,
+     0.0261740458663553,
+     1
+    ],
+    [
+     2406,
+     156,
+     13.91111884615384,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-3",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"SP\", \"delivered_orders\": 3859, \"late_orders\": 358, \"late_percent\": 9.3}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"RJ\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"RJ\", \"delivered_orders\": 959, \"late_orders\": 51, \"late_percent\": 5.3}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "In August 2018, 9.3% of deliveries in S\u00e3o Paulo were late, while 5.3% of deliveries in Rio de Janeiro were late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6200,
+   "seconds": 9.685778522863984,
+   "prompt_tokens": 1940,
+   "step_usage": [
+    [
+     1940,
+     33,
+     2.390670911874622,
+     0.0895586609840393,
+     1
+    ],
+    [
+     2032,
+     34,
+     2.5209488989785314,
+     0.0961152738891542,
+     1
+    ],
+    [
+     2124,
+     37,
+     4.588187410030514,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-4",
+   "kind": "parallel",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"canceled\", \"orders\": 34}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-02\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-02\", \"status\": \"canceled\", \"orders\": 73}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "In January 2018, there were 34 canceled orders, and in February 2018, there were 73 canceled orders.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6133,
+   "seconds": 9.215873438166454,
+   "prompt_tokens": 1940,
+   "step_usage": [
+    [
+     1940,
+     33,
+     2.7332465189974755,
+     0.04271572199650109,
+     1
+    ],
+    [
+     2011,
+     33,
+     3.968556680949405,
+     0.03304670308716595,
+     1
+    ],
+    [
+     2082,
+     34,
+     2.4380168030038476,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-5",
+   "kind": "parallel",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}",
+     true,
+     "59"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-05-01\"}",
+     true,
+     "61"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The number of days from 2018-01-01 to 2018-03-01 is **59 days**, and from 2018-03-01 to 2018-05-01 is **61 days**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6248,
+   "seconds": 13.949012459954247,
+   "prompt_tokens": 1972,
+   "step_usage": [
+    [
+     1972,
+     44,
+     4.261382170021534,
+     6.356416270136833e-05,
+     1
+    ],
+    [
+     2031,
+     44,
+     4.48799129598774,
+     6.0881953686475754e-05,
+     1
+    ],
+    [
+     2090,
+     67,
+     5.199277399806306,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-6",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-04-26 10:53:06\", \"promised\": \"2017-05-15 00:00:00\", \"delivered\": \"2017-05-12 16:04:24\"}"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"return policy change of mind\"}",
+     true,
+     "{\"pages\": [{\"page\": \"returns-and-refunds.md\", \"text\": \"# Returns and refunds\\n\\n*Audience: everyone \u00b7 Owner: Customer support \u00b7 Last updated: 2026-03-02*\\n\\nThis page is about sending back an item fro"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The status of order `00018f77f2f0320c557190d7a144bdd3` is **delivered**. It was bought on **2017-04-26** and was promised to be delivered by **2017-05-15**, but it was actually delivered on **2017-05-12**.\n\nAccording to the handbook, a customer has **30 days after the delivery day** to return an item for a change of mind. Day 30 still counts, meaning an item delivered on 10 April can be returned until the end of 10 May.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 8456,
+   "seconds": 21.612271293997765,
+   "prompt_tokens": 1972,
+   "step_usage": [
+    [
+     1972,
+     50,
+     4.818718282040209,
+     0.02699146489612758,
+     1
+    ],
+    [
+     2116,
+     25,
+     1.855942266061902,
+     0.010613041929900646,
+     1
+    ],
+    [
+     4141,
+     152,
+     14.899665657896549,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-7",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": \"\"}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": null,
+   "right_answer": false,
+   "stop_reason": "no_progress",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 3,
+   "promise": false,
+   "tokens": 6363,
+   "seconds": 8.21629109699279,
+   "prompt_tokens": 1940,
+   "step_usage": [
+    [
+     1940,
+     32,
+     2.2868318459950387,
+     0.00012180907651782036,
+     1
+    ],
+    [
+     2089,
+     32,
+     3.6246991890948266,
+     6.23979140073061e-05,
+     1
+    ],
+    [
+     2238,
+     32,
+     2.304216417018324,
+     6.363401189446449e-05,
+     1
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-8",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2018-01-14 14:33:31\", \"promised\": \"2018-02-05 00:00:00\", \"delivered\": \"2018-01-22 13:19:16\"}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The order with ID `000229ec398224ef6ca0657da4fc703e` contained one item from the **furniture_decor** category, priced at **R$199.00**, with a delivery fee of **R$17.87**. The seller's ID is **5b51032eddd242adc84c38acab88f23d**.\n\nThe order was **delivered** on **January 22, 2018**, which was earlier than the promised delivery date of **February 5, 2018**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6558,
+   "seconds": 22.055431358050555,
+   "prompt_tokens": 1955,
+   "step_usage": [
+    [
+     1955,
+     47,
+     4.297798173036426,
+     0.04137267800979316,
+     1
+    ],
+    [
+     2110,
+     47,
+     4.364946720888838,
+     0.027917539002373815,
+     1
+    ],
+    [
+     2251,
+     148,
+     13.3231096630916,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "dep-1",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 19:19:18\", \"promised\": \"2017-12-14 00:00:00\", \"delivered\": \"2017-12-22 18:37:40\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}",
+     true,
+     "8"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order was 8 days late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6293,
+   "seconds": 9.64580859686248,
+   "prompt_tokens": 1951,
+   "step_usage": [
+    [
+     1951,
+     47,
+     3.8388279960490763,
+     0.020977881969884038,
+     1
+    ],
+    [
+     2092,
+     44,
+     3.7898222729563713,
+     6.24312087893486e-05,
+     1
+    ],
+    [
+     2150,
+     9,
+     1.9958434938453138,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "dep-2",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2018-01-06\"}",
+     true,
+     "43"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order took 43 days from purchase to delivery.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6334,
+   "seconds": 9.54951467202045,
+   "prompt_tokens": 1959,
+   "step_usage": [
+    [
+     1959,
+     51,
+     3.976245763944462,
+     0.028081995900720358,
+     1
+    ],
+    [
+     2104,
+     44,
+     4.333810233045369,
+     9.372783824801445e-05,
+     1
+    ],
+    [
+     2163,
+     13,
+     1.2109668110497296,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "dep-3",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\"}",
+     true,
+     "{\"month\": \"2017-11\", \"state\": \"all of Brazil\", \"delivered_orders\": 4670, \"late_orders\": 190, \"late_percent\": 4.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The share of all deliveries that were late in the month of November 2017 was 4.1%.",
+   "right_answer": false,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 1,
+   "failed": 1,
+   "promise": false,
+   "tokens": 8812,
+   "seconds": 11.724663686007261,
+   "prompt_tokens": 1964,
+   "step_usage": [
+    [
+     1964,
+     51,
+     3.972274722997099,
+     0.028026073006913066,
+     1
+    ],
+    [
+     2109,
+     32,
+     3.6294752981048077,
+     6.646709516644478e-05,
+     1
+    ],
+    [
+     2258,
+     27,
+     2.0021940018050373,
+     0.09038478811271489,
+     1
+    ],
+    [
+     2346,
+     25,
+     2.0018286160193384,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "dep-4",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2018-01-14 14:33:31\", \"promised\": \"2018-02-05 00:00:00\", \"delivered\": \"2018-01-22 13:19:16\"}"
+    ],
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"delivered\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"delivered\", \"orders\": 7069}"
+    ],
+    [
+     "category_sales",
+     "{\"category\": \"furniture_decor\", \"month\": \"2018-01\"}",
+     true,
+     "{\"category\": \"furniture_decor\", \"month\": \"2018-01\", \"items_sold\": 612, \"revenue_brl\": 55438.18}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The number of items in the \"furniture_decor\" category sold in January 2018 is 612.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 5,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 11269,
+   "seconds": 19.97719796700403,
+   "prompt_tokens": 1963,
+   "step_usage": [
+    [
+     1963,
+     47,
+     5.451776277041063,
+     0.02710989210754633,
+     1
+    ],
+    [
+     2104,
+     47,
+     4.701724619138986,
+     0.031024848110973835,
+     1
+    ],
+    [
+     2259,
+     33,
+     3.1012618360109627,
+     0.06332469219341874,
+     1
+    ],
+    [
+     2332,
+     34,
+     4.424398591043428,
+     0.09503019414842129,
+     1
+    ],
+    [
+     2423,
+     27,
+     2.0809216301422566,
+     0.0,
+     0
+    ]
+   ],
+   "system": "one_at_a_time",
+   "run": 1
+  },
+  {
+   "key": "par-1",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00a99c50fdff7e36262caba33821875a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00ae7a8b4936674ebb701d4a23719a79\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-05-09 14:14:06\", \"promised\": \"2018-05-17 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00a99c50fdff7e36262caba33821875a\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-08-17 16:25:04\", \"promised\": \"2018-09-18 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The status of order `00ae7a8b4936674ebb701d4a23719a79` is **canceled**.  \nThe status of order `00a99c50fdff7e36262caba33821875a` is **shipped**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4425,
+   "seconds": 15.81190758291632,
+   "prompt_tokens": 2003,
+   "step_usage": [
+    [
+     2003,
+     97,
+     8.393576961010695,
+     0.05449474113993347,
+     2
+    ],
+    [
+     2242,
+     83,
+     7.363563108025119,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-2",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00010242fe8c5a6d1ba2dd792cb16214\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-09-13 08:59:02\", \"promised\": \"2017-09-29 00:00:00\", \"delivered\": \"2017-09-20 23:43:48\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"002f19a65a2ddd70a090297872e6d64e\"}",
+     true,
+     "{\"status\": \"shipped\", \"bought\": \"2018-03-21 13:05:30\", \"promised\": \"2018-04-16 00:00:00\", \"delivered\": null}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"00310b0c75bb13015ec4d82d341865a4\"}",
+     true,
+     "{\"status\": \"canceled\", \"bought\": \"2018-08-15 14:29:08\", \"promised\": \"2018-08-29 00:00:00\", \"delivered\": null}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "- Order `00010242fe8c5a6d1ba2dd792cb16214` has been delivered on **2017-09-20**.\n- Order `002f19a65a2ddd70a090297872e6d64e` is **shipped** but has not been delivered yet.\n- Order `00310b0c75bb13015ec4d82d341865a4` has been **canceled** and has not been delivered.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 3,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4734,
+   "seconds": 22.581065793987364,
+   "prompt_tokens": 2034,
+   "step_usage": [
+    [
+     2034,
+     148,
+     12.349873604020104,
+     0.08558902307413518,
+     3
+    ],
+    [
+     2410,
+     142,
+     10.145289587089792,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-3",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"RJ\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"SP\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"SP\", \"delivered_orders\": 3859, \"late_orders\": 358, \"late_percent\": 9.3}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-08\", \"state\": \"RJ\"}",
+     true,
+     "{\"month\": \"2018-08\", \"state\": \"RJ\", \"delivered_orders\": 959, \"late_orders\": 51, \"late_percent\": 5.3}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In August 2018, the share of late deliveries was 9.3% in S\u00e3o Paulo and 5.3% in Rio de Janeiro.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4197,
+   "seconds": 8.93156633595936,
+   "prompt_tokens": 1960,
+   "step_usage": [
+    [
+     1960,
+     67,
+     6.365084673976526,
+     0.20499725989066064,
+     2
+    ],
+    [
+     2136,
+     34,
+     2.361206110101193,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-4",
+   "kind": "parallel",
+   "calls": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-02\", \"status\": \"canceled\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"canceled\", \"orders\": 34}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-02\", \"status\": \"canceled\"}",
+     true,
+     "{\"month\": \"2018-02\", \"status\": \"canceled\", \"orders\": 73}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "In January 2018, there were 34 canceled orders, and in February 2018, there were 73 canceled orders.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4154,
+   "seconds": 8.96649375394918,
+   "prompt_tokens": 1960,
+   "step_usage": [
+    [
+     1960,
+     66,
+     5.718728492967784,
+     0.08346168301068246,
+     2
+    ],
+    [
+     2094,
+     34,
+     3.164044526871294,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-5",
+   "kind": "parallel",
+   "calls": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-05-01\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "days_between",
+     "{\"start\": \"2018-01-01\", \"end\": \"2018-03-01\"}",
+     true,
+     "59"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2018-03-01\", \"end\": \"2018-05-01\"}",
+     true,
+     "61"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The number of days from 2018-01-01 to 2018-03-01 is **59 days**, and from 2018-03-01 to 2018-05-01 is **61 days**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4249,
+   "seconds": 13.453578109154478,
+   "prompt_tokens": 1992,
+   "step_usage": [
+    [
+     1992,
+     88,
+     7.349216368980706,
+     0.00014840811491012573,
+     2
+    ],
+    [
+     2102,
+     67,
+     6.1039530269335955,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-6",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"return policy change of mind\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"00018f77f2f0320c557190d7a144bdd3\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-04-26 10:53:06\", \"promised\": \"2017-05-15 00:00:00\", \"delivered\": \"2017-05-12 16:04:24\"}"
+    ],
+    [
+     "search_handbook",
+     "{\"query\": \"return policy change of mind\"}",
+     true,
+     "{\"pages\": [{\"page\": \"returns-and-refunds.md\", \"text\": \"# Returns and refunds\\n\\n*Audience: everyone \u00b7 Owner: Customer support \u00b7 Last updated: 2026-03-02*\\n\\nThis page is about sending back an item fro"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The status of order `00018f77f2f0320c557190d7a144bdd3` is **delivered**. It was bought on **2017-04-26** and was promised to be delivered by **2017-05-15**, but it was actually delivered on **2017-05-12**.\n\nAccording to the return policy, a customer has **30 days after the delivery day** to return an item for a change of mind. Day 30 still counts, meaning an item delivered on 10 April can be returned until the end of 10 May.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6373,
+   "seconds": 20.49286356009543,
+   "prompt_tokens": 1992,
+   "step_usage": [
+    [
+     1992,
+     75,
+     6.34964586282149,
+     0.03835283196531236,
+     2
+    ],
+    [
+     4153,
+     153,
+     14.104507416021079,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-7",
+   "kind": "parallel",
+   "calls": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}"
+    ]
+   ],
+   "every_call": [
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-03\"}",
+     true,
+     "{\"month\": \"2018-03\", \"state\": \"all of Brazil\", \"delivered_orders\": 6824, \"late_orders\": 897, \"late_percent\": 13.1}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2018-04\"}",
+     true,
+     "{\"month\": \"2018-04\", \"state\": \"all of Brazil\", \"delivered_orders\": 7850, \"late_orders\": 1340, \"late_percent\": 17.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": false,
+   "answer": "The late delivery rate for all of Brazil in March 2018 was 13.1%, with 897 out of 6,824 delivered orders being late. In April 2018, the late delivery rate increased to 17.1%, with 1,340 out of 7,850 delivered orders being late. This indicates a rise in late deliveries from March to April 2018.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 2,
+   "failed": 4,
+   "promise": false,
+   "tokens": 10023,
+   "seconds": 32.50422358699143,
+   "prompt_tokens": 1960,
+   "step_usage": [
+    [
+     1960,
+     64,
+     4.234567510895431,
+     0.00017043598927557468,
+     2
+    ],
+    [
+     2250,
+     116,
+     10.578549255849794,
+     0.00017771311104297638,
+     2
+    ],
+    [
+     2592,
+     117,
+     9.095928395865485,
+     0.19045228115282953,
+     2
+    ],
+    [
+     2826,
+     98,
+     8.403792547993362,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "par-8",
+   "kind": "parallel",
+   "calls": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2018-01-14 14:33:31\", \"promised\": \"2018-02-05 00:00:00\", \"delivered\": \"2018-01-22 13:19:16\"}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order with ID `000229ec398224ef6ca0657da4fc703e` contained one item from the **furniture_decor** category, priced at **R$199.00**, with a delivery fee of **R$17.87**. The seller's ID is **5b51032eddd242adc84c38acab88f23d**.\n\nThe order status is **delivered**, and it was delivered on **January 22, 2018**, which was earlier than the promised delivery date of **February 5, 2018**.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 2,
+   "first_calls": 2,
+   "failed": 0,
+   "promise": false,
+   "tokens": 4485,
+   "seconds": 19.960628065047786,
+   "prompt_tokens": 1975,
+   "step_usage": [
+    [
+     1975,
+     94,
+     7.3685797459911555,
+     0.0583577158395201,
+     2
+    ],
+    [
+     2263,
+     153,
+     12.533396414015442,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "dep-1",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"001c85b5f68d2be0cb0797afc9e8ce9a\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 19:19:18\", \"promised\": \"2017-12-14 00:00:00\", \"delivered\": \"2017-12-22 18:37:40\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-12-14\", \"end\": \"2017-12-22\"}",
+     true,
+     "8"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order was 8 days late.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6353,
+   "seconds": 10.650350951123983,
+   "prompt_tokens": 1971,
+   "step_usage": [
+    [
+     1971,
+     47,
+     4.292191720101982,
+     0.02697556116618216,
+     1
+    ],
+    [
+     2112,
+     44,
+     3.726123461034149,
+     6.399303674697876e-05,
+     1
+    ],
+    [
+     2170,
+     9,
+     2.604734763968736,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "dep-2",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "days_between",
+     "{\"start\": \"2017-11-24\", \"end\": \"2018-01-06\"}",
+     true,
+     "43"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The order took 43 days from purchase to delivery.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 3,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 6394,
+   "seconds": 10.624706737929955,
+   "prompt_tokens": 1979,
+   "step_usage": [
+    [
+     1979,
+     51,
+     4.260262646013871,
+     0.026642949087545276,
+     1
+    ],
+    [
+     2124,
+     44,
+     4.987934336997569,
+     6.492389366030693e-05,
+     1
+    ],
+    [
+     2183,
+     13,
+     1.3495435409713537,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "dep-3",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"0030d783f979fbc5981e75613b057344\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2017-11-24 20:03:02\", \"promised\": \"2017-12-15 00:00:00\", \"delivered\": \"2018-01-06 00:25:43\"}"
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\", \"state\": null}",
+     false,
+     "{\"error\": \"Wrong arguments for late_delivery_rate: argument 'state' should be one of ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE', 'PI', 'PR', 'RJ', "
+    ],
+    [
+     "late_delivery_rate",
+     "{\"month\": \"2017-11\"}",
+     true,
+     "{\"month\": \"2017-11\", \"state\": \"all of Brazil\", \"delivered_orders\": 4670, \"late_orders\": 190, \"late_percent\": 4.1}"
+    ]
+   ],
+   "right_tool": true,
+   "right_args": true,
+   "answer": "The share of all deliveries that were late in the month of November 2017 was 4.1%.",
+   "right_answer": false,
+   "stop_reason": "answer",
+   "steps": 4,
+   "first_calls": 1,
+   "failed": 1,
+   "promise": false,
+   "tokens": 8892,
+   "seconds": 13.702745438087732,
+   "prompt_tokens": 1984,
+   "step_usage": [
+    [
+     1984,
+     51,
+     4.99708624696359,
+     0.02823984296992421,
+     1
+    ],
+    [
+     2129,
+     32,
+     2.296938218874857,
+     6.568990647792816e-05,
+     1
+    ],
+    [
+     2278,
+     27,
+     3.4249552781693637,
+     0.09345475002191961,
+     1
+    ],
+    [
+     2366,
+     25,
+     2.8616466890089214,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  },
+  {
+   "key": "dep-4",
+   "kind": "dependent",
+   "calls": [
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}"
+    ]
+   ],
+   "every_call": [
+    [
+     "order_status",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"status\": \"delivered\", \"bought\": \"2018-01-14 14:33:31\", \"promised\": \"2018-02-05 00:00:00\", \"delivered\": \"2018-01-22 13:19:16\"}"
+    ],
+    [
+     "order_items",
+     "{\"order_id\": \"000229ec398224ef6ca0657da4fc703e\"}",
+     true,
+     "{\"items\": [{\"category\": \"furniture_decor\", \"price\": 199.0, \"freight\": 17.87, \"seller_id\": \"5b51032eddd242adc84c38acab88f23d\"}], \"number_of_items\": 1, \"items_total\": 199.0, \"freight_total\": 17.87}"
+    ],
+    [
+     "count_orders",
+     "{\"month\": \"2018-01\", \"status\": \"delivered\"}",
+     true,
+     "{\"month\": \"2018-01\", \"status\": \"delivered\", \"orders\": 7069}"
+    ],
+    [
+     "category_sales",
+     "{\"category\": \"furniture_decor\", \"month\": \"2018-01\"}",
+     true,
+     "{\"category\": \"furniture_decor\", \"month\": \"2018-01\", \"items_sold\": 612, \"revenue_brl\": 55438.18}"
+    ]
+   ],
+   "right_tool": false,
+   "right_args": false,
+   "answer": "The number of items in the \"furniture_decor\" category sold in January 2018 is 612.",
+   "right_answer": true,
+   "stop_reason": "answer",
+   "steps": 5,
+   "first_calls": 1,
+   "failed": 0,
+   "promise": false,
+   "tokens": 11369,
+   "seconds": 17.990821409970522,
+   "prompt_tokens": 1983,
+   "step_usage": [
+    [
+     1983,
+     47,
+     3.1342247631400824,
+     0.028283223044127226,
+     1
+    ],
+    [
+     2124,
+     47,
+     4.737018889980391,
+     0.04316292586736381,
+     1
+    ],
+    [
+     2279,
+     33,
+     2.8154200110584497,
+     0.06474315095692873,
+     1
+    ],
+    [
+     2352,
+     34,
+     4.712460599839687,
+     0.0868117418140173,
+     1
+    ],
+    [
+     2443,
+     27,
+     2.3681732029654086,
+     0.0,
+     0
+    ]
+   ],
+   "system": "parallel",
+   "run": 1
+  }
+ ]
+}

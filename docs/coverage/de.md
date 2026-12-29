@@ -543,7 +543,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 126 | Расскажите о себе | 90% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 127 | Самый сложный проект (deep dive) | 70% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 128 | Инцидент в production | 50% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
-| 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
+| 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/165-review-agents.md) |
 | 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 131 | Провал и выводы | 35% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 132 | Дедлайн, приоритизация | 30% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) |

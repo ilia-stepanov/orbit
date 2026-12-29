@@ -50,7 +50,6 @@ import shap
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # so that the lab's files import
 
 from credit_data import DIRECTION, INPUTS, LABEL, MEANING, MONTHS, SEED
-
 from models import (
     best_cutoff,
     black_box,

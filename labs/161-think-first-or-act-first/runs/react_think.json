@@ -1,0 +1,330 @@
+[
+ {
+  "design": "react_think",
+  "id": "late-01",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 2 days late (promised Dec 7, delivered Dec 9). According to the handbook, you get **the delivery fee back as Orbit Credit**. If delivery was free, you receive R$10 instead. The compensation is added automatically to your account within 2 business days after delivery. Check your Orbit account for the credit.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 5071,
+  "thinking": 714,
+  "seconds": 62.81,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5071,
+    "thinking": 714,
+    "seconds": 62.78
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "late-04",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 4 days late (promised: 2017-05-19, delivered: 2017-05-23). According to the handbook, you're entitled to **the delivery fee back as Orbit Credit** (or R$10 if delivery was free) **plus a R$20 discount code** for delays of 4–10 days. Compensation is added automatically to your account within 2 business days after delivery. You don’t need to request it. Let me know if you need help checking your Orbit Credit balance!",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 5634,
+  "thinking": 1231,
+  "seconds": 104.95,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5634,
+    "thinking": 1231,
+    "seconds": 104.91
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "late-05",
+  "group": "multi",
+  "right": false,
+  "answer": "Your order was delivered 8 days late (promised by 2017-09-27, delivered on 2017-10-04). According to the handbook, you receive:  \n- **R$10 Orbit Credit** (since delivery was free)  \n- **R$20 discount code** (for 4–10 days late)  \n\nCompensation is automatically added to your account within 2 business days. Check your Orbit account for the credit and discount code. Let me know if you need further help!",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 5026,
+  "thinking": 626,
+  "seconds": 60.13,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5026,
+    "thinking": 626,
+    "seconds": 60.1
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "late-08",
+  "group": "multi",
+  "right": true,
+  "answer": "Your order was delivered 12 days late (promised: 2018-04-17, delivered: 2018-04-29). According to the handbook, you're entitled to:  \n- The delivery fee back as **Orbit Credit**  \n- A **R$20 discount code**  \n- The option to **cancel the order for a full refund** within 7 days of delivery (even after it arrived).  \n\nWould you like to proceed with the refund or need help checking your Orbit Credit balance?",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 5198,
+  "thinking": 790,
+  "seconds": 69.69,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5198,
+    "thinking": 790,
+    "seconds": 69.65
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "late-11",
+  "group": "multi",
+  "right": true,
+  "answer": "The order was delivered on **2017-09-20**, which is **9 days before the promised date of 2017-09-29**. Since it was delivered **before the end of the estimated delivery date** (23:59 Brasília time on 2017-09-29), it is **not considered late**. \n\nAccording to the handbook, compensation only applies if the order is delivered **after** the estimated date. As this order was delivered on time, **no compensation or refund is provided**.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 4974,
+  "thinking": 578,
+  "seconds": 55.68,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 4974,
+    "thinking": 578,
+    "seconds": 55.65
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "open-01",
+  "group": "multi",
+  "right": false,
+  "answer": "The first order (00bf1320ffb5fe47a845feca16c0e0b4) was delivered 8 days late (promised: 2017-10-24, delivered: 2017-11-01). The second order (00e054d0da011d5016f31011af488f4f) was delivered 40 days late (promised: 2018-03-28, delivered: 2018-05-08). \n\nUnder Orbit's rules:\n- The first order (8 days late) receives the delivery fee back as Orbit Credit plus a R$20 discount code.\n- The second order (40 days late) gets the delivery fee back as Orbit Credit, the R$20 discount, and is eligible for a full refund within 7 days of delivery.",
+  "path": [
+   "order_status",
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 3,
+  "tokens": 6265,
+  "thinking": 1338,
+  "seconds": 118.56,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 6265,
+    "thinking": 1338,
+    "seconds": 118.5
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "open-02",
+  "group": "multi",
+  "right": true,
+  "answer": "The order was delivered on **2018-03-27**, which is **12 days late** (promised: 2018-03-15). According to the handbook, customers may cancel for a **full refund within 7 days of delivery** (until **2018-04-03**). Since the customer is asking about **2018-04-10**, which is **7 days past the 7-day window**, they **cannot cancel for a full refund**. The refund window closed on April 3, 2018.",
+  "path": [
+   "order_status",
+   "search_handbook"
+  ],
+  "calls": 3,
+  "tools": 2,
+  "tokens": 5377,
+  "thinking": 909,
+  "seconds": 78.74,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5377,
+    "thinking": 909,
+    "seconds": 78.69
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "open-03",
+  "group": "multi",
+  "right": true,
+  "answer": "The order with the longest duration from purchase to delivery is **0030d783f979fbc5981e75613b057344**, which took **43 days**. This is the longest compared to the other two orders (21 days and 2 days respectively).",
+  "path": [
+   "order_status",
+   "order_status",
+   "order_status",
+   "days_between",
+   "days_between",
+   "days_between"
+  ],
+  "calls": 3,
+  "tools": 6,
+  "tokens": 5754,
+  "thinking": 2268,
+  "seconds": 179.92,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 3,
+    "tokens": 5754,
+    "thinking": 2268,
+    "seconds": 179.83
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "open-04",
+  "group": "multi",
+  "right": true,
+  "answer": "The order was delivered 60 days late (promised: 2018-07-19, delivered: 2018-09-17). If the delivery was free, the customer receives **R$10** in Orbit Credit, as stated in the handbook: \"if the delivery was free, the credit is R$10 instead of the delivery fee.\"",
+  "path": [
+   "order_status",
+   "days_between",
+   "search_handbook"
+  ],
+  "calls": 4,
+  "tools": 3,
+  "tokens": 7959,
+  "thinking": 2586,
+  "seconds": 199.55,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 4,
+    "tokens": 7959,
+    "thinking": 2586,
+    "seconds": 199.5
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "open-05",
+  "group": "multi",
+  "right": true,
+  "answer": "The first order (00a379dfab816a83741012b71b264098) was delivered 2 days late (promised: 2018-08-08, delivered: 2018-08-10). The second order (00b9e0f8f588d0406a3de447eb606970) was also delivered 2 days late (promised: 2018-02-14, delivered: 2018-02-16). Their promised delivery dates were 175 days apart (from 2018-02-14 to 2018-08-08).",
+  "path": [
+   "order_status",
+   "order_status"
+  ],
+  "calls": 2,
+  "tools": 2,
+  "tokens": 3103,
+  "thinking": 1172,
+  "seconds": 98.8,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 2,
+    "tokens": 3103,
+    "thinking": 1172,
+    "seconds": 98.75
+   }
+  },
+  "run": 1
+ },
+ {
+  "design": "react_think",
+  "id": "chain2-1",
+  "group": "hard",
+  "right": false,
+  "answer": "The final date after processing both orders is 2018-02-03.",
+  "path": [
+   "order_status",
+   "days_between",
+   "order_status",
+   "add_days",
+   "add_days"
+  ],
+  "calls": 6,
+  "tools": 5,
+  "tokens": 9360,
+  "thinking": 3206,
+  "seconds": 240.53,
+  "replans": 0,
+  "failed": 0,
+  "stop": "answer",
+  "plans": [],
+  "roles": {
+   "react": {
+    "calls": 6,
+    "tokens": 9360,
+    "thinking": 3206,
+    "seconds": 240.48
+   }
+  },
+  "run": 1
+ }
+]

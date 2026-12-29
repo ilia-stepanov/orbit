@@ -405,9 +405,17 @@ def test_the_notes_name_real_columns_of_the_verified_answers(reader):
     notes, _ = sql_exam.load_notes()
     exam, _, _ = sql_exam.halves()
     run = cached_runner(ResultCache(None), "test", run=None)
+    missing = []  # questions whose table is not in this database yet
     for entry in exam:
         asked = notes.get(entry.name, {}).get("asked", [])
         if asked:
             # LIMIT 0: only the column names are needed, so the database stops at once.
             result = run(f"SELECT * FROM ({entry.sql}) AS q LIMIT 0", conn=reader)
+            if not result.ok and "does not exist" in result.error:
+                # The table events is made by `python -m orbit.data.visits` ('Product
+                # metrics: active users, retention, churn'); without it, say so, do not fail.
+                missing.append(entry.name)
+                continue
             assert all(set(cols) <= set(result.columns) for cols in asked), entry.name
+    if missing:
+        pytest.skip(f"tables missing for {missing}: run `python -m orbit.data.visits` first")

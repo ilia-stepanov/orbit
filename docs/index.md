@@ -243,7 +243,7 @@ If you are short of time, these are the iterations to leave out first: nothing l
 | 005 | [Prompting techniques](../iterations/phase-00-llm-basics/005-prompting-techniques.md) | Lab | AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 95 (45%), AI 97 (35%), AI 102 (25%). |
 | 006 | [Structured output](../iterations/phase-00-llm-basics/006-structured-output.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Streaming and exact formats](../iterations/phase-39-llm-inference/README.md#481--streaming-and-exact-formats). |
 | 007 | [A client that survives errors](../iterations/phase-00-llm-basics/007-a-client-that-survives-errors.md) | Build | DE, AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. Named in [Threads, processes and async](../iterations/phase-11-ship-the-first-model/124-threads-processes-and-async.md). |
-| 008 | [Thinking models and choosing a model](../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Think first or act first?](../iterations/phase-14-agents/README.md#161--think-first-or-act-first). |
+| 008 | [Thinking models and choosing a model](../iterations/phase-00-llm-basics/008-thinking-models-and-choosing-a-model.md) | Lab | AI, ML | high ★ | **No**. A later iteration builds on it. Named in [Think first or act first?](../iterations/phase-14-agents/161-think-first-or-act-first.md). |
 | 009 | [Review: talking to a model](../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 4 questions that no other iteration teaches: AI 451 (95%), DE 126 (90%), AI 500 (20%) and 1 more. |
 
 #### [Phase 01: The shop's database](../iterations/phase-01-sql-basics/README.md)
@@ -462,17 +462,17 @@ If you are short of time, these are the iterations to leave out first: nothing l
 
 | # | Iteration | Type | Banks | In interviews | Can you skip it? |
 |---|---|---|---|---|---|
-| 155 | [Function calling](../iterations/phase-14-agents/README.md#155--function-calling-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 156 | [The agent loop from scratch](../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 157 | [Workflow or agent?](../iterations/phase-14-agents/README.md#157--workflow-or-agent-) | Lab | AI | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 120 (40%), AI 155 (20%). |
-| 158 | [Knowing when to stop](../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 159 | [When tools fail](../iterations/phase-14-agents/README.md#159--when-tools-fail) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 160 | [Tools the model uses correctly](../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 125 (25%), AI 126 (15%), AI 156 (10%). |
-| 161 | [Think first or act first?](../iterations/phase-14-agents/README.md#161--think-first-or-act-first) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 121 (30%), AI 162 (12%). |
-| 162 | [The data agent, version one](../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
-| 163 | [The agent asks a model](../iterations/phase-14-agents/README.md#163--the-agent-asks-a-model) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
-| 164 | [See what the agent did: tracing](../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
-| 165 | [Review: agents](../iterations/phase-14-agents/README.md#165--review-agents-) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 460 (60%), DE 129 (40%), AI 148 (15%). |
+| 155 | [Function calling](../iterations/phase-14-agents/155-function-calling.md) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 156 | [The agent loop from scratch](../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 157 | [Workflow or agent?](../iterations/phase-14-agents/157-workflow-or-agent.md) | Lab | AI | medium ★ | **Yes**. You lose 2 questions that no other iteration teaches: AI 120 (40%), AI 155 (20%). |
+| 158 | [Knowing when to stop](../iterations/phase-14-agents/158-knowing-when-to-stop.md) | Build | AI, ML | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 159 | [When tools fail](../iterations/phase-14-agents/159-when-tools-fail.md) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 160 | [Tools the model uses correctly](../iterations/phase-14-agents/160-tools-the-model-uses-correctly.md) | Lab | AI | medium | **Yes**. You lose 3 questions that no other iteration teaches: AI 125 (25%), AI 126 (15%), AI 156 (10%). |
+| 161 | [Think first or act first?](../iterations/phase-14-agents/161-think-first-or-act-first.md) | Lab | AI | medium | **Yes**. You lose 2 questions that no other iteration teaches: AI 121 (30%), AI 162 (12%). |
+| 162 | [The data agent, version one](../iterations/phase-14-agents/162-the-data-agent-version-one.md) | Build | AI | medium | **No**. It builds a part of the product, and later iterations use that part. |
+| 163 | [The agent asks a model](../iterations/phase-14-agents/163-the-agent-asks-a-model.md) | Build | — | none | **No**. It builds a part of the product, and later iterations use that part. |
+| 164 | [See what the agent did: tracing](../iterations/phase-14-agents/164-see-what-the-agent-did-tracing.md) | Build | AI | high ★ | **No**. It builds a part of the product, and later iterations use that part. |
+| 165 | [Review: agents](../iterations/phase-14-agents/165-review-agents.md) | Review | DE, AI, ML | high ★ | **Yes**. You lose 3 questions that no other iteration teaches: AI 460 (60%), DE 129 (40%), AI 148 (15%). |
 
 ### Stage 3: The core of each job
 

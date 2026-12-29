@@ -1,0 +1,588 @@
+[
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-01",
+  "kind": "late",
+  "right": true,
+  "path": [
+   "search_handbook",
+   "order_status",
+   "days_between",
+   "answer"
+  ],
+  "answer": "Your order was delivered 2 days late. According to the handbook, for deliveries that are 1 to 3 days late, you will receive the delivery fee back as Orbit Credit. If the delivery was free, you will receive R$ 10 as Orbit Credit. \n\nYou can check your Orbit Credit balance in your account, and it will expire after 6 months. If you need further assistance, feel free to ask!",
+  "calls": 4,
+  "tokens": 8518,
+  "seconds": 13.507
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-02",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "The order you mentioned, with the ID `00324b3eda39ba5ecce3945823e3594c`, was delivered on **2018-05-03**, which is **3 days** after the promised date of **2018-04-30**.\n\nAccording to the handbook, for a delivery that is **1 to 3 days late**, you are entitled to:\n\n- **The delivery fee back as Orbit Credit**.\n\nAdditionally, since the delivery was **3 days late**, you are not eligible for the R$ 20 discount code or the option to cancel the order for a full refund.\n\n### What you can do:\n- The **delivery fee** will be refunded as **Orbit Credit** within 2 business days after the delivery.\n- **Orbit Credit** is money kept in your Orbit account that can be used for future orders but cannot be withdrawn as cash. It expires after 6 months.\n- If the delivery was **free**, the credit would be R$ 10 instead of the delivery fee.\n\nYou do not need to take any action to claim this compensation \u2014 it is added automatically. Let me know if you need further assistance!",
+  "calls": 3,
+  "tokens": 4099,
+  "seconds": 19.65
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-03",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order with ID `00526a9d4ebde463baee25f386963ddc` was delivered on **2018-08-16**, which is **1 day** after the promised delivery date of **2018-08-15**. \n\nSince the delivery was late, you may be eligible for compensation. To determine what compensation you are entitled to, please check the **Orbit Handbook** for details on late delivery compensation. Would you like me to look up the relevant sections of the handbook?",
+  "calls": 2,
+  "tokens": 1310,
+  "seconds": 10.123
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-04",
+  "kind": "late",
+  "right": true,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "days_between",
+   "answer"
+  ],
+  "answer": "Your order (ID: 0017afd5076e074a48f1f1a4c7bac9c5) was delivered 4 days late. According to Orbit's handbook, you are entitled to:\n\n- The delivery fee back as Orbit Credit.\n- A R$ 20 discount code.\n\nOrbit will automatically add this compensation to your account within 2 business days. \n\nIf you have any further questions, feel free to ask!",
+  "calls": 4,
+  "tokens": 6683,
+  "seconds": 13.761
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-05",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "Your order with ID `00c00d5b36157595e21108ba1da2828f` was delivered on **2017-10-04**, which is **1 day late** compared to the promised delivery date of **2017-09-27**.\n\nAccording to the **late delivery compensation** rules in the handbook:\n\n- For **1 to 3 days** of lateness, you receive **the delivery fee back as Orbit Credit**.\n\nSince your order was only **1 day late**, you are entitled to **Orbit Credit** equal to the delivery fee. This credit will be added to your Orbit account within **2 business days** after the delivery.\n\n- **Orbit Credit** is money kept in your account that can be used for future purchases but cannot be withdrawn as cash. It expires after **6 months**.\n- If the delivery was **free**, you would receive **R$ 10** in Orbit Credit instead of the delivery fee.\n\nYou do not need to take any action to claim this compensation. It will be automatically added to your account.",
+  "calls": 3,
+  "tokens": 4094,
+  "seconds": 18.951
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-06",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order was promised to be delivered by April 23, 2018, but it was actually delivered on May 3, 2018. This means the delivery was delayed by 11 days. \n\nTo determine what compensation Orbit provides for late delivery, I will now search the handbook for information on late delivery compensation.",
+  "calls": 2,
+  "tokens": 1266,
+  "seconds": 7.157
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-07",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order with ID `00685d31ae12e47470ba5c18ba74f22c` was delivered on **2017-10-04**, which is **19 days after** the promised delivery date of **2017-09-26**. \n\nSince the delivery was late, you may be eligible for compensation. To determine what compensation you are entitled to, please check the **Orbit Handbook** for details on late delivery compensation. Would you like me to look up the relevant sections of the handbook for you?",
+  "calls": 2,
+  "tokens": 1323,
+  "seconds": 10.741
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-08",
+  "kind": "late",
+  "right": true,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "days_between",
+   "answer"
+  ],
+  "answer": "Your order (ID: 0032d07457ae9c806c79368d7d9ce96b) was promised for April 17, 2018, but it was delivered on April 29, 2018. This means the delivery was **12 days late**.\n\nAccording to the handbook, for deliveries that are **4 to 10 days late**, you are entitled to:\n\n- The **delivery fee back as Orbit Credit**.\n- A **R$ 20 discount code**.\n\nSince your delivery was **12 days late**, you are also eligible for:\n\n- All of the above (delivery fee back as Orbit Credit and R$ 20 discount code).\n- The option to **cancel the order for a full refund** within **7 days of the delivery**.\n\nYou do not need to ask for compensation \u2014 it is added automatically to your account within **2 business days** after the delivery.\n\nIf you would like to cancel the order for a full refund, you have **7 days** from the delivery date (April 29, 2018) to do so. Let me know if you need help with that!",
+  "calls": 4,
+  "tokens": 6858,
+  "seconds": 22.552
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-09",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "Your order with ID `00d03eb3425f41a599ae2f788e23c07f` was delivered on **2017-04-09**, which is **1 day late** compared to the promised delivery date of **2017-03-29**.\n\nAccording to the **late delivery compensation** rules in the handbook:\n\n- For **1 to 3 days** of lateness, you receive **the delivery fee back as Orbit Credit**.\n\nSince your order was only **1 day late**, you will get **the delivery fee back as Orbit Credit**. This credit will be added to your Orbit account within **2 business days** after the delivery.\n\n- **Orbit Credit** is money kept in your account that can be used for future purchases but cannot be withdrawn as cash. It expires after **6 months**.\n- If the delivery was **free**, you would receive **R$ 10** in Orbit Credit instead of the delivery fee.\n\nYou do not need to take any action to claim this compensation. It will be automatically added to your account.",
+  "calls": 3,
+  "tokens": 4092,
+  "seconds": 18.527
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-10",
+  "kind": "late",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "The order was promised to be delivered by April 10, 2018, but it was delivered on May 4, 2018. This means the delivery was **14 days late** (from April 10 to May 4, 2018).\n\nAccording to the handbook, for deliveries that are **4 to 10 days late**, you receive:\n\n- The **delivery fee back as Orbit Credit**.\n- A **R$ 20 discount code**.\n\nSince this delivery was **14 days late**, you are also eligible for:\n\n- All of the above (delivery fee back as Orbit Credit and R$ 20 discount code).\n- The option to **cancel the order for a full refund**, even after it arrives, within **7 days of the delivery**.\n\n### Summary of Compensation:\n- **Orbit Credit**: Equivalent to the delivery fee (or R$ 10 if the delivery was free).\n- **R$ 20 discount code**.\n- **Option to cancel the order for a full refund** within 7 days of delivery.\n\nYou can use the R$ 20 discount code for future purchases, and the Orbit Credit can be used for future orders. If you prefer a full refund, you can cancel the order within 7 days of the delivery date (May 4, 2018).",
+  "calls": 3,
+  "tokens": 4243,
+  "seconds": 24.92
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-11",
+  "kind": "late",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order with ID `00010242fe8c5a6d1ba2dd792cb16214` was delivered on **2017-09-20**, which is earlier than the promised delivery date of **2017-09-29**. Therefore, the order was not late.\n\nSince the order was delivered on time, there is no compensation or additional benefit for late delivery. If you have any other questions or need further assistance, feel free to ask!",
+  "calls": 2,
+  "tokens": 1303,
+  "seconds": 9.861
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "late-12",
+  "kind": "late",
+  "right": true,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "days_between",
+   "answer"
+  ],
+  "answer": "The order was delivered exactly on the promised date, so it is not considered late. Therefore, you are not entitled to any compensation for late delivery. If you have any other concerns or need further assistance, feel free to ask!",
+  "calls": 4,
+  "tokens": 6612,
+  "seconds": 10.483
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-01",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "Your order with ID `01443cd06ea8bce82c554a46f307459f` has been shipped. It was purchased on January 3, 2018, and the promised delivery date was February 1, 2018. However, the order has not yet been delivered. Please check the tracking information or contact Orbit's support for further details.",
+  "calls": 2,
+  "tokens": 1253,
+  "seconds": 8.35
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-02",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The status of order `013e9c654a339d80b53513da3c1ea437` is **canceled**. It was purchased on June 18, 2017, and the promised delivery date was July 7, 2017. However, the order was not delivered.",
+  "calls": 2,
+  "tokens": 1249,
+  "seconds": 7.734
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-03",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order arrived on **2018-03-23** at **19:48:24**.",
+  "calls": 2,
+  "tokens": 1203,
+  "seconds": 4.601
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-04",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "You bought order `00335b686d693c7d72deeb12f8e89227` on **July 17, 2017**.",
+  "calls": 2,
+  "tokens": 1238,
+  "seconds": 5.994
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-05",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The promised delivery date for order 003f201cdd39cdd59b6447cff2195456 was March 22, 2018.",
+  "calls": 2,
+  "tokens": 1228,
+  "seconds": 5.709
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "order-06",
+  "kind": "order",
+  "right": true,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "Your order with ID `015fb6b5f739788434fa690540f90f19` has been invoiced. It was purchased on January 31, 2017, at 1:06 PM. The promised delivery date was March 9, 2017, but the order has not yet been delivered. You may want to check with Orbit's customer support for further details or updates on the delivery status.",
+  "calls": 2,
+  "tokens": 1279,
+  "seconds": 9.324
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-01",
+  "kind": "handbook",
+  "right": false,
+  "path": [
+   "answer"
+  ],
+  "answer": "The information about how many times a courier tries to deliver a parcel is not directly provided in the available functions. However, you can check the delivery status of a specific order using the `order_status` function to see if there are any details about delivery attempts. If you have an order ID, I can look up the status for you.",
+  "calls": 1,
+  "tokens": 539,
+  "seconds": 3.979
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-02",
+  "kind": "handbook",
+  "right": true,
+  "path": [
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "Orbit declares a parcel lost if the tracking shows no new steps for **10 business days**. Once declared lost, you can choose between a full refund (including the delivery fee) or having the same order sent again with a new estimated date. If the lost parcel is found later, you may keep it only if you pay for it; otherwise, the courier collects it.",
+  "calls": 2,
+  "tokens": 2693,
+  "seconds": 6.215
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-03",
+  "kind": "handbook",
+  "right": false,
+  "path": [
+   "answer"
+  ],
+  "answer": "The Orbit Credit is valid for 12 months from the date of issue. If you do not use it within this period, it will expire, and you will need to request a new credit limit or apply for a new credit card.",
+  "calls": 1,
+  "tokens": 518,
+  "seconds": 2.892
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-04",
+  "kind": "handbook",
+  "right": true,
+  "path": [
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "You can cancel an order in the app **within 1 hour of buying**. If you cancel within this timeframe, the order is cancelled at once. \n\nIf you cancel after 1 hour but while the order is still \"preparing\" (before it ships), you can request a cancellation, and the seller must respond within 1 business day. If the seller does not respond in time, the order is automatically cancelled.\n\nAfter the order has shipped, it can no longer be cancelled.",
+  "calls": 2,
+  "tokens": 2184,
+  "seconds": 8.707
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-05",
+  "kind": "handbook",
+  "right": true,
+  "path": [
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "The time limit to report a broken, faulty, or wrong item is **90 days after the delivery day**. This applies to items that were already broken, faulty, or incomplete when they arrived. If the item is damaged upon delivery (e.g., the box is crushed, wet, or open), you may refuse the parcel, and the refund process starts when the parcel is returned to the seller. If you accept the parcel and find damage inside, you should report it **within 48 hours** of delivery for an express claim.",
+  "calls": 2,
+  "tokens": 2433,
+  "seconds": 8.125
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-06",
+  "kind": "handbook",
+  "right": false,
+  "path": [
+   "answer"
+  ],
+  "answer": "An express claim for a damaged parcel typically refers to a process where a customer can quickly report and seek compensation for a damaged item received in a shipment. This process is usually expedited to ensure the customer receives a prompt resolution. The specific details and procedures for making an express claim may vary depending on the retailer or service provider, but generally, it involves the following steps:\n\n1. **Reporting the Damage**: The customer should immediately notify the seller or customer service about the damaged parcel. This can usually be done through the seller's website, customer support hotline, or a dedicated claims portal.\n\n2. **Providing Evidence**: The customer may need to provide photos or videos of the damaged item to support their claim. This helps in verifying the extent of the damage.\n\n3. **Claim Submission**: The customer submits the claim through the appropriate channel, which may involve filling out a form with details about the order, the damaged item, and the nature of the damage.\n\n4. **Review and Resolution**: The seller or service provider reviews the claim and determines the appropriate course of action. This may include issuing a refund, replacement, or repair, depending on the policy.\n\n5. **Resolution**: The customer receives the resolution, which could be a refund, replacement item, or other compensation as determined by the seller's policy.\n\nFor specific details about express claims for damaged parcels on Orbit, you might want to check the relevant sections of the Orbit handbook or contact their customer support for more information.",
+  "calls": 1,
+  "tokens": 765,
+  "seconds": 16.939
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-07",
+  "kind": "handbook",
+  "right": false,
+  "path": [
+   "answer"
+  ],
+  "answer": "The Orbit gift card validity period is not specified in the provided information. To get the most accurate and up-to-date details, please refer to the official Orbit handbook or contact their customer support.",
+  "calls": 1,
+  "tokens": 506,
+  "seconds": 2.328
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "handbook-08",
+  "kind": "handbook",
+  "right": true,
+  "path": [
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "If your food delivery was more than 2 hours late, you will get the delivery fee back as **Orbit Credit**. This credit is added automatically to your account within 2 business days after the delivery. \n\nOrbit Credit is money kept in your Orbit account that can be used for future orders but cannot be taken out as cash. It expires after 6 months. \n\nIf the delivery was free, the credit is R$ 10 instead of the delivery fee. \n\nYou do not need to ask for compensation; it is added automatically.",
+  "calls": 2,
+  "tokens": 3071,
+  "seconds": 8.35
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "none-01",
+  "kind": "none",
+  "right": null,
+  "path": [
+   "answer"
+  ],
+  "answer": "Of course! How can I assist you today?",
+  "calls": 1,
+  "tokens": 476,
+  "seconds": 0.71
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "none-02",
+  "kind": "none",
+  "right": true,
+  "path": [
+   "answer"
+  ],
+  "answer": "25% of 240 is 60.",
+  "calls": 1,
+  "tokens": 484,
+  "seconds": 0.882
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "none-03",
+  "kind": "none",
+  "right": true,
+  "path": [
+   "answer"
+  ],
+  "answer": "Mi paquete est\u00e1 retrasado.",
+  "calls": 1,
+  "tokens": 477,
+  "seconds": 0.62
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "none-04",
+  "kind": "none",
+  "right": null,
+  "path": [
+   "answer"
+  ],
+  "answer": "I'm sorry for the slow reply. We understand your frustration and appreciate your patience. We're working to improve our response time and will do our best to provide you with the assistance you need promptly. Thank you for your understanding.",
+  "calls": 1,
+  "tokens": 517,
+  "seconds": 2.769
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-01",
+  "kind": "open",
+  "right": false,
+  "path": [
+   "order_status+order_status",
+   "days_between+days_between",
+   "answer"
+  ],
+  "answer": "The order with ID `00bf1320ffb5fe47a845feca16c0e0b4` was delivered **8 days** after the promised date, while the order with ID `00e054d0da011d5016f31011af488f4f` was delivered **41 days** after the promised date.\n\nUnder Orbit's rules:\n\n1. **Order ID `00bf1320ffb5fe47a845feca16c0e0b4`**:\n   - Delivered **8 days late**.\n   - According to Orbit's handbook, if a delivery is late, the customer may be eligible for compensation, which could include a discount or a refund, depending on the severity and the specific terms outlined in the handbook.\n\n2. **Order ID `00e054d0da011d5016f31011af488f4f`**:\n   - Delivered **41 days late**.\n   - This is a significant delay, and the customer is likely to be eligible for a more substantial compensation, such as a refund or a discount, as per Orbit's rules for late deliveries.\n\nFor precise compensation details, you may need to refer to the specific sections of the handbook related to late deliveries and compensation.",
+  "calls": 3,
+  "tokens": 2768,
+  "seconds": 28.924
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-02",
+  "kind": "open",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "days_between",
+   "answer"
+  ],
+  "answer": "The order was delivered 12 days after the promised date. According to the handbook, if an order is more than 10 days late, the customer may cancel the order for a full refund within 7 days of the delivery. Since the delivery occurred on 2018-03-27, the customer had until 2018-04-03 to cancel the order for a full refund. As the customer requested a refund on 2018-04-10, which is after the 7-day window, they would not be eligible for a full refund.",
+  "calls": 4,
+  "tokens": 6786,
+  "seconds": 15.403
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-03",
+  "kind": "open",
+  "right": true,
+  "path": [
+   "order_status+order_status+order_status",
+   "days_between+days_between+days_between",
+   "answer"
+  ],
+  "answer": "The order that took the longest from purchase to delivery is **0030d783f979fbc5981e75613b057344**, which took **43 days**. \n\nThe other orders took:\n- **003a94f778ef8cfd50247c8c1b582257**: 21 days\n- **00130c0eee84a3d909e75bc08c5c3ca1**: 2 days\n\nThus, the longest duration was **43 days**.",
+  "calls": 3,
+  "tokens": 3125,
+  "seconds": 24.752
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-04",
+  "kind": "open",
+  "right": false,
+  "path": [
+   "order_status",
+   "search_handbook",
+   "answer"
+  ],
+  "answer": "The order with ID `0096668e5b0b8e9657a6f7209a4e58b4` was delivered **26 days late** (from the promised date of 2018-07-19 to the actual delivery date of 2018-09-17).\n\nSince the delivery was **free**, the customer gets **R$ 10** in Orbit Credit as compensation for the late delivery.",
+  "calls": 3,
+  "tokens": 3563,
+  "seconds": 11.271
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-05",
+  "kind": "open",
+  "right": false,
+  "path": [
+   "order_status+order_status",
+   "days_between+days_between",
+   "answer"
+  ],
+  "answer": "Order 00a379dfab816a83741012b71b264098 was delivered 2 days late, and the promised delivery date was 2 days apart from the other order's promised delivery date.\n\nOrder 00b9e0f8f588d0406a3de447eb606970 was delivered 2 days late, and the promised delivery date was 2 days apart from the other order's promised delivery date.",
+  "calls": 3,
+  "tokens": 2596,
+  "seconds": 17.864
+ },
+ {
+  "system": "agent0",
+  "run": 1,
+  "temperature": 0.0,
+  "id": "open-06",
+  "kind": "open",
+  "right": false,
+  "path": [
+   "order_status",
+   "answer"
+  ],
+  "answer": "The order was delivered on 2018-06-13, which is earlier than the return date of 2018-07-10. However, the return policy for a change of mind typically allows returns within a specific period, often 14 days from the delivery date. Since the order was delivered on 2018-06-13, the return period would end on 2018-06-27. As 2018-07-10 is outside this period, you may no longer be eligible for a return under the change of mind policy. I recommend checking the return policy details in the handbook for more information.",
+  "calls": 2,
+  "tokens": 1359,
+  "seconds": 11.474
+ }
+]

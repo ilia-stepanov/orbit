@@ -55,8 +55,6 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # so that the lab's files import
 
 from credit_data import DATA_FILE, DIRECTION, INPUTS, LABEL, MEANING, RAW_INPUTS, group_columns
-from scorecard import FACTOR, OFFSET, PDO
-
 from models import (
     BREAK_EVEN,
     GAIN,
@@ -75,6 +73,7 @@ from models import (
     scores,
     tune_lightgbm,
 )
+from scorecard import FACTOR, OFFSET, PDO
 
 pd.set_option("display.width", 200)
 

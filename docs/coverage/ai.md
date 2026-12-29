@@ -37,7 +37,7 @@ Questions 1–60. In one interview loop you can expect about 16.4 of them.
 | 25 | Lost-in-the-middle and context ordering | 25% | [189](../../iterations/phase-17-retrieval/README.md#189--reranking-) |
 | 26 | How many chunks; token budget for context | 25% | [032](../../iterations/phase-03-rag-basics/032-the-whole-rag-pipeline.md) |
 | 27 | Semantic caching | 30% | [371](../../iterations/phase-31-llmops/README.md#371--caching-exact-then-by-meaning-) |
-| 28 | Agentic RAG: retrieval as a tool | 30% | [162](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) |
+| 28 | Agentic RAG: retrieval as a tool | 30% | [162](../../iterations/phase-14-agents/162-the-data-agent-version-one.md) |
 | 29 | GraphRAG / knowledge graphs: when worth it | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 30 | Multi-hop questions across documents | 20% | [197](../../iterations/phase-17-retrieval/README.md#197--follow-up-questions-and-multi-step-questions-) |
 | 31 | Contextual retrieval, parent-child, late chunking | 15% | [195](../../iterations/phase-17-retrieval/README.md#195--smarter-chunks) |
@@ -139,17 +139,17 @@ Questions 116–165. In one interview loop you can expect about 11.7 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 116 | What makes a system agentic? | 55% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
-| 117 | Agent components beyond the LLM | 45% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
-| 118 | How function/tool calling works | 45% | [155](../../iterations/phase-14-agents/README.md#155--function-calling-) |
-| 119 | How agents choose which tool | 30% | [155](../../iterations/phase-14-agents/README.md#155--function-calling-) |
-| 120 | When an agent is the wrong solution; workflow vs agent | 40% | [157](../../iterations/phase-14-agents/README.md#157--workflow-or-agent-) |
-| 121 | ReAct vs plan-and-execute | 30% | [161](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first) |
-| 122 | Detecting and stopping infinite loops | 30% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
-| 123 | Termination: step, time, budget limits | 25% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
-| 124 | Tool failures, retries, idempotency | 35% | [159](../../iterations/phase-14-agents/README.md#159--when-tools-fail) |
-| 125 | Designing tool schemas models use correctly | 25% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
-| 126 | Too many tools: tool retrieval/selection | 15% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
+| 116 | What makes a system agentic? | 55% | [156](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) |
+| 117 | Agent components beyond the LLM | 45% | [156](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) |
+| 118 | How function/tool calling works | 45% | [155](../../iterations/phase-14-agents/155-function-calling.md) |
+| 119 | How agents choose which tool | 30% | [155](../../iterations/phase-14-agents/155-function-calling.md) |
+| 120 | When an agent is the wrong solution; workflow vs agent | 40% | [157](../../iterations/phase-14-agents/157-workflow-or-agent.md) |
+| 121 | ReAct vs plan-and-execute | 30% | [161](../../iterations/phase-14-agents/161-think-first-or-act-first.md) |
+| 122 | Detecting and stopping infinite loops | 30% | [158](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) |
+| 123 | Termination: step, time, budget limits | 25% | [158](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) |
+| 124 | Tool failures, retries, idempotency | 35% | [159](../../iterations/phase-14-agents/159-when-tools-fail.md) |
+| 125 | Designing tool schemas models use correctly | 25% | [160](../../iterations/phase-14-agents/160-tools-the-model-uses-correctly.md) |
+| 126 | Too many tools: tool retrieval/selection | 15% | [160](../../iterations/phase-14-agents/160-tools-the-model-uses-correctly.md) |
 | 127 | What MCP is: host, client, server | 30% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
 | 128 | MCP vs direct function calling; when not MCP | 20% | [240](../../iterations/phase-21-agent-platform/README.md#240--mcp-tools-as-servers) |
 | 129 | MCP transports and auth (OAuth, token audience) | 10% | [241](../../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) |
@@ -166,26 +166,26 @@ Questions 116–165. In one interview loop you can expect about 11.7 of them.
 | 140 | Least-privilege permissions for agents | 25% | [295](../../iterations/phase-25-ai-security/README.md#295--least-privilege) |
 | 141 | Evaluating agents: success, tool accuracy, trajectories | 35% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
 | 142 | Trajectory vs outcome evaluation | 20% | [417](../../iterations/phase-35-online-evals/README.md#417--evaluating-agents-) |
-| 143 | Monitoring and tracing agents in production | 30% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
-| 144 | Controlling agent cost and latency | 25% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
-| 145 | Where tool-use and retrieval race; observable failures | 10% | [164](../../iterations/phase-14-agents/README.md#164--see-what-the-agent-did-tracing-) |
+| 143 | Monitoring and tracing agents in production | 30% | [164](../../iterations/phase-14-agents/164-see-what-the-agent-did-tracing.md) |
+| 144 | Controlling agent cost and latency | 25% | [164](../../iterations/phase-14-agents/164-see-what-the-agent-did-tracing.md) |
+| 145 | Where tool-use and retrieval race; observable failures | 10% | [164](../../iterations/phase-14-agents/164-see-what-the-agent-did-tracing.md) |
 | 146 | Agent that triages tickets, drafts replies, escalates | 35% | [502](../../iterations/phase-40-product/README.md#502--sort-draft-escalate) |
 | 147 | Design a code-review agent | 15% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
-| 148 | Multi-step workflow agent (scheduling, email) | 15% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
+| 148 | Multi-step workflow agent (scheduling, email) | 15% | [165](../../iterations/phase-14-agents/165-review-agents.md) |
 | 149 | Design a browser/computer-use agent | 10% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
 | 150 | Architecture of a coding agent (Claude Code/Cursor) | 20% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
-| 151 | Implement a tool-calling agent loop from scratch | 25% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
-| 152 | Tool loop with structured-output validation | 20% | [156](../../iterations/phase-14-agents/README.md#156--the-agent-loop-from-scratch-) |
-| 153 | Fix an agent stuck in a loop (debug task) | 10% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 151 | Implement a tool-calling agent loop from scratch | 25% | [156](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) |
+| 152 | Tool loop with structured-output validation | 20% | [156](../../iterations/phase-14-agents/156-the-agent-loop-from-scratch.md) |
+| 153 | Fix an agent stuck in a loop (debug task) | 10% | [158](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) |
 | 154 | LangGraph/frameworks vs plain code | 25% | [247](../../iterations/phase-21-agent-platform/README.md#247--our-own-loop-or-a-framework) |
-| 155 | Explain agents to non-technical stakeholders | 20% | [157](../../iterations/phase-14-agents/README.md#157--workflow-or-agent-) |
-| 156 | Parallel tool calls and dependencies | 10% | [160](../../iterations/phase-14-agents/README.md#160--tools-the-model-uses-correctly) |
+| 155 | Explain agents to non-technical stakeholders | 20% | [157](../../iterations/phase-14-agents/157-workflow-or-agent.md) |
+| 156 | Parallel tool calls and dependencies | 10% | [160](../../iterations/phase-14-agents/160-tools-the-model-uses-correctly.md) |
 | 157 | Context management in long runs (compaction, subagents) | 20% | [242](../../iterations/phase-21-agent-platform/README.md#242--short-term-memory-) |
-| 158 | Self-correction / reflection | 20% | [159](../../iterations/phase-14-agents/README.md#159--when-tools-fail) |
-| 159 | Compounding error over many steps | 20% | [158](../../iterations/phase-14-agents/README.md#158--knowing-when-to-stop-) |
+| 158 | Self-correction / reflection | 20% | [159](../../iterations/phase-14-agents/159-when-tools-fail.md) |
+| 159 | Compounding error over many steps | 20% | [158](../../iterations/phase-14-agents/158-knowing-when-to-stop.md) |
 | 160 | Deterministic replay and testing of agents | 15% | [418](../../iterations/phase-35-online-evals/README.md#418--replay-the-same-run-again) |
 | 161 | A2A / agent interoperability protocols | 8% | [241](../../iterations/phase-21-agent-platform/README.md#241--mcp-over-the-network) |
-| 162 | Routing planning to reasoning vs small models | 12% | [161](../../iterations/phase-14-agents/README.md#161--think-first-or-act-first) |
+| 162 | Routing planning to reasoning vs small models | 12% | [161](../../iterations/phase-14-agents/161-think-first-or-act-first.md) |
 | 163 | Guardrails for irreversible agent actions | 20% | [245](../../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) |
 | 164 | Where to draw the autonomy boundary | 15% | [245](../../iterations/phase-21-agent-platform/README.md#245--ask-a-human-) |
 | 165 | Agent platform shared by many teams | 12% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
@@ -426,7 +426,7 @@ Questions 366–410. In one interview loop you can expect about 8.2 of them.
 |---|---|---|---|
 | 366 | Design a customer-support chatbot | 45% | [501](../../iterations/phase-40-product/README.md#501--the-support-assistant-) |
 | 367 | Design ChatGPT / an LLM chat service | 30% | [500](../../iterations/phase-40-product/README.md#500--the-chat-page) |
-| 368 | LLM chat with retrieval and tool use | 25% | [162](../../iterations/phase-14-agents/README.md#162--the-data-agent-version-one) |
+| 368 | LLM chat with retrieval and tool use | 25% | [162](../../iterations/phase-14-agents/162-the-data-agent-version-one.md) |
 | 369 | Enterprise search assistant with per-stage evals | 30% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 370 | Perplexity-like real-time search | 15% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
 | 371 | Copilot-like coding assistant | 20% | [507](../../iterations/phase-40-product/README.md#507--review-product-design-) |
@@ -532,7 +532,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 457 | What went wrong; what you'd change | 50% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-), [674](../../iterations/phase-56-capstone/README.md#674--decisions-that-aged-well-and-badly) |
 | 458 | Business problem and impact | 45% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
 | 459 | Reducing cost/latency of a production AI system | 35% | [379](../../iterations/phase-31-llmops/README.md#379--review-llmops-) |
-| 460 | Conflict with a colleague/stakeholder | 60% | [165](../../iterations/phase-14-agents/README.md#165--review-agents-) |
+| 460 | Conflict with a colleague/stakeholder | 60% | [165](../../iterations/phase-14-agents/165-review-agents.md) |
 | 461 | A failure and what you learned | 60% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
 | 462 | Disagree and commit; pushing back | 45% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) |
 | 463 | Handling an ambiguous problem | 50% | [140](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) |
