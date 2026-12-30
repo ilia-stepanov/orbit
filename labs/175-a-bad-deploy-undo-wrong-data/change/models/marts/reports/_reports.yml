@@ -1,0 +1,51 @@
+# The two revenue reports of the drill ('A bad deploy: undo wrong data'), their tests, and the
+# EXPOSURES: dbt's record of who reads a model outside dbt (a dashboard, a notebook, an app).
+# An exposure is never built; it puts the reader into the lineage graph, so that
+# `dbt ls --select rpt_item_revenue+` lists the reports that a broken model reaches.
+#
+# The tests below pass on the doubled numbers: each report's rows are grouped, so the key of
+# every row stays unique. They check the shape of the report, not its money.
+
+version: 2
+
+models:
+  - name: rpt_item_revenue
+    description: Every order item with its month of purchase and payment method (a view).
+  - name: rpt_revenue_by_month
+    description: Revenue per month of purchase and payment method. Read by the board pack.
+    data_tests:
+      - unique:
+          arguments:
+            column_name: "year_month || ' ' || payment_types"   # one row per month and method
+    columns:
+      - name: revenue
+        data_tests: [not_null]
+  - name: rpt_revenue_by_seller_state
+    description: Revenue per seller's state and month of purchase. Read by the sellers' dashboard.
+    data_tests:
+      - unique:
+          arguments:
+            column_name: "state || ' ' || year_month"
+    columns:
+      - name: revenue
+        data_tests: [not_null]
+
+exposures:
+  - name: board_pack
+    label: Finance board pack
+    type: dashboard          # dashboard, notebook, analysis, ml or application
+    maturity: high           # how much people rely on it: high, medium or low
+    description: Monthly revenue by payment method, sent to the board every month.
+    owner:
+      name: Sam (finance)
+    depends_on:
+      - ref('rpt_revenue_by_month')
+  - name: sellers_dashboard
+    label: Sellers' dashboard
+    type: dashboard
+    maturity: medium
+    description: Revenue per seller's state, read by the shop team every week.
+    owner:
+      name: Priya (shop)
+    depends_on:
+      - ref('rpt_revenue_by_seller_state')

@@ -12,7 +12,10 @@ and not 'view'. This module builds a richer description, in five layers that add
     5 definitions   the shop's business rules: what revenue, a person, late, a session mean
 
 The words come from the data dictionary, data_dictionary.toml next to this file, a readable
-file that people can edit and review like documentation. It also counts how many tokens each
+file that people can edit and review like documentation. Since 'Define a number once: the
+semantic layer', the definitions of the key numbers (revenue, the late delivery rate, active
+customers ...) come from the semantic layer instead, warehouse/models/marts/_semantic_layer.yml,
+the one place where each number is defined (choose_numbers()). It also counts how many tokens each
 layer costs, because every token of context is paid for at every question (the budget).
 
 How to run it, from the project folder (~/orbit), with the database and the reader account
@@ -29,7 +32,7 @@ From Python (what the exam's variants do):
     from orbit.text_to_sql.generate import ask, read_schema
     from orbit.text_to_sql.schema_context import DEFAULT_LAYERS, build_context, load_dictionary
     schema = read_schema()
-    text = build_context(schema, load_dictionary(), DEFAULT_LAYERS)  # no samples needed
+    text = build_context(schema, load_dictionary(numbers=PRODUCT_NUMBERS), DEFAULT_LAYERS)
     answer = ask("What was the revenue of August 2018?", context=text)
 
 What this script does:
@@ -87,6 +90,14 @@ LAYERS = ("names", "descriptions", "samples", "values", "definitions")
 # the samples it scored 4 of 44 with 3,074 tokens, and no real row goes into the prompt.
 DEFAULT_LAYERS = ("names", "descriptions", "values", "definitions")
 
+# Where the definitions of the key numbers come from ('Define a number once: the semantic
+# layer'): "semantic" (warehouse/models/marts/_semantic_layer.yml) or "dictionary" (the old
+# definitions of this file). load_dictionary() keeps "dictionary" by default, so that every
+# caller written before that page gets the same text as before; the product (answer.py, the
+# console, the data agent) asks for PRODUCT_NUMBERS.
+NUMBERS = ("semantic", "dictionary")
+PRODUCT_NUMBERS = "semantic"
+
 SAMPLE_ROWS = 3  # rows per table: enough to show the form of the values, cheap in tokens
 MAX_CELL = 40  # characters of one value in a sample row; longer values are cut with "..."
 HIDDEN = "<hidden>"  # what a personal value is replaced with in the sample rows
@@ -126,11 +137,18 @@ class TableInfo:
 
 @dataclass(frozen=True)
 class Definition:
-    """One business definition: the word, the rule, and the page it comes from."""
+    """One business definition: the word, the rule, and the page it comes from.
+
+    replaced_by  the metrics of the semantic layer that replaced it ('Define a number once:
+                 the semantic layer'); such a definition is read only with numbers="dictionary"
+    added_with   set on a definition that came with the semantic layer (read only with it)
+    """
 
     term: str
     rule: str
     source: str = ""
+    replaced_by: tuple[str, ...] = ()
+    added_with: str = ""
 
 
 @dataclass(frozen=True)
@@ -158,14 +176,58 @@ def parse_dictionary(data: dict) -> Dictionary:
             values = tuple(spec["values"]) if "values" in spec else None
             columns[column] = Column(column, spec["about"], values, spec.get("personal", False))
         tables[name] = TableInfo(name, table.get("about", ""), columns)
-    definitions = [Definition(**d) for d in data.get("definitions", [])]
+    definitions = [
+        Definition(**{**d, "replaced_by": tuple(d.get("replaced_by", ()))})
+        for d in data.get("definitions", [])
+    ]
     return Dictionary(data.get("shop", {}), tables, definitions)
 
 
-def load_dictionary(path: Path = DICTIONARY_FILE) -> Dictionary:
-    """Read the data dictionary file. "rb": tomllib reads bytes, so the encoding is UTF-8."""
+def choose_numbers(
+    dictionary: Dictionary, numbers: str = PRODUCT_NUMBERS, metrics=None
+) -> Dictionary:
+    """The dictionary with the definitions of numbers taken from one of the two sources.
+
+    In:  the dictionary as parsed (every definition, with its flags); numbers: "semantic"
+         (the definitions of the key numbers come from the semantic layer, the product since
+         'Define a number once: the semantic layer') or "dictionary" (the definitions exactly
+         as before that page, for the exam variants made earlier); metrics: the semantic
+         layer's definitions, a list of {"term", "rule", "source"} (None: read the file with
+         orbit.pipelines.semantic.definitions()).
+    Out: a new Dictionary. With "semantic", the metrics stand where the first replaced
+         definition stood, in the order of the semantic layer's file, and the definitions
+         marked added_with are in; with "dictionary", the list is the old one, word for word.
+    """
+    if numbers not in NUMBERS:
+        raise ValueError(f"numbers must be one of {NUMBERS}, not {numbers!r}")
+    if numbers == "dictionary":
+        kept = [d for d in dictionary.definitions if not d.added_with]
+        return Dictionary(dictionary.shop, dictionary.tables, kept)
+    if metrics is None:
+        from orbit.pipelines.semantic import definitions as semantic_definitions
+
+        metrics = semantic_definitions()
+    from_layer = [Definition(m["term"], m["rule"], m["source"]) for m in metrics]
+    kept, placed = [], False
+    for definition in dictionary.definitions:
+        if definition.replaced_by:
+            if not placed:  # the semantic layer's numbers go where the first old one was
+                kept += from_layer
+                placed = True
+            continue
+        kept.append(definition)
+    if not placed:
+        kept = from_layer + kept
+    return Dictionary(dictionary.shop, dictionary.tables, kept)
+
+
+def load_dictionary(path: Path = DICTIONARY_FILE, numbers: str = "dictionary") -> Dictionary:
+    """Read the data dictionary file ("rb": tomllib reads bytes, so the encoding is UTF-8),
+    with the definitions of numbers as written before the semantic layer (numbers=
+    "dictionary", the default for the callers written before it) or from the semantic layer
+    (numbers="semantic", PRODUCT_NUMBERS): see choose_numbers()."""
     with open(path, "rb") as f:
-        return parse_dictionary(tomllib.load(f))
+        return choose_numbers(parse_dictionary(tomllib.load(f)), numbers)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -433,7 +495,7 @@ def main() -> None:
     sub.add_parser("check", help="compare the dictionary with the database")
     args = parser.parse_args()
 
-    dictionary = load_dictionary()
+    dictionary = load_dictionary(numbers=PRODUCT_NUMBERS)  # what the product's prompt reads
     with reader_connect(connect_timeout=5) as conn:  # one login for the whole command
         tables = read_schema(conn)
         if args.command == "check":

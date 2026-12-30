@@ -1,0 +1,25 @@
+# The shop's own tables, declared once as a SOURCE: tables that dbt reads but never builds.
+# A model reads them with {{ source('shop', 'orders') }}, never with the name public.orders
+# written by hand, so dbt knows where every model's data comes from and can draw it.
+# The tables were loaded in 'Meet the data: load the shop into Postgres' and stay read-only.
+version: 2
+
+sources:
+  - name: shop
+    description: The Olist shop's tables, loaded by orbit.data.shop_db. dbt only reads them.
+    schema: public
+    tables:
+      - name: orders
+        description: One row per order (99,441), with its status and five timestamps.
+      - name: order_items
+        description: One row per item of an order (112,650), with price and freight.
+      - name: order_payments
+        description: One row per payment of an order (103,886); an order can be paid in parts.
+      - name: customers
+        description: One row per order's customer record (99,441); the person is customer_unique_id.
+      - name: products
+        description: One row per product (32,951), with its Portuguese category name.
+      - name: category_translation
+        description: Portuguese category name to English (71 rows; 2 categories are missing).
+      - name: sellers
+        description: One row per seller (3,095).

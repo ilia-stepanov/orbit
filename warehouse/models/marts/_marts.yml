@@ -1,0 +1,252 @@
+# The marts: their descriptions, their CONTRACTS and their TESTS ('Tests, contracts and
+# snapshots in dbt'). `dbt docs generate` shows the descriptions next to the lineage graph.
+#
+# Words used below:
+#     contract     a promise about the SHAPE of a table: these columns, with these names and
+#                  these types. When the contract is enforced, dbt checks the model's SELECT
+#                  against the list BEFORE it builds anything (a model whose columns differ
+#                  stops with "This model has an enforced contract that failed"), then creates
+#                  the table with exactly these columns and types, and copies the rows in.
+#     data_type    the column's type in PostgreSQL. dbt compares the type, not its size: it
+#                  does not check the (10, 2) of numeric(10, 2) (see the page).
+#     constraint   a rule that PostgreSQL itself enforces on every row it stores. not_null: no
+#                  empty value; primary_key: never empty and never twice (PostgreSQL builds an
+#                  index for it); unique: never twice. A row that breaks one makes the whole
+#                  INSERT fail, so the table is not replaced: readers keep yesterday's table.
+#     data test    a query that looks for BAD rows in the finished table; the test passes when
+#                  it finds none. dbt runs it after the model is built.
+#     severity     what a failing test does: error (the default: the build reports an error
+#                  and skips everything built from this table) or warn (it prints a warning
+#                  and goes on). warn_if / error_if set how many bad rows each needs.
+#     arguments    the inputs of a generic test, such as the values of accepted_values (the
+#                  form dbt asks for since version 1.10.5)
+#
+# Constraints and tests split the work. A constraint can live only on a table, and PostgreSQL
+# checks it while the rows go in. A test can look at anything a query can see (other tables,
+# sums, thresholds) but only after the table is in place. So: keys and empty values are
+# constraints here (the same as in src/orbit/star/build.py); links between tables, allowed
+# values and the reconciliation with the shop are tests. Why the links between tables are
+# tests and not foreign keys: see the page, theory part 4.
+version: 2
+
+models:
+  - name: fact_order_items
+    description: >
+      One row per order item (112,650). Keys to every dimension, three dates in dim_date,
+      measures price and freight_value. Equal, row for row, to star.fact_order_items.
+    config:
+      contract:
+        enforced: true
+    # A key made of two columns can only be written at the level of the model.
+    constraints:
+      - type: primary_key
+        columns: [order_id, order_item_id]
+    columns:
+      - name: order_id
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: order_item_id
+        data_type: smallint
+        constraints: [{type: not_null}]
+      # Every fact row belongs to a known person, product, seller and profile: the four
+      # relationships tests below are the foreign keys of build.py, checked as queries.
+      - name: customer_unique_id
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_customer'), field: customer_unique_id}
+      - name: product_id
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_product'), field: product_id}
+      - name: seller_id
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_seller'), field: seller_id}
+      - name: order_profile_key
+        data_type: smallint
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_order_profile'), field: order_profile_key}
+      # Three dates, one calendar. A relationships test skips NULL, so the 2,454 items that
+      # were never delivered (delivered_date_key NULL) pass, as with a foreign key.
+      - name: purchase_date_key
+        data_type: integer
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_key}
+      - name: estimated_delivery_date_key
+        data_type: integer
+        constraints: [{type: not_null}]
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_key}
+      - name: delivered_date_key
+        data_type: integer
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_key}
+      - name: price
+        data_type: numeric(10, 2)
+        constraints: [{type: not_null}]
+      - name: freight_value
+        data_type: numeric(10, 2)
+        constraints: [{type: not_null}]
+
+  - name: dim_customer
+    description: One row per person (customer_unique_id), with the address of the latest order.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: customer_unique_id
+        data_type: text
+        constraints: [{type: primary_key}]
+      - name: zip_code_prefix
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: city
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: state
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - accepted_values:
+              name: dim_customer_state_is_a_brazilian_state   # a short name instead of dbt's long one
+              arguments:
+                values: &brazil_states [AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT,
+                                        PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO]
+
+  - name: dim_product
+    description: One row per product, with the category name decided once (English, Portuguese or 'unknown').
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: product_id
+        data_type: text
+        constraints: [{type: primary_key}]
+      - name: category
+        data_type: text
+        constraints: [{type: not_null}]
+      # 610 products have no Portuguese category today. A few is normal; many means that the
+      # shop's product feed lost its categories. So this test only WARNS above 700 empty
+      # values and fails the build above 3,000 (a tenth of the products).
+      - name: category_portuguese
+        data_type: text
+        data_tests:
+          - not_null:
+              config:
+                severity: error
+                warn_if: ">700"
+                error_if: ">3000"
+      - {name: weight_g, data_type: integer}
+      - {name: length_cm, data_type: integer}
+      - {name: height_cm, data_type: integer}
+      - {name: width_cm, data_type: integer}
+      - {name: photos, data_type: integer}
+
+  - name: dim_seller
+    description: One row per seller.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: seller_id
+        data_type: text
+        constraints: [{type: primary_key}]
+      - name: zip_code_prefix
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: city
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: state
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - accepted_values:
+              name: dim_seller_state_is_a_brazilian_state
+              arguments:
+                values: *brazil_states   # the same 27 states (a YAML alias: the list above)
+
+  - name: dim_date
+    description: >
+      The calendar, one row per day of the years in the data (1,096 days), with ISO weeks,
+      Brazil's holidays and the shop's big days.
+    config:
+      contract:
+        enforced: true
+    # The calendar is also the semantic layer's TIME SPINE: the list of days that MetricFlow
+    # (dbt's engine for metrics) joins to for a number over a window of days, such as the
+    # active customers of the last 90 days ('Define a number once: the semantic layer').
+    # dbt refuses a project with metrics but no time spine.
+    time_spine:
+      standard_granularity_column: full_date
+    columns:
+      - name: date_key
+        data_type: integer
+        constraints: [{type: primary_key}]
+      - name: full_date
+        data_type: date
+        constraints: [{type: not_null}, {type: unique}]
+        granularity: day   # one row per day: the finest grain of the time spine
+      - {name: year, data_type: smallint, constraints: [{type: not_null}]}
+      - {name: quarter, data_type: smallint, constraints: [{type: not_null}]}
+      - {name: month, data_type: smallint, constraints: [{type: not_null}]}
+      - {name: month_name, data_type: text, constraints: [{type: not_null}]}
+      - {name: year_month, data_type: text, constraints: [{type: not_null}]}
+      - {name: day_of_month, data_type: smallint, constraints: [{type: not_null}]}
+      - {name: iso_year, data_type: smallint, constraints: [{type: not_null}]}
+      - {name: iso_week, data_type: smallint, constraints: [{type: not_null}]}
+      - name: iso_weekday
+        data_type: smallint
+        constraints: [{type: not_null}]
+        data_tests:
+          - accepted_values:
+              name: dim_date_iso_weekday_is_1_to_7
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7]   # Monday 1 ... Sunday 7
+                quote: false                    # numbers, not texts: no quotes in the SQL
+      - {name: weekday_name, data_type: text, constraints: [{type: not_null}]}
+      - {name: is_weekend, data_type: boolean, constraints: [{type: not_null}]}
+      - {name: holiday_name, data_type: text}
+      - {name: is_holiday, data_type: boolean}
+      - {name: shop_event, data_type: text}
+
+  - name: dim_order_profile
+    description: The junk dimension, every combination of status, payment types and installments that occurs (49).
+    config:
+      contract:
+        enforced: true
+    # Each combination once: a unique rule over three columns, as in build.py.
+    constraints:
+      - type: unique
+        columns: [order_status, payment_types, paid_in_installments]
+    columns:
+      - name: order_profile_key
+        data_type: smallint
+        constraints: [{type: primary_key}]
+      - name: order_status
+        data_type: text
+        constraints: [{type: not_null}]
+        data_tests:
+          - accepted_values:
+              name: dim_order_profile_order_status_is_known
+              arguments:
+                values: [approved, canceled, created, delivered, invoiced, processing,
+                         shipped, unavailable]
+      - name: payment_types
+        data_type: text
+        constraints: [{type: not_null}]
+      - name: paid_in_installments
+        data_type: boolean
+        constraints: [{type: not_null}]

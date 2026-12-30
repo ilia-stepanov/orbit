@@ -1821,10 +1821,13 @@ def result_table(result: SqlResult, max_rows: int) -> str:
 
 def product_context(schema) -> str:
     """The product's schema context of 'The schema as context': every layer but the sample
-    rows (DEFAULT_LAYERS), the setting the exam calls 'ctx-no-samples'."""
+    rows (DEFAULT_LAYERS), the setting the exam calls 'ctx-no-samples'. Since 'Define a
+    number once: the semantic layer', the definitions of the key numbers come from the
+    semantic layer (PRODUCT_NUMBERS)."""
     from orbit.text_to_sql import schema_context as sc
 
-    return sc.build_context(schema, sc.load_dictionary(), sc.DEFAULT_LAYERS)
+    dictionary = sc.load_dictionary(numbers=sc.PRODUCT_NUMBERS)
+    return sc.build_context(schema, dictionary, sc.DEFAULT_LAYERS)
 
 
 def answer(
@@ -1865,7 +1868,7 @@ def answer(
     from orbit.text_to_sql import schema_context as sc
 
     client = client or generate.make_client()
-    dictionary = dictionary or sc.load_dictionary()
+    dictionary = dictionary or sc.load_dictionary(numbers=sc.PRODUCT_NUMBERS)
     if context is None:
         schema = schema if schema is not None else generate.read_schema(conn)
         context = sc.build_context(schema, dictionary, sc.DEFAULT_LAYERS)

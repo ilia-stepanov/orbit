@@ -1,0 +1,61 @@
+# profiles.yml: how dbt connects to the shop's PostgreSQL ('dbt: SQL as code').
+#
+# It lives in the repo, next to dbt_project.yml, and holds no secret: every value comes from an
+# environment variable (a named setting of the shell), with a default where one is safe.
+# dbt 1.12 reads the git-ignored file .env of the folder you run it in (without overriding a
+# variable the shell already has), the same file that src/orbit/data/shop_db.py reads. So
+#
+#     POSTGRES_DB=orbit_copy uv run dbt build --project-dir warehouse --profiles-dir warehouse
+#
+# builds into another database, and the same command without POSTGRES_DB uses the .env value.
+#
+# Words used below:
+#     profile    a named set of connection settings ("orbit"); dbt_project.yml names it
+#     target     one entry of a profile (dev); a team often has dev, ci and prod
+#     env_var    dbt's function that reads an environment variable: env_var('NAME', 'default')
+#     schema     the schema dbt builds into: analytics, plus analytics_<name> for a folder with
+#                +schema: <name> (see dbt_project.yml). Never public or star.
+#     threads    how many models dbt may build at the same time, when none waits for another
+#
+# Three targets, one per ENVIRONMENT (a separate place where the same code runs), from
+# 'CI/CD for data'. All three use the same connection; they differ in the schema:
+#     dev    what you build by hand while you work (the default target). Its schema is
+#            analytics unless ORBIT_DBT_SCHEMA names another, for example dev: then dbt builds
+#            dev, dev_staging, dev_intermediate and dev_snapshots, and the real tables stay
+#            as they are. A team gives every person a schema of their own this way.
+#     ci     the throwaway schemas of scripts/ci.sh: ORBIT_CI_SCHEMA (such as ci_3f9a2c1_4711)
+#            and its _staging, _intermediate, _snapshots siblings, dropped after every check
+#     prod   the tables people read: analytics, built only by the release step (the Airflow
+#            DAG `warehouse`, pipelines/dags/warehouse.py) from the released code
+#     dbt build --target ci ...   picks a target; without --target dbt uses `target: dev`
+
+orbit:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('ORBIT_DB_HOST', '127.0.0.1') }}"
+      port: "{{ env_var('ORBIT_DB_PORT', '5432') | as_number }}"
+      user: "{{ env_var('POSTGRES_USER', 'orbit') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"   # no default: fail loudly without it
+      dbname: "{{ env_var('POSTGRES_DB', 'orbit') }}"
+      schema: "{{ env_var('ORBIT_DBT_SCHEMA', 'analytics') }}"
+      threads: 4
+    ci:
+      type: postgres
+      host: "{{ env_var('ORBIT_DB_HOST', '127.0.0.1') }}"
+      port: "{{ env_var('ORBIT_DB_PORT', '5432') | as_number }}"
+      user: "{{ env_var('POSTGRES_USER', 'orbit') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'orbit') }}"
+      schema: "{{ env_var('ORBIT_CI_SCHEMA', 'ci') }}"   # never analytics: see scripts/ci.sh
+      threads: 4
+    prod:
+      type: postgres
+      host: "{{ env_var('ORBIT_DB_HOST', '127.0.0.1') }}"
+      port: "{{ env_var('ORBIT_DB_PORT', '5432') | as_number }}"
+      user: "{{ env_var('POSTGRES_USER', 'orbit') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'orbit') }}"
+      schema: analytics                                 # fixed: prod is always these tables
+      threads: 4

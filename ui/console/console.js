@@ -6,7 +6,10 @@
 //   3. each form, when sent, asks the back end with a JSON request (fetch), shows a waiting
 //      line with a clock while the answer is on its way, and then draws the answer, or the
 //      error message the back end sent;
-//   4. the late-delivery tab can load real orders and fill the form with one of them.
+//   4. the late-delivery tab can load real orders and fill the form with one of them;
+//   5. the tab Numbers shows the key numbers of the semantic layer (GET /api/numbers), each
+//      with its definition and the SQL that computed it ('Define a number once: the
+//      semantic layer').
 //
 // Words used below:
 //   DOM          the page as the browser keeps it in memory: a tree of elements that a
@@ -97,7 +100,7 @@ const seconds = (ms) => `${(ms / 1000).toFixed(1)} s`;
 
 // ----------------------------------------------------------------------------- the tabs
 
-const TABS = ["handbook", "data", "delivery"];
+const TABS = ["handbook", "data", "delivery", "numbers"];
 
 function showTab(name) {
   for (const tab of TABS) {
@@ -412,3 +415,41 @@ for (const id of ["d-customer", "d-time", "d-promised", "d-items"]) {
 showTab(TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "handbook");
 loadStatus();
 setInterval(loadStatus, 30000);  // every 30 seconds: a part may have come back, or gone
+
+// ------------------------------------------------------------- tab 4: the key numbers
+
+// One row per number: its name, this month, the month before, the change; a <details> under
+// the name holds the definition in words and the SQL, so anybody can check where it came from.
+function drawNumbers(out, card, ms) {
+  const head = el("tr", {}, ["Number", "This month", "Month before", "Change"].map(
+    (name) => el("th", {scope: "col"}, name)));
+  const rows = card.numbers.map((n) => el("tr", {},
+    el("td", {}, el("details", {},
+      el("summary", {}, n.label),
+      el("p", {}, n.description),
+      el("pre", {}, el("code", {}, n.sql)))),
+    el("td", {class: "num"}, n.shown),
+    el("td", {class: "num"}, n.previous_shown),
+    el("td", {class: "num"}, n.change)));
+  out.replaceChildren(
+    el("p", {}, `This month: ${card.month[0]} to ${card.month[1]} (the end day not included);` +
+      ` the month before: ${card.previous[0]} to ${card.previous[1]}. Today is ${card.today}` +
+      ` on the shop's clock. Active customers: the 90 days up to each month's last day.`),
+    el("table", {}, el("thead", {}, head), el("tbody", {}, rows)),
+    el("p", {class: "small"}, `Definitions: ${card.source} · ${seconds(ms)}`));
+}
+
+async function loadNumbers() {
+  const button = document.getElementById("load-numbers");
+  const out = document.getElementById("out-numbers");
+  const stop = startWaiting(out, button, "Computing the key numbers");
+  const result = await callApi("/api/numbers");
+  stop();
+  if (!result.ok) {
+    showError(out, result);
+    return;
+  }
+  drawNumbers(out, result.data, result.ms);
+}
+
+document.getElementById("load-numbers").addEventListener("click", loadNumbers);

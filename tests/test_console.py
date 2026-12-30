@@ -9,6 +9,8 @@ the last test, skipped without it) no database: every part gets a stand-in.
                    with a fake model (prepared replies) and a fake safe tool (a ready table)
     late deliveries  the real prediction service with a small model trained on made-up
                    orders and a zip map of five cities
+    the numbers    the real scorecard of the semantic layer ('Define a number once: the
+                   semantic layer') with a fake database that answers every query with 2
     the front end  the page, its script and its style are served; every address the script
                    calls exists in the back end; every element it looks up exists in the page;
                    it never writes the server's text into the page as HTML
@@ -39,6 +41,7 @@ from orbit.models.delivery.features import FEATURES
 from orbit.models.delivery.registry import InUse
 from orbit.models.delivery.synthetic import synthetic_orders
 from orbit.models.delivery.train import build_pipeline
+from orbit.pipelines import semantic
 from orbit.retrieval.chunking import simple_token_spans
 from orbit.retrieval.handbook import parse_page
 from orbit.retrieval.pipeline import RagPipeline, Retriever, build_index
@@ -188,6 +191,11 @@ def fake_orders(order_ids):
     ]
 
 
+def fake_numbers() -> dict:
+    """The scorecard of the semantic layer, with a database that answers 2 to every query."""
+    return semantic.scorecard(lambda sql: [(2,)])
+
+
 @pytest.fixture
 def make_client(handbook, delivery):
     """Build a console with the stand-ins (any of them can be replaced) and open a client."""
@@ -199,6 +207,7 @@ def make_client(handbook, delivery):
             "data": data_assistant(CLEAR, f"```sql\n{MONTHLY_SQL}\n```", "Orders rose in March."),
             "delivery": delivery_service.create_app(delivery, ZIPS),
             "orders": fake_orders,
+            "numbers": fake_numbers,
         }
         client = TestClient(create_app(SETTINGS, **{**defaults, **parts}))
         client.__enter__()  # runs the lifespan, as uvicorn does at start
@@ -456,6 +465,30 @@ def test_a_database_that_fails_gives_503(make_client):
     assert reply.json()["error"] == (
         'the database failed: connection to server at "127.0.0.1" failed'
     )
+
+
+# --- tab 4: the key numbers ---------------------------------------------------------------
+
+
+def test_the_numbers_tab_shows_each_key_number_with_its_definition(make_client):
+    card = make_client().get("/api/numbers").json()
+    assert card["month"] == ["2018-08-01", "2018-09-01"]
+    assert card["previous"] == ["2018-07-01", "2018-08-01"]
+    assert card["source"] == "warehouse/models/marts/_semantic_layer.yml"
+    assert [n["metric"] for n in card["numbers"]] == list(semantic.KEY_NUMBERS)
+    rate = next(n for n in card["numbers"] if n["metric"] == "late_delivery_rate")
+    assert rate["shown"] == "200.00%" and rate["change"] == "+0.00 points"
+    assert "month of the delivery" in rate["description"]
+    assert "FROM analytics.fact_orders" in rate["sql"]
+    assert "delivered_date >= DATE '2018-08-01'" in rate["sql"]
+
+
+def test_the_numbers_tab_without_the_dbt_tables_says_how_to_build_them(make_client):
+    def not_built():
+        raise console.ServiceDown("the table analytics.fact_orders is not built: run dbt build")
+
+    reply = make_client(numbers=not_built).get("/api/numbers")
+    assert reply.status_code == 503 and "not built" in reply.json()["error"]
 
 
 # --- the failures, one by one ------------------------------------------------------------

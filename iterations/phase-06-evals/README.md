@@ -85,7 +85,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 - **New words:** eval harness, regression test, continuous integration (CI), release gate, threshold, baseline, eval cost
 - **Interview question:** How do you know that a prompt change made things better and not worse?
-- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data).
+- **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part. Named in [Tests for machine learning code](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [CI/CD for data](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md).
 - **Question bank:** [AI](../../docs/coverage/ai.md) 179 (30%), 180 (25%), 196 (10%), 201 (15%), 206 (30%), 214 (20%), 434 (15%)
 
 ### 067 · [Is the difference real?](067-is-the-difference-real.md) ★

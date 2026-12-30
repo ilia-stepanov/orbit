@@ -111,7 +111,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 167 | LRU cache | 5% | [125](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) |
 | 168 | Rotation строки | 5% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
 | 169 | Пропуски в последовательности | 5% | [139](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) |
-| 170 | Topological sort | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
+| 170 | Topological sort | 10% | [166](../../iterations/phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md) |
 | 171 | Binary search | 5% | [103](../../iterations/phase-09-measuring-models/103-drill-binary-search-without-mistakes.md) |
 | 172 | Top-K на потоке | 5% | [228](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) |
 | 173 | Token bucket | <5% | [369](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) |
@@ -120,7 +120,7 @@ Questions 146–185. In one interview loop you can expect about 4.0 of them.
 | 176 | pyarrow/Parquet, dtypes | 5% | [087](../../iterations/phase-08-python-pipelines/087-inside-a-parquet-file.md) |
 | 177 | pydantic/dataclasses для схем | 5% | [006](../../iterations/phase-00-llm-basics/006-structured-output.md) |
 | 178 | Память pandas; polars | <5% | [089](../../iterations/phase-08-python-pipelines/089-pandas-polars-and-duckdb.md) |
-| 179 | Простой DAG executor | 5% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) |
+| 179 | Простой DAG executor | 5% | [166](../../iterations/phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md) |
 | 180 | Обход дерева (наследование) | <5% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
 | 181 | Consistent hashing | <5% | [573](../../iterations/phase-46-backend-systems/README.md#573--from-our-own-store-to-redis) |
 | 182 | AI-раунд: multi-file код с ассистентом | 5% | [656](../../iterations/phase-54-coding-gym/README.md#656--with-an-assistant-fix-a-repository-you-do-not-know-) |
@@ -161,7 +161,7 @@ Questions 71–125. In one interview loop you can expect about 6.7 of them.
 | 95 | Partition/cluster key факта | 10% | [219](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) |
 | 96 | Clickstream: wide vs EAV vs JSON | 10% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
 | 97 | Schema evolution в marts | 10% | [218](../../iterations/phase-19-lakehouse/README.md#218--change-the-shape-of-a-table) |
-| 98 | Semantic/metric layer | 10% | [176](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) |
+| 98 | Semantic/metric layer | 10% | [176](../../iterations/phase-15-orchestration-dbt/176-define-a-number-once-the-semantic-layer.md) |
 | 99 | OLTP 3NF → warehouse | 10% | [129](../../iterations/phase-12-data-modeling/129-a-star-schema-for-the-shop.md) |
 | 100 | Food delivery: orders, couriers | 10% | [137](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) |
 | 101 | Point-in-time join к SCD2 | 10% | [133](../../iterations/phase-12-data-modeling/133-the-right-version-at-the-right-time.md) |
@@ -177,7 +177,7 @@ Questions 71–125. In one interview loop you can expect about 6.7 of them.
 | 111 | DV 2.0: hash keys, PIT, bridge | 5% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
 | 112 | Anchor modeling | <5% | [138](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) |
 | 113 | Data mesh: data products | 5% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
-| 114 | Слои dbt: staging/marts | 5% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
+| 114 | Слои dbt: staging/marts | 5% | [171](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) |
 | 115 | Одна модель для BI и ML | 5% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
 | 116 | CDC-поток в SCD2 | 10% | [450](../../iterations/phase-37-stream-processing-cdc/README.md#450--from-changes-to-history) |
 | 117 | Nested/repeated под columnar | 5% | [131](../../iterations/phase-12-data-modeling/131-one-big-table-or-a-star.md) |
@@ -357,46 +357,46 @@ Questions 296–335. In one interview loop you can expect about 3.2 of them.
 
 | # | Question | Chance | Iterations |
 |---|---|---|---|
-| 296 | Идемпотентные задачи на logical date | 20% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
-| 297 | Catchup vs backfill | 15% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
-| 298 | Архитектура Airflow | 15% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) |
-| 299 | Executors | 10% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) |
-| 300 | Retries, SLA, алерты | 10% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
-| 301 | XCom и ограничения | 10% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 302 | Sensors, deferrable | 5% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 303 | Cross-DAG, Datasets | 10% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 304 | Dynamic task mapping | 5% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 305 | Top-level код в DAG | 5% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) |
-| 306 | dbt: models, ref, sources | 15% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
-| 307 | dbt materializations | 15% | [172](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) |
-| 308 | dbt incremental и late data | 10% | [172](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) |
-| 309 | dbt tests, contracts | 10% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
-| 310 | dbt snapshots | 10% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
-| 311 | CI/CD для данных, slim CI | 15% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 296 | Идемпотентные задачи на logical date | 20% | [168](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) |
+| 297 | Catchup vs backfill | 15% | [168](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) |
+| 298 | Архитектура Airflow | 15% | [167](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md) |
+| 299 | Executors | 10% | [167](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md) |
+| 300 | Retries, SLA, алерты | 10% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
+| 301 | XCom и ограничения | 10% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 302 | Sensors, deferrable | 5% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 303 | Cross-DAG, Datasets | 10% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 304 | Dynamic task mapping | 5% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 305 | Top-level код в DAG | 5% | [167](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md) |
+| 306 | dbt: models, ref, sources | 15% | [171](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) |
+| 307 | dbt materializations | 15% | [172](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) |
+| 308 | dbt incremental и late data | 10% | [172](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) |
+| 309 | dbt tests, contracts | 10% | [173](../../iterations/phase-15-orchestration-dbt/173-tests-contracts-and-snapshots-in-dbt.md) |
+| 310 | dbt snapshots | 10% | [173](../../iterations/phase-15-orchestration-dbt/173-tests-contracts-and-snapshots-in-dbt.md) |
+| 311 | CI/CD для данных, slim CI | 15% | [174](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) |
 | 312 | Unit/integration/data тесты | 15% | [084](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) |
-| 313 | Airflow vs Dagster vs Prefect | 10% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) |
+| 313 | Airflow vs Dagster vs Prefect | 10% | [177](../../iterations/phase-15-orchestration-dbt/177-a-second-opinion-dagster-and-prefect.md) |
 | 314 | Секреты | 5% | [082](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) |
-| 315 | Pools, concurrency | 5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
-| 316 | Trigger rules | 5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
-| 317 | Падение в 3 ночи: runbook | 10% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
-| 318 | Деплой DAG, версии | 5% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 315 | Pools, concurrency | 5% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
+| 316 | Trigger rules | 5% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
+| 317 | Падение в 3 ночи: runbook | 10% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
+| 318 | Деплой DAG, версии | 5% | [174](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) |
 | 319 | Terraform | 5% | [579](../../iterations/phase-46-backend-systems/README.md#579--infrastructure-as-code) |
-| 320 | Write-audit-publish, blue-green | 5% | [175](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) |
-| 321 | dbt из Airflow (Cosmos) | <5% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
-| 322 | Dagster assets | <5% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) |
-| 323 | 1000+ DAG | 5% | [177](../../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) |
-| 324 | Event- vs schedule-driven | 10% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 325 | Задержки upstream | 5% | [170](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) |
-| 326 | Jinja SQL | 5% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
-| 327 | dbt macros | <5% | [171](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) |
-| 328 | dbt на 500+ моделей | 5% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
-| 329 | Code review SQL/dbt | 5% | [173](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) |
-| 330 | Откат деплоя с неверными данными | 10% | [175](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) |
-| 331 | Versioned datasets | <5% | [175](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) |
-| 332 | Data intervals, таймзоны, DST | 5% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
+| 320 | Write-audit-publish, blue-green | 5% | [175](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) |
+| 321 | dbt из Airflow (Cosmos) | <5% | [171](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) |
+| 322 | Dagster assets | <5% | [177](../../iterations/phase-15-orchestration-dbt/177-a-second-opinion-dagster-and-prefect.md) |
+| 323 | 1000+ DAG | 5% | [177](../../iterations/phase-15-orchestration-dbt/177-a-second-opinion-dagster-and-prefect.md) |
+| 324 | Event- vs schedule-driven | 10% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 325 | Задержки upstream | 5% | [170](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) |
+| 326 | Jinja SQL | 5% | [171](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) |
+| 327 | dbt macros | <5% | [171](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) |
+| 328 | dbt на 500+ моделей | 5% | [173](../../iterations/phase-15-orchestration-dbt/173-tests-contracts-and-snapshots-in-dbt.md) |
+| 329 | Code review SQL/dbt | 5% | [173](../../iterations/phase-15-orchestration-dbt/173-tests-contracts-and-snapshots-in-dbt.md) |
+| 330 | Откат деплоя с неверными данными | 10% | [175](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) |
+| 331 | Versioned datasets | <5% | [175](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) |
+| 332 | Data intervals, таймзоны, DST | 5% | [168](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) |
 | 333 | K8s для data-задач | 5% | [364](../../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) |
 | 334 | Docker для локальной разработки | 5% | [010](../../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) |
-| 335 | Мониторинг оркестратора | <5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
+| 335 | Мониторинг оркестратора | <5% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
 
 ## DE P8: Data quality, governance, security and cost
 
@@ -419,7 +419,7 @@ Questions 381–425. In one interview loop you can expect about 3.2 of them.
 | 393 | Ownership, stewardship | 5% | [321](../../iterations/phase-27-data-quality-governance/README.md#321--lineage-and-the-catalog) |
 | 394 | Сверка: counts, checksums | 10% | [317](../../iterations/phase-27-data-quality-governance/README.md#317--duplicates-and-reconciliation) |
 | 395 | Аномалии метрик | 5% | [318](../../iterations/phase-27-data-quality-governance/README.md#318--freshness-promises-and-unusual-numbers-) |
-| 396 | Data incidents, postmortem | 10% | [175](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) |
+| 396 | Data incidents, postmortem | 10% | [175](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) |
 | 397 | Quarantine плохих строк | 10% | [316](../../iterations/phase-27-data-quality-governance/README.md#316--quarantine-set-bad-rows-aside) |
 | 398 | Аудит доступа к PII | 5% | [323](../../iterations/phase-27-data-quality-governance/README.md#323--who-may-see-what) |
 | 399 | Шифрование, KMS | 5% | [322](../../iterations/phase-27-data-quality-governance/README.md#322--personal-data-find-it-and-hide-it) |
@@ -429,7 +429,7 @@ Questions 381–425. In one interview loop you can expect about 3.2 of them.
 | 403 | Spot для batch | 5% | [274](../../iterations/phase-23-spark/README.md#274--testing-and-paying-for-spark-jobs) |
 | 404 | Showback vs chargeback | <5% | [326](../../iterations/phase-27-data-quality-governance/README.md#326--the-bill-went-up-by-60-percent) |
 | 405 | Dry-run, quotas | 5% | [325](../../iterations/phase-27-data-quality-governance/README.md#325--why-is-this-query-so-expensive) |
-| 406 | Материализовать или нет | 5% | [172](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) |
+| 406 | Материализовать или нет | 5% | [172](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) |
 | 407 | KPI качества данных | 5% | [314](../../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) |
 | 408 | Circuit breaker | 5% | [314](../../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) |
 | 409 | Write-audit-publish в DQ | 5% | [314](../../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) |
@@ -459,9 +459,9 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 | 251 | Daily batch ETL из API/DB в lake | 25% | [093](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md), [676](../../iterations/phase-56-capstone/README.md#676--mock-interview-data-engineering) |
 | 252 | Clickstream 100K ev/s, доступно через 5 мин | 25% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
 | 253 | Идемпотентность pipelines | 25% | [085](../../iterations/phase-08-python-pipelines/085-idempotency-safe-to-run-twice.md) |
-| 254 | Backfill за 90 дней без дублей | 20% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
+| 254 | Backfill за 90 дней без дублей | 20% | [168](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) |
 | 255 | Batch vs streaming; Lambda vs Kappa | 20% | [454](../../iterations/phase-37-stream-processing-cdc/README.md#454--lambda-then-kappa) |
-| 256 | Late data в incremental batch | 20% | [172](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) |
+| 256 | Late data в incremental batch | 20% | [172](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) |
 | 257 | Warehouse vs lake vs lakehouse | 20% | [213](../../iterations/phase-19-lakehouse/README.md#213--rides-arrive-a-data-lake-) |
 | 258 | Real-time dashboard меньше минуты | 15% | [455](../../iterations/phase-37-stream-processing-cdc/README.md#455--answers-in-under-a-second-a-serving-store) |
 | 259 | CDC (Debezium) в warehouse | 15% | [449](../../iterations/phase-37-stream-processing-cdc/README.md#449--change-data-capture) |
@@ -482,7 +482,7 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 | 274 | Fraud detection pipeline | 5% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
 | 275 | IoT-телеметрия | 5% | [402](../../iterations/phase-33-kafka/README.md#402--review-streaming-basics-) |
 | 276 | GDPR-удаление через lake | 10% | [324](../../iterations/phase-27-data-quality-governance/README.md#324--the-right-to-be-forgotten) |
-| 277 | Мониторинг и SLA pipelines | 10% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
+| 277 | Мониторинг и SLA pipelines | 10% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
 | 278 | Поисковая индексация | <5% | [581](../../iterations/phase-46-backend-systems/README.md#581--review-search-and-autocomplete-at-scale) |
 | 279 | Обмен данными с партнёрами | <5% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
 | 280 | Данные для рекомендаций | 5% | [599](../../iterations/phase-48-data-for-ai/README.md#599--review-data-for-ai) |
@@ -498,7 +498,7 @@ Questions 251–295. In one interview loop you can expect about 4.9 of them.
 | 290 | Hot keys/partitions | 5% | [268](../../iterations/phase-23-spark/README.md#268--skew-a-few-giant-keys-) |
 | 291 | DR, replay из raw-слоя | 10% | [623](../../iterations/phase-51-platform-at-scale/README.md#623--recovering-from-disaster) |
 | 292 | Версионирование и аудит | 5% | [217](../../iterations/phase-19-lakehouse/README.md#217--time-travel-and-undo) |
-| 293 | Throttling при backfill | 5% | [168](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) |
+| 293 | Throttling при backfill | 5% | [168](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) |
 | 294 | Сервис каталога и lineage | <5% | [321](../../iterations/phase-27-data-quality-governance/README.md#321--lineage-and-the-catalog) |
 | 295 | Latency vs cost vs correctness | 15% | [631](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-) |
 
@@ -542,7 +542,7 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 |---|---|---|---|
 | 126 | Расскажите о себе | 90% | [009](../../iterations/phase-00-llm-basics/009-review-talking-to-a-model.md) |
 | 127 | Самый сложный проект (deep dive) | 70% | [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
-| 128 | Инцидент в production | 50% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
+| 128 | Инцидент в production | 50% | [178](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) |
 | 129 | Конфликт | 40% | [165](../../iterations/phase-14-agents/165-review-agents.md) |
 | 130 | Почему мы | 50% | [019](../../iterations/phase-01-sql-basics/019-review-sql-basics.md) |
 | 131 | Провал и выводы | 35% | [199](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) |
@@ -568,8 +568,8 @@ Questions 126–145, 241–250, 466–475. In one interview loop you can expect 
 | 246 | Изменили мнение из-за данных | 10% | [456](../../iterations/phase-37-stream-processing-cdc/README.md#456--review-streaming-design) |
 | 247 | Bias for action | 10% | [599](../../iterations/phase-48-data-for-ai/README.md#599--review-data-for-ai) |
 | 248 | Доверие новой команды | 10% | [599](../../iterations/phase-48-data-for-ai/README.md#599--review-data-for-ai) |
-| 249 | On-call | 5% | [169](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) |
-| 250 | Спор об определении метрики | 15% | [176](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) |
+| 249 | On-call | 5% | [169](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) |
+| 250 | Спор об определении метрики | 15% | [176](../../iterations/phase-15-orchestration-dbt/176-define-a-number-once-the-semantic-layer.md) |
 | 466 | Стратегия для нескольких команд | 15% | [626](../../iterations/phase-51-platform-at-scale/README.md#626--a-platform-for-many-teams) |
 | 467 | Крупная миграция: риски, rollback | 20% | [629](../../iterations/phase-51-platform-at-scale/README.md#629--a-migration-plan-with-a-way-back-) |
 | 468 | Build vs buy | 15% | [638](../../iterations/phase-52-scale/README.md#638--build-or-buy-) |

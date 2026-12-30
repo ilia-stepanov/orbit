@@ -1,0 +1,44 @@
+# A snapshot: dbt keeps the HISTORY of each person's address for us ('Tests, contracts and
+# snapshots in dbt'). Every run (`dbt snapshot`, or `dbt build`, which includes it) compares
+# today's rows of the relation below with the table it keeps, and
+#   - a new person gets a row;
+#   - a person whose zip code, city or state changed gets a NEW row, and the old row is closed;
+#   - a person whose address did not change is left alone.
+# This is a slowly changing dimension of type 2, the same idea as src/orbit/star/scd.py, kept
+# by dbt in the table analytics_snapshots.customer_addresses_snapshot.
+#
+# A snapshot is never rebuilt from zero: the history exists only in this table (a full refresh
+# leaves it alone). Dropping its schema loses it for good.
+#
+# Words used below:
+#     relation       what the snapshot copies: our ephemeral model of the latest addresses
+#     unique_key     the column that names one thing whose history we keep: the person
+#     strategy       how dbt sees that a row changed. check: compare the columns of
+#                    check_cols with the stored current row. (timestamp: trust a column
+#                    updated_at that the source changes on every edit; our rows have none
+#                    that moves only when the address moves.)
+#     updated_at     with check, the column that gives the moment of a change: the new row's
+#                    dbt_valid_from and the old row's dbt_valid_to. Without it dbt would write
+#                    the moment the snapshot ran.
+#     dbt_valid_to_current  what the current row has in dbt_valid_to: 9999-12-31, the "open
+#                    end" of scd.py, instead of dbt's default NULL
+#     hard_deletes   what to do when a person disappears from the relation: ignore (keep the
+#                    row open). People do not disappear from the shop's orders.
+snapshots:
+  - name: customer_addresses_snapshot
+    description: >
+      Every address a person has had, one row per version, kept by dbt's check strategy on
+      zip code, city and state. dbt_valid_from / dbt_valid_to: the moments the version was
+      true (the newest is open, until 9999-12-31).
+    relation: ref('int_customer_addresses_as_of')
+    config:
+      # The schema: analytics_snapshots, a schema of its own. The variable snapshot_schema
+      # lets the replay of orbit.pipelines.warehouse write into analytics_replay instead, so
+      # that a replay never touches the real history.
+      schema: "{{ var('snapshot_schema', 'snapshots') }}"
+      unique_key: customer_unique_id
+      strategy: check
+      check_cols: [zip_code_prefix, city, state]   # the tracked columns, scd.TRACKED
+      updated_at: address_since
+      dbt_valid_to_current: "'9999-12-31'::timestamp"
+      hard_deletes: ignore

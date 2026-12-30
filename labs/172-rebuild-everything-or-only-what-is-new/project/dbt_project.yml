@@ -1,0 +1,40 @@
+# dbt_project.yml of the lab 'Rebuild everything or only what is new?'.
+#
+# A small dbt project of its own, next to the product's warehouse/, so that the experiments
+# never change the product's models. It reuses the product's connection settings
+# (warehouse/profiles.yml, profile orbit), so run it from the project folder (~/orbit) with
+#
+#     uv run dbt run --project-dir labs/172-rebuild-everything-or-only-what-is-new/project \
+#         --profiles-dir warehouse
+#
+# The lab's script incremental_lab.py starts every run for you; you never need to type it.
+#
+# What it builds: everything goes into the schema analytics_lab172 (the target schema analytics
+# of profiles.yml, plus "_lab172", by dbt's default rule). It reads the table lab172.events_landed,
+# which the script fills night by night. Undo everything:
+#
+#     docker exec -it orbit-postgres psql -U orbit -d orbit -c "DROP SCHEMA lab172, analytics_lab172 CASCADE;"
+#
+# Words used below:
+#     model          one .sql file with one SELECT; dbt turns it into a view or a table
+#     materialized   what dbt makes of a model: view, table, incremental or ephemeral
+#     tag            a label on a group of models, used to select them: --select tag:nightly
+
+name: orbit_lab172
+version: "1.0.0"
+profile: orbit              # the product's profile in warehouse/profiles.yml
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets: ["target"]
+
+flags:
+  send_anonymous_usage_stats: false   # nothing leaves the server
+
+models:
+  orbit_lab172:
+    +schema: lab172             # -> schema analytics_lab172
+    nightly:                    # the models that the simulated nights run again and again
+      +tags: ["nightly"]
+    materializations:           # view, table and ephemeral side by side, built once
+      +tags: ["materializations"]

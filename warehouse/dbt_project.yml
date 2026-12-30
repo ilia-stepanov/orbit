@@ -1,0 +1,60 @@
+# dbt_project.yml: the settings of Orbit's dbt project ('dbt: SQL as code').
+#
+# dbt (data build tool) reads every .sql file under models/, works out from ref() and source()
+# which table is built from which, and builds them in that order inside PostgreSQL.
+#
+# How to run it, from the project folder (~/orbit), with the database running:
+#
+#     uv run dbt build --project-dir warehouse --profiles-dir warehouse
+#
+# --project-dir says where this file is; --profiles-dir says where profiles.yml is (the file
+# that says which database to connect to). dbt reads the password from the git-ignored .env
+# of the folder you run it in. `dbt build` also runs the tests and the snapshot ('Tests,
+# contracts and snapshots in dbt'). Undo everything this project builds (the last two schemas
+# exist only after a snapshot, and after a run with --store-failures):
+#
+#     docker exec -it orbit-postgres psql -U orbit -d orbit -c "DROP SCHEMA IF EXISTS analytics, analytics_intermediate, analytics_staging, analytics_snapshots, analytics_dbt_test__audit CASCADE;"
+#
+# Careful with analytics_snapshots: it holds the only copy of the history the snapshot kept.
+#
+# Words used below:
+#     model           one .sql file that holds one SELECT; dbt turns it into a view or a table
+#                     with the same name as the file
+#     materialized    what dbt makes of a model in the database: view (a saved query that runs
+#                     again each time it is read) or table (the rows stored once). Which to
+#                     choose, and the other kinds, is the page 'Rebuild everything or only what
+#                     is new?'
+#     schema          a named folder of tables inside one database (public, star, analytics)
+#     data test       a query that looks for bad rows; it passes when it finds none. Generic
+#                     tests (unique, not_null, relationships, accepted_values) are named in the
+#                     .yml files next to the models; singular tests are .sql files in tests/
+#     snapshot        a table in which dbt keeps the history of rows that change (snapshots/)
+
+name: orbit_warehouse       # the project's name; macros and settings below hang under it
+version: "1.0.0"
+profile: orbit              # which entry of profiles.yml to connect with
+
+model-paths: ["models"]     # where the models are
+macro-paths: ["macros"]     # where the macros (small functions that write SQL) are
+test-paths: ["tests"]       # where the singular tests are (the reconciliation with the shop)
+snapshot-paths: ["snapshots"]  # where the snapshots are
+clean-targets: ["target"]   # what `dbt clean` deletes: the compiled SQL and the run results
+
+# dbt sends anonymous usage events to dbt Labs by default, and keeps an id for them in a file
+# .user.yml next to profiles.yml. We switch that off: nothing leaves the server.
+flags:
+  send_anonymous_usage_stats: false
+
+# Settings for whole folders of models. A "+" in front of a key means "for every model in
+# this folder and below". The target schema of profiles.yml is analytics; a model with
+# +schema: staging is built in analytics_staging (dbt joins the two names with "_").
+models:
+  orbit_warehouse:
+    staging:                  # one model per table of the shop: rename, pick columns
+      +schema: staging        # -> schema analytics_staging
+      +materialized: view
+    intermediate:             # in-between steps that several marts share
+      +schema: intermediate   # -> schema analytics_intermediate
+      +materialized: view
+    marts:                    # the finished star: what reports and people read
+      +materialized: table    # -> schema analytics (no +schema: the target schema itself)

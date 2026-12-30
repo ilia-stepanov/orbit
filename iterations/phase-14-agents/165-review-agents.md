@@ -677,7 +677,7 @@ Your answer must be your own story, from [`interview/stories/disagreement-with-a
 - **The honest part:** our data agent ignored a planted instruction in every run, but that is one model, one note and one prompt; the design does not rely on the model refusing. The message is logged and flagged, and the count of flagged e-mails is on the dashboard.
 
 <!-- nav:start -->
-**Previous:** [164 · See what the agent did: tracing](164-see-what-the-agent-did-tracing.md) · **Next:** *A scheduler from scratch* (planned) · [Phase 14: From chat to agent](README.md) · [Roadmap](../../ROADMAP.md)
+**Previous:** [164 · See what the agent did: tracing](164-see-what-the-agent-did-tracing.md) · **Next:** [166 · A scheduler from scratch](../phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md) · [Phase 14: From chat to agent](README.md) · [Roadmap](../../ROADMAP.md)
 
 **Next milestone:** *Your first A/B test decides which model is better.* (The first A/B test, in 46 iterations)
 <!-- nav:end -->

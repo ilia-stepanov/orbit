@@ -893,17 +893,28 @@ SCHEMA_LAYER_VARIANTS = {
 _CONTEXT_TEXTS: dict = {}  # (id of the Context, layers) -> schema text, built once per run
 
 
-def schema_layers_text(ctx: Context, layers: tuple) -> str:
+def schema_layers_text(ctx: Context, layers: tuple, numbers: str = "dictionary") -> str:
     """The schema text of some layers, built once per exam run (the samples are read through
-    the exam's cached safe tool, so a rerun reads them from the result cache)."""
-    key = (id(ctx), layers)
+    the exam's cached safe tool, so a rerun reads them from the result cache).
+
+    numbers: where the definitions of the key numbers come from, "dictionary" (as written
+    before 'Define a number once: the semantic layer': every variant made before that page
+    keeps its prompt, word for word) or "semantic" (the semantic layer)."""
+    key = (id(ctx), layers, numbers)
     if key not in _CONTEXT_TEXTS:
         from orbit.text_to_sql import schema_context as sc
 
         samples = None
         if "samples" in layers:
             samples = sc.read_samples(ctx.schema, runner=ctx.runner, conn=ctx.conn)
-        _CONTEXT_TEXTS[key] = sc.build_context(ctx.schema, sc.load_dictionary(), layers, samples)
+        # The old variants call load_dictionary() exactly as before (its default is
+        # "dictionary"); only the new ones name the semantic layer.
+        dictionary = (
+            sc.load_dictionary()
+            if numbers == "dictionary"
+            else (sc.load_dictionary(numbers=numbers))
+        )
+        _CONTEXT_TEXTS[key] = sc.build_context(ctx.schema, dictionary, layers, samples)
     return _CONTEXT_TEXTS[key]
 
 
@@ -997,9 +1008,10 @@ FIX_VARIANTS = {
 }
 
 
-def _fix_variant(hints: bool, rules: bool, tries: int = 3) -> Callable:
+def _fix_variant(hints: bool, rules: bool, tries: int = 3, numbers: str = "dictionary") -> Callable:
     """The function of one fix variant: shots-embed-3, plus repair hints and/or rules, with
-    `tries` tries in all."""
+    `tries` tries in all; numbers says where the definitions of the key numbers come from
+    (see schema_layers_text)."""
 
     def answer(ctx: Context, question: str):
         from orbit.text_to_sql import examples as ex
@@ -1007,7 +1019,7 @@ def _fix_variant(hints: bool, rules: bool, tries: int = 3) -> Callable:
         from orbit.text_to_sql.generate import ask
         from orbit.text_to_sql.schema_context import DEFAULT_LAYERS
 
-        context = schema_layers_text(ctx, DEFAULT_LAYERS)
+        context = schema_layers_text(ctx, DEFAULT_LAYERS, numbers)
         if rules:
             context = context + "\n\n" + repair.POSTGRES_RULES
         chosen = ex.select(question, ex.pool_from(ctx.examples), "meaning", 3, index=ctx.index)
@@ -1029,6 +1041,49 @@ for _name, (_hints, _rules, _tries) in FIX_VARIANTS.items():
     _about += " + PostgreSQL rules in the prompt" if _rules else ""
     _about += f", {_tries} tries" if _tries != 3 else ""
     variant(_name, _about)(_fix_variant(_hints, _rules, _tries))
+
+
+# 'Define a number once: the semantic layer': the product (shots-embed-3-hints) with the
+# definitions of the key numbers read from the semantic layer
+# (warehouse/models/marts/_semantic_layer.yml) instead of the data dictionary's own words.
+variant(
+    "shots-embed-3-hints-semantic",
+    "shots-embed-3-hints with the definitions of numbers from the semantic layer",
+)(_fix_variant(True, False, 3, numbers="semantic"))
+
+
+@variant(
+    "shots-embed-3-hints-semantic-table",
+    "shots-embed-3-hints-semantic + the semantic layer's table fact_orders, added in front of "
+    "the query by code, and how each metric is counted on it",
+)
+def _semantic_table(ctx: Context, question: str):
+    """The model may read fact_orders (one row per order) as if it were a table: code puts the
+    dbt models that make it in front of the query as named steps (semantic.with_shop_tables),
+    so the query still reads only the shop's tables in public."""
+    from orbit.pipelines import semantic
+    from orbit.text_to_sql import examples as ex
+    from orbit.text_to_sql import repair
+    from orbit.text_to_sql.generate import ask
+    from orbit.text_to_sql.schema_context import DEFAULT_LAYERS
+
+    context = schema_layers_text(ctx, DEFAULT_LAYERS, "semantic")
+    context = context + "\n\n" + semantic.table_block()
+    steps = semantic.shop_steps()
+
+    def runner(sql: str, timeout_s: float = EXAM_TIMEOUT_S, limit: int = EXAM_LIMIT, conn=None):
+        return ctx.runner(semantic.with_shop_tables(sql, steps), timeout_s, limit, conn)
+
+    chosen = ex.select(question, ex.pool_from(ctx.examples), "meaning", 3, index=ctx.index)
+    settings = {**ctx.ask_settings(), "runner": runner}
+    return ask(
+        question,
+        ctx.client,
+        context=context,
+        examples=ex.pairs(chosen),
+        repair_hints=repair.hinter(ctx.schema),
+        **settings,
+    )
 
 
 class PromptRecorder:

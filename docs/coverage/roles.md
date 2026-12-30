@@ -85,10 +85,10 @@ These 40 iterations carry 52% of the questions you can expect as a data engineer
 | 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) | Drill | 12 · Tables built for questions | 0.75 |
 | 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) | Scratch | 12 · Tables built for questions | 0.56 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) | Review | 12 · Tables built for questions | 0.80 |
-| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) | Build | 15 · Pipelines on a schedule | 0.65 |
-| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) | Build | 15 · Pipelines on a schedule | 0.48 |
-| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) | Lab | 15 · Pipelines on a schedule | 0.50 |
-| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.50 |
+| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) | Build | 15 · Pipelines on a schedule | 0.65 |
+| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) | Build | 15 · Pipelines on a schedule | 0.48 |
+| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) | Lab | 15 · Pipelines on a schedule | 0.50 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) | Review | 15 · Pipelines on a schedule | 0.50 |
 | 219 | [Partitioning and clustering](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) | Lab | 19 · The lakehouse | 0.50 |
 | 264 | [Spark basics: lazy tables](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) | Build | 23 · Big data: Spark | 0.56 |
 | 265 | [Jobs, stages and tasks: the Spark UI](../../iterations/phase-23-spark/README.md#265--jobs-stages-and-tasks-the-spark-ui-) | Lab | 23 · Big data: Spark | 0.65 |
@@ -294,7 +294,7 @@ These 40 iterations carry 32% of the questions you can expect as a machine learn
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) | Drill | 12 · Tables built for questions | 0.29 |
 | 146 | [Gradient boosting for any loss](../../iterations/phase-13-trees-and-boosting/146-gradient-boosting-for-any-loss.md) | Scratch | 13 · Trees, forests and boosting | 0.30 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) | Review | 14 · From chat to agent | 0.40 |
-| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) | Review | 15 · Pipelines on a schedule | 0.40 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) | Review | 15 · Pipelines on a schedule | 0.40 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) | Drill | 17 · Better search | 0.29 |
 | 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) | Review | 21 · The agent platform | 0.30 |
 | 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) | Review | 23 · Big data: Spark | 0.55 |

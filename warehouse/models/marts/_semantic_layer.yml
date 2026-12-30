@@ -1,0 +1,223 @@
+# The semantic layer: the ONE definition of each of Orbit's key numbers
+# ('Define a number once: the semantic layer').
+#
+# Until now each number was worked out again wherever it was needed: in a report, in a
+# notebook, in the SQL the assistant wrote for every question. Two people could mean two
+# things by "active customers" and both get a number that looked right. Here every key number
+# is written once, next to the table it is counted from, and everything else asks for it by
+# name: the console's tab Numbers, the SQL assistant (its definitions of numbers are read
+# from this file), and anybody who runs
+#
+#     uv run python -m orbit.pipelines.semantic list
+#     uv run python -m orbit.pipelines.semantic value late_delivery_rate --by month --from 2018-07-01 --to 2018-09-01
+#
+# The file uses dbt's own format for a semantic layer (the spec of dbt 1.12): `dbt parse`
+# checks it, and MetricFlow (dbt's engine for metrics) can answer from it. Orbit's small
+# compiler, src/orbit/pipelines/semantic.py, reads the same file and writes the SQL.
+#
+# Words used below:
+#     semantic model  a dbt model (a table) described for metrics: what one row is, which
+#                     columns name a thing (entities), which describe it (dimensions)
+#     entity          a column that names a thing: the primary entity names the row itself
+#                     (order), a foreign entity names another thing (customer)
+#     dimension       a column you can group or filter by: categorical (a status, a state) or
+#                     time (a day, with its granularity, the finest unit it holds)
+#     agg_time_dimension  the day a metric is counted on, unless the metric says another
+#     measure         a column with an aggregation: sum of item_revenue, count of order_id
+#                     (since dbt 1.12 written as a SIMPLE metric: agg + expr)
+#     metric          a named number: simple (one aggregation, maybe with a filter), ratio
+#                     (one metric divided by another), cumulative (a metric over a moving
+#                     window of days)
+#     filter          a condition in dbt's template form: {{ Dimension('order__order_status') }}
+#                     means the column order_status of the model whose primary entity is order
+#     label           the name people read; description: the rule in plain words, which the
+#                     assistant reads too, so it names the shop's own tables and columns
+version: 2
+
+models:
+  - name: fact_orders
+    description: >
+      One row per order (99,441): who placed it, its status, the days it was placed,
+      delivered and promised, whether it was delivered and whether late, and the money of
+      its items. The table the key numbers are counted from.
+    config:
+      contract:
+        enforced: true
+    semantic_model:
+      enabled: true
+    agg_time_dimension: purchase_date   # a metric is counted on the day of the purchase ...
+    columns:
+      - name: order_id
+        data_type: text
+        constraints: [{type: primary_key}]
+        entity: {type: primary, name: order}
+      - name: customer_unique_id
+        description: the person (customers.customer_unique_id), the same for all their orders
+        data_type: text
+        constraints: [{type: not_null}]
+        entity: {type: foreign, name: customer}
+      - name: order_status
+        data_type: text
+        constraints: [{type: not_null}]
+        dimension: {type: categorical}
+      - name: customer_state
+        description: the state of the address written on the order
+        data_type: text
+        constraints: [{type: not_null}]
+        dimension: {type: categorical}
+      - name: purchased_at
+        data_type: timestamp
+        constraints: [{type: not_null}]
+      - name: purchase_date
+        description: the day the order was placed (orders.order_purchase_timestamp::date)
+        data_type: date
+        constraints: [{type: not_null}]
+        granularity: day
+        dimension: {type: time}
+      - name: delivered_date
+        description: the day the customer received it (NULL when not delivered)
+        data_type: date
+        granularity: day
+        dimension: {type: time}
+      - name: estimated_delivery_date
+        data_type: date
+        constraints: [{type: not_null}]
+      - name: is_delivered
+        description: order_status = 'delivered' and a delivery date is filled in
+        data_type: boolean
+        constraints: [{type: not_null}]
+        dimension: {type: categorical}
+      - name: is_late
+        description: delivered on a later DAY than promised (dates compared, not times)
+        data_type: boolean
+        constraints: [{type: not_null}]
+        dimension: {type: categorical}
+      - name: items
+        data_type: integer
+        constraints: [{type: not_null}]
+      - name: item_revenue
+        description: the sum of the prices of the order's items, without freight (0 for none)
+        data_type: numeric(12, 2)
+        constraints: [{type: not_null}]
+      - name: freight
+        data_type: numeric(12, 2)
+        constraints: [{type: not_null}]
+
+    # The simple metrics: one aggregation of one column of fact_orders, maybe with a filter.
+    metrics:
+      - name: orders
+        label: Orders
+        description: >
+          Orders placed in the period: count the orders (orders.order_id) of every status,
+          dated by the day of the purchase (orders.order_purchase_timestamp::date).
+        type: simple
+        agg: count
+        expr: order_id
+
+      - name: revenue
+        label: Revenue
+        description: >
+          Revenue is the sum of order_items.price of the orders placed in the period: without
+          freight_value, with orders of every status, dated by
+          orders.order_purchase_timestamp. It is never order_payments.payment_value (what
+          customers paid, freight included).
+        type: simple
+        agg: sum
+        expr: item_revenue
+
+      - name: gmv
+        label: GMV
+        description: >
+          GMV (gross merchandise value) is the sum of order_items.price of the orders placed
+          in the period that were NOT canceled (orders.order_status <> 'canceled'), without
+          freight_value, dated by the purchase.
+        type: simple
+        agg: sum
+        expr: item_revenue
+        filter: "{{ Dimension('order__order_status') }} <> 'canceled'"
+
+      - name: orders_not_canceled
+        label: Orders not canceled
+        description: >
+          Orders placed in the period whose orders.order_status is not 'canceled', dated by
+          the purchase.
+        type: simple
+        agg: count
+        expr: order_id
+        filter: "{{ Dimension('order__order_status') }} <> 'canceled'"
+
+      - name: customers
+        label: Customers
+        description: >
+          The people who placed an order in the period: count(DISTINCT
+          customers.customer_unique_id), orders of every status, dated by the purchase.
+          Never count customers.customer_id, which is new for every order.
+        type: simple
+        agg: count_distinct
+        expr: customer_unique_id
+
+      - name: customers_not_canceled
+        label: Customers with an order not canceled
+        description: >
+          The people (customers.customer_unique_id) with at least one order placed in the
+          period that was not canceled.
+        type: simple
+        agg: count_distinct
+        expr: customer_unique_id
+        filter: "{{ Dimension('order__order_status') }} <> 'canceled'"
+
+      - name: delivered_orders
+        label: Delivered orders
+        description: >
+          Orders DELIVERED in the period: orders.order_status = 'delivered' with an
+          order_delivered_customer_date, dated by the day of the delivery
+          (order_delivered_customer_date::date), not by the purchase.
+        type: simple
+        agg: count
+        expr: order_id
+        agg_time_dimension: delivered_date   # ... except the delivery numbers
+        filter: "{{ Dimension('order__is_delivered') }}"
+
+      - name: late_deliveries
+        label: Late deliveries
+        description: >
+          Delivered orders that arrived on a later DAY than promised:
+          order_delivered_customer_date::date > order_estimated_delivery_date::date, counted
+          among the orders delivered in the period (dated by the day of the delivery).
+        type: simple
+        agg: count
+        expr: order_id
+        agg_time_dimension: delivered_date
+        filter: "{{ Dimension('order__is_late') }}"
+
+# The metrics made of other metrics. They live at the top level of the file.
+metrics:
+  - name: late_delivery_rate
+    label: Late delivery rate
+    description: >
+      The late delivery rate of a period = late deliveries / delivered orders, both counted
+      among the orders DELIVERED in that period: dated by order_delivered_customer_date::date,
+      the month of the delivery, not of the purchase (decision 0006).
+    type: ratio
+    numerator: late_deliveries
+    denominator: delivered_orders
+
+  - name: average_order_value
+    label: Average order value
+    description: >
+      Average order value = GMV / the number of orders placed in the period that were not
+      canceled (both dated by the purchase).
+    type: ratio
+    numerator: gmv
+    denominator: orders_not_canceled
+
+  - name: active_customers
+    label: Active customers
+    description: >
+      The active customers on a day: the people (customers.customer_unique_id) with at least
+      one order that was not canceled in the 90 days that end with that day (the day and the
+      89 days before it), by the day of the purchase. Today's number (on 2018-09-01) counts
+      the 90 days up to 2018-08-31.
+    type: cumulative
+    input_metric: customers_not_canceled
+    window: 90 days

@@ -69,6 +69,7 @@ table { border-collapse: collapse; margin-top: 0.6rem; font-size: 0.9rem; }
 caption { text-align: left; color: #555; padding-bottom: 0.3rem; }
 th, td { border: 1px solid #ccc; padding: 0.25rem 0.5rem; text-align: left; }
 th { background: #f4f4f4; }
+td.num { text-align: right; white-space: nowrap; }   /* the tab Numbers: numbers line up */
 
 /* Bar charts: one row per point, a label, a track and a bar whose width is its value. */
 .chart { margin: 0.8rem 0; }

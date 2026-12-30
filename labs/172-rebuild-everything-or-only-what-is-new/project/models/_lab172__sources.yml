@@ -1,0 +1,21 @@
+# The one source of the lab: the visit events that have ARRIVED so far.
+#
+# incremental_lab.py copies the events of orbit.data.visits (the table public.events) into
+# lab172.events_all, gives every event the moment it reaches the warehouse (loaded_at), and
+# every simulated night moves the events of that night into lab172.events_landed. Most events
+# arrive the night after they happen; some arrive one, two or five nights late, and a few are
+# sent a second time. dbt reads only events_landed.
+version: 2
+
+sources:
+  - name: lab172
+    schema: lab172
+    tables:
+      - name: events_landed
+        description: >
+          The visit events that have arrived so far, one row per arrival (an event sent twice
+          has two rows). loaded_at is the night it arrived; event_time is when it happened.
+        config:
+          # event_time: the column that says WHEN a row happened. A microbatch model (see
+          # events_microbatch.sql) uses it to read only the days of the batch it builds.
+          event_time: event_time

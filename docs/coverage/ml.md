@@ -27,7 +27,7 @@ Questions 1–70. In one interview loop you can expect about 7.0 of them.
 | 15 | Lowest Common Ancestor (в т.ч. с parent) | 10% | [153](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) |
 | 16 | Diameter of Binary Tree | 7% | [143](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) |
 | 17 | Serialize/Deserialize Binary Tree | 6% | [153](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) |
-| 18 | Course Schedule (topological sort) | 10% | [166](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch), [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
+| 18 | Course Schedule (topological sort) | 10% | [166](../../iterations/phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md), [256](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies) |
 | 19 | Word Ladder | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
 | 20 | Clone Graph / Copy List with Random Pointer | 6% | [341](../../iterations/phase-28-vision-sequences-embeddings/README.md#341--drill-copies-ladders-and-shortest-paths-) |
 | 21 | Shortest Path in Binary Matrix | 6% | [333](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) |
@@ -486,9 +486,9 @@ Questions 396–430. In one interview loop you can expect about 3.4 of them.
 | 404 | Shadow, canary, blue-green | 15% | [361](../../iterations/phase-30-serving-and-releases/README.md#361--canary-and-blue-green), [422](../../iterations/phase-35-online-evals/README.md#422--shadow-canary-and-safe-rollout) |
 | 405 | Registry, версионирование, воспроизводимость | 10% | [119](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) |
 | 406 | Feature store: offline/online, point-in-time | 12% | [583](../../iterations/phase-47-feature-platform/README.md#583--features-as-they-were-then) |
-| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 407 | CI/CD и тесты для ML-кода и данных | 10% | [117](../../iterations/phase-11-ship-the-first-model/117-tests-for-machine-learning-code.md), [174](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) |
 | 408 | Частота и триггеры переобучения | 12% | [604](../../iterations/phase-49-monitoring-and-retraining/README.md#604--when-to-train-again) |
-| 409 | Оркестрация (Airflow/Kubeflow) | 6% | [167](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag), [588](../../iterations/phase-47-feature-platform/README.md#588--scheduling-the-pipelines) |
+| 409 | Оркестрация (Airflow/Kubeflow) | 6% | [167](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md), [588](../../iterations/phase-47-feature-platform/README.md#588--scheduling-the-pipelines) |
 | 410 | Kubernetes и шедулинг GPU | 6% (Ozon 15%) | [364](../../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) |
 | 411 | Снижение латентности serving | 12% | [355](../../iterations/phase-30-serving-and-releases/README.md#355--where-do-the-milliseconds-go) |
 | 412 | Низкая утилизация GPU, узкое место в dataloader | 8% | [307](../../iterations/phase-26-gpus-and-training-runs/README.md#307--the-card-is-idle-feeding-data) |
@@ -573,7 +573,7 @@ Questions 471–500. In one interview loop you can expect about 6.8 of them.
 |---|---|---|---|
 | 471 | Ваш самый значимый ML-проект (deep dive) | 75% | [027](../../iterations/phase-02-first-model/027-review-the-whole-loop-small.md), [037](../../iterations/phase-03-rag-basics/037-review-rag-basics.md), [675](../../iterations/phase-56-capstone/README.md#675--the-project-deep-dive) |
 | 472 | Самый сложный технический trade-off | 40% | [631](../../iterations/phase-51-platform-at-scale/README.md#631--fast-cheap-or-correct-), [662](../../iterations/phase-55-stories/README.md#662--hard-choices) |
-| 473 | Провал / инцидент в проде | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-), [366](../../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) |
+| 473 | Провал / инцидент в проде | 40% | [178](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md), [366](../../iterations/phase-30-serving-and-releases/README.md#366--review-serving-and-releases) |
 | 474 | Конфликт с коллегой/стейкхолдером | 40% | [165](../../iterations/phase-14-agents/165-review-agents.md), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 475 | Не согласились с решением (disagree & commit) | 30% | [250](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-), [663](../../iterations/phase-55-stories/README.md#663--people) |
 | 476 | Влияние без полномочий на несколько команд | 25% (staff 50%) | [224](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-), [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |

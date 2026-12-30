@@ -16,7 +16,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 
 ## Iterations
 
-### 166 · A scheduler from scratch
+### 166 · [A scheduler from scratch](166-a-scheduler-from-scratch.md)
 
 `Scratch` · Write a small program that takes a list of tasks and their dependencies, works out a valid order, and runs them. The picture of tasks and arrows is called a DAG, and every scheduling tool is built around it.
 
@@ -25,7 +25,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It is a step in the evolution log: the product goes through it. Named in [Drill: the order of dependencies](../../iterations/phase-22-backprop-and-autograd/README.md#256--drill-the-order-of-dependencies).
 - **Question bank:** [DE](../../docs/coverage/de.md) 170 (10%), 179 (5%) · [ML](../../docs/coverage/ml.md) 18 (10%)
 
-### 167 · Airflow: the first DAG
+### 167 · [Airflow: the first DAG](167-airflow-the-first-dag.md)
 
 `Evolve` · Replace cron and your own scheduler with Airflow. Move the nightly pipeline into it and look inside: one part decides what should run, another part runs it, and a database remembers what happened.
 
@@ -35,7 +35,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 298 (15%), 299 (10%), 305 (5%) · [ML](../../docs/coverage/ml.md) 409 (6%)
 
-### 168 · Run for a date: backfill and catchup ★
+### 168 · [Run for a date: backfill and catchup](168-run-for-a-date-backfill-and-catchup.md) ★
 
 `Build` · A run of a pipeline belongs to a day of data, not to the moment it happens to start. Use this to reload the last ninety days without creating duplicates and without overloading the source.
 
@@ -44,7 +44,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 254 (20%), 293 (5%), 296 (20%), 297 (15%), 332 (5%)
 
-### 169 · Retries, alerts and limits ★
+### 169 · [Retries, alerts and limits](169-retries-alerts-and-limits.md) ★
 
 `Build` · Make failures boring. A task tries again by itself, a person is told only when it gives up, slow runs are noticed, and a heavy job cannot take every worker at once. Write the page of instructions for whoever is woken at three in the morning.
 
@@ -53,7 +53,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 249 (5%), 277 (10%), 300 (10%), 315 (5%), 316 (5%), 317 (10%), 335 (<5%)
 
-### 170 · Passing data and waiting for events ★
+### 170 · [Passing data and waiting for events](170-passing-data-and-waiting-for-events.md) ★
 
 `Build` · Tasks sometimes need to hand a small value to the next task, or wait for a file that arrives at an unknown time. Do both properly, and let one pipeline start another when its table is ready.
 
@@ -62,7 +62,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 301 (10%), 302 (5%), 303 (10%), 304 (5%), 324 (10%), 325 (5%)
 
-### 171 · dbt: SQL as code
+### 171 · [dbt: SQL as code](171-dbt-sql-as-code.md)
 
 `Evolve` · Move the SQL that builds the shop's tables out of Python strings and into dbt. Each table becomes one file, tables refer to each other by name, and dbt works out the order to build them in.
 
@@ -72,7 +72,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 114 (5%), 306 (15%), 321 (<5%), 326 (5%), 327 (<5%)
 
-### 172 · Rebuild everything or only what is new? ★
+### 172 · [Rebuild everything or only what is new?](172-rebuild-everything-or-only-what-is-new.md) ★
 
 `Lab` · Rebuilding a large table from zero every night is simple and slow. Adding only the new rows is fast and easy to get wrong, especially when yesterday's data arrives today. Build both and measure.
 
@@ -81,7 +81,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 256 (20%), DE 307 (15%), DE 308 (10%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 256 (20%), 307 (15%), 308 (10%), 406 (5%)
 
-### 173 · Tests, contracts and snapshots in dbt
+### 173 · [Tests, contracts and snapshots in dbt](173-tests-contracts-and-snapshots-in-dbt.md)
 
 `Build` · Add checks that run with every build: this column is never empty, that one never repeats, every order belongs to a known customer. Fix the shape of a table with a contract, and let dbt keep history for you.
 
@@ -90,7 +90,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** high. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 309 (10%), 310 (10%), 328 (5%), 329 (5%)
 
-### 174 · CI/CD for data
+### 174 · [CI/CD for data](174-ci-cd-for-data.md)
 
 `Build` · So far one script checks a change before it is accepted (it began in 'The eval harness and the gate'). Now give data the full routine of a software team: every change to a pipeline or a model is proposed on a separate branch, checked automatically, reviewed, and only then released. Build only the tables that the change touches, in a throwaway copy.
 
@@ -99,7 +99,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It builds a part of the product, and later iterations use that part.
 - **Question bank:** [DE](../../docs/coverage/de.md) 311 (15%), 318 (5%) · [AI](../../docs/coverage/ai.md) 447 (8%) · [ML](../../docs/coverage/ml.md) 407 (10%)
 
-### 175 · A bad deploy: undo wrong data
+### 175 · [A bad deploy: undo wrong data](175-a-bad-deploy-undo-wrong-data.md)
 
 `Drill` · Release a mistake on purpose: a dbt model (one of the SQL files that build a table) that doubles revenue. Find out which tables and reports were touched, put back the correct data, and write a short report on the incident. Then load new data the safe way: check it before anyone can see it.
 
@@ -108,7 +108,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **Yes**. You lose 4 questions that no other iteration teaches: DE 330 (10%), DE 396 (10%), DE 320 (5%) and 1 more.
 - **Question bank:** [DE](../../docs/coverage/de.md) 320 (5%), 330 (10%), 331 (<5%), 396 (10%)
 
-### 176 · Define a number once: the semantic layer
+### 176 · [Define a number once: the semantic layer](176-define-a-number-once-the-semantic-layer.md)
 
 `Build` · Two teams compute 'active customers' differently and argue about whose number is right. Define each important number once, in a file that lives next to the dbt models, so that every report and the AI assistant use the same definition. Then give the definitions to the assistant's SQL tool, and run its exam again to see whether the answers got better. Add a tab to the console: *Numbers*, the company's key numbers, each computed from its one definition.
 
@@ -118,7 +118,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 98 (10%), 250 (15%)
 
-### 177 · A second opinion: Dagster and Prefect
+### 177 · [A second opinion: Dagster and Prefect](177-a-second-opinion-dagster-and-prefect.md)
 
 `Lab` · Rebuild one pipeline in Dagster, a newer tool that thinks in tables to be produced and not in tasks to be run. Compare honestly with Airflow, decide which to keep, and write the decision down.
 
@@ -128,7 +128,7 @@ Each iteration takes 30 minutes. A ★ marks the iterations that cover the quest
 - **In interviews:** medium. **Can you skip it?** **No**. It changes the product, and the iterations after it use the new version.
 - **Question bank:** [DE](../../docs/coverage/de.md) 313 (10%), 322 (<5%), 323 (5%)
 
-### 178 · Review: orchestration ★
+### 178 · [Review: orchestration](178-review-orchestration.md) ★
 
 `Review` · A quiz on the whole phase, then a design exercise: the scheduling for a company with a thousand pipelines. Then a story about an incident in production that you handled.
 

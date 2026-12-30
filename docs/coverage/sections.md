@@ -75,7 +75,7 @@ Questions 146–185. 23 iterations.
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 1 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 5 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 1 |
-| 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 2 |
+| 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md) | Scratch | 15 · Pipelines on a schedule | 2 |
 | 228 | [Drill: the best k with a heap](../../iterations/phase-20-classic-toolbox/README.md#228--drill-the-best-k-with-a-heap-) ★ | Drill | 20 · The rest of the classic toolbox | 1 |
 | 264 | [Spark basics: lazy tables](../../iterations/phase-23-spark/README.md#264--spark-basics-lazy-tables-) ★ | Build | 23 · Big data: Spark | 1 |
 | 369 | [Rate limiting](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) ★ | Build | 31 · Running it for real | 1 |
@@ -99,8 +99,8 @@ Questions 71–125. 21 iterations.
 | 136 | [From a business question to a schema](../../iterations/phase-12-data-modeling/136-from-a-business-question-to-a-schema.md) ★ | Build | 12 · Tables built for questions | 6 |
 | 137 | [Drill: model five businesses](../../iterations/phase-12-data-modeling/137-drill-model-five-businesses.md) ★ | Drill | 12 · Tables built for questions | 7 |
 | 138 | [Kimball, Inmon and Data Vault](../../iterations/phase-12-data-modeling/138-kimball-inmon-and-data-vault.md) ★ | Scratch | 12 · Tables built for questions | 6 |
-| 171 | [dbt: SQL as code](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) | Evolve | 15 · Pipelines on a schedule | 1 |
-| 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | 15 · Pipelines on a schedule | 1 |
+| 171 | [dbt: SQL as code](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) | Evolve | 15 · Pipelines on a schedule | 1 |
+| 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/176-define-a-number-once-the-semantic-layer.md) | Build | 15 · Pipelines on a schedule | 1 |
 | 218 | [Change the shape of a table](../../iterations/phase-19-lakehouse/README.md#218--change-the-shape-of-a-table) | Build | 19 · The lakehouse | 1 |
 | 219 | [Partitioning and clustering](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) ★ | Lab | 19 · The lakehouse | 1 |
 | 223 | [Bronze, silver, gold](../../iterations/phase-19-lakehouse/README.md#223--bronze-silver-gold) | Evolve | 19 · The lakehouse | 1 |
@@ -196,16 +196,16 @@ Questions 296–335. 15 iterations.
 | 010 | [Meet the data: load the shop into Postgres](../../iterations/phase-01-sql-basics/010-meet-the-data-load-the-shop-into-postgres.md) | Build | 01 · The shop's database | 1 |
 | 082 | [Get data from an API](../../iterations/phase-08-python-pipelines/082-get-data-from-an-api.md) ★ | Build | 08 · The first pipeline | 1 |
 | 084 | [Test the pipeline](../../iterations/phase-08-python-pipelines/084-test-the-pipeline.md) | Build | 08 · The first pipeline | 1 |
-| 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | 15 · Pipelines on a schedule | 3 |
-| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) ★ | Build | 15 · Pipelines on a schedule | 3 |
-| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 5 |
-| 170 | [Passing data and waiting for events](../../iterations/phase-15-orchestration-dbt/README.md#170--passing-data-and-waiting-for-events-) ★ | Build | 15 · Pipelines on a schedule | 6 |
-| 171 | [dbt: SQL as code](../../iterations/phase-15-orchestration-dbt/README.md#171--dbt-sql-as-code) | Evolve | 15 · Pipelines on a schedule | 4 |
-| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) ★ | Lab | 15 · Pipelines on a schedule | 2 |
-| 173 | [Tests, contracts and snapshots in dbt](../../iterations/phase-15-orchestration-dbt/README.md#173--tests-contracts-and-snapshots-in-dbt) | Build | 15 · Pipelines on a schedule | 4 |
-| 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | 15 · Pipelines on a schedule | 2 |
-| 175 | [A bad deploy: undo wrong data](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) | Drill | 15 · Pipelines on a schedule | 3 |
-| 177 | [A second opinion: Dagster and Prefect](../../iterations/phase-15-orchestration-dbt/README.md#177--a-second-opinion-dagster-and-prefect) | Lab | 15 · Pipelines on a schedule | 3 |
+| 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md) | Evolve | 15 · Pipelines on a schedule | 3 |
+| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) ★ | Build | 15 · Pipelines on a schedule | 3 |
+| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) ★ | Build | 15 · Pipelines on a schedule | 5 |
+| 170 | [Passing data and waiting for events](../../iterations/phase-15-orchestration-dbt/170-passing-data-and-waiting-for-events.md) ★ | Build | 15 · Pipelines on a schedule | 6 |
+| 171 | [dbt: SQL as code](../../iterations/phase-15-orchestration-dbt/171-dbt-sql-as-code.md) | Evolve | 15 · Pipelines on a schedule | 4 |
+| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) ★ | Lab | 15 · Pipelines on a schedule | 2 |
+| 173 | [Tests, contracts and snapshots in dbt](../../iterations/phase-15-orchestration-dbt/173-tests-contracts-and-snapshots-in-dbt.md) | Build | 15 · Pipelines on a schedule | 4 |
+| 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) | Build | 15 · Pipelines on a schedule | 2 |
+| 175 | [A bad deploy: undo wrong data](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) | Drill | 15 · Pipelines on a schedule | 3 |
+| 177 | [A second opinion: Dagster and Prefect](../../iterations/phase-15-orchestration-dbt/177-a-second-opinion-dagster-and-prefect.md) | Lab | 15 · Pipelines on a schedule | 3 |
 | 364 | [Kubernetes in thirty minutes](../../iterations/phase-30-serving-and-releases/README.md#364--kubernetes-in-thirty-minutes) | Lab | 30 · Serving and safe releases | 1 |
 | 579 | [Infrastructure as code](../../iterations/phase-46-backend-systems/README.md#579--infrastructure-as-code) | Build | 46 · Backend and distributed systems | 1 |
 
@@ -215,8 +215,8 @@ Questions 381–425. 19 iterations.
 
 | # | Iteration | Type | Phase | Questions |
 |---|---|---|---|---|
-| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) ★ | Lab | 15 · Pipelines on a schedule | 1 |
-| 175 | [A bad deploy: undo wrong data](../../iterations/phase-15-orchestration-dbt/README.md#175--a-bad-deploy-undo-wrong-data) | Drill | 15 · Pipelines on a schedule | 1 |
+| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) ★ | Lab | 15 · Pipelines on a schedule | 1 |
+| 175 | [A bad deploy: undo wrong data](../../iterations/phase-15-orchestration-dbt/175-a-bad-deploy-undo-wrong-data.md) | Drill | 15 · Pipelines on a schedule | 1 |
 | 220 | [Housekeeping: small files and old versions](../../iterations/phase-19-lakehouse/README.md#220--housekeeping-small-files-and-old-versions) | Build | 19 · The lakehouse | 1 |
 | 274 | [Testing and paying for Spark jobs](../../iterations/phase-23-spark/README.md#274--testing-and-paying-for-spark-jobs) | Build | 23 · Big data: Spark | 1 |
 | 314 | [A data quality framework](../../iterations/phase-27-data-quality-governance/README.md#314--a-data-quality-framework-) ★ | Build | 27 · Trusted data | 6 |
@@ -245,9 +245,9 @@ Questions 251–295. 35 iterations.
 | 088 | [Row store or column store?](../../iterations/phase-08-python-pipelines/088-row-store-or-column-store.md) | Evolve | 08 · The first pipeline | 1 |
 | 092 | [Run it every night: cron](../../iterations/phase-08-python-pipelines/092-run-it-every-night-cron.md) | Build | 08 · The first pipeline | 1 |
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
-| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/README.md#168--run-for-a-date-backfill-and-catchup-) ★ | Build | 15 · Pipelines on a schedule | 2 |
-| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
-| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/README.md#172--rebuild-everything-or-only-what-is-new-) ★ | Lab | 15 · Pipelines on a schedule | 1 |
+| 168 | [Run for a date: backfill and catchup](../../iterations/phase-15-orchestration-dbt/168-run-for-a-date-backfill-and-catchup.md) ★ | Build | 15 · Pipelines on a schedule | 2 |
+| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) ★ | Build | 15 · Pipelines on a schedule | 1 |
+| 172 | [Rebuild everything or only what is new?](../../iterations/phase-15-orchestration-dbt/172-rebuild-everything-or-only-what-is-new.md) ★ | Lab | 15 · Pipelines on a schedule | 1 |
 | 213 | [Rides arrive: a data lake](../../iterations/phase-19-lakehouse/README.md#213--rides-arrive-a-data-lake-) ★ | Build | 19 · The lakehouse | 1 |
 | 217 | [Time travel and undo](../../iterations/phase-19-lakehouse/README.md#217--time-travel-and-undo) | Build | 19 · The lakehouse | 1 |
 | 219 | [Partitioning and clustering](../../iterations/phase-19-lakehouse/README.md#219--partitioning-and-clustering-) ★ | Lab | 19 · The lakehouse | 1 |
@@ -323,9 +323,9 @@ Questions 126–145, 241–250, 466–475. 28 iterations.
 | 093 | [Review: a daily batch pipeline](../../iterations/phase-08-python-pipelines/093-review-a-daily-batch-pipeline.md) ★ | Review | 08 · The first pipeline | 2 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
-| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/README.md#169--retries-alerts-and-limits-) ★ | Build | 15 · Pipelines on a schedule | 1 |
-| 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/README.md#176--define-a-number-once-the-semantic-layer) | Build | 15 · Pipelines on a schedule | 1 |
-| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
+| 169 | [Retries, alerts and limits](../../iterations/phase-15-orchestration-dbt/169-retries-alerts-and-limits.md) ★ | Build | 15 · Pipelines on a schedule | 1 |
+| 176 | [Define a number once: the semantic layer](../../iterations/phase-15-orchestration-dbt/176-define-a-number-once-the-semantic-layer.md) | Build | 15 · Pipelines on a schedule | 1 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 1 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |
 | 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) ★ | Review | 21 · The agent platform | 1 |
@@ -687,7 +687,7 @@ Questions 411–450. 31 iterations.
 | 125 | [Drill: an LRU cache](../../iterations/phase-11-ship-the-first-model/125-drill-an-lru-cache.md) ★ | Drill | 11 · Ship the first model | 2 |
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 1 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 1 |
-| 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) | Build | 15 · Pipelines on a schedule | 1 |
+| 174 | [CI/CD for data](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) | Build | 15 · Pipelines on a schedule | 1 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) ★ | Drill | 17 · Better search | 1 |
 | 333 | [Drill: islands on a grid](../../iterations/phase-28-vision-sequences-embeddings/README.md#333--drill-islands-on-a-grid-) ★ | Drill | 28 · Pictures, sequences and embeddings | 1 |
 | 369 | [Rate limiting](../../iterations/phase-31-llmops/README.md#369--rate-limiting-) ★ | Build | 31 · Running it for real | 1 |
@@ -717,7 +717,7 @@ Questions 451–500. 32 iterations.
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 3 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 2 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
-| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 199 | [Review: retrieval](../../iterations/phase-17-retrieval/README.md#199--review-retrieval-) ★ | Review | 17 · Better search | 2 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |
 | 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) ★ | Review | 21 · The agent platform | 1 |
@@ -781,7 +781,7 @@ Questions 1–70. 39 iterations.
 | 139 | [Drill: intervals and stacks in Python](../../iterations/phase-12-data-modeling/139-drill-intervals-and-stacks-in-python.md) ★ | Drill | 12 · Tables built for questions | 3 |
 | 143 | [Drill: trees level by level](../../iterations/phase-13-trees-and-boosting/143-drill-trees-level-by-level.md) ★ | Drill | 13 · Trees, forests and boosting | 3 |
 | 153 | [Drill: ancestors and trees as text](../../iterations/phase-13-trees-and-boosting/153-drill-ancestors-and-trees-as-text.md) | Drill | 13 · Trees, forests and boosting | 2 |
-| 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/README.md#166--a-scheduler-from-scratch) | Scratch | 15 · Pipelines on a schedule | 1 |
+| 166 | [A scheduler from scratch](../../iterations/phase-15-orchestration-dbt/166-a-scheduler-from-scratch.md) | Scratch | 15 · Pipelines on a schedule | 1 |
 | 183 | [Duplicates at scale](../../iterations/phase-16-features-and-data/README.md#183--duplicates-at-scale) | Scratch | 16 · Features and data | 1 |
 | 198 | [Drill: the best snippet (sliding window)](../../iterations/phase-17-retrieval/README.md#198--drill-the-best-snippet-sliding-window-) ★ | Drill | 17 · Better search | 4 |
 | 208 | [Statistics on a stream](../../iterations/phase-18-statistics/README.md#208--statistics-on-a-stream) | Scratch | 18 · Chance, statistics and the first experiment | 1 |
@@ -1168,7 +1168,7 @@ Questions 396–430. 34 iterations.
 | 119 | [Which model is the real one? A registry](../../iterations/phase-11-ship-the-first-model/119-which-model-is-the-real-one-a-registry.md) | Build | 11 · Ship the first model | 1 |
 | 122 | [Online or batch?](../../iterations/phase-11-ship-the-first-model/122-online-or-batch.md) | Lab | 11 · Ship the first model | 1 |
 | 123 | [One feature, two codes: training-serving skew](../../iterations/phase-11-ship-the-first-model/123-one-feature-two-codes-training-serving-skew.md) ★ | Lab | 11 · Ship the first model | 1 |
-| 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/README.md#167--airflow-the-first-dag) | Evolve | 15 · Pipelines on a schedule | 1 |
+| 167 | [Airflow: the first DAG](../../iterations/phase-15-orchestration-dbt/167-airflow-the-first-dag.md) | Evolve | 15 · Pipelines on a schedule | 1 |
 | 184 | [Check the data before the model sees it](../../iterations/phase-16-features-and-data/README.md#184--check-the-data-before-the-model-sees-it) | Build | 16 · Features and data | 1 |
 | 275 | [Do we need Spark at all?](../../iterations/phase-23-spark/README.md#275--do-we-need-spark-at-all) | Evolve | 23 · Big data: Spark | 1 |
 | 302 | [What a GPU is good at](../../iterations/phase-26-gpus-and-training-runs/README.md#302--what-a-gpu-is-good-at) | Lab | 26 · GPUs and training runs | 1 |
@@ -1258,7 +1258,7 @@ Questions 471–500. 24 iterations.
 | 115 | [Review: text-to-SQL](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) ★ | Review | 10 · Ask the data | 1 |
 | 140 | [Review: the data modeling round](../../iterations/phase-12-data-modeling/140-review-the-data-modeling-round.md) ★ | Review | 12 · Tables built for questions | 1 |
 | 165 | [Review: agents](../../iterations/phase-14-agents/165-review-agents.md) ★ | Review | 14 · From chat to agent | 1 |
-| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) ★ | Review | 15 · Pipelines on a schedule | 1 |
+| 178 | [Review: orchestration](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) ★ | Review | 15 · Pipelines on a schedule | 1 |
 | 224 | [Review: the lakehouse](../../iterations/phase-19-lakehouse/README.md#224--review-the-lakehouse-) ★ | Review | 19 · The lakehouse | 1 |
 | 250 | [Review: the agent platform](../../iterations/phase-21-agent-platform/README.md#250--review-the-agent-platform-) ★ | Review | 21 · The agent platform | 1 |
 | 276 | [Review: Spark](../../iterations/phase-23-spark/README.md#276--review-spark-) ★ | Review | 23 · Big data: Spark | 2 |

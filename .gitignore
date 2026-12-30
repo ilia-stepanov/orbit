@@ -24,6 +24,11 @@ checkpoints/
 *.npy
 *.npz
 
+# dbt writes its compiled SQL, its logs and the packages it downloads next to the project.
+warehouse/target/
+warehouse/logs/
+warehouse/dbt_packages/
+
 # Secrets and local settings
 .env
 .claude/settings.local.json

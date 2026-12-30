@@ -77,6 +77,10 @@ What 'Test the pipeline' added, after its tests found the gaps: the rule too_lar
 check of how a time is written, the reason duplicate_key, files with a byte order mark, a clear
 PipelineError for a file that is not UTF-8, and check_output() with the command check-output.
 
+What 'Retries, alerts and limits' added: `run FILE --refused-exit-code N` ends with exit code N
+(instead of 1) when the file as a whole is refused, so that the nightly DAG can tell "the file
+is wrong, running again will not help" apart from a failure that a retry may cure.
+
 Words used below:
     pipeline       a program that fetches data, checks it and stores it, again and again
     extract / transform / load   read the data from its source / change it into the shape we
@@ -699,10 +703,13 @@ def dataset_files(dataset_dir: Path) -> list[Path]:
     return ([old] if old.is_file() else []) + days
 
 
-def check_dataset(dataset_dir: Path) -> list[tuple[str, int, str]]:
+def check_dataset(dataset_dir: Path, temp_grace: float = 0.0) -> list[tuple[str, int, str]]:
     """Check every stored row of the whole dataset, across all its files; return the problems.
 
-    In:  the dataset's folder, such as data/lake/orders.
+    In:  the dataset's folder, such as data/lake/orders; temp_grace: a temporary file changed
+         less than this many seconds ago is not counted as left over, because a writer may
+         still be at work on it (another day's run, when several days run at once:
+         'Run for a date: backfill and catchup'). 0 = count every temporary file.
     Out: a list of (file, line, problem), the file written inside the folder, such as
          [("day=2018-08-02/orders.csv", 5, "duplicate_key")]; an empty list means that every
          row passed. Raises FileNotFoundError when the folder holds no file of rows at all.
@@ -735,8 +742,14 @@ def check_dataset(dataset_dir: Path) -> list[tuple[str, int, str]]:
                     problem = "wrong_partition"
                 if problem:
                     problems.append((name, reader.line_num, problem))
+    now = time.time()
     for path in sorted(dataset_dir.rglob(f".*{idempotent.TEMP_MARK}*")):
-        problems.append((path.relative_to(dataset_dir).as_posix(), 0, "leftover_temp_file"))
+        try:
+            age = now - path.stat().st_mtime  # seconds since the file was last written
+        except FileNotFoundError:
+            continue  # renamed into place (or removed) by its writer a moment ago: not left over
+        if age >= temp_grace:
+            problems.append((path.relative_to(dataset_dir).as_posix(), 0, "leftover_temp_file"))
     return problems
 
 
@@ -956,7 +969,8 @@ def setup_logging(log_file: Path = LOGS / "orders_pipeline.log", level: int = lo
 def main(argv: list[str] | None = None) -> int:
     """The command line: make-drop DAY, run FILE, check-output, or backfill START END. Returns
     0 on success, 1 on failure (for check-output: 1 when the lake's orders file has a problem
-    or is missing; for backfill: 1 when a day was refused).
+    or is missing; for backfill: 1 when a day was refused; for run: the number given with
+    --refused-exit-code, 1 by default, when the file as a whole is refused).
 
     The number returned becomes the program's exit code, which tells whoever started it
     (a person, a script, a scheduler) whether the run worked.
@@ -988,6 +1002,10 @@ def main(argv: list[str] | None = None) -> int:
         "--parquet", action="store_true",
         help="also write the good rows as orders.parquet in the day's folder",
     )  # fmt: skip
+    go.add_argument(
+        "--refused-exit-code", type=int, default=1, metavar="N",
+        help="exit code when the file as a whole is refused (default 1, like any failure)",
+    )  # fmt: skip
     back = commands.add_parser("backfill", help="load the shop's past days into the lake")
     back.add_argument("start", type=date.fromisoformat, help="first day, such as 2017-01-01")
     back.add_argument("end", type=date.fromisoformat, help="last day, such as 2017-12-31")
@@ -996,6 +1014,12 @@ def main(argv: list[str] | None = None) -> int:
     back.add_argument("--drops", type=Path, default=HISTORY_DROPS)
     check = commands.add_parser("check-output", help="check the rows stored in the lake")
     check.add_argument("--lake", type=Path, default=LAKE)
+    check.add_argument(
+        "--temp-grace",
+        type=float,
+        default=0.0,
+        help="seconds: a temporary file younger than this is still being written, not left over",
+    )
     args = parser.parse_args(argv)
 
     setup_logging(args.log_file, logging.DEBUG if args.debug else logging.INFO)
@@ -1008,7 +1032,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "check-output":
         dataset_dir = args.lake / "orders"
         try:
-            problems = check_dataset(dataset_dir)
+            problems = check_dataset(dataset_dir, args.temp_grace)
         except FileNotFoundError as error:
             log.error("output check failed: %s", error)
             return 1
@@ -1041,8 +1065,14 @@ def main(argv: list[str] | None = None) -> int:
             args.source, args.lake, args.max_rejected_share, args.mode, args.crash_after,
             parquet=args.parquet,
         )  # fmt: skip
-    except (FileNotFoundError, PipelineError) as error:
-        # The failures we expect: the file is missing or wrong as a whole. Say what, and fail.
+    except PipelineError as error:
+        # The file is wrong as a whole (name, encoding, header, too many broken rows). Running
+        # again gives the same answer, so a scheduler may want to tell this apart from other
+        # failures: --refused-exit-code ('Retries, alerts and limits'); 1 by default.
+        log.error("run failed: %s", error)
+        return args.refused_exit_code
+    except FileNotFoundError as error:
+        # The failures we expect: the file is missing. Say what, and fail.
         log.error("run failed: %s", error)
         return 1
     except Exception:

@@ -1,0 +1,76 @@
+# Tests of the intermediate models ('Tests, contracts and snapshots in dbt').
+#
+# These models are views (and one ephemeral model), and PostgreSQL cannot put a constraint on
+# a view: so their promises are DATA TESTS, queries that look for bad rows after the build.
+# The one that matters most is "one row per order" in int_orders_enriched: three marts read
+# it, and a join that repeated an order here (fan-out, 'Joins and their traps') would repeat
+# its items in the fact table and add money that was never paid.
+#
+# At the bottom: UNIT TESTS. A unit test gives a model a few made-up input rows and compares
+# its output with the rows we expect. It checks the model's LOGIC, before the model is built,
+# without the real data (dbt puts the made-up rows into the SQL in place of ref()).
+#
+# Words used below:
+#     data_tests   generic tests by name: unique (no value twice), not_null (no empty value)
+#     unit_tests   name, the model to test, given (the made-up rows of each input) and
+#                  expect (the rows the model must return); format dict: one row per line,
+#                  only the columns that matter
+version: 2
+
+models:
+  - name: int_orders_enriched
+    description: One row per order, with the person, the status, the payments, the dates and the address.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: customer_unique_id
+        data_tests: [not_null]
+  - name: int_payments_rolled_up_to_orders
+    description: The payments of each order brought to one row per order.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+  - name: int_customers_latest_address
+    description: One row per person, with the address of the latest order.
+    columns:
+      - name: customer_unique_id
+        data_tests: [unique, not_null]
+  - name: int_customer_addresses_as_of
+    description: >
+      Ephemeral: the latest address of each person and the moment it started (address_since),
+      as of the variable as_of; read by the snapshot customer_addresses_snapshot.
+
+unit_tests:
+  # The payment rules: types in alphabetical order joined with '+', each type once, and
+  # "installments" when any payment has more than one monthly part.
+  - name: payments_roll_up_into_one_row_per_order
+    model: int_payments_rolled_up_to_orders
+    given:
+      - input: ref('stg_shop__order_payments')
+        rows:
+          - {order_id: a, payment_sequential: 1, payment_type: voucher, payment_installments: 1}
+          - {order_id: a, payment_sequential: 2, payment_type: credit_card, payment_installments: 3}
+          - {order_id: a, payment_sequential: 3, payment_type: voucher, payment_installments: 1}
+          - {order_id: b, payment_sequential: 1, payment_type: boleto, payment_installments: 1}
+    expect:
+      rows:
+        - {order_id: a, payment_types: credit_card+voucher, paid_in_installments: true}
+        - {order_id: b, payment_types: boleto, paid_in_installments: false}
+
+  # The address history rule: a person who moved from A to B and back to A has three versions;
+  # the current address (A) started at the third order, not the first.
+  - name: address_since_is_the_start_of_the_latest_version
+    model: int_customer_addresses_as_of
+    given:
+      - input: ref('int_orders_enriched')
+        format: sql   # an ephemeral model's input must be written as SQL (dbt's rule)
+        rows: |
+          select 'o1' as order_id, 'p' as customer_unique_id, '2017-01-05 10:00'::timestamp as order_purchase_timestamp, '01001' as zip_code_prefix, 'sao paulo' as city, 'SP' as state
+          union all select 'o2', 'p', '2017-03-01 09:00', '20000', 'rio de janeiro', 'RJ'
+          union all select 'o3', 'p', '2017-06-10 18:30', '01001', 'sao paulo', 'SP'
+          union all select 'o4', 'p', '2017-07-02 08:15', '01001', 'sao paulo', 'SP'
+          union all select 'o5', 'q', '2017-02-02 12:00', '30100', 'belo horizonte', 'MG'
+    expect:
+      rows:
+        - {customer_unique_id: p, zip_code_prefix: "01001", city: sao paulo, state: SP, address_since: "2017-06-10 18:30:00"}
+        - {customer_unique_id: q, zip_code_prefix: "30100", city: belo horizonte, state: MG, address_since: "2017-02-02 12:00:00"}

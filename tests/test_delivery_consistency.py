@@ -130,6 +130,9 @@ SOURCE = Path(__file__).resolve().parents[1] / "src" / "orbit"
 NOT_FEATURE_LOGIC = {
     # 'A safe SQL tool' shows its row limit on the biggest table; nothing is computed from it.
     ("text_to_sql/safe_sql.py", "from geolocation"),
+    # 'Define a number once: the semantic layer' checks the late delivery rate against the
+    # handbook's rule written as SQL (a report number, counted by month); no model input.
+    ("pipelines/semantic.py", "estimated_delivery_date::date"),
 }
 
 

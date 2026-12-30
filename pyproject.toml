@@ -31,6 +31,10 @@ dependencies = [
     "catboost>=1.2.10",
     "optuna>=5.1.0",
     "shap>=0.54.1",
+    "apache-airflow>=3.4.1",
+    "dbt-core>=1.12.8",
+    "dbt-postgres>=1.11.0",
+    "pyyaml>=6.0.5",
 ]
 
 [dependency-groups]

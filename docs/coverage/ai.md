@@ -512,7 +512,7 @@ Questions 411–450. In one interview loop you can expect about 7.7 of them.
 | 444 | Big-O complexity analysis | 40% | [018](../../iterations/phase-01-sql-basics/018-drill-count-things-with-python.md) |
 | 445 | Take-home: build a small RAG/agent | 35% | [036](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) |
 | 446 | Defending your take-home | 30% | [036](../../iterations/phase-03-rag-basics/036-drill-build-a-rag-from-an-empty-file.md) |
-| 447 | Git workflows | 8% | [174](../../iterations/phase-15-orchestration-dbt/README.md#174--cicd-for-data) |
+| 447 | Git workflows | 8% | [174](../../iterations/phase-15-orchestration-dbt/174-ci-cd-for-data.md) |
 | 448 | How you use AI coding tools (Cursor, Claude Code) | 25% | [657](../../iterations/phase-54-coding-gym/README.md#657--with-an-assistant-add-a-feature) |
 | 449 | Debugging a flaky production issue live | 10% | [376](../../iterations/phase-31-llmops/README.md#376--promises-and-incidents) |
 | 450 | JS event loop / full-stack basics | 10% | [500](../../iterations/phase-40-product/README.md#500--the-chat-page) |
@@ -548,7 +548,7 @@ Questions 451–500. In one interview loop you can expect about 19.0 of them.
 | 473 | Defend a view most people you respect reject | 12% | [677](../../iterations/phase-56-capstone/README.md#677--mock-interview-ai-engineering) |
 | 474 | A hard prompt-engineering problem you solved | 20% | [115](../../iterations/phase-10-text-to-sql/115-review-text-to-sql.md) |
 | 475 | Optimizing a process for scale/efficiency | 25% | [276](../../iterations/phase-23-spark/README.md#276--review-spark-) |
-| 476 | A production incident you owned | 40% | [178](../../iterations/phase-15-orchestration-dbt/README.md#178--review-orchestration-) |
+| 476 | A production incident you owned | 40% | [178](../../iterations/phase-15-orchestration-dbt/178-review-orchestration.md) |
 | 477 | Prioritizing technical debt | 25% | [529](../../iterations/phase-42-database-internals/README.md#529--review-inside-the-database) |
 | 478 | Raising the bar: standards, design reviews | 25% | [068](../../iterations/phase-06-evals/068-review-evaluation.md) |
 | 479 | Contribution to hiring | 15% | [664](../../iterations/phase-55-stories/README.md#664--leading-without-a-title) |

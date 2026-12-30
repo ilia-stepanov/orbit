@@ -143,10 +143,23 @@ profile = "a jsonb object with keys newsletter (true or false, sometimes the tex
 # ---------------------------------------------------------------------------------------------
 # The business definitions: what the shop's words mean. A query that ignores them can be
 # perfect SQL and still answer with the wrong number.
+#
+# Since 'Define a number once: the semantic layer', the definitions of Orbit's key NUMBERS
+# (revenue, GMV, orders, customers, active customers, delivered and late orders, the late
+# delivery rate, the average order value) live in ONE place, the semantic layer:
+# warehouse/models/marts/_semantic_layer.yml. schema_context.load_dictionary() reads them from
+# there. What stays here are the conventions every query follows (the clock, months, people,
+# sessions ...) and the numbers of the visits table, which the warehouse does not hold yet.
+#   replaced_by = [...]   this definition was replaced by these metrics of the semantic
+#                         layer; it is kept word for word only so that the exam variants made
+#                         before that page can be run again (load_dictionary(numbers=
+#                         "dictionary")). The product never reads it.
+#   added_with = "..."    a definition that came with the semantic layer, read only with it
 # ---------------------------------------------------------------------------------------------
 
 [[definitions]]
 term = "revenue"
+replaced_by = ["revenue", "gmv", "average_order_value"]
 rule = "Revenue is the sum of order_items.price of the orders placed in the period: without freight_value, with orders of every status, dated by orders.order_purchase_timestamp. It is never order_payments.payment_value (what customers paid, freight included)."
 source = "Window functions: running totals; Why did the number drop?"
 
@@ -177,8 +190,15 @@ source = "Window functions: running totals; Time, dates and missing days"
 
 [[definitions]]
 term = "delivery and late"
+replaced_by = ["delivered_orders", "late_deliveries", "late_delivery_rate"]
 rule = "A delivered order has order_status = 'delivered' and an order_delivered_customer_date. An order is late when it was delivered on a later DAY than promised: order_delivered_customer_date::date > order_estimated_delivery_date::date. The late delivery rate of a period (late deliveries / delivered orders) counts the orders DELIVERED in that period: both are dated by order_delivered_customer_date::date, the month of the delivery, not by the purchase. Days between two times count with fractions, EXTRACT(EPOCH FROM later - earlier) / 86400, unless a question asks for calendar days."
 source = "The first prediction; Messy data in SQL; the handbook page How Orbit defines its numbers (late delivery rate: counted in the month of the delivery)"
+
+[[definitions]]
+term = "days between two times"
+added_with = "the semantic layer"
+rule = "Days between two times count with fractions, EXTRACT(EPOCH FROM later - earlier) / 86400, unless a question asks for calendar days."
+source = "Messy data in SQL (the last sentence of the old definition 'delivery and late')"
 
 [[definitions]]
 term = "active visitors, DAU and MAU"

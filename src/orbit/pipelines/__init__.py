@@ -36,4 +36,49 @@ landing
          files only, each delivered once, originals to processed/ or failed/, a manifest) and
          say when a day's file has not come; the nightly job pipelines/nightly.sh and its
          crontab line pipelines/crontab.txt run it ('Run it every night: cron')
+warehouse
+         check the dbt project in warehouse/ against orbit.star.build: same columns, row counts
+         and rows (EXCEPT ALL both ways) for the six tables of the star, and time both builds
+         ('dbt: SQL as code'); time what dbt's tests cost (cost) and replay the address
+         snapshot night by night against orbit.star.scd (replay) ('Tests, contracts and
+         snapshots in dbt')
+nightly_steps
+         the six steps of pipelines/nightly.sh as Python functions (same modules, same
+         arguments, same exit codes) that the Airflow DAG pipelines/dags/nightly.py calls; the
+         day of a run; NEEDS, the DAG's arrows ('Airflow: the first DAG')
+airflow_setup
+         Airflow's metadata database `airflow` in the PostgreSQL container (address from .env,
+         create-db), and the last runs of a DAG from dag_run/task_instance with medians
+         ('Airflow: the first DAG')
+backfill
+         runs that belong to a day of data: the window of `airflow backfill create` on the
+         shop's clock, the plan of a backfill's runs (dates, summer time, gaps in data
+         intervals), catchup off and on, and a backfill's report from the metadata database
+         ('Run for a date: backfill and catchup')
+failures
+         what a failed step of the nightly job means: retry or give up by exit code, page or
+         ticket, faults for practice (faults.toml), alerts to data/logs/alerts.jsonl and
+         ORBIT_ALERT_URL, a stand-in alert receiver, every try of a run and recovery times
+         from Airflow's metadata database, a health check of Airflow from outside ('Retries,
+         alerts and limits')
+nightly_policy
+         the nightly DAG's failure rules in Airflow's terms: retries with backoff and a cap, the
+         time limit of a try, NightlyRetryPolicy, the OnCallNotifier callbacks, the run's
+         Deadline Alert, the pool orbit_lake ('Retries, alerts and limits')
+release
+         check a change before it is released and release it: which slow checks changed
+         paths need (gates), throwaway CI schemas ci_<commit>_<n> (ci-schema, drop-ci), the DAG
+         import check, the record of a passed check, deploy (git archive of a commit that
+         passed CI into data/warehouse/releases/, link current), the production dbt build and
+         its manifest kept for slim CI (build, publish-state), full against slim CI timing
+         (measure); scripts/ci.sh and the DAG pipelines/dags/warehouse.py use it ('CI/CD for
+         data')
+assets
+         the data the DAGs hand each other, as Airflow assets (LAKE_ORDERS), the facts of its
+         events and the days of a list of events ('Passing data and waiting for events')
+semantic
+         the semantic layer: Orbit's key numbers defined once in
+         warehouse/models/marts/_semantic_layer.yml, compiled into SQL (list, sql, value, check,
+         definitions, numbers), the SQL assistant's definitions of numbers and the console's tab
+         Numbers ('Define a number once: the semantic layer')
 """

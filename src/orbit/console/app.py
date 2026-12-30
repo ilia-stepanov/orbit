@@ -51,6 +51,11 @@ What the program does:
                                    the model stamp in every answer (also /model, /health)
          GET  /api/real-orders     six real orders of June 2018 (or ?order_id=... for one),
                                    in the form /predict takes, with what really happened
+         GET  /api/numbers         the tab Numbers ('Define a number once: the semantic
+                                   layer'): the company's key numbers of the last whole
+                                   month and the month before, each computed from its one
+                                   definition in the semantic layer (orbit.pipelines.semantic)
+                                   on the tables dbt builds, with the definition and the SQL
          GET  /api/status          which parts are ready, and whether the model server and
                                    the database answer right now
     4. A part that cannot answer says why, in JSON, with a status code: 503 when a service
@@ -99,6 +104,7 @@ from orbit.llm.chat import ChatError
 from orbit.llm.client import ModelClient, ModelUnavailable
 from orbit.models.delivery.data import LABELED_ORDERS_SQL, add_late_label, rows_to_frame
 from orbit.models.delivery.split import CUT_DATE
+from orbit.pipelines import semantic
 from orbit.retrieval.chunking import qwen_token_spans
 from orbit.retrieval.pg_store import READERS, PgVectorStore
 from orbit.retrieval.pipeline import (
@@ -559,6 +565,27 @@ def real_orders_from_database(order_ids: list[str] | None) -> list[dict[str, Any
         return real_orders(conn, order_ids)
 
 
+# ---------------------------------------------------------------------- 4. the numbers tab
+
+
+def numbers_from_database() -> dict[str, Any]:
+    """The key numbers of semantic.scorecard(), on a READ ONLY connection.
+
+    It reads the table the semantic layer counts from, analytics.fact_orders, which dbt
+    builds (`uv run dbt build --project-dir warehouse --profiles-dir warehouse`). Without it
+    the tab says so (503) instead of failing with a bug.
+    """
+    with connect(connect_timeout=5) as conn:
+        conn.read_only = True
+        relation = f"{semantic.SCHEMA}.fact_orders"
+        if conn.execute("SELECT to_regclass(%s)", (relation,)).fetchone()[0] is None:
+            raise ServiceDown(
+                f"the table {relation} is not built: run "
+                "`uv run dbt build --project-dir warehouse --profiles-dir warehouse`"
+            )
+        return semantic.scorecard(lambda sql: conn.execute(sql).fetchall())
+
+
 class WhenReady:
     """Lets requests through to a mounted app only while its part is ready; else 503.
 
@@ -606,12 +633,14 @@ def create_app(
     data: DataAssistant | None = None,
     delivery: FastAPI | None = None,
     orders: Callable[[list[str] | None], list[dict[str, Any]]] = real_orders_from_database,
+    numbers: Callable[[], dict[str, Any]] = numbers_from_database,
 ) -> FastAPI:
     """Build the console.
 
     In:  settings; and, for the tests, ready parts: `handbook` (anything with
          answer(question) -> RagAnswer), `data` (a DataAssistant), `delivery` (the
-         prediction service's app) and `orders` (order ids -> real orders). None means:
+         prediction service's app), `orders` (order ids -> real orders) and `numbers` (the
+         key numbers of the tab Numbers, from the semantic layer). None means:
          build the real part when the program starts.
     Out: the FastAPI app. Nothing is loaded here; the lifespan loads.
     """
@@ -732,6 +761,11 @@ def create_app(
     def get_real_orders(order_id: str | None = None) -> Any:
         """Real orders for the late-delivery tab (six examples, or the one asked for)."""
         return run_part("delivery", lambda: {"orders": orders([order_id] if order_id else None)})
+
+    @app.get("/api/numbers")
+    def get_numbers() -> Any:
+        """The tab Numbers: the key numbers, each from its one definition."""
+        return run_part("numbers", numbers)
 
     @app.get("/api/status")
     def status(request: Request) -> dict[str, Any]:

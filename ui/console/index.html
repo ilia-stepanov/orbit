@@ -41,6 +41,8 @@
             aria-selected="false" tabindex="-1">Data</button>
     <button type="button" role="tab" id="tab-delivery" aria-controls="panel-delivery"
             aria-selected="false" tabindex="-1">Late deliveries</button>
+    <button type="button" role="tab" id="tab-numbers" aria-controls="panel-numbers"
+            aria-selected="false" tabindex="-1">Numbers</button>
   </nav>
 
   <main>
@@ -112,6 +114,16 @@
         <button type="submit">Judge this order</button>
       </form>
       <div id="out-delivery" class="out" aria-live="polite"></div>
+    </section>
+
+    <!-- Tab 4: the key numbers ('Define a number once: the semantic layer'). -->
+    <section role="tabpanel" id="panel-numbers" aria-labelledby="tab-numbers" hidden>
+      <h2>The company's key numbers</h2>
+      <p class="about">Each number is computed from its one definition in the semantic layer
+        (warehouse/models/marts/_semantic_layer.yml), the same definition the data assistant
+        reads. Open a row to see the definition in words and the SQL that ran.</p>
+      <button type="button" id="load-numbers">Show the key numbers</button>
+      <div id="out-numbers" class="out" aria-live="polite"></div>
     </section>
   </main>
 
